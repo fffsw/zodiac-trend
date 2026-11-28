@@ -1,0 +1,11 @@
+{
+  "status": "PASS_PREPUBLICATION_VERIFIER_ASSERTION_CORRECTION_PENDING_RETEST",
+  "first_attempt": "FAILED: verifier incorrectly assumed numeric period IDs always differ by one, including year rollover.",
+  "cause": "Historical adjacent pairs 2024366→2025001 and 2025365→2026001 cross calendar-year identifier reset; both have dates one day apart. Underlying pair study had already handled these correctly.",
+  "correction": "Portable verifier now independently allows a year transition only when next issue is 001 and recorded dates are one day apart; it also checks the mapping era boundary. No source study, historical values, report, index, decision or page changed.",
+  "old_verifier_sha256": "95bf70c384424286b8ebeed029940048047186457696d9c7b680235db2639c61",
+  "new_verifier_sha256": "401a09c83ef4b484cac68341b21b6cc78d1af73c29560f940474242d850a4586",
+  "old_manifest_sha256": "c38446735e1c27a3f6445dea7a9b185f292a1a3ad62d2a0c2921932f7cd5e84b",
+  "new_manifest_sha256": "4309a96baa9ac5224b3c31b536e7ecbe2be21de3ab62276c2d61d57a26ce2516",
+  "target_333_result_queried_or_used": false
+}

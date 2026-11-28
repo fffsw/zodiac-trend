@@ -1,0 +1,66 @@
+{
+  "status": "PASS_FROZEN_USER_IMAGE_NOT_OFFICIAL_OR_PREDRAW_CERTIFICATION",
+  "initial_commit": "c91ae8e56b48de39c9d97efd4933821c6d58ab7a",
+  "frozen_files": 45,
+  "frozen_manifest_sha256": "23b66639fe09365a7eb77fa37ed4c90413372bfd65343254306b26ae340650f3",
+  "user_332_transcription_sha256": "3f4a674aa3147198ad798ecdf272ecb845b7bea1899270f219fbd3b53f0a3a27",
+  "user_332_screenshot_sha256": "1230e6c1de8390e5a260be957967e3c56b7c347e47d3b1e0d939b2f3521d1a7c",
+  "six_plus_one_visible_in_user_image": true,
+  "official_source_or_date_certified": false,
+  "prior_331_partition_confirmed_by_user": true,
+  "prior_330_329_partition_inferred": true,
+  "public_baseline_hashes": {
+    "zodiac_trend.html": {
+      "http_status": 200,
+      "sha256": "bbed8a8bff5a03d16ef8a15aab3189e45d45d729458b0653c1c05a4f2bdaf3d1",
+      "match": true
+    },
+    "index.html": {
+      "http_status": 200,
+      "sha256": "d924e8023ac64f123b8389f9eddbce98ca8fb46dad3b14706c2e30377f2d641f",
+      "match": true
+    },
+    "observations/README.md": {
+      "http_status": 200,
+      "sha256": "3438c68ab145aac09bb4191841d80972f0ba97532f96242d00d85114c37b35da",
+      "match": true
+    },
+    "observations/2026332-index.html": {
+      "http_status": 200,
+      "sha256": "3c447246b608185b1a03de45fc76196f6aea30a4237dee446d1f761a0a555817",
+      "match": true
+    },
+    "observations/2026332-analysis.md": {
+      "http_status": 200,
+      "sha256": "ce2ae818d0b0e89c8806b4405c9e821529283e43bac7ebfdcbea745973e2662e",
+      "match": true
+    },
+    "observations/2026332.sha256": {
+      "http_status": 200,
+      "sha256": "b46136bedc846d5dd19066924f356f504c0eaeb5ec8fe3e34b3582d0087317fc",
+      "match": true
+    },
+    "observations/2026332-verify.py": {
+      "http_status": 200,
+      "sha256": "09d726d936215f25e651d78e47f2e743a5bcb162fffdc9b4102b6924b7aae1eb",
+      "match": true
+    },
+    "observations/2026331-rev1-index.html": {
+      "http_status": 200,
+      "sha256": "620feb93ad0ddcf4d14d868a1eaa20899e31b266702529b86bf434e204dfc8ee",
+      "match": true
+    },
+    "observations/2026331-index.html": {
+      "http_status": 200,
+      "sha256": "68f3b8651a9d34d032e5d4b94255585531c41d9d553290bbdd8d79793404e817",
+      "match": true
+    }
+  },
+  "previous_332_public_verifier": "OFFLINE 331 REVIEW / 332 DISPLAY VERIFICATION PASS: 10 checks — internal bytes and arithmetic only; NOT official draw, pre-draw, actual odds, forecast, profit or real WeChat safety",
+  "previous_local_332_zip_present": false,
+  "previous_331_revision_local_zip_present": false,
+  "previous_331_initial_local_zip_present": false,
+  "old_dirty_deploy_entries_untouched": 68,
+  "target_333_result_queried_or_used": false,
+  "scope": "Freeze after user supplied image of 332; image and internal byte integrity only, not official source, date, pre-draw timing or future outcome."
+}

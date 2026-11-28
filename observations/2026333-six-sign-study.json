@@ -1,0 +1,219 @@
+{
+  "status": "PASS_DESCRIPTIVE_EXPLORATORY_NOT_FORECAST",
+  "scope": "332 image shows six different first-six identities and seven different seven-ball identities. Historical 6/7 cohort matches this structure; other cohorts are separate. 331 ball partition user-confirmed, 330/329 inferred; official source, date and target timing unverified. Era boundaries excluded.",
+  "input_history_sha256": "c59dca5f65757d4b3c2519f02f1fb36dfd3b8b4ed7124cdfdf4444ec88c21f22",
+  "historical_records": 1063,
+  "excluded_pairs": [
+    {
+      "previous": 2024040,
+      "next": 2024041,
+      "reasons": [
+        "cross_zodiac_mapping_era"
+      ]
+    },
+    {
+      "previous": 2025028,
+      "next": 2025029,
+      "reasons": [
+        "cross_zodiac_mapping_era"
+      ]
+    },
+    {
+      "previous": 2026047,
+      "next": 2026048,
+      "reasons": [
+        "cross_zodiac_mapping_era"
+      ]
+    }
+  ],
+  "groups": {
+    "previous_six_5_seven_5": {
+      "n": 227,
+      "six_to_six_counts_0_to_5": [
+        7,
+        40,
+        106,
+        62,
+        11,
+        1
+      ],
+      "seven_to_seven_counts_0_to_5": [
+        4,
+        30,
+        95,
+        78,
+        19,
+        1
+      ]
+    },
+    "previous_six_5_seven_6": {
+      "n": 347,
+      "six_to_six_counts_0_to_5": [
+        8,
+        70,
+        141,
+        108,
+        20,
+        0
+      ],
+      "seven_to_seven_counts_0_to_6": [
+        0,
+        23,
+        84,
+        154,
+        74,
+        12,
+        0
+      ]
+    },
+    "previous_six_6_seven_6": {
+      "n": 133,
+      "six_to_six_counts_0_to_6": [
+        2,
+        9,
+        45,
+        47,
+        27,
+        3,
+        0
+      ],
+      "seven_to_seven_counts_0_to_6": [
+        0,
+        3,
+        33,
+        54,
+        36,
+        6,
+        1
+      ]
+    },
+    "previous_six_6_seven_7": {
+      "n": 131,
+      "six_to_six_counts_0_to_6": [
+        2,
+        12,
+        51,
+        47,
+        16,
+        3,
+        0
+      ],
+      "seven_to_seven_counts_0_to_7": [
+        0,
+        7,
+        13,
+        54,
+        41,
+        13,
+        3,
+        0
+      ]
+    }
+  },
+  "current_pending": {
+    "previous_issue": 2026332,
+    "previous_six": [
+      "鼠",
+      "牛",
+      "兔",
+      "猴",
+      "鷄",
+      "狗"
+    ],
+    "previous_seven": [
+      "鼠",
+      "牛",
+      "兔",
+      "馬",
+      "猴",
+      "鷄",
+      "狗"
+    ],
+    "target_issue": 2026333,
+    "target_result_queried_or_used": false,
+    "included_in_followup_denominators": false
+  },
+  "uniform_49_independent_model": {
+    "six_to_six": {
+      "previous_identities": [
+        "鼠",
+        "牛",
+        "兔",
+        "猴",
+        "鷄",
+        "狗"
+      ],
+      "sizes": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "draw_count": 6,
+      "denominator": 13983816,
+      "counts": [
+        177100,
+        1787520,
+        5019420,
+        5000800,
+        1795200,
+        199680,
+        4096
+      ],
+      "percent": [
+        1.2664640324214793,
+        12.782776890084937,
+        35.89449403510458,
+        35.7613401091662,
+        12.83769752119164,
+        1.4279364087742574,
+        0.02929100325690784
+      ]
+    },
+    "seven_to_seven": {
+      "previous_identities": [
+        "鼠",
+        "牛",
+        "兔",
+        "馬",
+        "猴",
+        "鷄",
+        "狗"
+      ],
+      "sizes": [
+        4,
+        4,
+        4,
+        5,
+        4,
+        4,
+        4
+      ],
+      "draw_count": 7,
+      "denominator": 85900584,
+      "counts": [
+        77520,
+        2014684,
+        13409256,
+        31418100,
+        28352800,
+        9582720,
+        1025024,
+        20480
+      ],
+      "percent": [
+        0.09024385678216111,
+        2.345367058272852,
+        15.610203534821137,
+        36.574955066661715,
+        33.00652763897391,
+        11.155593540551482,
+        1.1932677896578678,
+        0.023841514278878477
+      ]
+    }
+  },
+  "limitations": "The cohort was selected after observing 332; consecutive observations overlap and data provenance is unauthenticated, so no next-period probability can be inferred from empirical shares. Seven-to-seven includes the seventh ball, never normal-column settlement. The 332 normal six are all four-code; horse with five codes is present only in the seven-ball set. Equal-probability model is an assumption, not real-world proof."
+}
