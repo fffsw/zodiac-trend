@@ -1,0 +1,23 @@
+{
+  "status": "PASS_PREPUBLICATION_CLARIFICATION",
+  "reason": "The initial report/index and the raw retrospective JSON field used imprecise non-column wording. Fourteen counts only universe-inside unallocated reserve hits; outside-universe hits were separately counted, not excluded from the wider term noncolumn.",
+  "retained_records_total": 39,
+  "known_universe_records": 31,
+  "unknown_universe_records": 8,
+  "known_universe_periods_with_unallocated_inside_universe_in_six": 14,
+  "known_universe_periods_with_outside_universe_in_six": 31,
+  "known_universe_periods_with_either_in_six": 31,
+  "scope": "Source versions and labels as retained, not source or pre-draw authentication; the two 14 and 31 groups overlap. All counted identities are first-six only and neither type substitutes into a formal column.",
+  "before_sha256": {
+    "332期复盘_333期方案与逐期核验.md": "bee4b015912acaa3d491cd8026b191d7ab251f0830a6f268ec81ada16ee10011",
+    "archive/task306_332_review_333/stage/2026333-index.html": "f6063bd4c9c9577d4c85b5b7238b389e945a4d058d0eeda0d53638e4fa74a86c",
+    "scripts/task306_make_333_report.py": "f230c998979888b3cf548f3272d033ccb626686488b5d7c75cd7a23f275985fe"
+  },
+  "after_sha256": {
+    "332期复盘_333期方案与逐期核验.md": "b417fef890b72374f3d2767ab0ae5ca26459752343d9d843eb20632c305163fd",
+    "archive/task306_332_review_333/stage/2026333-index.html": "85161fc61b1aed7424f03e1d21661176ec3c6be212d1fcd387959ea85cd9f0ca",
+    "scripts/task306_make_333_report.py": "c3087a2def22a161491b489ed5639700de8685a093c9589cfbc7efff0a9bf826"
+  },
+  "source_retrospective_sha256_unchanged": "3f7d9bcade0014baca1a59230a3f73d27c462f920c7681b7a37a7ccf8341bf66",
+  "target_333_result_queried_or_used": false
+}

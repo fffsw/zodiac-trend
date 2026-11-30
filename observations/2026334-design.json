@@ -1,0 +1,670 @@
+{
+  "status": "MANUAL_RELATED_COMPARISONS_NOT_A_FORECAST",
+  "target": 2026334,
+  "choice": "KK01",
+  "selected_single": "馬",
+  "selected_pair": [
+    "龍",
+    "羊"
+  ],
+  "selected_triple": [
+    "鷄",
+    "虎",
+    "蛇"
+  ],
+  "selected_reserves": [],
+  "structure_continuity": "The user explicitly chose fully disjoint six formal signs for 333; preserve that existing structure in 334 as continuity, not a new 334-specific user vote.",
+  "structure_continuity_sha256": "5dcc215379cb2f3df1a83825be0ae68a933399d3d7aa3bc7ebb99b05e7df6813",
+  "previous_333_six": [
+    "鼠",
+    "牛",
+    "龍",
+    "馬",
+    "狗",
+    "豬"
+  ],
+  "previous_333_seventh": "鼠",
+  "target_334_result_queried_or_used": false,
+  "candidate_count": 18,
+  "selection_basis": "Mainly a transparent structural tradeoff: single 馬 has five numbers in the assumed 2026 mapping; pair 龍羊 consists only of 0-road, triple 鷄虎蛇 consists only of 1- and 2-road, so no wholly missing road directly makes both the pair and triple impossible. The pair has one previous 333 first-six identity, while the triple has none; therefore zero identity repeats need not make all three columns impossible. Six formal identities are disjoint and there is no reserve. No claim these choices predict which signs will appear.",
+  "exploration_disclosure": "333, historical windows, previous releases, road definitions, 6/6 and 6/7 cohorts were inspected before this subjective design. This file locks the chosen identities before running the fixed-window candidate score calculations, but is not a preregistration, blind test or proof that 334 has not already occurred. 18 related designs are comparisons, not independent trials; KK17 is not the selected layout. No 334 result queried or used.",
+  "primary_risks": "333 failed because two distinct identities were absent, not because an entire road was absent; this design does not fix that failure and 羊 and either 虎/蛇/鷄 could similarly be absent. Pair requires >=2 0-road balls (龍 and 羊), triple requires >=1 1-road and >=2 2-road balls (鷄虎蛇); concentrated requirements may break the columns even when every road occurs. No 1-road breaks the single and triple simultaneously; multiple missing identities may break any/all columns. Full completion needs six separate selected identities, 2/2/2 road, 3 odd and 3 even, exactly two 333 previous identities 馬龍: all are necessary not sufficient. Zero previous repeats permits only the triple, not a guarantee. No reserve or substitution. A previous miss does not imply a rebound and a previous hit does not imply continuation. Equal-model chances are not proof of real-world odds.",
+  "candidates": [
+    {
+      "id": "KK00",
+      "single": "馬",
+      "pair": [
+        "狗",
+        "蛇"
+      ],
+      "triple": [
+        "龍",
+        "兔",
+        "豬"
+      ],
+      "reserves": [],
+      "architecture": "fully_disjoint",
+      "previous_333_six_overlap": [
+        "龍",
+        "馬",
+        "狗",
+        "豬"
+      ],
+      "previous_333_formal_overlap": [
+        "兔",
+        "龍",
+        "蛇",
+        "馬",
+        "狗",
+        "豬"
+      ],
+      "added_formal_vs_333": [],
+      "removed_formal_vs_333": [],
+      "comparison": "333实际JJ01作为旧案对照；不同缺失使二、三栏同时不完整。"
+    },
+    {
+      "id": "KK01",
+      "single": "馬",
+      "pair": [
+        "龍",
+        "羊"
+      ],
+      "triple": [
+        "鷄",
+        "虎",
+        "蛇"
+      ],
+      "reserves": [],
+      "architecture": "fully_disjoint",
+      "previous_333_six_overlap": [
+        "龍",
+        "馬"
+      ],
+      "previous_333_formal_overlap": [
+        "龍",
+        "蛇",
+        "馬"
+      ],
+      "added_formal_vs_333": [
+        "虎",
+        "羊",
+        "鷄"
+      ],
+      "removed_formal_vs_333": [
+        "兔",
+        "狗",
+        "豬"
+      ],
+      "comparison": "334选案：二栏仅0路、三肖仅1和2路，让整条0路或2路缺失不会直接同时拖断二三；三肖均非333前六肖。"
+    },
+    {
+      "id": "KK02",
+      "single": "馬",
+      "pair": [
+        "龍",
+        "虎"
+      ],
+      "triple": [
+        "鷄",
+        "羊",
+        "蛇"
+      ],
+      "reserves": [],
+      "architecture": "fully_disjoint",
+      "previous_333_six_overlap": [
+        "龍",
+        "馬"
+      ],
+      "previous_333_formal_overlap": [
+        "龍",
+        "蛇",
+        "馬"
+      ],
+      "added_formal_vs_333": [
+        "虎",
+        "羊",
+        "鷄"
+      ],
+      "removed_formal_vs_333": [
+        "兔",
+        "狗",
+        "豬"
+      ],
+      "comparison": "与选案同六肖；二跨0和2路、三肖跨三路，供比较分散与共享道路暴露。"
+    },
+    {
+      "id": "KK03",
+      "single": "馬",
+      "pair": [
+        "羊",
+        "蛇"
+      ],
+      "triple": [
+        "龍",
+        "鷄",
+        "虎"
+      ],
+      "reserves": [],
+      "architecture": "fully_disjoint",
+      "previous_333_six_overlap": [
+        "龍",
+        "馬"
+      ],
+      "previous_333_formal_overlap": [
+        "龍",
+        "蛇",
+        "馬"
+      ],
+      "added_formal_vs_333": [
+        "虎",
+        "羊",
+        "鷄"
+      ],
+      "removed_formal_vs_333": [
+        "兔",
+        "狗",
+        "豬"
+      ],
+      "comparison": "与选案同六肖；二栏均非333前六肖、三肖含上期龍，零重身份时二栏仍可能完整。"
+    },
+    {
+      "id": "KK04",
+      "single": "馬",
+      "pair": [
+        "龍",
+        "鷄"
+      ],
+      "triple": [
+        "羊",
+        "虎",
+        "蛇"
+      ],
+      "reserves": [],
+      "architecture": "fully_disjoint",
+      "previous_333_six_overlap": [
+        "龍",
+        "馬"
+      ],
+      "previous_333_formal_overlap": [
+        "龍",
+        "蛇",
+        "馬"
+      ],
+      "added_formal_vs_333": [
+        "虎",
+        "羊",
+        "鷄"
+      ],
+      "removed_formal_vs_333": [
+        "兔",
+        "狗",
+        "豬"
+      ],
+      "comparison": "与选案同六肖；二栏跨0／1路，三肖含0／2路，展示路缺失对不同行的条件影响。"
+    },
+    {
+      "id": "KK05",
+      "single": "馬",
+      "pair": [
+        "虎",
+        "蛇"
+      ],
+      "triple": [
+        "龍",
+        "羊",
+        "鷄"
+      ],
+      "reserves": [],
+      "architecture": "fully_disjoint",
+      "previous_333_six_overlap": [
+        "龍",
+        "馬"
+      ],
+      "previous_333_formal_overlap": [
+        "龍",
+        "蛇",
+        "馬"
+      ],
+      "added_formal_vs_333": [
+        "虎",
+        "羊",
+        "鷄"
+      ],
+      "removed_formal_vs_333": [
+        "兔",
+        "狗",
+        "豬"
+      ],
+      "comparison": "与选案同六肖；二仅2路，三肖仅0／1路；二栏均非333前六肖。"
+    },
+    {
+      "id": "KK06",
+      "single": "馬",
+      "pair": [
+        "羊",
+        "鷄"
+      ],
+      "triple": [
+        "龍",
+        "虎",
+        "蛇"
+      ],
+      "reserves": [],
+      "architecture": "fully_disjoint",
+      "previous_333_six_overlap": [
+        "龍",
+        "馬"
+      ],
+      "previous_333_formal_overlap": [
+        "龍",
+        "蛇",
+        "馬"
+      ],
+      "added_formal_vs_333": [
+        "虎",
+        "羊",
+        "鷄"
+      ],
+      "removed_formal_vs_333": [
+        "兔",
+        "狗",
+        "豬"
+      ],
+      "comparison": "与选案同六肖；二栏无上期身份，三肖含龍，重新分配并非新增独立样本。"
+    },
+    {
+      "id": "KK07",
+      "single": "鷄",
+      "pair": [
+        "龍",
+        "羊"
+      ],
+      "triple": [
+        "馬",
+        "虎",
+        "蛇"
+      ],
+      "reserves": [],
+      "architecture": "fully_disjoint",
+      "previous_333_six_overlap": [
+        "龍",
+        "馬"
+      ],
+      "previous_333_formal_overlap": [
+        "龍",
+        "蛇",
+        "馬"
+      ],
+      "added_formal_vs_333": [
+        "虎",
+        "羊",
+        "鷄"
+      ],
+      "removed_formal_vs_333": [
+        "兔",
+        "狗",
+        "豬"
+      ],
+      "comparison": "与选案同六肖但鷄改单肖，馬放入三肖；理想映射中五码馬的位置不同。"
+    },
+    {
+      "id": "KK08",
+      "single": "馬",
+      "pair": [
+        "龍",
+        "羊"
+      ],
+      "triple": [
+        "虎",
+        "蛇",
+        "豬"
+      ],
+      "reserves": [],
+      "architecture": "fully_disjoint",
+      "previous_333_six_overlap": [
+        "龍",
+        "馬",
+        "豬"
+      ],
+      "previous_333_formal_overlap": [
+        "龍",
+        "蛇",
+        "馬",
+        "豬"
+      ],
+      "added_formal_vs_333": [
+        "虎",
+        "羊"
+      ],
+      "removed_formal_vs_333": [
+        "兔",
+        "狗"
+      ],
+      "comparison": "单、二、三分别只用1／0／2路；三肖需要3个2路球，集中风险更高。"
+    },
+    {
+      "id": "KK09",
+      "single": "馬",
+      "pair": [
+        "狗",
+        "羊"
+      ],
+      "triple": [
+        "鷄",
+        "虎",
+        "豬"
+      ],
+      "reserves": [],
+      "architecture": "fully_disjoint",
+      "previous_333_six_overlap": [
+        "馬",
+        "狗",
+        "豬"
+      ],
+      "previous_333_formal_overlap": [
+        "馬",
+        "狗",
+        "豬"
+      ],
+      "added_formal_vs_333": [
+        "虎",
+        "羊",
+        "鷄"
+      ],
+      "removed_formal_vs_333": [
+        "兔",
+        "龍",
+        "蛇"
+      ],
+      "comparison": "二、三无共享道路，但各栏均含333前六肖；零重时三栏均断。"
+    },
+    {
+      "id": "KK10",
+      "single": "馬",
+      "pair": [
+        "狗",
+        "豬"
+      ],
+      "triple": [
+        "鷄",
+        "羊",
+        "虎"
+      ],
+      "reserves": [],
+      "architecture": "fully_disjoint",
+      "previous_333_six_overlap": [
+        "馬",
+        "狗",
+        "豬"
+      ],
+      "previous_333_formal_overlap": [
+        "馬",
+        "狗",
+        "豬"
+      ],
+      "added_formal_vs_333": [
+        "虎",
+        "羊",
+        "鷄"
+      ],
+      "removed_formal_vs_333": [
+        "兔",
+        "龍",
+        "蛇"
+      ],
+      "comparison": "与KK09同六肖换栏，二、三跨路；知道333后事后套用会不同，不是333实际盘。"
+    },
+    {
+      "id": "KK11",
+      "single": "馬",
+      "pair": [
+        "牛",
+        "狗"
+      ],
+      "triple": [
+        "鷄",
+        "虎",
+        "蛇"
+      ],
+      "reserves": [],
+      "architecture": "fully_disjoint",
+      "previous_333_six_overlap": [
+        "牛",
+        "馬",
+        "狗"
+      ],
+      "previous_333_formal_overlap": [
+        "蛇",
+        "馬",
+        "狗"
+      ],
+      "added_formal_vs_333": [
+        "牛",
+        "虎",
+        "鷄"
+      ],
+      "removed_formal_vs_333": [
+        "兔",
+        "龍",
+        "豬"
+      ],
+      "comparison": "二栏两个都是333前六肖、三肖均不是；零重时三肖仍可能完整但全中需3个旧身份。"
+    },
+    {
+      "id": "KK12",
+      "single": "馬",
+      "pair": [
+        "牛",
+        "虎"
+      ],
+      "triple": [
+        "龍",
+        "兔",
+        "猴"
+      ],
+      "reserves": [],
+      "architecture": "fully_disjoint",
+      "previous_333_six_overlap": [
+        "牛",
+        "龍",
+        "馬"
+      ],
+      "previous_333_formal_overlap": [
+        "兔",
+        "龍",
+        "馬"
+      ],
+      "added_formal_vs_333": [
+        "牛",
+        "虎",
+        "猴"
+      ],
+      "removed_formal_vs_333": [
+        "蛇",
+        "狗",
+        "豬"
+      ],
+      "comparison": "二跨0／2路，三肖跨三路；正式含333马牛龙三肖，结构风险不同。"
+    },
+    {
+      "id": "KK13",
+      "single": "馬",
+      "pair": [
+        "牛",
+        "羊"
+      ],
+      "triple": [
+        "兔",
+        "猴",
+        "虎"
+      ],
+      "reserves": [],
+      "architecture": "fully_disjoint",
+      "previous_333_six_overlap": [
+        "牛",
+        "馬"
+      ],
+      "previous_333_formal_overlap": [
+        "兔",
+        "馬"
+      ],
+      "added_formal_vs_333": [
+        "牛",
+        "虎",
+        "羊",
+        "猴"
+      ],
+      "removed_formal_vs_333": [
+        "龍",
+        "蛇",
+        "狗",
+        "豬"
+      ],
+      "comparison": "二仅0路且同偶，三肖无333前六肖；一条路缺失不直接同时切断二三，但二栏奇偶更集中。"
+    },
+    {
+      "id": "KK14",
+      "single": "馬",
+      "pair": [
+        "龍",
+        "羊"
+      ],
+      "triple": [
+        "兔",
+        "虎",
+        "蛇"
+      ],
+      "reserves": [],
+      "architecture": "fully_disjoint",
+      "previous_333_six_overlap": [
+        "龍",
+        "馬"
+      ],
+      "previous_333_formal_overlap": [
+        "兔",
+        "龍",
+        "蛇",
+        "馬"
+      ],
+      "added_formal_vs_333": [
+        "虎",
+        "羊"
+      ],
+      "removed_formal_vs_333": [
+        "狗",
+        "豬"
+      ],
+      "comparison": "与选案相比只用兔替换鷄；兔与蛇均曾在333正式栏缺失，不意味着必须回补。"
+    },
+    {
+      "id": "KK15",
+      "single": "馬",
+      "pair": [
+        "牛",
+        "龍"
+      ],
+      "triple": [
+        "虎",
+        "蛇",
+        "豬"
+      ],
+      "reserves": [],
+      "architecture": "fully_disjoint",
+      "previous_333_six_overlap": [
+        "牛",
+        "龍",
+        "馬",
+        "豬"
+      ],
+      "previous_333_formal_overlap": [
+        "龍",
+        "蛇",
+        "馬",
+        "豬"
+      ],
+      "added_formal_vs_333": [
+        "牛",
+        "虎"
+      ],
+      "removed_formal_vs_333": [
+        "兔",
+        "狗"
+      ],
+      "comparison": "二栏两个333前六肖，三肖含豬；零重时所有栏目都会断。"
+    },
+    {
+      "id": "KK16",
+      "single": "羊",
+      "pair": [
+        "龍",
+        "鷄"
+      ],
+      "triple": [
+        "馬",
+        "虎",
+        "蛇"
+      ],
+      "reserves": [],
+      "architecture": "fully_disjoint",
+      "previous_333_six_overlap": [
+        "龍",
+        "馬"
+      ],
+      "previous_333_formal_overlap": [
+        "龍",
+        "蛇",
+        "馬"
+      ],
+      "added_formal_vs_333": [
+        "虎",
+        "羊",
+        "鷄"
+      ],
+      "removed_formal_vs_333": [
+        "兔",
+        "狗",
+        "豬"
+      ],
+      "comparison": "与选案同六肖但羊改单肖、馬进三肖，比较四码单肖与五码單肖的理想模型。"
+    },
+    {
+      "id": "KK17",
+      "single": "馬",
+      "pair": [
+        "虎",
+        "牛"
+      ],
+      "triple": [
+        "虎",
+        "鷄",
+        "羊"
+      ],
+      "reserves": [
+        "龍"
+      ],
+      "architecture": "legacy_shared_comparison",
+      "previous_333_six_overlap": [
+        "牛",
+        "馬"
+      ],
+      "previous_333_formal_overlap": [
+        "馬"
+      ],
+      "added_formal_vs_333": [
+        "牛",
+        "虎",
+        "羊",
+        "鷄"
+      ],
+      "removed_formal_vs_333": [
+        "兔",
+        "龍",
+        "蛇",
+        "狗",
+        "豬"
+      ],
+      "comparison": "332实际HH01的共享虎结构仅作旧型对照，不符合全分离334默认结构。"
+    }
+  ],
+  "preaudit_text_correction": "KK11 full completion requires three, not four, 333 first-six identities 馬牛狗. The initial design wording is preserved separately; no candidate identity, selection or analysis score was changed."
+}
