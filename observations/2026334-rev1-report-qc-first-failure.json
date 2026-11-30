@@ -1,0 +1,6 @@
+{
+  "status": "FIRST_REPORT_QC_OVERLITERAL_MATCH_FIXED",
+  "reason": "The QC required the exact substring 上期正码, while the report correctly used 上期实际正码. The QC matcher was corrected to the exact existing wording; the report itself did not change.",
+  "publication_at_failure": false,
+  "subsequent_qc": "report_qc.json"
+}

@@ -1,0 +1,7428 @@
+{
+  "status": "PASS_POSTHOC_REPEAT_AND_MISSED_IDENTITIES_NOT_FORECAST",
+  "scope": "40 mixed-source retained displays; prior normal-six vs selection vs actual next six, retrospectively. Earlier first-six partition and provenance not all certified, 329/330 inferred. No target 334 outcome queried or used. 319/322/324 are after-result reconstructions and not in 40. General recorded design rationale does not establish sign-specific exclusion cause or any future probability.",
+  "summary": {
+    "records": 40,
+    "recorded_actual_repeat_identity_total": 91,
+    "recorded_actual_repeat_selected_identity_total": 39,
+    "recorded_actual_repeat_unselected_identity_total": 52,
+    "periods_with_at_least_one_actual_repeat_unselected": 33,
+    "periods_with_at_least_one_drawn_identity_unselected": 40,
+    "periods_with_any_actual_repeat": 39,
+    "actual_repeat_distinct_count_distribution": {
+      "0": 1,
+      "1": 7,
+      "2": 16,
+      "3": 12,
+      "4": 4
+    },
+    "prior_formal_comparisons_available": 36,
+    "explicit_universe_known": 32,
+    "explicit_universe_unknown": 8,
+    "reconstructions_separate": 3
+  },
+  "records": [
+    {
+      "period": 2026291,
+      "source_kind": "SURVIVING_PRE_REGISTRATION_SITE_DISPLAY_NOT_PUBLICATION_OR_TIME_CERTIFIED",
+      "version": "v2.9.1",
+      "reference": "prior-records/2026291.json",
+      "previous_issue": 2026290,
+      "previous_normal_six": [
+        "鼠",
+        "虎",
+        "龍",
+        "蛇",
+        "狗",
+        "豬"
+      ],
+      "actual_normal_six": [
+        "虎",
+        "蛇",
+        "鷄",
+        "豬"
+      ],
+      "actual_normal_numbers": [
+        32,
+        10,
+        41,
+        38,
+        22,
+        2
+      ],
+      "special_separate": {
+        "number": 17,
+        "zodiac": "虎"
+      },
+      "formal_shown": [
+        "牛",
+        "馬",
+        "羊",
+        "猴",
+        "鷄"
+      ],
+      "actual_shown_hits": [
+        "鷄"
+      ],
+      "actual_unshown_identities": [
+        "虎",
+        "蛇",
+        "豬"
+      ],
+      "shown_but_not_appearing": [
+        "牛",
+        "馬",
+        "羊",
+        "猴"
+      ],
+      "prior_six_members_selected": [],
+      "actual_repeat_previous_six": [
+        "虎",
+        "蛇",
+        "豬"
+      ],
+      "actual_repeat_selected": [],
+      "actual_repeat_not_selected": [
+        "虎",
+        "蛇",
+        "豬"
+      ],
+      "new_identity_actual_selected": [
+        "鷄"
+      ],
+      "new_identity_actual_not_selected": [],
+      "previous_retained_formal_issue": null,
+      "previous_retained_formal": null,
+      "prior_formal_retained_in_current_formal": null,
+      "same_column_retained": null,
+      "column_slots": [
+        {
+          "name": "single",
+          "required": [
+            "羊"
+          ],
+          "present": [],
+          "missing": [
+            "羊"
+          ],
+          "present_count": 0,
+          "needed_count": 1,
+          "complete": false,
+          "balls": []
+        },
+        {
+          "name": "pair",
+          "required": [
+            "猴",
+            "鷄"
+          ],
+          "present": [
+            "鷄"
+          ],
+          "missing": [
+            "猴"
+          ],
+          "present_count": 1,
+          "needed_count": 2,
+          "complete": false,
+          "balls": [
+            {
+              "number": 10,
+              "zodiac": "鷄"
+            },
+            {
+              "number": 22,
+              "zodiac": "鷄"
+            }
+          ]
+        },
+        {
+          "name": "triple",
+          "required": [
+            "猴",
+            "牛",
+            "馬"
+          ],
+          "present": [],
+          "missing": [
+            "猴",
+            "牛",
+            "馬"
+          ],
+          "present_count": 0,
+          "needed_count": 3,
+          "complete": false,
+          "balls": []
+        }
+      ],
+      "complete_columns": 0,
+      "explicit_universe": null,
+      "unallocated_in_universe_actual": null,
+      "outside_explicit_universe_actual": null,
+      "source_decision_record": null,
+      "recorded_overall_selection_basis": null,
+      "recorded_basis_scope": "NO_OVERALL_UNIVERSE_RATIONALE_IN_CURRENT_MANUAL_RECORD",
+      "omitted_identity_specific_cause": "Not established merely from exclusion; a general rationale or a model is not proof that a particular zodiac was more/less likely.",
+      "provenance_limit": "Mixed surviving records and page snapshots, timing and official results not authenticated; 329/330 partitions inferred; first-six only."
+    },
+    {
+      "period": 2026292,
+      "source_kind": "SURVIVING_PRE_REGISTRATION_SITE_DISPLAY_NOT_PUBLICATION_OR_TIME_CERTIFIED",
+      "version": "v3.0",
+      "reference": "prior-records/2026292.json",
+      "previous_issue": 2026291,
+      "previous_normal_six": [
+        "虎",
+        "蛇",
+        "鷄",
+        "豬"
+      ],
+      "actual_normal_six": [
+        "牛",
+        "兔",
+        "龍",
+        "猴",
+        "鷄"
+      ],
+      "actual_normal_numbers": [
+        39,
+        10,
+        18,
+        23,
+        16,
+        4
+      ],
+      "special_separate": {
+        "number": 36,
+        "zodiac": "羊"
+      },
+      "formal_shown": [
+        "鼠",
+        "牛",
+        "馬",
+        "猴"
+      ],
+      "actual_shown_hits": [
+        "牛",
+        "猴"
+      ],
+      "actual_unshown_identities": [
+        "兔",
+        "龍",
+        "鷄"
+      ],
+      "shown_but_not_appearing": [
+        "鼠",
+        "馬"
+      ],
+      "prior_six_members_selected": [],
+      "actual_repeat_previous_six": [
+        "鷄"
+      ],
+      "actual_repeat_selected": [],
+      "actual_repeat_not_selected": [
+        "鷄"
+      ],
+      "new_identity_actual_selected": [
+        "牛",
+        "猴"
+      ],
+      "new_identity_actual_not_selected": [
+        "兔",
+        "龍"
+      ],
+      "previous_retained_formal_issue": 2026291,
+      "previous_retained_formal": [
+        "牛",
+        "馬",
+        "羊",
+        "猴",
+        "鷄"
+      ],
+      "prior_formal_retained_in_current_formal": [
+        "牛",
+        "馬",
+        "猴"
+      ],
+      "same_column_retained": {
+        "single": [],
+        "pair": [
+          "猴"
+        ],
+        "triple": [
+          "牛",
+          "馬"
+        ]
+      },
+      "column_slots": [
+        {
+          "name": "single",
+          "required": [
+            "鼠"
+          ],
+          "present": [],
+          "missing": [
+            "鼠"
+          ],
+          "present_count": 0,
+          "needed_count": 1,
+          "complete": false,
+          "balls": []
+        },
+        {
+          "name": "pair",
+          "required": [
+            "馬",
+            "猴"
+          ],
+          "present": [
+            "猴"
+          ],
+          "missing": [
+            "馬"
+          ],
+          "present_count": 1,
+          "needed_count": 2,
+          "complete": false,
+          "balls": [
+            {
+              "number": 23,
+              "zodiac": "猴"
+            }
+          ]
+        },
+        {
+          "name": "triple",
+          "required": [
+            "馬",
+            "鼠",
+            "牛"
+          ],
+          "present": [
+            "牛"
+          ],
+          "missing": [
+            "馬",
+            "鼠"
+          ],
+          "present_count": 1,
+          "needed_count": 3,
+          "complete": false,
+          "balls": [
+            {
+              "number": 18,
+              "zodiac": "牛"
+            }
+          ]
+        }
+      ],
+      "complete_columns": 0,
+      "explicit_universe": null,
+      "unallocated_in_universe_actual": null,
+      "outside_explicit_universe_actual": null,
+      "source_decision_record": null,
+      "recorded_overall_selection_basis": null,
+      "recorded_basis_scope": "NO_OVERALL_UNIVERSE_RATIONALE_IN_CURRENT_MANUAL_RECORD",
+      "omitted_identity_specific_cause": "Not established merely from exclusion; a general rationale or a model is not proof that a particular zodiac was more/less likely.",
+      "provenance_limit": "Mixed surviving records and page snapshots, timing and official results not authenticated; 329/330 partitions inferred; first-six only."
+    },
+    {
+      "period": 2026293,
+      "source_kind": "SURVIVING_PRE_REGISTRATION_SITE_DISPLAY_NOT_PUBLICATION_OR_TIME_CERTIFIED",
+      "version": "v2.5",
+      "reference": "prior-records/2026293.json",
+      "previous_issue": 2026292,
+      "previous_normal_six": [
+        "牛",
+        "兔",
+        "龍",
+        "猴",
+        "鷄"
+      ],
+      "actual_normal_six": [
+        "蛇",
+        "馬",
+        "羊",
+        "鷄",
+        "狗"
+      ],
+      "actual_normal_numbers": [
+        38,
+        10,
+        48,
+        49,
+        13,
+        9
+      ],
+      "special_separate": {
+        "number": 5,
+        "zodiac": "虎"
+      },
+      "formal_shown": [
+        "鼠",
+        "馬",
+        "猴",
+        "狗",
+        "豬"
+      ],
+      "actual_shown_hits": [
+        "馬",
+        "狗"
+      ],
+      "actual_unshown_identities": [
+        "蛇",
+        "羊",
+        "鷄"
+      ],
+      "shown_but_not_appearing": [
+        "鼠",
+        "猴",
+        "豬"
+      ],
+      "prior_six_members_selected": [
+        "猴"
+      ],
+      "actual_repeat_previous_six": [
+        "鷄"
+      ],
+      "actual_repeat_selected": [],
+      "actual_repeat_not_selected": [
+        "鷄"
+      ],
+      "new_identity_actual_selected": [
+        "馬",
+        "狗"
+      ],
+      "new_identity_actual_not_selected": [
+        "蛇",
+        "羊"
+      ],
+      "previous_retained_formal_issue": 2026292,
+      "previous_retained_formal": [
+        "鼠",
+        "牛",
+        "馬",
+        "猴"
+      ],
+      "prior_formal_retained_in_current_formal": [
+        "鼠",
+        "馬",
+        "猴"
+      ],
+      "same_column_retained": {
+        "single": [
+          "鼠"
+        ],
+        "pair": [
+          "馬"
+        ],
+        "triple": [
+          "馬"
+        ]
+      },
+      "column_slots": [
+        {
+          "name": "single",
+          "required": [
+            "鼠"
+          ],
+          "present": [],
+          "missing": [
+            "鼠"
+          ],
+          "present_count": 0,
+          "needed_count": 1,
+          "complete": false,
+          "balls": []
+        },
+        {
+          "name": "pair",
+          "required": [
+            "馬",
+            "豬"
+          ],
+          "present": [
+            "馬"
+          ],
+          "missing": [
+            "豬"
+          ],
+          "present_count": 1,
+          "needed_count": 2,
+          "complete": false,
+          "balls": [
+            {
+              "number": 49,
+              "zodiac": "馬"
+            },
+            {
+              "number": 13,
+              "zodiac": "馬"
+            }
+          ]
+        },
+        {
+          "name": "triple",
+          "required": [
+            "馬",
+            "狗",
+            "猴"
+          ],
+          "present": [
+            "馬",
+            "狗"
+          ],
+          "missing": [
+            "猴"
+          ],
+          "present_count": 2,
+          "needed_count": 3,
+          "complete": false,
+          "balls": [
+            {
+              "number": 49,
+              "zodiac": "馬"
+            },
+            {
+              "number": 13,
+              "zodiac": "馬"
+            },
+            {
+              "number": 9,
+              "zodiac": "狗"
+            }
+          ]
+        }
+      ],
+      "complete_columns": 0,
+      "explicit_universe": null,
+      "unallocated_in_universe_actual": null,
+      "outside_explicit_universe_actual": null,
+      "source_decision_record": null,
+      "recorded_overall_selection_basis": null,
+      "recorded_basis_scope": "NO_OVERALL_UNIVERSE_RATIONALE_IN_CURRENT_MANUAL_RECORD",
+      "omitted_identity_specific_cause": "Not established merely from exclusion; a general rationale or a model is not proof that a particular zodiac was more/less likely.",
+      "provenance_limit": "Mixed surviving records and page snapshots, timing and official results not authenticated; 329/330 partitions inferred; first-six only."
+    },
+    {
+      "period": 2026294,
+      "source_kind": "SURVIVING_PRE_REGISTRATION_SITE_DISPLAY_NOT_PUBLICATION_OR_TIME_CERTIFIED",
+      "version": "v2.5",
+      "reference": "prior-records/2026294.json",
+      "previous_issue": 2026293,
+      "previous_normal_six": [
+        "蛇",
+        "馬",
+        "羊",
+        "鷄",
+        "狗"
+      ],
+      "actual_normal_six": [
+        "鼠",
+        "虎",
+        "龍",
+        "蛇",
+        "鷄"
+      ],
+      "actual_normal_numbers": [
+        29,
+        43,
+        10,
+        2,
+        34,
+        27
+      ],
+      "special_separate": {
+        "number": 28,
+        "zodiac": "兔"
+      },
+      "formal_shown": [
+        "牛",
+        "虎",
+        "兔",
+        "猴",
+        "豬"
+      ],
+      "actual_shown_hits": [
+        "虎"
+      ],
+      "actual_unshown_identities": [
+        "鼠",
+        "龍",
+        "蛇",
+        "鷄"
+      ],
+      "shown_but_not_appearing": [
+        "牛",
+        "兔",
+        "猴",
+        "豬"
+      ],
+      "prior_six_members_selected": [],
+      "actual_repeat_previous_six": [
+        "蛇",
+        "鷄"
+      ],
+      "actual_repeat_selected": [],
+      "actual_repeat_not_selected": [
+        "蛇",
+        "鷄"
+      ],
+      "new_identity_actual_selected": [
+        "虎"
+      ],
+      "new_identity_actual_not_selected": [
+        "鼠",
+        "龍"
+      ],
+      "previous_retained_formal_issue": 2026293,
+      "previous_retained_formal": [
+        "鼠",
+        "馬",
+        "猴",
+        "狗",
+        "豬"
+      ],
+      "prior_formal_retained_in_current_formal": [
+        "猴",
+        "豬"
+      ],
+      "same_column_retained": {
+        "single": [],
+        "pair": [
+          "豬"
+        ],
+        "triple": [
+          "猴"
+        ]
+      },
+      "column_slots": [
+        {
+          "name": "single",
+          "required": [
+            "兔"
+          ],
+          "present": [],
+          "missing": [
+            "兔"
+          ],
+          "present_count": 0,
+          "needed_count": 1,
+          "complete": false,
+          "balls": []
+        },
+        {
+          "name": "pair",
+          "required": [
+            "猴",
+            "豬"
+          ],
+          "present": [],
+          "missing": [
+            "猴",
+            "豬"
+          ],
+          "present_count": 0,
+          "needed_count": 2,
+          "complete": false,
+          "balls": []
+        },
+        {
+          "name": "triple",
+          "required": [
+            "猴",
+            "牛",
+            "虎"
+          ],
+          "present": [
+            "虎"
+          ],
+          "missing": [
+            "猴",
+            "牛"
+          ],
+          "present_count": 1,
+          "needed_count": 3,
+          "complete": false,
+          "balls": [
+            {
+              "number": 29,
+              "zodiac": "虎"
+            }
+          ]
+        }
+      ],
+      "complete_columns": 0,
+      "explicit_universe": null,
+      "unallocated_in_universe_actual": null,
+      "outside_explicit_universe_actual": null,
+      "source_decision_record": null,
+      "recorded_overall_selection_basis": null,
+      "recorded_basis_scope": "NO_OVERALL_UNIVERSE_RATIONALE_IN_CURRENT_MANUAL_RECORD",
+      "omitted_identity_specific_cause": "Not established merely from exclusion; a general rationale or a model is not proof that a particular zodiac was more/less likely.",
+      "provenance_limit": "Mixed surviving records and page snapshots, timing and official results not authenticated; 329/330 partitions inferred; first-six only."
+    },
+    {
+      "period": 2026295,
+      "source_kind": "SURVIVING_PRE_REGISTRATION_SITE_DISPLAY_NOT_PUBLICATION_OR_TIME_CERTIFIED",
+      "version": "v2.5",
+      "reference": "prior-records/2026295.json",
+      "previous_issue": 2026294,
+      "previous_normal_six": [
+        "鼠",
+        "虎",
+        "龍",
+        "蛇",
+        "鷄"
+      ],
+      "actual_normal_six": [
+        "虎",
+        "兔",
+        "馬",
+        "猴",
+        "鷄",
+        "狗"
+      ],
+      "actual_normal_numbers": [
+        22,
+        28,
+        33,
+        17,
+        13,
+        47
+      ],
+      "special_separate": {
+        "number": 25,
+        "zodiac": "馬"
+      },
+      "formal_shown": [
+        "牛",
+        "馬",
+        "猴",
+        "狗",
+        "豬"
+      ],
+      "actual_shown_hits": [
+        "馬",
+        "猴",
+        "狗"
+      ],
+      "actual_unshown_identities": [
+        "虎",
+        "兔",
+        "鷄"
+      ],
+      "shown_but_not_appearing": [
+        "牛",
+        "豬"
+      ],
+      "prior_six_members_selected": [],
+      "actual_repeat_previous_six": [
+        "虎",
+        "鷄"
+      ],
+      "actual_repeat_selected": [],
+      "actual_repeat_not_selected": [
+        "虎",
+        "鷄"
+      ],
+      "new_identity_actual_selected": [
+        "馬",
+        "猴",
+        "狗"
+      ],
+      "new_identity_actual_not_selected": [
+        "兔"
+      ],
+      "previous_retained_formal_issue": 2026294,
+      "previous_retained_formal": [
+        "牛",
+        "虎",
+        "兔",
+        "猴",
+        "豬"
+      ],
+      "prior_formal_retained_in_current_formal": [
+        "牛",
+        "猴",
+        "豬"
+      ],
+      "same_column_retained": {
+        "single": [],
+        "pair": [],
+        "triple": [
+          "猴"
+        ]
+      },
+      "column_slots": [
+        {
+          "name": "single",
+          "required": [
+            "豬"
+          ],
+          "present": [],
+          "missing": [
+            "豬"
+          ],
+          "present_count": 0,
+          "needed_count": 1,
+          "complete": false,
+          "balls": []
+        },
+        {
+          "name": "pair",
+          "required": [
+            "狗",
+            "牛"
+          ],
+          "present": [
+            "狗"
+          ],
+          "missing": [
+            "牛"
+          ],
+          "present_count": 1,
+          "needed_count": 2,
+          "complete": false,
+          "balls": [
+            {
+              "number": 33,
+              "zodiac": "狗"
+            }
+          ]
+        },
+        {
+          "name": "triple",
+          "required": [
+            "狗",
+            "猴",
+            "馬"
+          ],
+          "present": [
+            "狗",
+            "猴",
+            "馬"
+          ],
+          "missing": [],
+          "present_count": 3,
+          "needed_count": 3,
+          "complete": true,
+          "balls": [
+            {
+              "number": 33,
+              "zodiac": "狗"
+            },
+            {
+              "number": 13,
+              "zodiac": "馬"
+            },
+            {
+              "number": 47,
+              "zodiac": "猴"
+            }
+          ]
+        }
+      ],
+      "complete_columns": 1,
+      "explicit_universe": null,
+      "unallocated_in_universe_actual": null,
+      "outside_explicit_universe_actual": null,
+      "source_decision_record": null,
+      "recorded_overall_selection_basis": null,
+      "recorded_basis_scope": "NO_OVERALL_UNIVERSE_RATIONALE_IN_CURRENT_MANUAL_RECORD",
+      "omitted_identity_specific_cause": "Not established merely from exclusion; a general rationale or a model is not proof that a particular zodiac was more/less likely.",
+      "provenance_limit": "Mixed surviving records and page snapshots, timing and official results not authenticated; 329/330 partitions inferred; first-six only."
+    },
+    {
+      "period": 2026296,
+      "source_kind": "SURVIVING_PRE_REGISTRATION_SITE_DISPLAY_NOT_PUBLICATION_OR_TIME_CERTIFIED",
+      "version": "v4.1",
+      "reference": "prior-records/2026296.json",
+      "previous_issue": 2026295,
+      "previous_normal_six": [
+        "虎",
+        "兔",
+        "馬",
+        "猴",
+        "鷄",
+        "狗"
+      ],
+      "actual_normal_six": [
+        "鼠",
+        "龍",
+        "蛇",
+        "狗"
+      ],
+      "actual_normal_numbers": [
+        14,
+        43,
+        26,
+        45,
+        3,
+        31
+      ],
+      "special_separate": {
+        "number": 23,
+        "zodiac": "猴"
+      },
+      "formal_shown": [
+        "鼠",
+        "牛",
+        "虎",
+        "蛇",
+        "鷄"
+      ],
+      "actual_shown_hits": [
+        "鼠",
+        "蛇"
+      ],
+      "actual_unshown_identities": [
+        "龍",
+        "狗"
+      ],
+      "shown_but_not_appearing": [
+        "牛",
+        "虎",
+        "鷄"
+      ],
+      "prior_six_members_selected": [
+        "虎",
+        "鷄"
+      ],
+      "actual_repeat_previous_six": [
+        "狗"
+      ],
+      "actual_repeat_selected": [],
+      "actual_repeat_not_selected": [
+        "狗"
+      ],
+      "new_identity_actual_selected": [
+        "鼠",
+        "蛇"
+      ],
+      "new_identity_actual_not_selected": [
+        "龍"
+      ],
+      "previous_retained_formal_issue": 2026295,
+      "previous_retained_formal": [
+        "牛",
+        "馬",
+        "猴",
+        "狗",
+        "豬"
+      ],
+      "prior_formal_retained_in_current_formal": [
+        "牛"
+      ],
+      "same_column_retained": {
+        "single": [],
+        "pair": [],
+        "triple": []
+      },
+      "column_slots": [
+        {
+          "name": "single",
+          "required": [
+            "虎"
+          ],
+          "present": [],
+          "missing": [
+            "虎"
+          ],
+          "present_count": 0,
+          "needed_count": 1,
+          "complete": false,
+          "balls": []
+        },
+        {
+          "name": "pair",
+          "required": [
+            "蛇",
+            "鼠"
+          ],
+          "present": [
+            "蛇",
+            "鼠"
+          ],
+          "missing": [],
+          "present_count": 2,
+          "needed_count": 2,
+          "complete": true,
+          "balls": [
+            {
+              "number": 14,
+              "zodiac": "蛇"
+            },
+            {
+              "number": 43,
+              "zodiac": "鼠"
+            },
+            {
+              "number": 26,
+              "zodiac": "蛇"
+            },
+            {
+              "number": 31,
+              "zodiac": "鼠"
+            }
+          ]
+        },
+        {
+          "name": "triple",
+          "required": [
+            "蛇",
+            "牛",
+            "鷄"
+          ],
+          "present": [
+            "蛇"
+          ],
+          "missing": [
+            "牛",
+            "鷄"
+          ],
+          "present_count": 1,
+          "needed_count": 3,
+          "complete": false,
+          "balls": [
+            {
+              "number": 14,
+              "zodiac": "蛇"
+            },
+            {
+              "number": 26,
+              "zodiac": "蛇"
+            }
+          ]
+        }
+      ],
+      "complete_columns": 1,
+      "explicit_universe": null,
+      "unallocated_in_universe_actual": null,
+      "outside_explicit_universe_actual": null,
+      "source_decision_record": null,
+      "recorded_overall_selection_basis": null,
+      "recorded_basis_scope": "NO_OVERALL_UNIVERSE_RATIONALE_IN_CURRENT_MANUAL_RECORD",
+      "omitted_identity_specific_cause": "Not established merely from exclusion; a general rationale or a model is not proof that a particular zodiac was more/less likely.",
+      "provenance_limit": "Mixed surviving records and page snapshots, timing and official results not authenticated; 329/330 partitions inferred; first-six only."
+    },
+    {
+      "period": 2026297,
+      "source_kind": "SURVIVING_PRE_REGISTRATION_SITE_DISPLAY_NOT_PUBLICATION_OR_TIME_CERTIFIED",
+      "version": "v4.2",
+      "reference": "prior-records/2026297.json",
+      "previous_issue": 2026296,
+      "previous_normal_six": [
+        "鼠",
+        "龍",
+        "蛇",
+        "狗"
+      ],
+      "actual_normal_six": [
+        "兔",
+        "龍",
+        "蛇",
+        "馬",
+        "狗"
+      ],
+      "actual_normal_numbers": [
+        27,
+        40,
+        25,
+        26,
+        33,
+        9
+      ],
+      "special_separate": {
+        "number": 13,
+        "zodiac": "馬"
+      },
+      "formal_shown": [
+        "虎",
+        "兔",
+        "蛇",
+        "鷄",
+        "狗"
+      ],
+      "actual_shown_hits": [
+        "兔",
+        "蛇",
+        "狗"
+      ],
+      "actual_unshown_identities": [
+        "龍",
+        "馬"
+      ],
+      "shown_but_not_appearing": [
+        "虎",
+        "鷄"
+      ],
+      "prior_six_members_selected": [
+        "蛇",
+        "狗"
+      ],
+      "actual_repeat_previous_six": [
+        "龍",
+        "蛇",
+        "狗"
+      ],
+      "actual_repeat_selected": [
+        "蛇",
+        "狗"
+      ],
+      "actual_repeat_not_selected": [
+        "龍"
+      ],
+      "new_identity_actual_selected": [
+        "兔"
+      ],
+      "new_identity_actual_not_selected": [
+        "馬"
+      ],
+      "previous_retained_formal_issue": 2026296,
+      "previous_retained_formal": [
+        "鼠",
+        "牛",
+        "虎",
+        "蛇",
+        "鷄"
+      ],
+      "prior_formal_retained_in_current_formal": [
+        "虎",
+        "蛇",
+        "鷄"
+      ],
+      "same_column_retained": {
+        "single": [],
+        "pair": [],
+        "triple": [
+          "蛇",
+          "鷄"
+        ]
+      },
+      "column_slots": [
+        {
+          "name": "single",
+          "required": [
+            "兔"
+          ],
+          "present": [
+            "兔"
+          ],
+          "missing": [],
+          "present_count": 1,
+          "needed_count": 1,
+          "complete": true,
+          "balls": [
+            {
+              "number": 40,
+              "zodiac": "兔"
+            }
+          ]
+        },
+        {
+          "name": "pair",
+          "required": [
+            "鷄",
+            "狗"
+          ],
+          "present": [
+            "狗"
+          ],
+          "missing": [
+            "鷄"
+          ],
+          "present_count": 1,
+          "needed_count": 2,
+          "complete": false,
+          "balls": [
+            {
+              "number": 33,
+              "zodiac": "狗"
+            },
+            {
+              "number": 9,
+              "zodiac": "狗"
+            }
+          ]
+        },
+        {
+          "name": "triple",
+          "required": [
+            "鷄",
+            "虎",
+            "蛇"
+          ],
+          "present": [
+            "蛇"
+          ],
+          "missing": [
+            "鷄",
+            "虎"
+          ],
+          "present_count": 1,
+          "needed_count": 3,
+          "complete": false,
+          "balls": [
+            {
+              "number": 26,
+              "zodiac": "蛇"
+            }
+          ]
+        }
+      ],
+      "complete_columns": 1,
+      "explicit_universe": null,
+      "unallocated_in_universe_actual": null,
+      "outside_explicit_universe_actual": null,
+      "source_decision_record": null,
+      "recorded_overall_selection_basis": null,
+      "recorded_basis_scope": "NO_OVERALL_UNIVERSE_RATIONALE_IN_CURRENT_MANUAL_RECORD",
+      "omitted_identity_specific_cause": "Not established merely from exclusion; a general rationale or a model is not proof that a particular zodiac was more/less likely.",
+      "provenance_limit": "Mixed surviving records and page snapshots, timing and official results not authenticated; 329/330 partitions inferred; first-six only."
+    },
+    {
+      "period": 2026298,
+      "source_kind": "SURVIVING_PRE_REGISTRATION_SITE_DISPLAY_NOT_PUBLICATION_OR_TIME_CERTIFIED",
+      "version": "v4.2",
+      "reference": "prior-records/2026298.json",
+      "previous_issue": 2026297,
+      "previous_normal_six": [
+        "兔",
+        "龍",
+        "蛇",
+        "馬",
+        "狗"
+      ],
+      "actual_normal_six": [
+        "鼠",
+        "兔",
+        "馬",
+        "羊",
+        "鷄"
+      ],
+      "actual_normal_numbers": [
+        31,
+        36,
+        40,
+        34,
+        37,
+        43
+      ],
+      "special_separate": {
+        "number": 8,
+        "zodiac": "豬"
+      },
+      "formal_shown": [
+        "鼠",
+        "牛",
+        "虎",
+        "蛇"
+      ],
+      "actual_shown_hits": [
+        "鼠"
+      ],
+      "actual_unshown_identities": [
+        "兔",
+        "馬",
+        "羊",
+        "鷄"
+      ],
+      "shown_but_not_appearing": [
+        "牛",
+        "虎",
+        "蛇"
+      ],
+      "prior_six_members_selected": [
+        "蛇"
+      ],
+      "actual_repeat_previous_six": [
+        "兔",
+        "馬"
+      ],
+      "actual_repeat_selected": [],
+      "actual_repeat_not_selected": [
+        "兔",
+        "馬"
+      ],
+      "new_identity_actual_selected": [
+        "鼠"
+      ],
+      "new_identity_actual_not_selected": [
+        "羊",
+        "鷄"
+      ],
+      "previous_retained_formal_issue": 2026297,
+      "previous_retained_formal": [
+        "虎",
+        "兔",
+        "蛇",
+        "鷄",
+        "狗"
+      ],
+      "prior_formal_retained_in_current_formal": [
+        "虎",
+        "蛇"
+      ],
+      "same_column_retained": {
+        "single": [],
+        "pair": [],
+        "triple": [
+          "虎",
+          "蛇"
+        ]
+      },
+      "column_slots": [
+        {
+          "name": "single",
+          "required": [
+            "虎"
+          ],
+          "present": [],
+          "missing": [
+            "虎"
+          ],
+          "present_count": 0,
+          "needed_count": 1,
+          "complete": false,
+          "balls": []
+        },
+        {
+          "name": "pair",
+          "required": [
+            "鼠",
+            "牛"
+          ],
+          "present": [
+            "鼠"
+          ],
+          "missing": [
+            "牛"
+          ],
+          "present_count": 1,
+          "needed_count": 2,
+          "complete": false,
+          "balls": [
+            {
+              "number": 31,
+              "zodiac": "鼠"
+            },
+            {
+              "number": 43,
+              "zodiac": "鼠"
+            }
+          ]
+        },
+        {
+          "name": "triple",
+          "required": [
+            "鼠",
+            "蛇",
+            "虎"
+          ],
+          "present": [
+            "鼠"
+          ],
+          "missing": [
+            "蛇",
+            "虎"
+          ],
+          "present_count": 1,
+          "needed_count": 3,
+          "complete": false,
+          "balls": [
+            {
+              "number": 31,
+              "zodiac": "鼠"
+            },
+            {
+              "number": 43,
+              "zodiac": "鼠"
+            }
+          ]
+        }
+      ],
+      "complete_columns": 0,
+      "explicit_universe": null,
+      "unallocated_in_universe_actual": null,
+      "outside_explicit_universe_actual": null,
+      "source_decision_record": null,
+      "recorded_overall_selection_basis": null,
+      "recorded_basis_scope": "NO_OVERALL_UNIVERSE_RATIONALE_IN_CURRENT_MANUAL_RECORD",
+      "omitted_identity_specific_cause": "Not established merely from exclusion; a general rationale or a model is not proof that a particular zodiac was more/less likely.",
+      "provenance_limit": "Mixed surviving records and page snapshots, timing and official results not authenticated; 329/330 partitions inferred; first-six only."
+    },
+    {
+      "period": 2026299,
+      "source_kind": "SURVIVING_PRE_REGISTRATION_SITE_DISPLAY_NOT_PUBLICATION_OR_TIME_CERTIFIED",
+      "version": "v4.2",
+      "reference": "prior-records/2026299.json",
+      "previous_issue": 2026298,
+      "previous_normal_six": [
+        "鼠",
+        "兔",
+        "馬",
+        "羊",
+        "鷄"
+      ],
+      "actual_normal_six": [
+        "鼠",
+        "牛",
+        "虎",
+        "兔",
+        "羊",
+        "豬"
+      ],
+      "actual_normal_numbers": [
+        12,
+        19,
+        28,
+        32,
+        5,
+        42
+      ],
+      "special_separate": {
+        "number": 23,
+        "zodiac": "猴"
+      },
+      "formal_shown": [
+        "龍",
+        "蛇",
+        "馬",
+        "狗"
+      ],
+      "actual_shown_hits": [],
+      "actual_unshown_identities": [
+        "鼠",
+        "牛",
+        "虎",
+        "兔",
+        "羊",
+        "豬"
+      ],
+      "shown_but_not_appearing": [
+        "龍",
+        "蛇",
+        "馬",
+        "狗"
+      ],
+      "prior_six_members_selected": [
+        "馬"
+      ],
+      "actual_repeat_previous_six": [
+        "鼠",
+        "兔",
+        "羊"
+      ],
+      "actual_repeat_selected": [],
+      "actual_repeat_not_selected": [
+        "鼠",
+        "兔",
+        "羊"
+      ],
+      "new_identity_actual_selected": [],
+      "new_identity_actual_not_selected": [
+        "牛",
+        "虎",
+        "豬"
+      ],
+      "previous_retained_formal_issue": 2026298,
+      "previous_retained_formal": [
+        "鼠",
+        "牛",
+        "虎",
+        "蛇"
+      ],
+      "prior_formal_retained_in_current_formal": [
+        "蛇"
+      ],
+      "same_column_retained": {
+        "single": [],
+        "pair": [],
+        "triple": [
+          "蛇"
+        ]
+      },
+      "column_slots": [
+        {
+          "name": "single",
+          "required": [
+            "蛇"
+          ],
+          "present": [],
+          "missing": [
+            "蛇"
+          ],
+          "present_count": 0,
+          "needed_count": 1,
+          "complete": false,
+          "balls": []
+        },
+        {
+          "name": "pair",
+          "required": [
+            "狗",
+            "龍"
+          ],
+          "present": [],
+          "missing": [
+            "狗",
+            "龍"
+          ],
+          "present_count": 0,
+          "needed_count": 2,
+          "complete": false,
+          "balls": []
+        },
+        {
+          "name": "triple",
+          "required": [
+            "狗",
+            "馬",
+            "蛇"
+          ],
+          "present": [],
+          "missing": [
+            "狗",
+            "馬",
+            "蛇"
+          ],
+          "present_count": 0,
+          "needed_count": 3,
+          "complete": false,
+          "balls": []
+        }
+      ],
+      "complete_columns": 0,
+      "explicit_universe": [
+        "虎",
+        "龍",
+        "蛇",
+        "馬",
+        "鷄",
+        "狗"
+      ],
+      "unallocated_in_universe_actual": [
+        "虎"
+      ],
+      "outside_explicit_universe_actual": [
+        "鼠",
+        "牛",
+        "兔",
+        "羊",
+        "豬"
+      ],
+      "source_decision_record": null,
+      "recorded_overall_selection_basis": null,
+      "recorded_basis_scope": "NO_OVERALL_UNIVERSE_RATIONALE_IN_CURRENT_MANUAL_RECORD",
+      "omitted_identity_specific_cause": "Not established merely from exclusion; a general rationale or a model is not proof that a particular zodiac was more/less likely.",
+      "provenance_limit": "Mixed surviving records and page snapshots, timing and official results not authenticated; 329/330 partitions inferred; first-six only."
+    },
+    {
+      "period": 2026300,
+      "source_kind": "SURVIVING_PRE_REGISTRATION_SITE_DISPLAY_NOT_PUBLICATION_OR_TIME_CERTIFIED",
+      "version": "v4.2",
+      "reference": "prior-records/2026300.json",
+      "previous_issue": 2026299,
+      "previous_normal_six": [
+        "鼠",
+        "牛",
+        "虎",
+        "兔",
+        "羊",
+        "豬"
+      ],
+      "actual_normal_six": [
+        "牛",
+        "虎",
+        "馬",
+        "猴"
+      ],
+      "actual_normal_numbers": [
+        1,
+        29,
+        23,
+        17,
+        18,
+        42
+      ],
+      "special_separate": {
+        "number": 38,
+        "zodiac": "蛇"
+      },
+      "formal_shown": [
+        "虎",
+        "蛇",
+        "馬",
+        "鷄"
+      ],
+      "actual_shown_hits": [
+        "虎",
+        "馬"
+      ],
+      "actual_unshown_identities": [
+        "牛",
+        "猴"
+      ],
+      "shown_but_not_appearing": [
+        "蛇",
+        "鷄"
+      ],
+      "prior_six_members_selected": [
+        "虎"
+      ],
+      "actual_repeat_previous_six": [
+        "牛",
+        "虎"
+      ],
+      "actual_repeat_selected": [
+        "虎"
+      ],
+      "actual_repeat_not_selected": [
+        "牛"
+      ],
+      "new_identity_actual_selected": [
+        "馬"
+      ],
+      "new_identity_actual_not_selected": [
+        "猴"
+      ],
+      "previous_retained_formal_issue": 2026299,
+      "previous_retained_formal": [
+        "龍",
+        "蛇",
+        "馬",
+        "狗"
+      ],
+      "prior_formal_retained_in_current_formal": [
+        "蛇",
+        "馬"
+      ],
+      "same_column_retained": {
+        "single": [],
+        "pair": [],
+        "triple": [
+          "蛇",
+          "馬"
+        ]
+      },
+      "column_slots": [
+        {
+          "name": "single",
+          "required": [
+            "虎"
+          ],
+          "present": [
+            "虎"
+          ],
+          "missing": [],
+          "present_count": 1,
+          "needed_count": 1,
+          "complete": true,
+          "balls": [
+            {
+              "number": 29,
+              "zodiac": "虎"
+            },
+            {
+              "number": 17,
+              "zodiac": "虎"
+            }
+          ]
+        },
+        {
+          "name": "pair",
+          "required": [
+            "馬",
+            "鷄"
+          ],
+          "present": [
+            "馬"
+          ],
+          "missing": [
+            "鷄"
+          ],
+          "present_count": 1,
+          "needed_count": 2,
+          "complete": false,
+          "balls": [
+            {
+              "number": 1,
+              "zodiac": "馬"
+            }
+          ]
+        },
+        {
+          "name": "triple",
+          "required": [
+            "馬",
+            "蛇",
+            "虎"
+          ],
+          "present": [
+            "馬",
+            "虎"
+          ],
+          "missing": [
+            "蛇"
+          ],
+          "present_count": 2,
+          "needed_count": 3,
+          "complete": false,
+          "balls": [
+            {
+              "number": 1,
+              "zodiac": "馬"
+            },
+            {
+              "number": 29,
+              "zodiac": "虎"
+            },
+            {
+              "number": 17,
+              "zodiac": "虎"
+            }
+          ]
+        }
+      ],
+      "complete_columns": 1,
+      "explicit_universe": [
+        "虎",
+        "兔",
+        "龍",
+        "蛇",
+        "馬",
+        "鷄"
+      ],
+      "unallocated_in_universe_actual": [],
+      "outside_explicit_universe_actual": [
+        "牛",
+        "猴"
+      ],
+      "source_decision_record": null,
+      "recorded_overall_selection_basis": null,
+      "recorded_basis_scope": "NO_OVERALL_UNIVERSE_RATIONALE_IN_CURRENT_MANUAL_RECORD",
+      "omitted_identity_specific_cause": "Not established merely from exclusion; a general rationale or a model is not proof that a particular zodiac was more/less likely.",
+      "provenance_limit": "Mixed surviving records and page snapshots, timing and official results not authenticated; 329/330 partitions inferred; first-six only."
+    },
+    {
+      "period": 2026301,
+      "source_kind": "SURVIVING_PRE_REGISTRATION_SITE_DISPLAY_NOT_PUBLICATION_OR_TIME_CERTIFIED",
+      "version": "v4.2",
+      "reference": "prior-records/2026301.json",
+      "previous_issue": 2026300,
+      "previous_normal_six": [
+        "牛",
+        "虎",
+        "馬",
+        "猴"
+      ],
+      "actual_normal_six": [
+        "鼠",
+        "虎",
+        "龍",
+        "蛇",
+        "猴"
+      ],
+      "actual_normal_numbers": [
+        27,
+        41,
+        23,
+        11,
+        2,
+        43
+      ],
+      "special_separate": {
+        "number": 17,
+        "zodiac": "虎"
+      },
+      "formal_shown": [
+        "鼠",
+        "虎",
+        "龍",
+        "蛇"
+      ],
+      "actual_shown_hits": [
+        "鼠",
+        "虎",
+        "龍",
+        "蛇"
+      ],
+      "actual_unshown_identities": [
+        "猴"
+      ],
+      "shown_but_not_appearing": [],
+      "prior_six_members_selected": [
+        "虎"
+      ],
+      "actual_repeat_previous_six": [
+        "虎",
+        "猴"
+      ],
+      "actual_repeat_selected": [
+        "虎"
+      ],
+      "actual_repeat_not_selected": [
+        "猴"
+      ],
+      "new_identity_actual_selected": [
+        "鼠",
+        "龍",
+        "蛇"
+      ],
+      "new_identity_actual_not_selected": [],
+      "previous_retained_formal_issue": 2026300,
+      "previous_retained_formal": [
+        "虎",
+        "蛇",
+        "馬",
+        "鷄"
+      ],
+      "prior_formal_retained_in_current_formal": [
+        "虎",
+        "蛇"
+      ],
+      "same_column_retained": {
+        "single": [],
+        "pair": [],
+        "triple": [
+          "虎"
+        ]
+      },
+      "column_slots": [
+        {
+          "name": "single",
+          "required": [
+            "鼠"
+          ],
+          "present": [
+            "鼠"
+          ],
+          "missing": [],
+          "present_count": 1,
+          "needed_count": 1,
+          "complete": true,
+          "balls": [
+            {
+              "number": 43,
+              "zodiac": "鼠"
+            }
+          ]
+        },
+        {
+          "name": "pair",
+          "required": [
+            "龍",
+            "蛇"
+          ],
+          "present": [
+            "龍",
+            "蛇"
+          ],
+          "missing": [],
+          "present_count": 2,
+          "needed_count": 2,
+          "complete": true,
+          "balls": [
+            {
+              "number": 27,
+              "zodiac": "龍"
+            },
+            {
+              "number": 2,
+              "zodiac": "蛇"
+            }
+          ]
+        },
+        {
+          "name": "triple",
+          "required": [
+            "龍",
+            "虎",
+            "鼠"
+          ],
+          "present": [
+            "龍",
+            "虎",
+            "鼠"
+          ],
+          "missing": [],
+          "present_count": 3,
+          "needed_count": 3,
+          "complete": true,
+          "balls": [
+            {
+              "number": 27,
+              "zodiac": "龍"
+            },
+            {
+              "number": 41,
+              "zodiac": "虎"
+            },
+            {
+              "number": 43,
+              "zodiac": "鼠"
+            }
+          ]
+        }
+      ],
+      "complete_columns": 3,
+      "explicit_universe": [
+        "鼠",
+        "虎",
+        "兔",
+        "龍",
+        "蛇",
+        "鷄"
+      ],
+      "unallocated_in_universe_actual": [],
+      "outside_explicit_universe_actual": [
+        "猴"
+      ],
+      "source_decision_record": null,
+      "recorded_overall_selection_basis": null,
+      "recorded_basis_scope": "NO_OVERALL_UNIVERSE_RATIONALE_IN_CURRENT_MANUAL_RECORD",
+      "omitted_identity_specific_cause": "Not established merely from exclusion; a general rationale or a model is not proof that a particular zodiac was more/less likely.",
+      "provenance_limit": "Mixed surviving records and page snapshots, timing and official results not authenticated; 329/330 partitions inferred; first-six only."
+    },
+    {
+      "period": 2026302,
+      "source_kind": "SURVIVING_PRE_REGISTRATION_SITE_DISPLAY_NOT_PUBLICATION_OR_TIME_CERTIFIED",
+      "version": "v4.2",
+      "reference": "prior-records/2026302.json",
+      "previous_issue": 2026301,
+      "previous_normal_six": [
+        "鼠",
+        "虎",
+        "龍",
+        "蛇",
+        "猴"
+      ],
+      "actual_normal_six": [
+        "蛇",
+        "馬",
+        "羊",
+        "猴",
+        "鷄"
+      ],
+      "actual_normal_numbers": [
+        10,
+        2,
+        14,
+        13,
+        11,
+        12
+      ],
+      "special_separate": {
+        "number": 45,
+        "zodiac": "狗"
+      },
+      "formal_shown": [
+        "虎",
+        "蛇",
+        "馬",
+        "鷄",
+        "狗"
+      ],
+      "actual_shown_hits": [
+        "蛇",
+        "馬",
+        "鷄"
+      ],
+      "actual_unshown_identities": [
+        "羊",
+        "猴"
+      ],
+      "shown_but_not_appearing": [
+        "虎",
+        "狗"
+      ],
+      "prior_six_members_selected": [
+        "虎",
+        "蛇"
+      ],
+      "actual_repeat_previous_six": [
+        "蛇",
+        "猴"
+      ],
+      "actual_repeat_selected": [
+        "蛇"
+      ],
+      "actual_repeat_not_selected": [
+        "猴"
+      ],
+      "new_identity_actual_selected": [
+        "馬",
+        "鷄"
+      ],
+      "new_identity_actual_not_selected": [
+        "羊"
+      ],
+      "previous_retained_formal_issue": 2026301,
+      "previous_retained_formal": [
+        "鼠",
+        "虎",
+        "龍",
+        "蛇"
+      ],
+      "prior_formal_retained_in_current_formal": [
+        "虎",
+        "蛇"
+      ],
+      "same_column_retained": {
+        "single": [],
+        "pair": [],
+        "triple": []
+      },
+      "column_slots": [
+        {
+          "name": "single",
+          "required": [
+            "虎"
+          ],
+          "present": [],
+          "missing": [
+            "虎"
+          ],
+          "present_count": 0,
+          "needed_count": 1,
+          "complete": false,
+          "balls": []
+        },
+        {
+          "name": "pair",
+          "required": [
+            "鷄",
+            "狗"
+          ],
+          "present": [
+            "鷄"
+          ],
+          "missing": [
+            "狗"
+          ],
+          "present_count": 1,
+          "needed_count": 2,
+          "complete": false,
+          "balls": [
+            {
+              "number": 10,
+              "zodiac": "鷄"
+            }
+          ]
+        },
+        {
+          "name": "triple",
+          "required": [
+            "鷄",
+            "蛇",
+            "馬"
+          ],
+          "present": [
+            "鷄",
+            "蛇",
+            "馬"
+          ],
+          "missing": [],
+          "present_count": 3,
+          "needed_count": 3,
+          "complete": true,
+          "balls": [
+            {
+              "number": 10,
+              "zodiac": "鷄"
+            },
+            {
+              "number": 2,
+              "zodiac": "蛇"
+            },
+            {
+              "number": 14,
+              "zodiac": "蛇"
+            },
+            {
+              "number": 13,
+              "zodiac": "馬"
+            }
+          ]
+        }
+      ],
+      "complete_columns": 1,
+      "explicit_universe": [
+        "虎",
+        "兔",
+        "蛇",
+        "馬",
+        "鷄",
+        "狗"
+      ],
+      "unallocated_in_universe_actual": [],
+      "outside_explicit_universe_actual": [
+        "羊",
+        "猴"
+      ],
+      "source_decision_record": null,
+      "recorded_overall_selection_basis": null,
+      "recorded_basis_scope": "NO_OVERALL_UNIVERSE_RATIONALE_IN_CURRENT_MANUAL_RECORD",
+      "omitted_identity_specific_cause": "Not established merely from exclusion; a general rationale or a model is not proof that a particular zodiac was more/less likely.",
+      "provenance_limit": "Mixed surviving records and page snapshots, timing and official results not authenticated; 329/330 partitions inferred; first-six only."
+    },
+    {
+      "period": 2026303,
+      "source_kind": "SURVIVING_PRE_REGISTRATION_SITE_DISPLAY_NOT_PUBLICATION_OR_TIME_CERTIFIED",
+      "version": "v4.2",
+      "reference": "prior-records/2026303.json",
+      "previous_issue": 2026302,
+      "previous_normal_six": [
+        "蛇",
+        "馬",
+        "羊",
+        "猴",
+        "鷄"
+      ],
+      "actual_normal_six": [
+        "兔",
+        "龍",
+        "蛇",
+        "馬",
+        "豬"
+      ],
+      "actual_normal_numbers": [
+        8,
+        28,
+        40,
+        3,
+        38,
+        49
+      ],
+      "special_separate": {
+        "number": 17,
+        "zodiac": "虎"
+      },
+      "formal_shown": [
+        "虎",
+        "龍",
+        "蛇",
+        "鷄"
+      ],
+      "actual_shown_hits": [
+        "龍",
+        "蛇"
+      ],
+      "actual_unshown_identities": [
+        "兔",
+        "馬",
+        "豬"
+      ],
+      "shown_but_not_appearing": [
+        "虎",
+        "鷄"
+      ],
+      "prior_six_members_selected": [
+        "蛇",
+        "鷄"
+      ],
+      "actual_repeat_previous_six": [
+        "蛇",
+        "馬"
+      ],
+      "actual_repeat_selected": [
+        "蛇"
+      ],
+      "actual_repeat_not_selected": [
+        "馬"
+      ],
+      "new_identity_actual_selected": [
+        "龍"
+      ],
+      "new_identity_actual_not_selected": [
+        "兔",
+        "豬"
+      ],
+      "previous_retained_formal_issue": 2026302,
+      "previous_retained_formal": [
+        "虎",
+        "蛇",
+        "馬",
+        "鷄",
+        "狗"
+      ],
+      "prior_formal_retained_in_current_formal": [
+        "虎",
+        "蛇",
+        "鷄"
+      ],
+      "same_column_retained": {
+        "single": [
+          "虎"
+        ],
+        "pair": [],
+        "triple": [
+          "蛇",
+          "鷄"
+        ]
+      },
+      "column_slots": [
+        {
+          "name": "single",
+          "required": [
+            "虎"
+          ],
+          "present": [],
+          "missing": [
+            "虎"
+          ],
+          "present_count": 0,
+          "needed_count": 1,
+          "complete": false,
+          "balls": []
+        },
+        {
+          "name": "pair",
+          "required": [
+            "虎",
+            "龍"
+          ],
+          "present": [
+            "龍"
+          ],
+          "missing": [
+            "虎"
+          ],
+          "present_count": 1,
+          "needed_count": 2,
+          "complete": false,
+          "balls": [
+            {
+              "number": 3,
+              "zodiac": "龍"
+            }
+          ]
+        },
+        {
+          "name": "triple",
+          "required": [
+            "虎",
+            "蛇",
+            "鷄"
+          ],
+          "present": [
+            "蛇"
+          ],
+          "missing": [
+            "虎",
+            "鷄"
+          ],
+          "present_count": 1,
+          "needed_count": 3,
+          "complete": false,
+          "balls": [
+            {
+              "number": 38,
+              "zodiac": "蛇"
+            }
+          ]
+        }
+      ],
+      "complete_columns": 0,
+      "explicit_universe": [
+        "鼠",
+        "虎",
+        "兔",
+        "龍",
+        "蛇",
+        "鷄"
+      ],
+      "unallocated_in_universe_actual": [
+        "兔"
+      ],
+      "outside_explicit_universe_actual": [
+        "馬",
+        "豬"
+      ],
+      "source_decision_record": null,
+      "recorded_overall_selection_basis": null,
+      "recorded_basis_scope": "NO_OVERALL_UNIVERSE_RATIONALE_IN_CURRENT_MANUAL_RECORD",
+      "omitted_identity_specific_cause": "Not established merely from exclusion; a general rationale or a model is not proof that a particular zodiac was more/less likely.",
+      "provenance_limit": "Mixed surviving records and page snapshots, timing and official results not authenticated; 329/330 partitions inferred; first-six only."
+    },
+    {
+      "period": 2026304,
+      "source_kind": "SURVIVING_PRE_REGISTRATION_SITE_DISPLAY_NOT_PUBLICATION_OR_TIME_CERTIFIED",
+      "version": "v4.2",
+      "reference": "prior-records/2026304.json",
+      "previous_issue": 2026303,
+      "previous_normal_six": [
+        "兔",
+        "龍",
+        "蛇",
+        "馬",
+        "豬"
+      ],
+      "actual_normal_six": [
+        "鼠",
+        "馬",
+        "羊",
+        "猴",
+        "鷄"
+      ],
+      "actual_normal_numbers": [
+        23,
+        24,
+        10,
+        43,
+        13,
+        36
+      ],
+      "special_separate": {
+        "number": 21,
+        "zodiac": "狗"
+      },
+      "formal_shown": [
+        "鼠",
+        "虎",
+        "蛇",
+        "羊",
+        "鷄"
+      ],
+      "actual_shown_hits": [
+        "鼠",
+        "羊",
+        "鷄"
+      ],
+      "actual_unshown_identities": [
+        "馬",
+        "猴"
+      ],
+      "shown_but_not_appearing": [
+        "虎",
+        "蛇"
+      ],
+      "prior_six_members_selected": [
+        "蛇"
+      ],
+      "actual_repeat_previous_six": [
+        "馬"
+      ],
+      "actual_repeat_selected": [],
+      "actual_repeat_not_selected": [
+        "馬"
+      ],
+      "new_identity_actual_selected": [
+        "鼠",
+        "羊",
+        "鷄"
+      ],
+      "new_identity_actual_not_selected": [
+        "猴"
+      ],
+      "previous_retained_formal_issue": 2026303,
+      "previous_retained_formal": [
+        "虎",
+        "龍",
+        "蛇",
+        "鷄"
+      ],
+      "prior_formal_retained_in_current_formal": [
+        "虎",
+        "蛇",
+        "鷄"
+      ],
+      "same_column_retained": {
+        "single": [
+          "虎"
+        ],
+        "pair": [],
+        "triple": [
+          "蛇",
+          "鷄"
+        ]
+      },
+      "column_slots": [
+        {
+          "name": "single",
+          "required": [
+            "虎"
+          ],
+          "present": [],
+          "missing": [
+            "虎"
+          ],
+          "present_count": 0,
+          "needed_count": 1,
+          "complete": false,
+          "balls": []
+        },
+        {
+          "name": "pair",
+          "required": [
+            "鼠",
+            "羊"
+          ],
+          "present": [
+            "鼠",
+            "羊"
+          ],
+          "missing": [],
+          "present_count": 2,
+          "needed_count": 2,
+          "complete": true,
+          "balls": [
+            {
+              "number": 24,
+              "zodiac": "羊"
+            },
+            {
+              "number": 43,
+              "zodiac": "鼠"
+            },
+            {
+              "number": 36,
+              "zodiac": "羊"
+            }
+          ]
+        },
+        {
+          "name": "triple",
+          "required": [
+            "鼠",
+            "鷄",
+            "蛇"
+          ],
+          "present": [
+            "鼠",
+            "鷄"
+          ],
+          "missing": [
+            "蛇"
+          ],
+          "present_count": 2,
+          "needed_count": 3,
+          "complete": false,
+          "balls": [
+            {
+              "number": 10,
+              "zodiac": "鷄"
+            },
+            {
+              "number": 43,
+              "zodiac": "鼠"
+            }
+          ]
+        }
+      ],
+      "complete_columns": 1,
+      "explicit_universe": [
+        "鼠",
+        "虎",
+        "蛇",
+        "羊",
+        "猴",
+        "鷄"
+      ],
+      "unallocated_in_universe_actual": [
+        "猴"
+      ],
+      "outside_explicit_universe_actual": [
+        "馬"
+      ],
+      "source_decision_record": null,
+      "recorded_overall_selection_basis": null,
+      "recorded_basis_scope": "NO_OVERALL_UNIVERSE_RATIONALE_IN_CURRENT_MANUAL_RECORD",
+      "omitted_identity_specific_cause": "Not established merely from exclusion; a general rationale or a model is not proof that a particular zodiac was more/less likely.",
+      "provenance_limit": "Mixed surviving records and page snapshots, timing and official results not authenticated; 329/330 partitions inferred; first-six only."
+    },
+    {
+      "period": 2026305,
+      "source_kind": "SURVIVING_PRE_REGISTRATION_SITE_DISPLAY_NOT_PUBLICATION_OR_TIME_CERTIFIED",
+      "version": "v4.2",
+      "reference": "prior-records/2026305.json",
+      "previous_issue": 2026304,
+      "previous_normal_six": [
+        "鼠",
+        "馬",
+        "羊",
+        "猴",
+        "鷄"
+      ],
+      "actual_normal_six": [
+        "鼠",
+        "牛",
+        "虎",
+        "兔",
+        "馬",
+        "豬"
+      ],
+      "actual_normal_numbers": [
+        31,
+        49,
+        29,
+        44,
+        18,
+        40
+      ],
+      "special_separate": {
+        "number": 26,
+        "zodiac": "蛇"
+      },
+      "formal_shown": [
+        "虎",
+        "兔",
+        "蛇",
+        "馬",
+        "鷄"
+      ],
+      "actual_shown_hits": [
+        "虎",
+        "兔",
+        "馬"
+      ],
+      "actual_unshown_identities": [
+        "鼠",
+        "牛",
+        "豬"
+      ],
+      "shown_but_not_appearing": [
+        "蛇",
+        "鷄"
+      ],
+      "prior_six_members_selected": [
+        "馬",
+        "鷄"
+      ],
+      "actual_repeat_previous_six": [
+        "鼠",
+        "馬"
+      ],
+      "actual_repeat_selected": [
+        "馬"
+      ],
+      "actual_repeat_not_selected": [
+        "鼠"
+      ],
+      "new_identity_actual_selected": [
+        "虎",
+        "兔"
+      ],
+      "new_identity_actual_not_selected": [
+        "牛",
+        "豬"
+      ],
+      "previous_retained_formal_issue": 2026304,
+      "previous_retained_formal": [
+        "鼠",
+        "虎",
+        "蛇",
+        "羊",
+        "鷄"
+      ],
+      "prior_formal_retained_in_current_formal": [
+        "虎",
+        "蛇",
+        "鷄"
+      ],
+      "same_column_retained": {
+        "single": [],
+        "pair": [],
+        "triple": [
+          "蛇",
+          "鷄"
+        ]
+      },
+      "column_slots": [
+        {
+          "name": "single",
+          "required": [
+            "兔"
+          ],
+          "present": [
+            "兔"
+          ],
+          "missing": [],
+          "present_count": 1,
+          "needed_count": 1,
+          "complete": true,
+          "balls": [
+            {
+              "number": 40,
+              "zodiac": "兔"
+            }
+          ]
+        },
+        {
+          "name": "pair",
+          "required": [
+            "蛇",
+            "虎"
+          ],
+          "present": [
+            "虎"
+          ],
+          "missing": [
+            "蛇"
+          ],
+          "present_count": 1,
+          "needed_count": 2,
+          "complete": false,
+          "balls": [
+            {
+              "number": 29,
+              "zodiac": "虎"
+            }
+          ]
+        },
+        {
+          "name": "triple",
+          "required": [
+            "蛇",
+            "鷄",
+            "馬"
+          ],
+          "present": [
+            "馬"
+          ],
+          "missing": [
+            "蛇",
+            "鷄"
+          ],
+          "present_count": 1,
+          "needed_count": 3,
+          "complete": false,
+          "balls": [
+            {
+              "number": 49,
+              "zodiac": "馬"
+            }
+          ]
+        }
+      ],
+      "complete_columns": 1,
+      "explicit_universe": [
+        "虎",
+        "兔",
+        "蛇",
+        "馬",
+        "鷄",
+        "豬"
+      ],
+      "unallocated_in_universe_actual": [
+        "豬"
+      ],
+      "outside_explicit_universe_actual": [
+        "鼠",
+        "牛"
+      ],
+      "source_decision_record": null,
+      "recorded_overall_selection_basis": null,
+      "recorded_basis_scope": "NO_OVERALL_UNIVERSE_RATIONALE_IN_CURRENT_MANUAL_RECORD",
+      "omitted_identity_specific_cause": "Not established merely from exclusion; a general rationale or a model is not proof that a particular zodiac was more/less likely.",
+      "provenance_limit": "Mixed surviving records and page snapshots, timing and official results not authenticated; 329/330 partitions inferred; first-six only."
+    },
+    {
+      "period": 2026306,
+      "source_kind": "SURVIVING_PRE_REGISTRATION_SITE_DISPLAY_NOT_PUBLICATION_OR_TIME_CERTIFIED",
+      "version": "v4.2",
+      "reference": "prior-records/2026306.json",
+      "previous_issue": 2026305,
+      "previous_normal_six": [
+        "鼠",
+        "牛",
+        "虎",
+        "兔",
+        "馬",
+        "豬"
+      ],
+      "actual_normal_six": [
+        "兔",
+        "龍",
+        "蛇",
+        "馬",
+        "狗",
+        "豬"
+      ],
+      "actual_normal_numbers": [
+        39,
+        13,
+        28,
+        9,
+        14,
+        32
+      ],
+      "special_separate": {
+        "number": 15,
+        "zodiac": "龍"
+      },
+      "formal_shown": [
+        "虎",
+        "蛇",
+        "羊",
+        "猴",
+        "鷄"
+      ],
+      "actual_shown_hits": [
+        "蛇"
+      ],
+      "actual_unshown_identities": [
+        "兔",
+        "龍",
+        "馬",
+        "狗",
+        "豬"
+      ],
+      "shown_but_not_appearing": [
+        "虎",
+        "羊",
+        "猴",
+        "鷄"
+      ],
+      "prior_six_members_selected": [
+        "虎"
+      ],
+      "actual_repeat_previous_six": [
+        "兔",
+        "馬",
+        "豬"
+      ],
+      "actual_repeat_selected": [],
+      "actual_repeat_not_selected": [
+        "兔",
+        "馬",
+        "豬"
+      ],
+      "new_identity_actual_selected": [
+        "蛇"
+      ],
+      "new_identity_actual_not_selected": [
+        "龍",
+        "狗"
+      ],
+      "previous_retained_formal_issue": 2026305,
+      "previous_retained_formal": [
+        "虎",
+        "兔",
+        "蛇",
+        "馬",
+        "鷄"
+      ],
+      "prior_formal_retained_in_current_formal": [
+        "虎",
+        "蛇",
+        "鷄"
+      ],
+      "same_column_retained": {
+        "single": [],
+        "pair": [],
+        "triple": [
+          "蛇",
+          "鷄"
+        ]
+      },
+      "column_slots": [
+        {
+          "name": "single",
+          "required": [
+            "猴"
+          ],
+          "present": [],
+          "missing": [
+            "猴"
+          ],
+          "present_count": 0,
+          "needed_count": 1,
+          "complete": false,
+          "balls": []
+        },
+        {
+          "name": "pair",
+          "required": [
+            "鷄",
+            "羊"
+          ],
+          "present": [],
+          "missing": [
+            "鷄",
+            "羊"
+          ],
+          "present_count": 0,
+          "needed_count": 2,
+          "complete": false,
+          "balls": []
+        },
+        {
+          "name": "triple",
+          "required": [
+            "鷄",
+            "虎",
+            "蛇"
+          ],
+          "present": [
+            "蛇"
+          ],
+          "missing": [
+            "鷄",
+            "虎"
+          ],
+          "present_count": 1,
+          "needed_count": 3,
+          "complete": false,
+          "balls": [
+            {
+              "number": 14,
+              "zodiac": "蛇"
+            }
+          ]
+        }
+      ],
+      "complete_columns": 0,
+      "explicit_universe": [
+        "虎",
+        "龍",
+        "蛇",
+        "羊",
+        "猴",
+        "鷄"
+      ],
+      "unallocated_in_universe_actual": [
+        "龍"
+      ],
+      "outside_explicit_universe_actual": [
+        "兔",
+        "馬",
+        "狗",
+        "豬"
+      ],
+      "source_decision_record": null,
+      "recorded_overall_selection_basis": null,
+      "recorded_basis_scope": "NO_OVERALL_UNIVERSE_RATIONALE_IN_CURRENT_MANUAL_RECORD",
+      "omitted_identity_specific_cause": "Not established merely from exclusion; a general rationale or a model is not proof that a particular zodiac was more/less likely.",
+      "provenance_limit": "Mixed surviving records and page snapshots, timing and official results not authenticated; 329/330 partitions inferred; first-six only."
+    },
+    {
+      "period": 2026307,
+      "source_kind": "SURVIVING_PRE_REGISTRATION_SITE_DISPLAY_NOT_PUBLICATION_OR_TIME_CERTIFIED",
+      "version": "v4.2",
+      "reference": "prior-records/2026307.json",
+      "previous_issue": 2026306,
+      "previous_normal_six": [
+        "兔",
+        "龍",
+        "蛇",
+        "馬",
+        "狗",
+        "豬"
+      ],
+      "actual_normal_six": [
+        "龍",
+        "蛇",
+        "馬",
+        "羊",
+        "狗"
+      ],
+      "actual_normal_numbers": [
+        48,
+        38,
+        49,
+        9,
+        13,
+        3
+      ],
+      "special_separate": {
+        "number": 42,
+        "zodiac": "牛"
+      },
+      "formal_shown": [
+        "鼠",
+        "兔",
+        "蛇",
+        "羊"
+      ],
+      "actual_shown_hits": [
+        "蛇",
+        "羊"
+      ],
+      "actual_unshown_identities": [
+        "龍",
+        "馬",
+        "狗"
+      ],
+      "shown_but_not_appearing": [
+        "鼠",
+        "兔"
+      ],
+      "prior_six_members_selected": [
+        "兔",
+        "蛇"
+      ],
+      "actual_repeat_previous_six": [
+        "龍",
+        "蛇",
+        "馬",
+        "狗"
+      ],
+      "actual_repeat_selected": [
+        "蛇"
+      ],
+      "actual_repeat_not_selected": [
+        "龍",
+        "馬",
+        "狗"
+      ],
+      "new_identity_actual_selected": [
+        "羊"
+      ],
+      "new_identity_actual_not_selected": [],
+      "previous_retained_formal_issue": 2026306,
+      "previous_retained_formal": [
+        "虎",
+        "蛇",
+        "羊",
+        "猴",
+        "鷄"
+      ],
+      "prior_formal_retained_in_current_formal": [
+        "蛇",
+        "羊"
+      ],
+      "same_column_retained": {
+        "single": [],
+        "pair": [
+          "羊"
+        ],
+        "triple": []
+      },
+      "column_slots": [
+        {
+          "name": "single",
+          "required": [
+            "兔"
+          ],
+          "present": [],
+          "missing": [
+            "兔"
+          ],
+          "present_count": 0,
+          "needed_count": 1,
+          "complete": false,
+          "balls": []
+        },
+        {
+          "name": "pair",
+          "required": [
+            "羊",
+            "蛇"
+          ],
+          "present": [
+            "羊",
+            "蛇"
+          ],
+          "missing": [],
+          "present_count": 2,
+          "needed_count": 2,
+          "complete": true,
+          "balls": [
+            {
+              "number": 48,
+              "zodiac": "羊"
+            },
+            {
+              "number": 38,
+              "zodiac": "蛇"
+            }
+          ]
+        },
+        {
+          "name": "triple",
+          "required": [
+            "羊",
+            "鼠",
+            "兔"
+          ],
+          "present": [
+            "羊"
+          ],
+          "missing": [
+            "鼠",
+            "兔"
+          ],
+          "present_count": 1,
+          "needed_count": 3,
+          "complete": false,
+          "balls": [
+            {
+              "number": 48,
+              "zodiac": "羊"
+            }
+          ]
+        }
+      ],
+      "complete_columns": 1,
+      "explicit_universe": [
+        "鼠",
+        "虎",
+        "兔",
+        "蛇",
+        "羊",
+        "鷄"
+      ],
+      "unallocated_in_universe_actual": [],
+      "outside_explicit_universe_actual": [
+        "龍",
+        "馬",
+        "狗"
+      ],
+      "source_decision_record": null,
+      "recorded_overall_selection_basis": null,
+      "recorded_basis_scope": "NO_OVERALL_UNIVERSE_RATIONALE_IN_CURRENT_MANUAL_RECORD",
+      "omitted_identity_specific_cause": "Not established merely from exclusion; a general rationale or a model is not proof that a particular zodiac was more/less likely.",
+      "provenance_limit": "Mixed surviving records and page snapshots, timing and official results not authenticated; 329/330 partitions inferred; first-six only."
+    },
+    {
+      "period": 2026308,
+      "source_kind": "SURVIVING_PRE_REGISTRATION_SITE_DISPLAY_NOT_PUBLICATION_OR_TIME_CERTIFIED",
+      "version": "v4.2",
+      "reference": "prior-records/2026308.json",
+      "previous_issue": 2026307,
+      "previous_normal_six": [
+        "龍",
+        "蛇",
+        "馬",
+        "羊",
+        "狗"
+      ],
+      "actual_normal_six": [
+        "牛",
+        "兔",
+        "馬",
+        "豬"
+      ],
+      "actual_normal_numbers": [
+        25,
+        16,
+        28,
+        8,
+        6,
+        40
+      ],
+      "special_separate": {
+        "number": 46,
+        "zodiac": "鷄"
+      },
+      "formal_shown": [
+        "鼠",
+        "虎",
+        "蛇",
+        "馬"
+      ],
+      "actual_shown_hits": [
+        "馬"
+      ],
+      "actual_unshown_identities": [
+        "牛",
+        "兔",
+        "豬"
+      ],
+      "shown_but_not_appearing": [
+        "鼠",
+        "虎",
+        "蛇"
+      ],
+      "prior_six_members_selected": [
+        "蛇",
+        "馬"
+      ],
+      "actual_repeat_previous_six": [
+        "馬"
+      ],
+      "actual_repeat_selected": [
+        "馬"
+      ],
+      "actual_repeat_not_selected": [],
+      "new_identity_actual_selected": [],
+      "new_identity_actual_not_selected": [
+        "牛",
+        "兔",
+        "豬"
+      ],
+      "previous_retained_formal_issue": 2026307,
+      "previous_retained_formal": [
+        "鼠",
+        "兔",
+        "蛇",
+        "羊"
+      ],
+      "prior_formal_retained_in_current_formal": [
+        "鼠",
+        "蛇"
+      ],
+      "same_column_retained": {
+        "single": [],
+        "pair": [],
+        "triple": []
+      },
+      "column_slots": [
+        {
+          "name": "single",
+          "required": [
+            "虎"
+          ],
+          "present": [],
+          "missing": [
+            "虎"
+          ],
+          "present_count": 0,
+          "needed_count": 1,
+          "complete": false,
+          "balls": []
+        },
+        {
+          "name": "pair",
+          "required": [
+            "馬",
+            "鼠"
+          ],
+          "present": [
+            "馬"
+          ],
+          "missing": [
+            "鼠"
+          ],
+          "present_count": 1,
+          "needed_count": 2,
+          "complete": false,
+          "balls": [
+            {
+              "number": 25,
+              "zodiac": "馬"
+            }
+          ]
+        },
+        {
+          "name": "triple",
+          "required": [
+            "馬",
+            "虎",
+            "蛇"
+          ],
+          "present": [
+            "馬"
+          ],
+          "missing": [
+            "虎",
+            "蛇"
+          ],
+          "present_count": 1,
+          "needed_count": 3,
+          "complete": false,
+          "balls": [
+            {
+              "number": 25,
+              "zodiac": "馬"
+            }
+          ]
+        }
+      ],
+      "complete_columns": 0,
+      "explicit_universe": [
+        "鼠",
+        "虎",
+        "兔",
+        "蛇",
+        "馬",
+        "豬"
+      ],
+      "unallocated_in_universe_actual": [
+        "兔",
+        "豬"
+      ],
+      "outside_explicit_universe_actual": [
+        "牛"
+      ],
+      "source_decision_record": null,
+      "recorded_overall_selection_basis": null,
+      "recorded_basis_scope": "NO_OVERALL_UNIVERSE_RATIONALE_IN_CURRENT_MANUAL_RECORD",
+      "omitted_identity_specific_cause": "Not established merely from exclusion; a general rationale or a model is not proof that a particular zodiac was more/less likely.",
+      "provenance_limit": "Mixed surviving records and page snapshots, timing and official results not authenticated; 329/330 partitions inferred; first-six only."
+    },
+    {
+      "period": 2026309,
+      "source_kind": "GIT_PAGE_SNAPSHOT_WITH_RECORDED_COMMIT_NOT_TIME_CERTIFIED",
+      "version": "v5.0",
+      "reference": "historical-pages/2026309.html",
+      "previous_issue": 2026308,
+      "previous_normal_six": [
+        "牛",
+        "兔",
+        "馬",
+        "豬"
+      ],
+      "actual_normal_six": [
+        "牛",
+        "兔",
+        "龍",
+        "蛇",
+        "鷄"
+      ],
+      "actual_normal_numbers": [
+        34,
+        39,
+        18,
+        46,
+        4,
+        38
+      ],
+      "special_separate": {
+        "number": 13,
+        "zodiac": "馬"
+      },
+      "formal_shown": [
+        "虎",
+        "兔",
+        "蛇",
+        "馬",
+        "羊"
+      ],
+      "actual_shown_hits": [
+        "兔",
+        "蛇"
+      ],
+      "actual_unshown_identities": [
+        "牛",
+        "龍",
+        "鷄"
+      ],
+      "shown_but_not_appearing": [
+        "虎",
+        "馬",
+        "羊"
+      ],
+      "prior_six_members_selected": [
+        "兔",
+        "馬"
+      ],
+      "actual_repeat_previous_six": [
+        "牛",
+        "兔"
+      ],
+      "actual_repeat_selected": [
+        "兔"
+      ],
+      "actual_repeat_not_selected": [
+        "牛"
+      ],
+      "new_identity_actual_selected": [
+        "蛇"
+      ],
+      "new_identity_actual_not_selected": [
+        "龍",
+        "鷄"
+      ],
+      "previous_retained_formal_issue": 2026308,
+      "previous_retained_formal": [
+        "鼠",
+        "虎",
+        "蛇",
+        "馬"
+      ],
+      "prior_formal_retained_in_current_formal": [
+        "虎",
+        "蛇",
+        "馬"
+      ],
+      "same_column_retained": {
+        "single": [],
+        "pair": [],
+        "triple": [
+          "虎",
+          "蛇"
+        ]
+      },
+      "column_slots": [
+        {
+          "name": "single",
+          "required": [
+            "馬"
+          ],
+          "present": [],
+          "missing": [
+            "馬"
+          ],
+          "present_count": 0,
+          "needed_count": 1,
+          "complete": false,
+          "balls": []
+        },
+        {
+          "name": "pair",
+          "required": [
+            "蛇",
+            "兔"
+          ],
+          "present": [
+            "蛇",
+            "兔"
+          ],
+          "missing": [],
+          "present_count": 2,
+          "needed_count": 2,
+          "complete": true,
+          "balls": [
+            {
+              "number": 4,
+              "zodiac": "兔"
+            },
+            {
+              "number": 38,
+              "zodiac": "蛇"
+            }
+          ]
+        },
+        {
+          "name": "triple",
+          "required": [
+            "蛇",
+            "虎",
+            "羊"
+          ],
+          "present": [
+            "蛇"
+          ],
+          "missing": [
+            "虎",
+            "羊"
+          ],
+          "present_count": 1,
+          "needed_count": 3,
+          "complete": false,
+          "balls": [
+            {
+              "number": 38,
+              "zodiac": "蛇"
+            }
+          ]
+        }
+      ],
+      "complete_columns": 1,
+      "explicit_universe": [
+        "虎",
+        "兔",
+        "龍",
+        "蛇",
+        "馬",
+        "羊"
+      ],
+      "unallocated_in_universe_actual": [
+        "龍"
+      ],
+      "outside_explicit_universe_actual": [
+        "牛",
+        "鷄"
+      ],
+      "source_decision_record": "309期开奖结构审查与人工重选_20261105.md",
+      "recorded_overall_selection_basis": "根据用户新增开奖结构要求重新人工逐肖选择：保留蛇馬虎兔与龍，羊换豬。全集0/1/2由4/9/12变8/9/8，展示由0/9/12变4/9/8；豬W35/40/45出现期比羊多3/3/4，是自愿接受的近期账本代价，不表示羊的真实概率更高。上期身份自然为馬兔两肖，不设配额。",
+      "recorded_basis_scope": "RECORDED_OVERALL_UNIVERSE_RATIONALE_NOT_INDIVIDUAL_EXCLUSION",
+      "omitted_identity_specific_cause": "Not established merely from exclusion; a general rationale or a model is not proof that a particular zodiac was more/less likely.",
+      "provenance_limit": "Mixed surviving records and page snapshots, timing and official results not authenticated; 329/330 partitions inferred; first-six only."
+    },
+    {
+      "period": 2026310,
+      "source_kind": "GIT_PAGE_SNAPSHOT_WITH_RECORDED_COMMIT_NOT_TIME_CERTIFIED",
+      "version": "v5.0",
+      "reference": "historical-pages/2026310.html",
+      "previous_issue": 2026309,
+      "previous_normal_six": [
+        "牛",
+        "兔",
+        "龍",
+        "蛇",
+        "鷄"
+      ],
+      "actual_normal_six": [
+        "兔",
+        "蛇",
+        "馬",
+        "猴",
+        "鷄",
+        "豬"
+      ],
+      "actual_normal_numbers": [
+        37,
+        11,
+        34,
+        2,
+        40,
+        44
+      ],
+      "special_separate": {
+        "number": 46,
+        "zodiac": "鷄"
+      },
+      "formal_shown": [
+        "虎",
+        "兔",
+        "龍",
+        "蛇",
+        "馬"
+      ],
+      "actual_shown_hits": [
+        "兔",
+        "蛇",
+        "馬"
+      ],
+      "actual_unshown_identities": [
+        "猴",
+        "鷄",
+        "豬"
+      ],
+      "shown_but_not_appearing": [
+        "虎",
+        "龍"
+      ],
+      "prior_six_members_selected": [
+        "兔",
+        "龍",
+        "蛇"
+      ],
+      "actual_repeat_previous_six": [
+        "兔",
+        "蛇",
+        "鷄"
+      ],
+      "actual_repeat_selected": [
+        "兔",
+        "蛇"
+      ],
+      "actual_repeat_not_selected": [
+        "鷄"
+      ],
+      "new_identity_actual_selected": [
+        "馬"
+      ],
+      "new_identity_actual_not_selected": [
+        "猴",
+        "豬"
+      ],
+      "previous_retained_formal_issue": 2026309,
+      "previous_retained_formal": [
+        "虎",
+        "兔",
+        "蛇",
+        "馬",
+        "羊"
+      ],
+      "prior_formal_retained_in_current_formal": [
+        "虎",
+        "兔",
+        "蛇",
+        "馬"
+      ],
+      "same_column_retained": {
+        "single": [
+          "馬"
+        ],
+        "pair": [
+          "蛇"
+        ],
+        "triple": [
+          "虎",
+          "蛇"
+        ]
+      },
+      "column_slots": [
+        {
+          "name": "single",
+          "required": [
+            "馬"
+          ],
+          "present": [
+            "馬"
+          ],
+          "missing": [],
+          "present_count": 1,
+          "needed_count": 1,
+          "complete": true,
+          "balls": [
+            {
+              "number": 37,
+              "zodiac": "馬"
+            }
+          ]
+        },
+        {
+          "name": "pair",
+          "required": [
+            "蛇",
+            "龍"
+          ],
+          "present": [
+            "蛇"
+          ],
+          "missing": [
+            "龍"
+          ],
+          "present_count": 1,
+          "needed_count": 2,
+          "complete": false,
+          "balls": [
+            {
+              "number": 2,
+              "zodiac": "蛇"
+            }
+          ]
+        },
+        {
+          "name": "triple",
+          "required": [
+            "蛇",
+            "虎",
+            "兔"
+          ],
+          "present": [
+            "蛇",
+            "兔"
+          ],
+          "missing": [
+            "虎"
+          ],
+          "present_count": 2,
+          "needed_count": 3,
+          "complete": false,
+          "balls": [
+            {
+              "number": 2,
+              "zodiac": "蛇"
+            },
+            {
+              "number": 40,
+              "zodiac": "兔"
+            }
+          ]
+        }
+      ],
+      "complete_columns": 1,
+      "explicit_universe": [
+        "虎",
+        "兔",
+        "龍",
+        "蛇",
+        "馬",
+        "鷄"
+      ],
+      "unallocated_in_universe_actual": [
+        "鷄"
+      ],
+      "outside_explicit_universe_actual": [
+        "猴",
+        "豬"
+      ],
+      "source_decision_record": "310期网站人工选肖与开奖结构审查_20261106.md",
+      "recorded_overall_selection_basis": "逐肖人工裁决：蛇、馬、虎、兔、龍展示，鷄仅为替补；35/40/45并列，检查近端及不重叠年龄块。全年部分平码背景和逐号码路线仅描述。全集012为4/13/8而展示为4/9/8，0路暴露和羊、牛、豬替补反证均明确；选择仅为摘要取舍，不证明优势。上期七球身份5肖不设配额，13馬仅身份标签。",
+      "recorded_basis_scope": "RECORDED_OVERALL_UNIVERSE_RATIONALE_NOT_INDIVIDUAL_EXCLUSION",
+      "omitted_identity_specific_cause": "Not established merely from exclusion; a general rationale or a model is not proof that a particular zodiac was more/less likely.",
+      "provenance_limit": "Mixed surviving records and page snapshots, timing and official results not authenticated; 329/330 partitions inferred; first-six only."
+    },
+    {
+      "period": 2026311,
+      "source_kind": "GIT_PAGE_SNAPSHOT_WITH_RECORDED_COMMIT_NOT_TIME_CERTIFIED",
+      "version": "v5.0",
+      "reference": "historical-pages/2026311.html",
+      "previous_issue": 2026310,
+      "previous_normal_six": [
+        "兔",
+        "蛇",
+        "馬",
+        "猴",
+        "鷄",
+        "豬"
+      ],
+      "actual_normal_six": [
+        "鼠",
+        "兔",
+        "蛇",
+        "馬",
+        "豬"
+      ],
+      "actual_normal_numbers": [
+        32,
+        40,
+        49,
+        14,
+        19,
+        16
+      ],
+      "special_separate": {
+        "number": 34,
+        "zodiac": "鷄"
+      },
+      "formal_shown": [
+        "兔",
+        "龍",
+        "蛇",
+        "馬",
+        "豬"
+      ],
+      "actual_shown_hits": [
+        "兔",
+        "蛇",
+        "馬",
+        "豬"
+      ],
+      "actual_unshown_identities": [
+        "鼠"
+      ],
+      "shown_but_not_appearing": [
+        "龍"
+      ],
+      "prior_six_members_selected": [
+        "兔",
+        "蛇",
+        "馬",
+        "豬"
+      ],
+      "actual_repeat_previous_six": [
+        "兔",
+        "蛇",
+        "馬",
+        "豬"
+      ],
+      "actual_repeat_selected": [
+        "兔",
+        "蛇",
+        "馬",
+        "豬"
+      ],
+      "actual_repeat_not_selected": [],
+      "new_identity_actual_selected": [],
+      "new_identity_actual_not_selected": [
+        "鼠"
+      ],
+      "previous_retained_formal_issue": 2026310,
+      "previous_retained_formal": [
+        "虎",
+        "兔",
+        "龍",
+        "蛇",
+        "馬"
+      ],
+      "prior_formal_retained_in_current_formal": [
+        "兔",
+        "龍",
+        "蛇",
+        "馬"
+      ],
+      "same_column_retained": {
+        "single": [
+          "馬"
+        ],
+        "pair": [
+          "蛇"
+        ],
+        "triple": [
+          "兔"
+        ]
+      },
+      "column_slots": [
+        {
+          "name": "single",
+          "required": [
+            "馬"
+          ],
+          "present": [
+            "馬"
+          ],
+          "missing": [],
+          "present_count": 1,
+          "needed_count": 1,
+          "complete": true,
+          "balls": [
+            {
+              "number": 49,
+              "zodiac": "馬"
+            }
+          ]
+        },
+        {
+          "name": "pair",
+          "required": [
+            "兔",
+            "蛇"
+          ],
+          "present": [
+            "兔",
+            "蛇"
+          ],
+          "missing": [],
+          "present_count": 2,
+          "needed_count": 2,
+          "complete": true,
+          "balls": [
+            {
+              "number": 40,
+              "zodiac": "兔"
+            },
+            {
+              "number": 14,
+              "zodiac": "蛇"
+            },
+            {
+              "number": 16,
+              "zodiac": "兔"
+            }
+          ]
+        },
+        {
+          "name": "triple",
+          "required": [
+            "兔",
+            "豬",
+            "龍"
+          ],
+          "present": [
+            "兔",
+            "豬"
+          ],
+          "missing": [
+            "龍"
+          ],
+          "present_count": 2,
+          "needed_count": 3,
+          "complete": false,
+          "balls": [
+            {
+              "number": 32,
+              "zodiac": "豬"
+            },
+            {
+              "number": 40,
+              "zodiac": "兔"
+            },
+            {
+              "number": 16,
+              "zodiac": "兔"
+            }
+          ]
+        }
+      ],
+      "complete_columns": 2,
+      "explicit_universe": [
+        "兔",
+        "龍",
+        "蛇",
+        "馬",
+        "鷄",
+        "豬"
+      ],
+      "unallocated_in_universe_actual": [],
+      "outside_explicit_universe_actual": [
+        "鼠"
+      ],
+      "source_decision_record": "311期网站人工选肖与开奖结构审查_20261107.md",
+      "recorded_overall_selection_basis": "人工逐肖比较W35/40/45及近端、不重叠年龄块、逐号路线；蛇馬兔豬龍展示，鷄仅替补。展示012为4/9/8，但0路只有龍、2路全偶，错过虎猴奇数2路和牛羊狗0路；这些是明确机会成本，不是预测优势。上期身份五肖是选择结果而非配额。",
+      "recorded_basis_scope": "RECORDED_OVERALL_UNIVERSE_RATIONALE_NOT_INDIVIDUAL_EXCLUSION",
+      "omitted_identity_specific_cause": "Not established merely from exclusion; a general rationale or a model is not proof that a particular zodiac was more/less likely.",
+      "provenance_limit": "Mixed surviving records and page snapshots, timing and official results not authenticated; 329/330 partitions inferred; first-six only."
+    },
+    {
+      "period": 2026312,
+      "source_kind": "GIT_PAGE_SNAPSHOT_WITH_RECORDED_COMMIT_NOT_TIME_CERTIFIED",
+      "version": "v5.0",
+      "reference": "historical-pages/2026312.html",
+      "previous_issue": 2026311,
+      "previous_normal_six": [
+        "鼠",
+        "兔",
+        "蛇",
+        "馬",
+        "豬"
+      ],
+      "actual_normal_six": [
+        "鼠",
+        "兔",
+        "龍",
+        "鷄",
+        "豬"
+      ],
+      "actual_normal_numbers": [
+        31,
+        46,
+        4,
+        43,
+        32,
+        15
+      ],
+      "special_separate": {
+        "number": 38,
+        "zodiac": "蛇"
+      },
+      "formal_shown": [
+        "虎",
+        "兔",
+        "龍",
+        "蛇",
+        "馬"
+      ],
+      "actual_shown_hits": [
+        "兔",
+        "龍"
+      ],
+      "actual_unshown_identities": [
+        "鼠",
+        "鷄",
+        "豬"
+      ],
+      "shown_but_not_appearing": [
+        "虎",
+        "蛇",
+        "馬"
+      ],
+      "prior_six_members_selected": [
+        "兔",
+        "蛇",
+        "馬"
+      ],
+      "actual_repeat_previous_six": [
+        "鼠",
+        "兔",
+        "豬"
+      ],
+      "actual_repeat_selected": [
+        "兔"
+      ],
+      "actual_repeat_not_selected": [
+        "鼠",
+        "豬"
+      ],
+      "new_identity_actual_selected": [
+        "龍"
+      ],
+      "new_identity_actual_not_selected": [
+        "鷄"
+      ],
+      "previous_retained_formal_issue": 2026311,
+      "previous_retained_formal": [
+        "兔",
+        "龍",
+        "蛇",
+        "馬",
+        "豬"
+      ],
+      "prior_formal_retained_in_current_formal": [
+        "兔",
+        "龍",
+        "蛇",
+        "馬"
+      ],
+      "same_column_retained": {
+        "single": [],
+        "pair": [
+          "兔"
+        ],
+        "triple": [
+          "兔",
+          "龍"
+        ]
+      },
+      "column_slots": [
+        {
+          "name": "single",
+          "required": [
+            "蛇"
+          ],
+          "present": [],
+          "missing": [
+            "蛇"
+          ],
+          "present_count": 0,
+          "needed_count": 1,
+          "complete": false,
+          "balls": []
+        },
+        {
+          "name": "pair",
+          "required": [
+            "兔",
+            "馬"
+          ],
+          "present": [
+            "兔"
+          ],
+          "missing": [
+            "馬"
+          ],
+          "present_count": 1,
+          "needed_count": 2,
+          "complete": false,
+          "balls": [
+            {
+              "number": 4,
+              "zodiac": "兔"
+            }
+          ]
+        },
+        {
+          "name": "triple",
+          "required": [
+            "兔",
+            "虎",
+            "龍"
+          ],
+          "present": [
+            "兔",
+            "龍"
+          ],
+          "missing": [
+            "虎"
+          ],
+          "present_count": 2,
+          "needed_count": 3,
+          "complete": false,
+          "balls": [
+            {
+              "number": 4,
+              "zodiac": "兔"
+            },
+            {
+              "number": 15,
+              "zodiac": "龍"
+            }
+          ]
+        }
+      ],
+      "complete_columns": 0,
+      "explicit_universe": [
+        "虎",
+        "兔",
+        "龍",
+        "蛇",
+        "馬",
+        "鷄"
+      ],
+      "unallocated_in_universe_actual": [
+        "鷄"
+      ],
+      "outside_explicit_universe_actual": [
+        "鼠",
+        "豬"
+      ],
+      "source_decision_record": "312期千期四重肖与重选审查_20261108.md",
+      "recorded_overall_selection_basis": null,
+      "recorded_basis_scope": "NO_OVERALL_UNIVERSE_RATIONALE_IN_CURRENT_MANUAL_RECORD",
+      "omitted_identity_specific_cause": "Not established merely from exclusion; a general rationale or a model is not proof that a particular zodiac was more/less likely.",
+      "provenance_limit": "Mixed surviving records and page snapshots, timing and official results not authenticated; 329/330 partitions inferred; first-six only."
+    },
+    {
+      "period": 2026313,
+      "source_kind": "GIT_PAGE_SNAPSHOT_WITH_RECORDED_COMMIT_NOT_TIME_CERTIFIED",
+      "version": "v5.0",
+      "reference": "historical-pages/2026313.html",
+      "previous_issue": 2026312,
+      "previous_normal_six": [
+        "鼠",
+        "兔",
+        "龍",
+        "鷄",
+        "豬"
+      ],
+      "actual_normal_six": [
+        "鼠",
+        "龍",
+        "狗",
+        "豬"
+      ],
+      "actual_normal_numbers": [
+        33,
+        39,
+        45,
+        15,
+        7,
+        20
+      ],
+      "special_separate": {
+        "number": 43,
+        "zodiac": "鼠"
+      },
+      "formal_shown": [
+        "鼠",
+        "虎",
+        "兔",
+        "龍",
+        "豬"
+      ],
+      "actual_shown_hits": [
+        "鼠",
+        "龍",
+        "豬"
+      ],
+      "actual_unshown_identities": [
+        "狗"
+      ],
+      "shown_but_not_appearing": [
+        "虎",
+        "兔"
+      ],
+      "prior_six_members_selected": [
+        "鼠",
+        "兔",
+        "龍",
+        "豬"
+      ],
+      "actual_repeat_previous_six": [
+        "鼠",
+        "龍",
+        "豬"
+      ],
+      "actual_repeat_selected": [
+        "鼠",
+        "龍",
+        "豬"
+      ],
+      "actual_repeat_not_selected": [],
+      "new_identity_actual_selected": [],
+      "new_identity_actual_not_selected": [
+        "狗"
+      ],
+      "previous_retained_formal_issue": 2026312,
+      "previous_retained_formal": [
+        "虎",
+        "兔",
+        "龍",
+        "蛇",
+        "馬"
+      ],
+      "prior_formal_retained_in_current_formal": [
+        "虎",
+        "兔",
+        "龍"
+      ],
+      "same_column_retained": {
+        "single": [],
+        "pair": [
+          "兔"
+        ],
+        "triple": [
+          "虎",
+          "兔"
+        ]
+      },
+      "column_slots": [
+        {
+          "name": "single",
+          "required": [
+            "鼠"
+          ],
+          "present": [
+            "鼠"
+          ],
+          "missing": [],
+          "present_count": 1,
+          "needed_count": 1,
+          "complete": true,
+          "balls": [
+            {
+              "number": 7,
+              "zodiac": "鼠"
+            }
+          ]
+        },
+        {
+          "name": "pair",
+          "required": [
+            "兔",
+            "龍"
+          ],
+          "present": [
+            "龍"
+          ],
+          "missing": [
+            "兔"
+          ],
+          "present_count": 1,
+          "needed_count": 2,
+          "complete": false,
+          "balls": [
+            {
+              "number": 39,
+              "zodiac": "龍"
+            },
+            {
+              "number": 15,
+              "zodiac": "龍"
+            }
+          ]
+        },
+        {
+          "name": "triple",
+          "required": [
+            "兔",
+            "虎",
+            "豬"
+          ],
+          "present": [
+            "豬"
+          ],
+          "missing": [
+            "兔",
+            "虎"
+          ],
+          "present_count": 1,
+          "needed_count": 3,
+          "complete": false,
+          "balls": [
+            {
+              "number": 20,
+              "zodiac": "豬"
+            }
+          ]
+        }
+      ],
+      "complete_columns": 1,
+      "explicit_universe": [
+        "鼠",
+        "虎",
+        "兔",
+        "龍",
+        "馬",
+        "豬"
+      ],
+      "unallocated_in_universe_actual": [],
+      "outside_explicit_universe_actual": [
+        "狗"
+      ],
+      "source_decision_record": "observations/2026313-reanalysis-v2-analysis.md",
+      "recorded_overall_selection_basis": "由旧马兔龙虎蛇猪改鼠兔龙虎猪马：鼠进单栏、猪进三栏、马降替补、蛇出全集；并非仅换替补。展示20码012=4/8/8、奇偶=12/8、红蓝绿=5/6/9；这些只是覆盖描述。蛇、鸡及牛羊狗猴等全集外，可正常开出；任何选择都不证明下一期优势。",
+      "recorded_basis_scope": "RECORDED_OVERALL_UNIVERSE_RATIONALE_NOT_INDIVIDUAL_EXCLUSION",
+      "omitted_identity_specific_cause": "Not established merely from exclusion; a general rationale or a model is not proof that a particular zodiac was more/less likely.",
+      "provenance_limit": "Mixed surviving records and page snapshots, timing and official results not authenticated; 329/330 partitions inferred; first-six only."
+    },
+    {
+      "period": 2026314,
+      "source_kind": "GIT_PAGE_SNAPSHOT_WITH_RECORDED_COMMIT_NOT_TIME_CERTIFIED",
+      "version": "v5.0",
+      "reference": "historical-pages/2026314.html",
+      "previous_issue": 2026313,
+      "previous_normal_six": [
+        "鼠",
+        "龍",
+        "狗",
+        "豬"
+      ],
+      "actual_normal_six": [
+        "蛇",
+        "馬",
+        "鷄",
+        "狗",
+        "豬"
+      ],
+      "actual_normal_numbers": [
+        13,
+        26,
+        9,
+        37,
+        34,
+        44
+      ],
+      "special_separate": {
+        "number": 31,
+        "zodiac": "鼠"
+      },
+      "formal_shown": [
+        "牛",
+        "虎",
+        "馬",
+        "鷄",
+        "狗"
+      ],
+      "actual_shown_hits": [
+        "馬",
+        "鷄",
+        "狗"
+      ],
+      "actual_unshown_identities": [
+        "蛇",
+        "豬"
+      ],
+      "shown_but_not_appearing": [
+        "牛",
+        "虎"
+      ],
+      "prior_six_members_selected": [
+        "狗"
+      ],
+      "actual_repeat_previous_six": [
+        "狗",
+        "豬"
+      ],
+      "actual_repeat_selected": [
+        "狗"
+      ],
+      "actual_repeat_not_selected": [
+        "豬"
+      ],
+      "new_identity_actual_selected": [
+        "馬",
+        "鷄"
+      ],
+      "new_identity_actual_not_selected": [
+        "蛇"
+      ],
+      "previous_retained_formal_issue": 2026313,
+      "previous_retained_formal": [
+        "鼠",
+        "虎",
+        "兔",
+        "龍",
+        "豬"
+      ],
+      "prior_formal_retained_in_current_formal": [
+        "虎"
+      ],
+      "same_column_retained": {
+        "single": [],
+        "pair": [],
+        "triple": [
+          "虎"
+        ]
+      },
+      "column_slots": [
+        {
+          "name": "single",
+          "required": [
+            "牛"
+          ],
+          "present": [],
+          "missing": [
+            "牛"
+          ],
+          "present_count": 0,
+          "needed_count": 1,
+          "complete": false,
+          "balls": []
+        },
+        {
+          "name": "pair",
+          "required": [
+            "虎",
+            "馬"
+          ],
+          "present": [
+            "馬"
+          ],
+          "missing": [
+            "虎"
+          ],
+          "present_count": 1,
+          "needed_count": 2,
+          "complete": false,
+          "balls": [
+            {
+              "number": 13,
+              "zodiac": "馬"
+            },
+            {
+              "number": 37,
+              "zodiac": "馬"
+            }
+          ]
+        },
+        {
+          "name": "triple",
+          "required": [
+            "虎",
+            "狗",
+            "鷄"
+          ],
+          "present": [
+            "狗",
+            "鷄"
+          ],
+          "missing": [
+            "虎"
+          ],
+          "present_count": 2,
+          "needed_count": 3,
+          "complete": false,
+          "balls": [
+            {
+              "number": 9,
+              "zodiac": "狗"
+            },
+            {
+              "number": 34,
+              "zodiac": "鷄"
+            }
+          ]
+        }
+      ],
+      "complete_columns": 0,
+      "explicit_universe": [
+        "牛",
+        "虎",
+        "馬",
+        "鷄",
+        "狗",
+        "豬"
+      ],
+      "unallocated_in_universe_actual": [
+        "豬"
+      ],
+      "outside_explicit_universe_actual": [
+        "蛇"
+      ],
+      "source_decision_record": "observations/2026314-analysis.md",
+      "recorded_overall_selection_basis": "牛虎馬狗鷄展示，豬仅替补；全集在0/1/2三路各有奇偶不同的两肖，但展示没有偶2路。牛与狗为两个不同的0路肖，各需独立球；龙、鼠、兔、蛇及猴羊均可能出现在全集外。",
+      "recorded_basis_scope": "RECORDED_OVERALL_UNIVERSE_RATIONALE_NOT_INDIVIDUAL_EXCLUSION",
+      "omitted_identity_specific_cause": "Not established merely from exclusion; a general rationale or a model is not proof that a particular zodiac was more/less likely.",
+      "provenance_limit": "Mixed surviving records and page snapshots, timing and official results not authenticated; 329/330 partitions inferred; first-six only."
+    },
+    {
+      "period": 2026315,
+      "source_kind": "GIT_PAGE_SNAPSHOT_WITH_RECORDED_COMMIT_NOT_TIME_CERTIFIED",
+      "version": "v5.0",
+      "reference": "historical-pages/2026315.html",
+      "previous_issue": 2026314,
+      "previous_normal_six": [
+        "蛇",
+        "馬",
+        "鷄",
+        "狗",
+        "豬"
+      ],
+      "actual_normal_six": [
+        "牛",
+        "龍",
+        "馬",
+        "鷄",
+        "狗"
+      ],
+      "actual_normal_numbers": [
+        6,
+        9,
+        25,
+        27,
+        33,
+        22
+      ],
+      "special_separate": {
+        "number": 48,
+        "zodiac": "羊"
+      },
+      "formal_shown": [
+        "虎",
+        "兔",
+        "龍",
+        "蛇",
+        "馬"
+      ],
+      "actual_shown_hits": [
+        "龍",
+        "馬"
+      ],
+      "actual_unshown_identities": [
+        "牛",
+        "鷄",
+        "狗"
+      ],
+      "shown_but_not_appearing": [
+        "虎",
+        "兔",
+        "蛇"
+      ],
+      "prior_six_members_selected": [
+        "蛇",
+        "馬"
+      ],
+      "actual_repeat_previous_six": [
+        "馬",
+        "鷄",
+        "狗"
+      ],
+      "actual_repeat_selected": [
+        "馬"
+      ],
+      "actual_repeat_not_selected": [
+        "鷄",
+        "狗"
+      ],
+      "new_identity_actual_selected": [
+        "龍"
+      ],
+      "new_identity_actual_not_selected": [
+        "牛"
+      ],
+      "previous_retained_formal_issue": 2026314,
+      "previous_retained_formal": [
+        "牛",
+        "虎",
+        "馬",
+        "鷄",
+        "狗"
+      ],
+      "prior_formal_retained_in_current_formal": [
+        "虎",
+        "馬"
+      ],
+      "same_column_retained": {
+        "single": [],
+        "pair": [
+          "馬"
+        ],
+        "triple": []
+      },
+      "column_slots": [
+        {
+          "name": "single",
+          "required": [
+            "虎"
+          ],
+          "present": [],
+          "missing": [
+            "虎"
+          ],
+          "present_count": 0,
+          "needed_count": 1,
+          "complete": false,
+          "balls": []
+        },
+        {
+          "name": "pair",
+          "required": [
+            "蛇",
+            "馬"
+          ],
+          "present": [
+            "馬"
+          ],
+          "missing": [
+            "蛇"
+          ],
+          "present_count": 1,
+          "needed_count": 2,
+          "complete": false,
+          "balls": [
+            {
+              "number": 25,
+              "zodiac": "馬"
+            }
+          ]
+        },
+        {
+          "name": "triple",
+          "required": [
+            "蛇",
+            "龍",
+            "兔"
+          ],
+          "present": [
+            "龍"
+          ],
+          "missing": [
+            "蛇",
+            "兔"
+          ],
+          "present_count": 1,
+          "needed_count": 3,
+          "complete": false,
+          "balls": [
+            {
+              "number": 27,
+              "zodiac": "龍"
+            }
+          ]
+        }
+      ],
+      "complete_columns": 0,
+      "explicit_universe": [
+        "牛",
+        "虎",
+        "兔",
+        "龍",
+        "蛇",
+        "馬"
+      ],
+      "unallocated_in_universe_actual": [
+        "牛"
+      ],
+      "outside_explicit_universe_actual": [
+        "鷄",
+        "狗"
+      ],
+      "source_decision_record": "observations/2026315-analysis.md",
+      "recorded_overall_selection_basis": "虎蛇馬龍兔为展示，牛为唯一替补；五展示生肖21码、含替补25码，展示0/1/2为4/9/8，奇偶13/8；蛇空二三同断，猪、狗、鸡等均可能开在全集外。",
+      "recorded_basis_scope": "RECORDED_OVERALL_UNIVERSE_RATIONALE_NOT_INDIVIDUAL_EXCLUSION",
+      "omitted_identity_specific_cause": "Not established merely from exclusion; a general rationale or a model is not proof that a particular zodiac was more/less likely.",
+      "provenance_limit": "Mixed surviving records and page snapshots, timing and official results not authenticated; 329/330 partitions inferred; first-six only."
+    },
+    {
+      "period": 2026316,
+      "source_kind": "GIT_PAGE_SNAPSHOT_WITH_RECORDED_COMMIT_NOT_TIME_CERTIFIED",
+      "version": "v5.0",
+      "reference": "historical-pages/2026316.html",
+      "previous_issue": 2026315,
+      "previous_normal_six": [
+        "牛",
+        "龍",
+        "馬",
+        "鷄",
+        "狗"
+      ],
+      "actual_normal_six": [
+        "兔",
+        "蛇",
+        "馬",
+        "鷄",
+        "狗"
+      ],
+      "actual_normal_numbers": [
+        14,
+        4,
+        10,
+        46,
+        45,
+        49
+      ],
+      "special_separate": {
+        "number": 3,
+        "zodiac": "龍"
+      },
+      "formal_shown": [
+        "虎",
+        "蛇",
+        "馬",
+        "鷄",
+        "狗"
+      ],
+      "actual_shown_hits": [
+        "蛇",
+        "馬",
+        "鷄",
+        "狗"
+      ],
+      "actual_unshown_identities": [
+        "兔"
+      ],
+      "shown_but_not_appearing": [
+        "虎"
+      ],
+      "prior_six_members_selected": [
+        "馬",
+        "鷄",
+        "狗"
+      ],
+      "actual_repeat_previous_six": [
+        "馬",
+        "鷄",
+        "狗"
+      ],
+      "actual_repeat_selected": [
+        "馬",
+        "鷄",
+        "狗"
+      ],
+      "actual_repeat_not_selected": [],
+      "new_identity_actual_selected": [
+        "蛇"
+      ],
+      "new_identity_actual_not_selected": [
+        "兔"
+      ],
+      "previous_retained_formal_issue": 2026315,
+      "previous_retained_formal": [
+        "虎",
+        "兔",
+        "龍",
+        "蛇",
+        "馬"
+      ],
+      "prior_formal_retained_in_current_formal": [
+        "虎",
+        "蛇",
+        "馬"
+      ],
+      "same_column_retained": {
+        "single": [],
+        "pair": [
+          "蛇"
+        ],
+        "triple": []
+      },
+      "column_slots": [
+        {
+          "name": "single",
+          "required": [
+            "鷄"
+          ],
+          "present": [
+            "鷄"
+          ],
+          "missing": [],
+          "present_count": 1,
+          "needed_count": 1,
+          "complete": true,
+          "balls": [
+            {
+              "number": 10,
+              "zodiac": "鷄"
+            },
+            {
+              "number": 46,
+              "zodiac": "鷄"
+            }
+          ]
+        },
+        {
+          "name": "pair",
+          "required": [
+            "狗",
+            "蛇"
+          ],
+          "present": [
+            "狗",
+            "蛇"
+          ],
+          "missing": [],
+          "present_count": 2,
+          "needed_count": 2,
+          "complete": true,
+          "balls": [
+            {
+              "number": 14,
+              "zodiac": "蛇"
+            },
+            {
+              "number": 45,
+              "zodiac": "狗"
+            }
+          ]
+        },
+        {
+          "name": "triple",
+          "required": [
+            "狗",
+            "馬",
+            "虎"
+          ],
+          "present": [
+            "狗",
+            "馬"
+          ],
+          "missing": [
+            "虎"
+          ],
+          "present_count": 2,
+          "needed_count": 3,
+          "complete": false,
+          "balls": [
+            {
+              "number": 45,
+              "zodiac": "狗"
+            },
+            {
+              "number": 49,
+              "zodiac": "馬"
+            }
+          ]
+        }
+      ],
+      "complete_columns": 2,
+      "explicit_universe": [
+        "牛",
+        "虎",
+        "蛇",
+        "馬",
+        "鷄",
+        "狗"
+      ],
+      "unallocated_in_universe_actual": [],
+      "outside_explicit_universe_actual": [
+        "兔"
+      ],
+      "source_decision_record": "observations/2026316-analysis.md",
+      "recorded_overall_selection_basis": "鷄狗蛇馬虎为展示，牛仅替补。展示21码、含替补全集25码，展示0/1/2为4/9/8、奇偶13/8、红蓝绿7/7/7；这些只是覆盖描述，龍兔豬鼠羊猴等均可能出在全集外。",
+      "recorded_basis_scope": "RECORDED_OVERALL_UNIVERSE_RATIONALE_NOT_INDIVIDUAL_EXCLUSION",
+      "omitted_identity_specific_cause": "Not established merely from exclusion; a general rationale or a model is not proof that a particular zodiac was more/less likely.",
+      "provenance_limit": "Mixed surviving records and page snapshots, timing and official results not authenticated; 329/330 partitions inferred; first-six only."
+    },
+    {
+      "period": 2026317,
+      "source_kind": "GIT_PAGE_SNAPSHOT_WITH_RECORDED_COMMIT_NOT_TIME_CERTIFIED",
+      "version": "v5.0",
+      "reference": "historical-pages/2026317.html",
+      "previous_issue": 2026316,
+      "previous_normal_six": [
+        "兔",
+        "蛇",
+        "馬",
+        "鷄",
+        "狗"
+      ],
+      "actual_normal_six": [
+        "鼠",
+        "牛",
+        "馬",
+        "羊",
+        "鷄"
+      ],
+      "actual_normal_numbers": [
+        31,
+        49,
+        30,
+        22,
+        43,
+        24
+      ],
+      "special_separate": {
+        "number": 26,
+        "zodiac": "蛇"
+      },
+      "formal_shown": [
+        "牛",
+        "兔",
+        "馬",
+        "狗",
+        "豬"
+      ],
+      "actual_shown_hits": [
+        "牛",
+        "馬"
+      ],
+      "actual_unshown_identities": [
+        "鼠",
+        "羊",
+        "鷄"
+      ],
+      "shown_but_not_appearing": [
+        "兔",
+        "狗",
+        "豬"
+      ],
+      "prior_six_members_selected": [
+        "兔",
+        "馬",
+        "狗"
+      ],
+      "actual_repeat_previous_six": [
+        "馬",
+        "鷄"
+      ],
+      "actual_repeat_selected": [
+        "馬"
+      ],
+      "actual_repeat_not_selected": [
+        "鷄"
+      ],
+      "new_identity_actual_selected": [
+        "牛"
+      ],
+      "new_identity_actual_not_selected": [
+        "鼠",
+        "羊"
+      ],
+      "previous_retained_formal_issue": 2026316,
+      "previous_retained_formal": [
+        "虎",
+        "蛇",
+        "馬",
+        "鷄",
+        "狗"
+      ],
+      "prior_formal_retained_in_current_formal": [
+        "馬",
+        "狗"
+      ],
+      "same_column_retained": {
+        "single": [],
+        "pair": [],
+        "triple": [
+          "馬"
+        ]
+      },
+      "column_slots": [
+        {
+          "name": "single",
+          "required": [
+            "狗"
+          ],
+          "present": [],
+          "missing": [
+            "狗"
+          ],
+          "present_count": 0,
+          "needed_count": 1,
+          "complete": false,
+          "balls": []
+        },
+        {
+          "name": "pair",
+          "required": [
+            "兔",
+            "豬"
+          ],
+          "present": [],
+          "missing": [
+            "兔",
+            "豬"
+          ],
+          "present_count": 0,
+          "needed_count": 2,
+          "complete": false,
+          "balls": []
+        },
+        {
+          "name": "triple",
+          "required": [
+            "兔",
+            "馬",
+            "牛"
+          ],
+          "present": [
+            "馬",
+            "牛"
+          ],
+          "missing": [
+            "兔"
+          ],
+          "present_count": 2,
+          "needed_count": 3,
+          "complete": false,
+          "balls": [
+            {
+              "number": 49,
+              "zodiac": "馬"
+            },
+            {
+              "number": 30,
+              "zodiac": "牛"
+            }
+          ]
+        }
+      ],
+      "complete_columns": 0,
+      "explicit_universe": [
+        "牛",
+        "兔",
+        "馬",
+        "猴",
+        "狗",
+        "豬"
+      ],
+      "unallocated_in_universe_actual": [],
+      "outside_explicit_universe_actual": [
+        "鼠",
+        "羊",
+        "鷄"
+      ],
+      "source_decision_record": "observations/2026317-analysis.md",
+      "recorded_overall_selection_basis": "狗兔豬馬牛为展示，猴仅替补。展示21码、含猴全集25码；展示0/1/2为8/9/4、奇偶9/12、红蓝绿7/6/8；仅是静态覆盖，鼠虎龍蛇羊鷄可能在全集外。",
+      "recorded_basis_scope": "RECORDED_OVERALL_UNIVERSE_RATIONALE_NOT_INDIVIDUAL_EXCLUSION",
+      "omitted_identity_specific_cause": "Not established merely from exclusion; a general rationale or a model is not proof that a particular zodiac was more/less likely.",
+      "provenance_limit": "Mixed surviving records and page snapshots, timing and official results not authenticated; 329/330 partitions inferred; first-six only."
+    },
+    {
+      "period": 2026318,
+      "source_kind": "GIT_PAGE_SNAPSHOT_WITH_RECORDED_COMMIT_NOT_TIME_CERTIFIED",
+      "version": "v5.0",
+      "reference": "historical-pages/2026318.html",
+      "previous_issue": 2026317,
+      "previous_normal_six": [
+        "鼠",
+        "牛",
+        "馬",
+        "羊",
+        "鷄"
+      ],
+      "actual_normal_six": [
+        "蛇",
+        "馬",
+        "羊",
+        "鷄",
+        "狗"
+      ],
+      "actual_normal_numbers": [
+        10,
+        36,
+        2,
+        9,
+        26,
+        37
+      ],
+      "special_separate": {
+        "number": 38,
+        "zodiac": "蛇"
+      },
+      "formal_shown": [
+        "牛",
+        "馬",
+        "鷄",
+        "狗",
+        "豬"
+      ],
+      "actual_shown_hits": [
+        "馬",
+        "鷄",
+        "狗"
+      ],
+      "actual_unshown_identities": [
+        "蛇",
+        "羊"
+      ],
+      "shown_but_not_appearing": [
+        "牛",
+        "豬"
+      ],
+      "prior_six_members_selected": [
+        "牛",
+        "馬",
+        "鷄"
+      ],
+      "actual_repeat_previous_six": [
+        "馬",
+        "羊",
+        "鷄"
+      ],
+      "actual_repeat_selected": [
+        "馬",
+        "鷄"
+      ],
+      "actual_repeat_not_selected": [
+        "羊"
+      ],
+      "new_identity_actual_selected": [
+        "狗"
+      ],
+      "new_identity_actual_not_selected": [
+        "蛇"
+      ],
+      "previous_retained_formal_issue": 2026317,
+      "previous_retained_formal": [
+        "牛",
+        "兔",
+        "馬",
+        "狗",
+        "豬"
+      ],
+      "prior_formal_retained_in_current_formal": [
+        "牛",
+        "馬",
+        "狗",
+        "豬"
+      ],
+      "same_column_retained": {
+        "single": [],
+        "pair": [
+          "豬"
+        ],
+        "triple": [
+          "馬"
+        ]
+      },
+      "column_slots": [
+        {
+          "name": "single",
+          "required": [
+            "牛"
+          ],
+          "present": [],
+          "missing": [
+            "牛"
+          ],
+          "present_count": 0,
+          "needed_count": 1,
+          "complete": false,
+          "balls": []
+        },
+        {
+          "name": "pair",
+          "required": [
+            "馬",
+            "豬"
+          ],
+          "present": [
+            "馬"
+          ],
+          "missing": [
+            "豬"
+          ],
+          "present_count": 1,
+          "needed_count": 2,
+          "complete": false,
+          "balls": [
+            {
+              "number": 37,
+              "zodiac": "馬"
+            }
+          ]
+        },
+        {
+          "name": "triple",
+          "required": [
+            "馬",
+            "狗",
+            "鷄"
+          ],
+          "present": [
+            "馬",
+            "狗",
+            "鷄"
+          ],
+          "missing": [],
+          "present_count": 3,
+          "needed_count": 3,
+          "complete": true,
+          "balls": [
+            {
+              "number": 10,
+              "zodiac": "鷄"
+            },
+            {
+              "number": 9,
+              "zodiac": "狗"
+            },
+            {
+              "number": 37,
+              "zodiac": "馬"
+            }
+          ]
+        }
+      ],
+      "complete_columns": 1,
+      "explicit_universe": [
+        "牛",
+        "虎",
+        "馬",
+        "鷄",
+        "狗",
+        "豬"
+      ],
+      "unallocated_in_universe_actual": [],
+      "outside_explicit_universe_actual": [
+        "蛇",
+        "羊"
+      ],
+      "source_decision_record": "observations/2026318-analysis.md",
+      "recorded_overall_selection_basis": "牛馬豬狗鷄为展示，虎仅替补。展示21码、含虎全集25码；展示0/1/2为8/9/4、奇偶9/12、红蓝绿8/6/7；仅为静态覆盖，鼠兔龍蛇羊猴在全集外。",
+      "recorded_basis_scope": "RECORDED_OVERALL_UNIVERSE_RATIONALE_NOT_INDIVIDUAL_EXCLUSION",
+      "omitted_identity_specific_cause": "Not established merely from exclusion; a general rationale or a model is not proof that a particular zodiac was more/less likely.",
+      "provenance_limit": "Mixed surviving records and page snapshots, timing and official results not authenticated; 329/330 partitions inferred; first-six only."
+    },
+    {
+      "period": 2026320,
+      "source_kind": "GIT_PAGE_SNAPSHOT_WITH_RECORDED_COMMIT_NOT_TIME_CERTIFIED",
+      "version": "v5.0",
+      "reference": "historical-pages/2026320.html",
+      "previous_issue": 2026319,
+      "previous_normal_six": [
+        "牛",
+        "龍",
+        "馬",
+        "狗"
+      ],
+      "actual_normal_six": [
+        "虎",
+        "蛇",
+        "羊",
+        "鷄",
+        "豬"
+      ],
+      "actual_normal_numbers": [
+        14,
+        17,
+        32,
+        34,
+        24,
+        46
+      ],
+      "special_separate": {
+        "number": 20,
+        "zodiac": "豬"
+      },
+      "formal_shown": [
+        "兔",
+        "蛇",
+        "馬",
+        "羊",
+        "狗"
+      ],
+      "actual_shown_hits": [
+        "蛇",
+        "羊"
+      ],
+      "actual_unshown_identities": [
+        "虎",
+        "鷄",
+        "豬"
+      ],
+      "shown_but_not_appearing": [
+        "兔",
+        "馬",
+        "狗"
+      ],
+      "prior_six_members_selected": [
+        "馬",
+        "狗"
+      ],
+      "actual_repeat_previous_six": [],
+      "actual_repeat_selected": [],
+      "actual_repeat_not_selected": [],
+      "new_identity_actual_selected": [
+        "蛇",
+        "羊"
+      ],
+      "new_identity_actual_not_selected": [
+        "虎",
+        "鷄",
+        "豬"
+      ],
+      "previous_retained_formal_issue": null,
+      "previous_retained_formal": null,
+      "prior_formal_retained_in_current_formal": null,
+      "same_column_retained": null,
+      "column_slots": [
+        {
+          "name": "single",
+          "required": [
+            "羊"
+          ],
+          "present": [
+            "羊"
+          ],
+          "missing": [],
+          "present_count": 1,
+          "needed_count": 1,
+          "complete": true,
+          "balls": [
+            {
+              "number": 24,
+              "zodiac": "羊"
+            }
+          ]
+        },
+        {
+          "name": "pair",
+          "required": [
+            "兔",
+            "馬"
+          ],
+          "present": [],
+          "missing": [
+            "兔",
+            "馬"
+          ],
+          "present_count": 0,
+          "needed_count": 2,
+          "complete": false,
+          "balls": []
+        },
+        {
+          "name": "triple",
+          "required": [
+            "兔",
+            "狗",
+            "蛇"
+          ],
+          "present": [
+            "蛇"
+          ],
+          "missing": [
+            "兔",
+            "狗"
+          ],
+          "present_count": 1,
+          "needed_count": 3,
+          "complete": false,
+          "balls": [
+            {
+              "number": 14,
+              "zodiac": "蛇"
+            }
+          ]
+        }
+      ],
+      "complete_columns": 1,
+      "explicit_universe": [
+        "兔",
+        "蛇",
+        "馬",
+        "羊",
+        "猴",
+        "狗"
+      ],
+      "unallocated_in_universe_actual": [],
+      "outside_explicit_universe_actual": [
+        "虎",
+        "鷄",
+        "豬"
+      ],
+      "source_decision_record": "observations/2026320-analysis.md",
+      "recorded_overall_selection_basis": "羊兔馬狗蛇为展示，猴仅替补。展示21码、含猴全集25码；展示0/1/2为8/9/4、奇偶9/12、红蓝绿7/8/6，均是静态覆盖；鼠牛虎龍鷄豬在全集外。",
+      "recorded_basis_scope": "RECORDED_OVERALL_UNIVERSE_RATIONALE_NOT_INDIVIDUAL_EXCLUSION",
+      "omitted_identity_specific_cause": "Not established merely from exclusion; a general rationale or a model is not proof that a particular zodiac was more/less likely.",
+      "provenance_limit": "Mixed surviving records and page snapshots, timing and official results not authenticated; 329/330 partitions inferred; first-six only."
+    },
+    {
+      "period": 2026321,
+      "source_kind": "GIT_PAGE_SNAPSHOT_WITH_RECORDED_COMMIT_NOT_TIME_CERTIFIED",
+      "version": "v5.0",
+      "reference": "historical-pages/2026321.html",
+      "previous_issue": 2026320,
+      "previous_normal_six": [
+        "虎",
+        "蛇",
+        "羊",
+        "鷄",
+        "豬"
+      ],
+      "actual_normal_six": [
+        "龍",
+        "馬",
+        "猴",
+        "狗",
+        "豬"
+      ],
+      "actual_normal_numbers": [
+        15,
+        45,
+        23,
+        8,
+        47,
+        49
+      ],
+      "special_separate": {
+        "number": 41,
+        "zodiac": "虎"
+      },
+      "formal_shown": [
+        "蛇",
+        "馬",
+        "羊",
+        "鷄",
+        "狗"
+      ],
+      "actual_shown_hits": [
+        "馬",
+        "狗"
+      ],
+      "actual_unshown_identities": [
+        "龍",
+        "猴",
+        "豬"
+      ],
+      "shown_but_not_appearing": [
+        "蛇",
+        "羊",
+        "鷄"
+      ],
+      "prior_six_members_selected": [
+        "蛇",
+        "羊",
+        "鷄"
+      ],
+      "actual_repeat_previous_six": [
+        "豬"
+      ],
+      "actual_repeat_selected": [],
+      "actual_repeat_not_selected": [
+        "豬"
+      ],
+      "new_identity_actual_selected": [
+        "馬",
+        "狗"
+      ],
+      "new_identity_actual_not_selected": [
+        "龍",
+        "猴"
+      ],
+      "previous_retained_formal_issue": 2026320,
+      "previous_retained_formal": [
+        "兔",
+        "蛇",
+        "馬",
+        "羊",
+        "狗"
+      ],
+      "prior_formal_retained_in_current_formal": [
+        "蛇",
+        "馬",
+        "羊",
+        "狗"
+      ],
+      "same_column_retained": {
+        "single": [],
+        "pair": [],
+        "triple": [
+          "蛇"
+        ]
+      },
+      "column_slots": [
+        {
+          "name": "single",
+          "required": [
+            "狗"
+          ],
+          "present": [
+            "狗"
+          ],
+          "missing": [],
+          "present_count": 1,
+          "needed_count": 1,
+          "complete": true,
+          "balls": [
+            {
+              "number": 45,
+              "zodiac": "狗"
+            }
+          ]
+        },
+        {
+          "name": "pair",
+          "required": [
+            "蛇",
+            "鷄"
+          ],
+          "present": [],
+          "missing": [
+            "蛇",
+            "鷄"
+          ],
+          "present_count": 0,
+          "needed_count": 2,
+          "complete": false,
+          "balls": []
+        },
+        {
+          "name": "triple",
+          "required": [
+            "蛇",
+            "羊",
+            "馬"
+          ],
+          "present": [
+            "馬"
+          ],
+          "missing": [
+            "蛇",
+            "羊"
+          ],
+          "present_count": 1,
+          "needed_count": 3,
+          "complete": false,
+          "balls": [
+            {
+              "number": 49,
+              "zodiac": "馬"
+            }
+          ]
+        }
+      ],
+      "complete_columns": 1,
+      "explicit_universe": [
+        "蛇",
+        "馬",
+        "羊",
+        "鷄",
+        "狗",
+        "豬"
+      ],
+      "unallocated_in_universe_actual": [
+        "豬"
+      ],
+      "outside_explicit_universe_actual": [
+        "龍",
+        "猴"
+      ],
+      "source_decision_record": "observations/2026321-analysis.md",
+      "recorded_overall_selection_basis": "狗蛇鷄羊馬为展示，豬仅替补。展示21码、含豬全集25码；展示0/1/2为8/9/4、奇偶9/12、红蓝绿8/8/5，均是静态覆盖；鼠牛虎兔龍猴在全集外。",
+      "recorded_basis_scope": "RECORDED_OVERALL_UNIVERSE_RATIONALE_NOT_INDIVIDUAL_EXCLUSION",
+      "omitted_identity_specific_cause": "Not established merely from exclusion; a general rationale or a model is not proof that a particular zodiac was more/less likely.",
+      "provenance_limit": "Mixed surviving records and page snapshots, timing and official results not authenticated; 329/330 partitions inferred; first-six only."
+    },
+    {
+      "period": 2026323,
+      "source_kind": "GIT_PAGE_SNAPSHOT_WITH_RECORDED_COMMIT_NOT_TIME_CERTIFIED",
+      "version": "v5.0",
+      "reference": "historical-pages/2026323.html",
+      "previous_issue": 2026322,
+      "previous_normal_six": [
+        "鼠",
+        "牛",
+        "虎",
+        "猴",
+        "豬"
+      ],
+      "actual_normal_six": [
+        "虎",
+        "龍",
+        "蛇",
+        "狗",
+        "豬"
+      ],
+      "actual_normal_numbers": [
+        33,
+        8,
+        2,
+        9,
+        15,
+        41
+      ],
+      "special_separate": {
+        "number": 47,
+        "zodiac": "猴"
+      },
+      "formal_shown": [
+        "牛",
+        "兔",
+        "蛇",
+        "馬",
+        "狗"
+      ],
+      "actual_shown_hits": [
+        "蛇",
+        "狗"
+      ],
+      "actual_unshown_identities": [
+        "虎",
+        "龍",
+        "豬"
+      ],
+      "shown_but_not_appearing": [
+        "牛",
+        "兔",
+        "馬"
+      ],
+      "prior_six_members_selected": [
+        "牛"
+      ],
+      "actual_repeat_previous_six": [
+        "虎",
+        "豬"
+      ],
+      "actual_repeat_selected": [],
+      "actual_repeat_not_selected": [
+        "虎",
+        "豬"
+      ],
+      "new_identity_actual_selected": [
+        "蛇",
+        "狗"
+      ],
+      "new_identity_actual_not_selected": [
+        "龍"
+      ],
+      "previous_retained_formal_issue": null,
+      "previous_retained_formal": null,
+      "prior_formal_retained_in_current_formal": null,
+      "same_column_retained": null,
+      "column_slots": [
+        {
+          "name": "single",
+          "required": [
+            "兔"
+          ],
+          "present": [],
+          "missing": [
+            "兔"
+          ],
+          "present_count": 0,
+          "needed_count": 1,
+          "complete": false,
+          "balls": []
+        },
+        {
+          "name": "pair",
+          "required": [
+            "蛇",
+            "狗"
+          ],
+          "present": [
+            "蛇",
+            "狗"
+          ],
+          "missing": [],
+          "present_count": 2,
+          "needed_count": 2,
+          "complete": true,
+          "balls": [
+            {
+              "number": 33,
+              "zodiac": "狗"
+            },
+            {
+              "number": 2,
+              "zodiac": "蛇"
+            },
+            {
+              "number": 9,
+              "zodiac": "狗"
+            }
+          ]
+        },
+        {
+          "name": "triple",
+          "required": [
+            "蛇",
+            "牛",
+            "馬"
+          ],
+          "present": [
+            "蛇"
+          ],
+          "missing": [
+            "牛",
+            "馬"
+          ],
+          "present_count": 1,
+          "needed_count": 3,
+          "complete": false,
+          "balls": [
+            {
+              "number": 2,
+              "zodiac": "蛇"
+            }
+          ]
+        }
+      ],
+      "complete_columns": 1,
+      "explicit_universe": [
+        "牛",
+        "兔",
+        "蛇",
+        "馬",
+        "狗",
+        "豬"
+      ],
+      "unallocated_in_universe_actual": [
+        "豬"
+      ],
+      "outside_explicit_universe_actual": [
+        "虎",
+        "龍"
+      ],
+      "source_decision_record": "observations/2026323-analysis.md",
+      "recorded_overall_selection_basis": "兔蛇狗牛馬为展示，豬仅替补。展示21码、含豬全集25码；展示0/1/2为8/9/4、奇偶9/12、红蓝绿7/7/7，均是静态覆盖；鼠虎龍羊猴鷄在全集外。",
+      "recorded_basis_scope": "RECORDED_OVERALL_UNIVERSE_RATIONALE_NOT_INDIVIDUAL_EXCLUSION",
+      "omitted_identity_specific_cause": "Not established merely from exclusion; a general rationale or a model is not proof that a particular zodiac was more/less likely.",
+      "provenance_limit": "Mixed surviving records and page snapshots, timing and official results not authenticated; 329/330 partitions inferred; first-six only."
+    },
+    {
+      "period": 2026325,
+      "source_kind": "GIT_PAGE_SNAPSHOT_WITH_RECORDED_COMMIT_NOT_TIME_CERTIFIED",
+      "version": "v5.0",
+      "reference": "historical-pages/2026325.html",
+      "previous_issue": 2026324,
+      "previous_normal_six": [
+        "鼠",
+        "兔",
+        "蛇",
+        "羊",
+        "鷄",
+        "狗"
+      ],
+      "actual_normal_six": [
+        "虎",
+        "龍",
+        "馬",
+        "鷄"
+      ],
+      "actual_normal_numbers": [
+        41,
+        37,
+        10,
+        1,
+        27,
+        17
+      ],
+      "special_separate": {
+        "number": 3,
+        "zodiac": "龍"
+      },
+      "formal_shown": [
+        "虎",
+        "兔",
+        "蛇",
+        "馬",
+        "狗"
+      ],
+      "actual_shown_hits": [
+        "虎",
+        "馬"
+      ],
+      "actual_unshown_identities": [
+        "龍",
+        "鷄"
+      ],
+      "shown_but_not_appearing": [
+        "兔",
+        "蛇",
+        "狗"
+      ],
+      "prior_six_members_selected": [
+        "兔",
+        "蛇",
+        "狗"
+      ],
+      "actual_repeat_previous_six": [
+        "鷄"
+      ],
+      "actual_repeat_selected": [],
+      "actual_repeat_not_selected": [
+        "鷄"
+      ],
+      "new_identity_actual_selected": [
+        "虎",
+        "馬"
+      ],
+      "new_identity_actual_not_selected": [
+        "龍"
+      ],
+      "previous_retained_formal_issue": null,
+      "previous_retained_formal": null,
+      "prior_formal_retained_in_current_formal": null,
+      "same_column_retained": null,
+      "column_slots": [
+        {
+          "name": "single",
+          "required": [
+            "虎"
+          ],
+          "present": [
+            "虎"
+          ],
+          "missing": [],
+          "present_count": 1,
+          "needed_count": 1,
+          "complete": true,
+          "balls": [
+            {
+              "number": 41,
+              "zodiac": "虎"
+            },
+            {
+              "number": 17,
+              "zodiac": "虎"
+            }
+          ]
+        },
+        {
+          "name": "pair",
+          "required": [
+            "狗",
+            "兔"
+          ],
+          "present": [],
+          "missing": [
+            "狗",
+            "兔"
+          ],
+          "present_count": 0,
+          "needed_count": 2,
+          "complete": false,
+          "balls": []
+        },
+        {
+          "name": "triple",
+          "required": [
+            "狗",
+            "馬",
+            "蛇"
+          ],
+          "present": [
+            "馬"
+          ],
+          "missing": [
+            "狗",
+            "蛇"
+          ],
+          "present_count": 1,
+          "needed_count": 3,
+          "complete": false,
+          "balls": [
+            {
+              "number": 37,
+              "zodiac": "馬"
+            },
+            {
+              "number": 1,
+              "zodiac": "馬"
+            }
+          ]
+        }
+      ],
+      "complete_columns": 1,
+      "explicit_universe": [
+        "虎",
+        "兔",
+        "蛇",
+        "馬",
+        "狗",
+        "豬"
+      ],
+      "unallocated_in_universe_actual": [],
+      "outside_explicit_universe_actual": [
+        "龍",
+        "鷄"
+      ],
+      "source_decision_record": "observations/2026325-analysis.md",
+      "recorded_overall_selection_basis": "虎狗兔馬蛇为展示，豬仅替补。展示21码、含豬全集25码；展示0/1/2为4/9/8、奇偶13/8、红蓝绿6/7/8，均是静态覆盖；鼠牛龍羊猴鷄在全集外。",
+      "recorded_basis_scope": "RECORDED_OVERALL_UNIVERSE_RATIONALE_NOT_INDIVIDUAL_EXCLUSION",
+      "omitted_identity_specific_cause": "Not established merely from exclusion; a general rationale or a model is not proof that a particular zodiac was more/less likely.",
+      "provenance_limit": "Mixed surviving records and page snapshots, timing and official results not authenticated; 329/330 partitions inferred; first-six only."
+    },
+    {
+      "period": 2026326,
+      "source_kind": "GIT_PAGE_SNAPSHOT_WITH_RECORDED_COMMIT_NOT_TIME_CERTIFIED",
+      "version": "v5.0",
+      "reference": "historical-pages/2026326.html",
+      "previous_issue": 2026325,
+      "previous_normal_six": [
+        "虎",
+        "龍",
+        "馬",
+        "鷄"
+      ],
+      "actual_normal_six": [
+        "虎",
+        "兔",
+        "羊",
+        "猴",
+        "鷄",
+        "狗"
+      ],
+      "actual_normal_numbers": [
+        9,
+        16,
+        22,
+        36,
+        5,
+        47
+      ],
+      "special_separate": {
+        "number": 23,
+        "zodiac": "猴"
+      },
+      "formal_shown": [
+        "虎",
+        "馬",
+        "羊",
+        "鷄"
+      ],
+      "actual_shown_hits": [
+        "虎",
+        "羊",
+        "鷄"
+      ],
+      "actual_unshown_identities": [
+        "兔",
+        "猴",
+        "狗"
+      ],
+      "shown_but_not_appearing": [
+        "馬"
+      ],
+      "prior_six_members_selected": [
+        "虎",
+        "馬",
+        "鷄"
+      ],
+      "actual_repeat_previous_six": [
+        "虎",
+        "鷄"
+      ],
+      "actual_repeat_selected": [
+        "虎",
+        "鷄"
+      ],
+      "actual_repeat_not_selected": [],
+      "new_identity_actual_selected": [
+        "羊"
+      ],
+      "new_identity_actual_not_selected": [
+        "兔",
+        "猴",
+        "狗"
+      ],
+      "previous_retained_formal_issue": 2026325,
+      "previous_retained_formal": [
+        "虎",
+        "兔",
+        "蛇",
+        "馬",
+        "狗"
+      ],
+      "prior_formal_retained_in_current_formal": [
+        "虎",
+        "馬"
+      ],
+      "same_column_retained": {
+        "single": [],
+        "pair": [],
+        "triple": [
+          "馬"
+        ]
+      },
+      "column_slots": [
+        {
+          "name": "single",
+          "required": [
+            "羊"
+          ],
+          "present": [
+            "羊"
+          ],
+          "missing": [],
+          "present_count": 1,
+          "needed_count": 1,
+          "complete": true,
+          "balls": [
+            {
+              "number": 36,
+              "zodiac": "羊"
+            }
+          ]
+        },
+        {
+          "name": "pair",
+          "required": [
+            "虎",
+            "羊"
+          ],
+          "present": [
+            "虎",
+            "羊"
+          ],
+          "missing": [],
+          "present_count": 2,
+          "needed_count": 2,
+          "complete": true,
+          "balls": [
+            {
+              "number": 36,
+              "zodiac": "羊"
+            },
+            {
+              "number": 5,
+              "zodiac": "虎"
+            }
+          ]
+        },
+        {
+          "name": "triple",
+          "required": [
+            "虎",
+            "馬",
+            "鷄"
+          ],
+          "present": [
+            "虎",
+            "鷄"
+          ],
+          "missing": [
+            "馬"
+          ],
+          "present_count": 2,
+          "needed_count": 3,
+          "complete": false,
+          "balls": [
+            {
+              "number": 22,
+              "zodiac": "鷄"
+            },
+            {
+              "number": 5,
+              "zodiac": "虎"
+            }
+          ]
+        }
+      ],
+      "complete_columns": 2,
+      "explicit_universe": [
+        "虎",
+        "龍",
+        "蛇",
+        "馬",
+        "羊",
+        "鷄"
+      ],
+      "unallocated_in_universe_actual": [],
+      "outside_explicit_universe_actual": [
+        "兔",
+        "猴",
+        "狗"
+      ],
+      "source_decision_record": "observations/2026326-rev1-analysis.md",
+      "recorded_overall_selection_basis": "羊虎馬鷄展示，龍蛇仅替补，替补不补栏；展示17码、全集25码。比较旧版三兔与修订三鷄：兔与鷄均为1路偶数四码，仅说明模型中无条件栏目概率相等，并不能证明哪个身份更可能。",
+      "recorded_basis_scope": "RECORDED_OVERALL_UNIVERSE_RATIONALE_NOT_INDIVIDUAL_EXCLUSION",
+      "omitted_identity_specific_cause": "Not established merely from exclusion; a general rationale or a model is not proof that a particular zodiac was more/less likely.",
+      "provenance_limit": "Mixed surviving records and page snapshots, timing and official results not authenticated; 329/330 partitions inferred; first-six only."
+    },
+    {
+      "period": 2026327,
+      "source_kind": "GIT_PAGE_SNAPSHOT_WITH_RECORDED_COMMIT_NOT_TIME_CERTIFIED",
+      "version": "v5.0",
+      "reference": "327-current-homepage.html",
+      "previous_issue": 2026326,
+      "previous_normal_six": [
+        "虎",
+        "兔",
+        "羊",
+        "猴",
+        "鷄",
+        "狗"
+      ],
+      "actual_normal_six": [
+        "鼠",
+        "虎",
+        "馬",
+        "羊",
+        "鷄",
+        "狗"
+      ],
+      "actual_normal_numbers": [
+        21,
+        49,
+        7,
+        41,
+        46,
+        36
+      ],
+      "special_separate": {
+        "number": 45,
+        "zodiac": "狗"
+      },
+      "formal_shown": [
+        "牛",
+        "虎",
+        "龍",
+        "馬",
+        "鷄"
+      ],
+      "actual_shown_hits": [
+        "虎",
+        "馬",
+        "鷄"
+      ],
+      "actual_unshown_identities": [
+        "鼠",
+        "羊",
+        "狗"
+      ],
+      "shown_but_not_appearing": [
+        "牛",
+        "龍"
+      ],
+      "prior_six_members_selected": [
+        "虎",
+        "鷄"
+      ],
+      "actual_repeat_previous_six": [
+        "虎",
+        "羊",
+        "鷄",
+        "狗"
+      ],
+      "actual_repeat_selected": [
+        "虎",
+        "鷄"
+      ],
+      "actual_repeat_not_selected": [
+        "羊",
+        "狗"
+      ],
+      "new_identity_actual_selected": [
+        "馬"
+      ],
+      "new_identity_actual_not_selected": [
+        "鼠"
+      ],
+      "previous_retained_formal_issue": 2026326,
+      "previous_retained_formal": [
+        "虎",
+        "馬",
+        "羊",
+        "鷄"
+      ],
+      "prior_formal_retained_in_current_formal": [
+        "虎",
+        "馬",
+        "鷄"
+      ],
+      "same_column_retained": {
+        "single": [],
+        "pair": [],
+        "triple": [
+          "虎",
+          "鷄"
+        ]
+      },
+      "column_slots": [
+        {
+          "name": "single",
+          "required": [
+            "馬"
+          ],
+          "present": [
+            "馬"
+          ],
+          "missing": [],
+          "present_count": 1,
+          "needed_count": 1,
+          "complete": true,
+          "balls": [
+            {
+              "number": 49,
+              "zodiac": "馬"
+            }
+          ]
+        },
+        {
+          "name": "pair",
+          "required": [
+            "鷄",
+            "龍"
+          ],
+          "present": [
+            "鷄"
+          ],
+          "missing": [
+            "龍"
+          ],
+          "present_count": 1,
+          "needed_count": 2,
+          "complete": false,
+          "balls": [
+            {
+              "number": 46,
+              "zodiac": "鷄"
+            }
+          ]
+        },
+        {
+          "name": "triple",
+          "required": [
+            "鷄",
+            "虎",
+            "牛"
+          ],
+          "present": [
+            "鷄",
+            "虎"
+          ],
+          "missing": [
+            "牛"
+          ],
+          "present_count": 2,
+          "needed_count": 3,
+          "complete": false,
+          "balls": [
+            {
+              "number": 41,
+              "zodiac": "虎"
+            },
+            {
+              "number": 46,
+              "zodiac": "鷄"
+            }
+          ]
+        }
+      ],
+      "complete_columns": 1,
+      "explicit_universe": [
+        "牛",
+        "虎",
+        "龍",
+        "蛇",
+        "馬",
+        "鷄"
+      ],
+      "unallocated_in_universe_actual": [],
+      "outside_explicit_universe_actual": [
+        "鼠",
+        "羊",
+        "狗"
+      ],
+      "source_decision_record": "observations/2026327-analysis.md",
+      "recorded_overall_selection_basis": "馬鷄龍虎牛为五个展示肖，蛇仅替补；展示21码，含替补全集25码。展示旧肖虎鷄、新肖馬龍牛各为静态身份选择，不等于实际重肖。全集外鼠兔羊猴狗豬也可能出现。",
+      "recorded_basis_scope": "RECORDED_OVERALL_UNIVERSE_RATIONALE_NOT_INDIVIDUAL_EXCLUSION",
+      "omitted_identity_specific_cause": "Not established merely from exclusion; a general rationale or a model is not proof that a particular zodiac was more/less likely.",
+      "provenance_limit": "Mixed surviving records and page snapshots, timing and official results not authenticated; 329/330 partitions inferred; first-six only."
+    },
+    {
+      "period": 2026328,
+      "source_kind": "GIT_PAGE_SNAPSHOT_WITH_RECORDED_COMMIT_NOT_TIME_CERTIFIED",
+      "version": "v5.0",
+      "reference": "328-current-homepage.html",
+      "previous_issue": 2026327,
+      "previous_normal_six": [
+        "鼠",
+        "虎",
+        "馬",
+        "羊",
+        "鷄",
+        "狗"
+      ],
+      "actual_normal_six": [
+        "鼠",
+        "虎",
+        "龍",
+        "羊",
+        "猴",
+        "狗"
+      ],
+      "actual_normal_numbers": [
+        15,
+        21,
+        31,
+        5,
+        12,
+        47
+      ],
+      "special_separate": {
+        "number": 6,
+        "zodiac": "牛"
+      },
+      "formal_shown": [
+        "蛇",
+        "馬",
+        "鷄",
+        "狗"
+      ],
+      "actual_shown_hits": [
+        "狗"
+      ],
+      "actual_unshown_identities": [
+        "鼠",
+        "虎",
+        "龍",
+        "羊",
+        "猴"
+      ],
+      "shown_but_not_appearing": [
+        "蛇",
+        "馬",
+        "鷄"
+      ],
+      "prior_six_members_selected": [
+        "馬",
+        "鷄",
+        "狗"
+      ],
+      "actual_repeat_previous_six": [
+        "鼠",
+        "虎",
+        "羊",
+        "狗"
+      ],
+      "actual_repeat_selected": [
+        "狗"
+      ],
+      "actual_repeat_not_selected": [
+        "鼠",
+        "虎",
+        "羊"
+      ],
+      "new_identity_actual_selected": [],
+      "new_identity_actual_not_selected": [
+        "龍",
+        "猴"
+      ],
+      "previous_retained_formal_issue": 2026327,
+      "previous_retained_formal": [
+        "牛",
+        "虎",
+        "龍",
+        "馬",
+        "鷄"
+      ],
+      "prior_formal_retained_in_current_formal": [
+        "馬",
+        "鷄"
+      ],
+      "same_column_retained": {
+        "single": [
+          "馬"
+        ],
+        "pair": [
+          "鷄"
+        ],
+        "triple": []
+      },
+      "column_slots": [
+        {
+          "name": "single",
+          "required": [
+            "馬"
+          ],
+          "present": [],
+          "missing": [
+            "馬"
+          ],
+          "present_count": 0,
+          "needed_count": 1,
+          "complete": false,
+          "balls": []
+        },
+        {
+          "name": "pair",
+          "required": [
+            "狗",
+            "鷄"
+          ],
+          "present": [
+            "狗"
+          ],
+          "missing": [
+            "鷄"
+          ],
+          "present_count": 1,
+          "needed_count": 2,
+          "complete": false,
+          "balls": [
+            {
+              "number": 21,
+              "zodiac": "狗"
+            }
+          ]
+        },
+        {
+          "name": "triple",
+          "required": [
+            "狗",
+            "馬",
+            "蛇"
+          ],
+          "present": [
+            "狗"
+          ],
+          "missing": [
+            "馬",
+            "蛇"
+          ],
+          "present_count": 1,
+          "needed_count": 3,
+          "complete": false,
+          "balls": [
+            {
+              "number": 21,
+              "zodiac": "狗"
+            }
+          ]
+        }
+      ],
+      "complete_columns": 0,
+      "explicit_universe": [
+        "牛",
+        "虎",
+        "蛇",
+        "馬",
+        "鷄",
+        "狗"
+      ],
+      "unallocated_in_universe_actual": [
+        "虎"
+      ],
+      "outside_explicit_universe_actual": [
+        "鼠",
+        "龍",
+        "羊",
+        "猴"
+      ],
+      "source_decision_record": "observations/2026328-analysis.md",
+      "recorded_overall_selection_basis": "馬狗鷄蛇为四个不同展示肖、17码；虎牛仅替补，六肖全集25码。单馬与三肖重叠减少三栏全中所需身份数量，却令馬缺使单三一起断；不能自动补栏。",
+      "recorded_basis_scope": "RECORDED_OVERALL_UNIVERSE_RATIONALE_NOT_INDIVIDUAL_EXCLUSION",
+      "omitted_identity_specific_cause": "Not established merely from exclusion; a general rationale or a model is not proof that a particular zodiac was more/less likely.",
+      "provenance_limit": "Mixed surviving records and page snapshots, timing and official results not authenticated; 329/330 partitions inferred; first-six only."
+    },
+    {
+      "period": 2026329,
+      "source_kind": "GIT_PAGE_SNAPSHOT_WITH_RECORDED_COMMIT_NOT_TIME_CERTIFIED",
+      "version": "v5.0",
+      "reference": "329-current-homepage.html",
+      "previous_issue": 2026328,
+      "previous_normal_six": [
+        "鼠",
+        "虎",
+        "龍",
+        "羊",
+        "猴",
+        "狗"
+      ],
+      "actual_normal_six": [
+        "鼠",
+        "牛",
+        "兔",
+        "鷄",
+        "狗"
+      ],
+      "actual_normal_numbers": [
+        45,
+        6,
+        46,
+        33,
+        31,
+        40
+      ],
+      "special_separate": {
+        "number": 44,
+        "zodiac": "豬"
+      },
+      "formal_shown": [
+        "鼠",
+        "虎",
+        "馬",
+        "羊",
+        "鷄"
+      ],
+      "actual_shown_hits": [
+        "鼠",
+        "鷄"
+      ],
+      "actual_unshown_identities": [
+        "牛",
+        "兔",
+        "狗"
+      ],
+      "shown_but_not_appearing": [
+        "虎",
+        "馬",
+        "羊"
+      ],
+      "prior_six_members_selected": [
+        "鼠",
+        "虎",
+        "羊"
+      ],
+      "actual_repeat_previous_six": [
+        "鼠",
+        "狗"
+      ],
+      "actual_repeat_selected": [
+        "鼠"
+      ],
+      "actual_repeat_not_selected": [
+        "狗"
+      ],
+      "new_identity_actual_selected": [
+        "鷄"
+      ],
+      "new_identity_actual_not_selected": [
+        "牛",
+        "兔"
+      ],
+      "previous_retained_formal_issue": 2026328,
+      "previous_retained_formal": [
+        "蛇",
+        "馬",
+        "鷄",
+        "狗"
+      ],
+      "prior_formal_retained_in_current_formal": [
+        "馬",
+        "鷄"
+      ],
+      "same_column_retained": {
+        "single": [
+          "馬"
+        ],
+        "pair": [
+          "鷄"
+        ],
+        "triple": []
+      },
+      "column_slots": [
+        {
+          "name": "single",
+          "required": [
+            "馬"
+          ],
+          "present": [],
+          "missing": [
+            "馬"
+          ],
+          "present_count": 0,
+          "needed_count": 1,
+          "complete": false,
+          "balls": []
+        },
+        {
+          "name": "pair",
+          "required": [
+            "虎",
+            "鷄"
+          ],
+          "present": [
+            "鷄"
+          ],
+          "missing": [
+            "虎"
+          ],
+          "present_count": 1,
+          "needed_count": 2,
+          "complete": false,
+          "balls": [
+            {
+              "number": 46,
+              "zodiac": "鷄"
+            }
+          ]
+        },
+        {
+          "name": "triple",
+          "required": [
+            "虎",
+            "鼠",
+            "羊"
+          ],
+          "present": [
+            "鼠"
+          ],
+          "missing": [
+            "虎",
+            "羊"
+          ],
+          "present_count": 1,
+          "needed_count": 3,
+          "complete": false,
+          "balls": [
+            {
+              "number": 31,
+              "zodiac": "鼠"
+            }
+          ]
+        }
+      ],
+      "complete_columns": 0,
+      "explicit_universe": [
+        "鼠",
+        "虎",
+        "蛇",
+        "馬",
+        "羊",
+        "鷄"
+      ],
+      "unallocated_in_universe_actual": [],
+      "outside_explicit_universe_actual": [
+        "牛",
+        "兔",
+        "狗"
+      ],
+      "source_decision_record": "observations/2026329-analysis.md",
+      "recorded_overall_selection_basis": "馬虎鷄鼠羊五个展示身份21码；蛇仅替补，六肖全集25码。单馬与二三肖错开，降低单和三因馬缺必然联断，但虎仍为二三共同位，完全不可能保证。",
+      "recorded_basis_scope": "RECORDED_OVERALL_UNIVERSE_RATIONALE_NOT_INDIVIDUAL_EXCLUSION",
+      "omitted_identity_specific_cause": "Not established merely from exclusion; a general rationale or a model is not proof that a particular zodiac was more/less likely.",
+      "provenance_limit": "Mixed surviving records and page snapshots, timing and official results not authenticated; 329/330 partitions inferred; first-six only."
+    },
+    {
+      "period": 2026330,
+      "source_kind": "GIT_PAGE_SNAPSHOT_WITH_RECORDED_COMMIT_NOT_TIME_CERTIFIED",
+      "version": "v5.0",
+      "reference": "330-current-homepage.html",
+      "previous_issue": 2026329,
+      "previous_normal_six": [
+        "鼠",
+        "牛",
+        "兔",
+        "鷄",
+        "狗"
+      ],
+      "actual_normal_six": [
+        "牛",
+        "馬",
+        "猴",
+        "鷄",
+        "豬"
+      ],
+      "actual_normal_numbers": [
+        25,
+        35,
+        20,
+        8,
+        30,
+        22
+      ],
+      "special_separate": {
+        "number": 26,
+        "zodiac": "蛇"
+      },
+      "formal_shown": [
+        "牛",
+        "虎",
+        "龍",
+        "馬",
+        "鷄"
+      ],
+      "actual_shown_hits": [
+        "牛",
+        "馬",
+        "鷄"
+      ],
+      "actual_unshown_identities": [
+        "猴",
+        "豬"
+      ],
+      "shown_but_not_appearing": [
+        "虎",
+        "龍"
+      ],
+      "prior_six_members_selected": [
+        "牛",
+        "鷄"
+      ],
+      "actual_repeat_previous_six": [
+        "牛",
+        "鷄"
+      ],
+      "actual_repeat_selected": [
+        "牛",
+        "鷄"
+      ],
+      "actual_repeat_not_selected": [],
+      "new_identity_actual_selected": [
+        "馬"
+      ],
+      "new_identity_actual_not_selected": [
+        "猴",
+        "豬"
+      ],
+      "previous_retained_formal_issue": 2026329,
+      "previous_retained_formal": [
+        "鼠",
+        "虎",
+        "馬",
+        "羊",
+        "鷄"
+      ],
+      "prior_formal_retained_in_current_formal": [
+        "虎",
+        "馬",
+        "鷄"
+      ],
+      "same_column_retained": {
+        "single": [
+          "馬"
+        ],
+        "pair": [
+          "鷄"
+        ],
+        "triple": [
+          "虎"
+        ]
+      },
+      "column_slots": [
+        {
+          "name": "single",
+          "required": [
+            "馬"
+          ],
+          "present": [
+            "馬"
+          ],
+          "missing": [],
+          "present_count": 1,
+          "needed_count": 1,
+          "complete": true,
+          "balls": [
+            {
+              "number": 25,
+              "zodiac": "馬"
+            }
+          ]
+        },
+        {
+          "name": "pair",
+          "required": [
+            "鷄",
+            "牛"
+          ],
+          "present": [
+            "鷄",
+            "牛"
+          ],
+          "missing": [],
+          "present_count": 2,
+          "needed_count": 2,
+          "complete": true,
+          "balls": [
+            {
+              "number": 30,
+              "zodiac": "牛"
+            },
+            {
+              "number": 22,
+              "zodiac": "鷄"
+            }
+          ]
+        },
+        {
+          "name": "triple",
+          "required": [
+            "鷄",
+            "龍",
+            "虎"
+          ],
+          "present": [
+            "鷄"
+          ],
+          "missing": [
+            "龍",
+            "虎"
+          ],
+          "present_count": 1,
+          "needed_count": 3,
+          "complete": false,
+          "balls": [
+            {
+              "number": 22,
+              "zodiac": "鷄"
+            }
+          ]
+        }
+      ],
+      "complete_columns": 2,
+      "explicit_universe": [
+        "牛",
+        "虎",
+        "龍",
+        "蛇",
+        "馬",
+        "鷄"
+      ],
+      "unallocated_in_universe_actual": [],
+      "outside_explicit_universe_actual": [
+        "猴",
+        "豬"
+      ],
+      "source_decision_record": "observations/2026330-analysis.md",
+      "recorded_overall_selection_basis": "馬鷄牛龍虎五个展示身份21码；蛇仅替补，六肖全集25码。单馬与二三肖错开；二鷄牛不要求2路，三鷄龍虎跨三路，鷄仍是二三共同位；均不能保证。",
+      "recorded_basis_scope": "RECORDED_OVERALL_UNIVERSE_RATIONALE_NOT_INDIVIDUAL_EXCLUSION",
+      "omitted_identity_specific_cause": "Not established merely from exclusion; a general rationale or a model is not proof that a particular zodiac was more/less likely.",
+      "provenance_limit": "Mixed surviving records and page snapshots, timing and official results not authenticated; 329/330 partitions inferred; first-six only."
+    },
+    {
+      "period": 2026331,
+      "source_kind": "GIT_PAGE_SNAPSHOT_REVISION_WITH_RECORDED_COMMIT_NOT_TIME_CERTIFIED",
+      "version": "v5.0-GG01-revision",
+      "reference": "331-revised-homepage.html",
+      "previous_issue": 2026330,
+      "previous_normal_six": [
+        "牛",
+        "馬",
+        "猴",
+        "鷄",
+        "豬"
+      ],
+      "actual_normal_six": [
+        "牛",
+        "兔",
+        "龍",
+        "蛇",
+        "猴"
+      ],
+      "actual_normal_numbers": [
+        27,
+        18,
+        3,
+        47,
+        16,
+        14
+      ],
+      "special_separate": {
+        "number": 13,
+        "zodiac": "馬"
+      },
+      "formal_shown": [
+        "牛",
+        "兔",
+        "蛇",
+        "馬",
+        "狗"
+      ],
+      "actual_shown_hits": [
+        "牛",
+        "兔",
+        "蛇"
+      ],
+      "actual_unshown_identities": [
+        "龍",
+        "猴"
+      ],
+      "shown_but_not_appearing": [
+        "馬",
+        "狗"
+      ],
+      "prior_six_members_selected": [
+        "牛",
+        "馬"
+      ],
+      "actual_repeat_previous_six": [
+        "牛",
+        "猴"
+      ],
+      "actual_repeat_selected": [
+        "牛"
+      ],
+      "actual_repeat_not_selected": [
+        "猴"
+      ],
+      "new_identity_actual_selected": [
+        "兔",
+        "蛇"
+      ],
+      "new_identity_actual_not_selected": [
+        "龍"
+      ],
+      "previous_retained_formal_issue": 2026330,
+      "previous_retained_formal": [
+        "牛",
+        "虎",
+        "龍",
+        "馬",
+        "鷄"
+      ],
+      "prior_formal_retained_in_current_formal": [
+        "牛",
+        "馬"
+      ],
+      "same_column_retained": {
+        "single": [
+          "馬"
+        ],
+        "pair": [
+          "牛"
+        ],
+        "triple": []
+      },
+      "column_slots": [
+        {
+          "name": "single",
+          "required": [
+            "馬"
+          ],
+          "present": [],
+          "missing": [
+            "馬"
+          ],
+          "present_count": 0,
+          "needed_count": 1,
+          "complete": false,
+          "balls": []
+        },
+        {
+          "name": "pair",
+          "required": [
+            "狗",
+            "牛"
+          ],
+          "present": [
+            "牛"
+          ],
+          "missing": [
+            "狗"
+          ],
+          "present_count": 1,
+          "needed_count": 2,
+          "complete": false,
+          "balls": [
+            {
+              "number": 18,
+              "zodiac": "牛"
+            }
+          ]
+        },
+        {
+          "name": "triple",
+          "required": [
+            "狗",
+            "兔",
+            "蛇"
+          ],
+          "present": [
+            "兔",
+            "蛇"
+          ],
+          "missing": [
+            "狗"
+          ],
+          "present_count": 2,
+          "needed_count": 3,
+          "complete": false,
+          "balls": [
+            {
+              "number": 16,
+              "zodiac": "兔"
+            },
+            {
+              "number": 14,
+              "zodiac": "蛇"
+            }
+          ]
+        }
+      ],
+      "complete_columns": 0,
+      "explicit_universe": [
+        "牛",
+        "虎",
+        "兔",
+        "蛇",
+        "馬",
+        "狗"
+      ],
+      "unallocated_in_universe_actual": [],
+      "outside_explicit_universe_actual": [
+        "龍",
+        "猴"
+      ],
+      "source_decision_record": "observations/2026331-rev1-analysis.md",
+      "recorded_overall_selection_basis": "331修订正式馬狗牛兔蛇，虎仅替补；与初版正式肖比较移除鷄龍、加入狗兔；与330前六相比只保留馬牛两肖，三肖狗兔蛇均不在330前六（蛇出第七）。零重肖时新三肖仍可能完整但不保证，原案三栏均断；重5肖时原案必有两栏，新案仅必有单栏。",
+      "recorded_basis_scope": "RECORDED_OVERALL_UNIVERSE_RATIONALE_NOT_INDIVIDUAL_EXCLUSION",
+      "omitted_identity_specific_cause": "Not established merely from exclusion; a general rationale or a model is not proof that a particular zodiac was more/less likely.",
+      "provenance_limit": "Mixed surviving records and page snapshots, timing and official results not authenticated; 329/330 partitions inferred; first-six only."
+    },
+    {
+      "period": 2026332,
+      "source_kind": "GIT_PAGE_SNAPSHOT_WITH_RECORDED_COMMIT_NOT_TIME_CERTIFIED",
+      "version": "v5.0-HH01",
+      "reference": "332-homepage.html",
+      "previous_issue": 2026331,
+      "previous_normal_six": [
+        "牛",
+        "兔",
+        "龍",
+        "蛇",
+        "猴"
+      ],
+      "actual_normal_six": [
+        "鼠",
+        "牛",
+        "兔",
+        "猴",
+        "鷄",
+        "狗"
+      ],
+      "actual_normal_numbers": [
+        22,
+        7,
+        16,
+        9,
+        35,
+        42
+      ],
+      "special_separate": {
+        "number": 13,
+        "zodiac": "馬"
+      },
+      "formal_shown": [
+        "牛",
+        "虎",
+        "馬",
+        "羊",
+        "鷄"
+      ],
+      "actual_shown_hits": [
+        "牛",
+        "鷄"
+      ],
+      "actual_unshown_identities": [
+        "鼠",
+        "兔",
+        "猴",
+        "狗"
+      ],
+      "shown_but_not_appearing": [
+        "虎",
+        "馬",
+        "羊"
+      ],
+      "prior_six_members_selected": [
+        "牛"
+      ],
+      "actual_repeat_previous_six": [
+        "牛",
+        "兔",
+        "猴"
+      ],
+      "actual_repeat_selected": [
+        "牛"
+      ],
+      "actual_repeat_not_selected": [
+        "兔",
+        "猴"
+      ],
+      "new_identity_actual_selected": [
+        "鷄"
+      ],
+      "new_identity_actual_not_selected": [
+        "鼠",
+        "狗"
+      ],
+      "previous_retained_formal_issue": 2026331,
+      "previous_retained_formal": [
+        "牛",
+        "兔",
+        "蛇",
+        "馬",
+        "狗"
+      ],
+      "prior_formal_retained_in_current_formal": [
+        "牛",
+        "馬"
+      ],
+      "same_column_retained": {
+        "single": [
+          "馬"
+        ],
+        "pair": [
+          "牛"
+        ],
+        "triple": []
+      },
+      "column_slots": [
+        {
+          "name": "single",
+          "required": [
+            "馬"
+          ],
+          "present": [],
+          "missing": [
+            "馬"
+          ],
+          "present_count": 0,
+          "needed_count": 1,
+          "complete": false,
+          "balls": []
+        },
+        {
+          "name": "pair",
+          "required": [
+            "虎",
+            "牛"
+          ],
+          "present": [
+            "牛"
+          ],
+          "missing": [
+            "虎"
+          ],
+          "present_count": 1,
+          "needed_count": 2,
+          "complete": false,
+          "balls": [
+            {
+              "number": 42,
+              "zodiac": "牛"
+            }
+          ]
+        },
+        {
+          "name": "triple",
+          "required": [
+            "虎",
+            "鷄",
+            "羊"
+          ],
+          "present": [
+            "鷄"
+          ],
+          "missing": [
+            "虎",
+            "羊"
+          ],
+          "present_count": 1,
+          "needed_count": 3,
+          "complete": false,
+          "balls": [
+            {
+              "number": 22,
+              "zodiac": "鷄"
+            }
+          ]
+        }
+      ],
+      "complete_columns": 0,
+      "explicit_universe": [
+        "牛",
+        "虎",
+        "龍",
+        "馬",
+        "羊",
+        "鷄"
+      ],
+      "unallocated_in_universe_actual": [],
+      "outside_explicit_universe_actual": [
+        "鼠",
+        "兔",
+        "猴",
+        "狗"
+      ],
+      "source_decision_record": "observations/2026332-analysis.md",
+      "recorded_overall_selection_basis": "全集馬虎牛鷄羊龍，正式五肖馬虎牛鷄羊、龍仅替补；相对331正式五肖移除狗兔蛇、加入虎鷄羊，保留馬牛；相对用户确认的331前六正式仅保留牛，全集含牛龍两肖。不同身份不能按同路奇偶互代。",
+      "recorded_basis_scope": "RECORDED_OVERALL_UNIVERSE_RATIONALE_NOT_INDIVIDUAL_EXCLUSION",
+      "omitted_identity_specific_cause": "Not established merely from exclusion; a general rationale or a model is not proof that a particular zodiac was more/less likely.",
+      "provenance_limit": "Mixed surviving records and page snapshots, timing and official results not authenticated; 329/330 partitions inferred; first-six only."
+    },
+    {
+      "period": 2026333,
+      "source_kind": "GIT_PAGE_SNAPSHOT_WITH_RECORDED_COMMIT_NOT_PREDRAW_CERTIFIED",
+      "version": "v5.0-JJ01-disjoint6",
+      "reference": "333-homepage.html",
+      "previous_issue": 2026332,
+      "previous_normal_six": [
+        "鼠",
+        "牛",
+        "兔",
+        "猴",
+        "鷄",
+        "狗"
+      ],
+      "actual_normal_six": [
+        "鼠",
+        "牛",
+        "龍",
+        "馬",
+        "狗",
+        "豬"
+      ],
+      "actual_normal_numbers": [
+        8,
+        15,
+        19,
+        33,
+        37,
+        6
+      ],
+      "special_separate": {
+        "number": 43,
+        "zodiac": "鼠"
+      },
+      "formal_shown": [
+        "兔",
+        "龍",
+        "蛇",
+        "馬",
+        "狗",
+        "豬"
+      ],
+      "actual_shown_hits": [
+        "龍",
+        "馬",
+        "狗",
+        "豬"
+      ],
+      "actual_unshown_identities": [
+        "鼠",
+        "牛"
+      ],
+      "shown_but_not_appearing": [
+        "兔",
+        "蛇"
+      ],
+      "prior_six_members_selected": [
+        "兔",
+        "狗"
+      ],
+      "actual_repeat_previous_six": [
+        "鼠",
+        "牛",
+        "狗"
+      ],
+      "actual_repeat_selected": [
+        "狗"
+      ],
+      "actual_repeat_not_selected": [
+        "鼠",
+        "牛"
+      ],
+      "new_identity_actual_selected": [
+        "龍",
+        "馬",
+        "豬"
+      ],
+      "new_identity_actual_not_selected": [],
+      "previous_retained_formal_issue": 2026332,
+      "previous_retained_formal": [
+        "牛",
+        "虎",
+        "馬",
+        "羊",
+        "鷄"
+      ],
+      "prior_formal_retained_in_current_formal": [
+        "馬"
+      ],
+      "same_column_retained": {
+        "single": [
+          "馬"
+        ],
+        "pair": [],
+        "triple": []
+      },
+      "column_slots": [
+        {
+          "name": "single",
+          "required": [
+            "馬"
+          ],
+          "present": [
+            "馬"
+          ],
+          "missing": [],
+          "present_count": 1,
+          "needed_count": 1,
+          "complete": true,
+          "balls": [
+            {
+              "number": 37,
+              "zodiac": "馬"
+            }
+          ]
+        },
+        {
+          "name": "pair",
+          "required": [
+            "狗",
+            "蛇"
+          ],
+          "present": [
+            "狗"
+          ],
+          "missing": [
+            "蛇"
+          ],
+          "present_count": 1,
+          "needed_count": 2,
+          "complete": false,
+          "balls": [
+            {
+              "number": 33,
+              "zodiac": "狗"
+            }
+          ]
+        },
+        {
+          "name": "triple",
+          "required": [
+            "龍",
+            "兔",
+            "豬"
+          ],
+          "present": [
+            "龍",
+            "豬"
+          ],
+          "missing": [
+            "兔"
+          ],
+          "present_count": 2,
+          "needed_count": 3,
+          "complete": false,
+          "balls": [
+            {
+              "number": 8,
+              "zodiac": "豬"
+            },
+            {
+              "number": 15,
+              "zodiac": "龍"
+            }
+          ]
+        }
+      ],
+      "complete_columns": 1,
+      "explicit_universe": [
+        "兔",
+        "龍",
+        "蛇",
+        "馬",
+        "狗",
+        "豬"
+      ],
+      "unallocated_in_universe_actual": [],
+      "outside_explicit_universe_actual": [
+        "鼠",
+        "牛"
+      ],
+      "source_decision_record": "observations/2026333-analysis.md",
+      "recorded_overall_selection_basis": "全部六肖馬狗蛇龍兔豬均为正式身份，没有替补。相对332正式五肖馬虎牛鷄羊只保留馬，移除虎牛鷄羊并增加狗蛇龍兔豬；相对332前六只含狗兔两肖，分别在二、三栏。上期命中、缺失或第七出馬都不证明下期续出或回补。",
+      "recorded_basis_scope": "RECORDED_OVERALL_UNIVERSE_RATIONALE_NOT_INDIVIDUAL_EXCLUSION",
+      "omitted_identity_specific_cause": "Not established merely from exclusion; a general rationale or a model is not proof that a particular zodiac was more/less likely.",
+      "provenance_limit": "Mixed surviving records and page snapshots, timing and official results not authenticated; 329/330 partitions inferred; first-six only."
+    }
+  ],
+  "333_trace": {
+    "period": 2026333,
+    "recorded_original_choice_basis": "User chose six fully disjoint formal signs with no reserve. JJ01 has two 332 first-six identities (狗 and 兔, split between pair and triple), retains only 馬 from the five 332 formal identities, and spans all three roads in the triple. Under the unverified current mapping, the six identities require two balls per road and three odd plus three even for a full three-column outcome; the pair mixes odd/even and two roads. 馬 remains single because it has five mapped numbers rather than four under the equal-code model, not because 13馬 was seventh twice. These are transparent structural preferences only, not evidence that these signs will occur.",
+    "previous_332_formal": [
+      "馬",
+      "虎",
+      "牛",
+      "鷄",
+      "羊"
+    ],
+    "previous_332_universe_including_reserve": [
+      "馬",
+      "虎",
+      "牛",
+      "鷄",
+      "羊",
+      "龍"
+    ],
+    "old_332_formal_retained_in_333": [
+      "馬"
+    ],
+    "prior_332_first_six_candidate_members": [
+      "狗",
+      "兔"
+    ],
+    "actual_repeat_from_332_first_six": [
+      "鼠",
+      "牛",
+      "狗"
+    ],
+    "actual_repeat_selected": [
+      "狗"
+    ],
+    "actual_repeat_not_selected": [
+      "鼠",
+      "牛"
+    ],
+    "formal_misses_333": [
+      "蛇",
+      "兔"
+    ],
+    "foregone_repeat_mouse": {
+      "evidence": "JJ01 chose 狗 and 兔 as its two identities from 332 first six. 鼠 was excluded; JJ13 was an explored comparison containing 鼠. No sign-specific, independently validated probability reason for rejecting 鼠 is recorded.",
+      "not_a_prediction": "333 occurrence does not imply 334 must repeat 鼠."
+    },
+    "foregone_repeat_ox": {
+      "evidence": "332 formal set included 牛. JJ01 intentionally retained only 馬 from that formal set, which excludes 牛 as a direct consequence; JJ15 was an explored comparison including 牛. No independently validated claim that 牛 was less likely is recorded.",
+      "not_a_prediction": "333 occurrence does not imply 334 must repeat 牛."
+    },
+    "selected_rabbit_not_present": {
+      "evidence": "JJ01 placed 332-normal 兔 in triple partly to spread old identities and road exposure. 兔 was absent in 333 normal six.",
+      "causal_limit": "There is no evidence establishing why that draw did not contain 兔, and a prior miss does not predict its future occurrence."
+    },
+    "selected_snake_not_present": {
+      "evidence": "JJ01 paired 狗 with 蛇 to cross 0/2 roads and odd/even. 蛇 was absent in 333 normal six.",
+      "causal_limit": "Structural balance did not ensure 蛇 would occur; absence does not imply rebound."
+    },
+    "pre_333_descriptive_features_not_forecasts": {
+      "鼠": {
+        "windows": {
+          "10": {
+            "balls": 5,
+            "periods": 5
+          },
+          "20": {
+            "balls": 10,
+            "periods": 8
+          },
+          "35": {
+            "balls": 19,
+            "periods": 15
+          },
+          "45": {
+            "balls": 24,
+            "periods": 19
+          }
+        },
+        "last_normal_age_before_333": 0
+      },
+      "牛": {
+        "windows": {
+          "10": {
+            "balls": 4,
+            "periods": 4
+          },
+          "20": {
+            "balls": 8,
+            "periods": 8
+          },
+          "35": {
+            "balls": 14,
+            "periods": 13
+          },
+          "45": {
+            "balls": 15,
+            "periods": 14
+          }
+        },
+        "last_normal_age_before_333": 0
+      },
+      "狗": {
+        "windows": {
+          "10": {
+            "balls": 9,
+            "periods": 7
+          },
+          "20": {
+            "balls": 18,
+            "periods": 14
+          },
+          "35": {
+            "balls": 20,
+            "periods": 16
+          },
+          "45": {
+            "balls": 27,
+            "periods": 22
+          }
+        },
+        "last_normal_age_before_333": 0
+      },
+      "兔": {
+        "windows": {
+          "10": {
+            "balls": 5,
+            "periods": 5
+          },
+          "20": {
+            "balls": 6,
+            "periods": 6
+          },
+          "35": {
+            "balls": 20,
+            "periods": 16
+          },
+          "45": {
+            "balls": 25,
+            "periods": 20
+          }
+        },
+        "last_normal_age_before_333": 0
+      },
+      "蛇": {
+        "windows": {
+          "10": {
+            "balls": 3,
+            "periods": 3
+          },
+          "20": {
+            "balls": 8,
+            "periods": 7
+          },
+          "35": {
+            "balls": 17,
+            "periods": 15
+          },
+          "45": {
+            "balls": 26,
+            "periods": 22
+          }
+        },
+        "last_normal_age_before_333": 1
+      },
+      "龍": {
+        "windows": {
+          "10": {
+            "balls": 5,
+            "periods": 4
+          },
+          "20": {
+            "balls": 11,
+            "periods": 8
+          },
+          "35": {
+            "balls": 17,
+            "periods": 14
+          },
+          "45": {
+            "balls": 22,
+            "periods": 19
+          }
+        },
+        "last_normal_age_before_333": 1
+      },
+      "豬": {
+        "windows": {
+          "10": {
+            "balls": 3,
+            "periods": 2
+          },
+          "20": {
+            "balls": 8,
+            "periods": 7
+          },
+          "35": {
+            "balls": 16,
+            "periods": 15
+          },
+          "45": {
+            "balls": 18,
+            "periods": 17
+          }
+        },
+        "last_normal_age_before_333": 2
+      },
+      "馬": {
+        "windows": {
+          "10": {
+            "balls": 4,
+            "periods": 3
+          },
+          "20": {
+            "balls": 13,
+            "periods": 10
+          },
+          "35": {
+            "balls": 25,
+            "periods": 21
+          },
+          "45": {
+            "balls": 29,
+            "periods": 24
+          }
+        },
+        "last_normal_age_before_333": 2
+      }
+    },
+    "candidate_mouse_reference": "JJ13",
+    "candidate_ox_reference": "JJ15",
+    "accountability": "The prior 334 review reported misses but did not sufficiently reconstruct the decision path that excluded 鼠牛. Structural distribution and limiting prior-formal retention were subjective design choices, not evidence that 鼠牛 were unlikely."
+  },
+  "334_initial_comparison": {
+    "original_334_formal": [
+      "虎",
+      "龍",
+      "蛇",
+      "馬",
+      "羊",
+      "鷄"
+    ],
+    "333_formal": [
+      "兔",
+      "龍",
+      "蛇",
+      "馬",
+      "狗",
+      "豬"
+    ],
+    "333_confirmed_normal_six": [
+      "鼠",
+      "牛",
+      "龍",
+      "馬",
+      "狗",
+      "豬"
+    ],
+    "original_334_against_333_formal": [
+      "龍",
+      "蛇",
+      "馬"
+    ],
+    "original_334_against_333_normal": [
+      "龍",
+      "馬"
+    ],
+    "same_column_retained": {
+      "single": [
+        "馬"
+      ],
+      "pair": [],
+      "triple": []
+    },
+    "target_334_result_queried_or_used": false
+  },
+  "target_334_result_queried_or_used": false,
+  "input_sha256": {
+    "baseline": "5c4e4a0ff23a6a7a9ff3da86b9141f1252414b1dee0e430f1ebcbcd024ad1a9e",
+    "history": "6d578647c126d28cadd9cd2acb483dc8845c178274187f4905038ea3e89e5e21",
+    "prior_retrospective": "fb440abee048728f6089201bf955b1591c4c5882ebbd2295d88bf495d231bee6",
+    "user_preference": "9576745b932bb791912d0ef8ffa7121868868c93e9f000645f3ab4d063d75f5e"
+  }
+}

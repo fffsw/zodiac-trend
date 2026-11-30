@@ -1,0 +1,9 @@
+{
+  "status": "FIRST_STAGE_FAILED_VISIBLE_REVISION_LABEL_CHECK_BEFORE_PUBLICATION",
+  "reason": "The generator computed a PVDESC string but the current retained template did not contain its placeholder, so the initial correct LL01 payload did not visibly mark itself as a revision. QA rejected it; no public or main workspace files were touched.",
+  "initial_unlabeled_page_sha256": "a82a60221dfa3d2b88d638ef90654ec348968451046776feca37faff1d36b693",
+  "staged_decisions_sha256": "0179ad18242840590bd5a7db8d78578bac1607484dc0fc68ba3f4cac33fa7c03",
+  "evidence_path": "stage_initial_page_without_revision_label.html",
+  "next_action": "Restore only stage files; make a minimal existing-label change with target-aware show/hide; regenerate and test.",
+  "public_release_occurred": false
+}
