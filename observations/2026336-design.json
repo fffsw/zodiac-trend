@@ -1,0 +1,831 @@
+{
+  "status": "USER_AUTHORIZED_336_NN01_NOT_OFFICIAL_OR_PREDRAW",
+  "target": 2026336,
+  "scope": "Sole approved NN01; other internal controls are post-335 comparisons, not user choices, blind testing or prediction. No target 336 outcome used.",
+  "proposal": {
+    "id": "NN01",
+    "single": "蛇",
+    "pair": [
+      "狗",
+      "鷄"
+    ],
+    "triple": [
+      "兔",
+      "虎",
+      "羊"
+    ],
+    "reserves": [],
+    "universe": [
+      "蛇",
+      "狗",
+      "鷄",
+      "兔",
+      "虎",
+      "羊"
+    ],
+    "all_formal_distinct": true,
+    "335_formal_retained": [
+      "虎",
+      "兔",
+      "蛇",
+      "狗"
+    ],
+    "335_formal_retained_count": 4,
+    "same_column_retained": {
+      "single": [],
+      "pair": [
+        "狗"
+      ],
+      "triple": [
+        "兔",
+        "虎"
+      ]
+    },
+    "same_column_retained_count": 3,
+    "335_actual_selected": [
+      "虎",
+      "羊",
+      "鷄",
+      "狗"
+    ],
+    "335_actual_unselected": [
+      "鼠"
+    ],
+    "335_formal_removed": [
+      "馬",
+      "牛"
+    ],
+    "335_unselected_introduced": [
+      "羊",
+      "鷄"
+    ],
+    "no_horse_in_336": true,
+    "three_slots_change_from_335": true,
+    "numbers_by_zodiac": {
+      "蛇": [
+        2,
+        14,
+        26,
+        38
+      ],
+      "狗": [
+        9,
+        21,
+        33,
+        45
+      ],
+      "鷄": [
+        10,
+        22,
+        34,
+        46
+      ],
+      "兔": [
+        4,
+        16,
+        28,
+        40
+      ],
+      "虎": [
+        5,
+        17,
+        29,
+        41
+      ],
+      "羊": [
+        12,
+        24,
+        36,
+        48
+      ]
+    },
+    "road_by_slot": {
+      "single": [
+        2
+      ],
+      "pair": [
+        0,
+        1
+      ],
+      "triple": [
+        1,
+        2,
+        0
+      ]
+    },
+    "not_user_requested_exact_retention_count": true,
+    "target_336_outcome_used": false
+  },
+  "user_authorized_336_display": true,
+  "selection_reasoning": [
+    "Previous nine singles were all 馬; deliberately exclude 馬 from all six for this issue in response to the complaint, not because 馬 is less likely. This is the assistant interpretation, not a claimed user prohibition.",
+    "Prior 335 candidate universe excluded both 羊 and 鷄; include them as a documented shortlist-diversity correction, not because their prior occurrence or repeated 鷄 balls predict the future. 鼠 remains unselected and may appear.",
+    "Retain four of six 335 formal signs, including 狗 and 虎; this is an assistant tradeoff honoring the user continuity preference, not a required user threshold.",
+    "Single 蛇 was in the prior pair but absent from 335 first six; its absence gives the single a theoretical chance in a zero-repeat scenario, not a rebound or probability advantage over other four-code signs.",
+    "Change all three slots; triple covers all three roads and pair two roads. This avoids requiring two same-road signs in a slot, but adds dependence on all roads and does not guarantee any result.",
+    "Among 20 constrained arrangements, maximize same-column retention (3), promote a member of the old pair to single, then favor a two-road pair. This is a post-335 subjective tie-break, not a blind or predictive optimization.",
+    "All candidates without 馬 contain six four-number signs. Under the ideal model NN01 has higher zero-column probability than previous horse-single MM01; the user-requested change is not a proven performance improvement."
+  ],
+  "selection_constraints_and_counts": {
+    "considered_all_single_signs": 12,
+    "fixed_universe_no_horse_is_assistant_interpretation": true,
+    "retained_previous_formal_count_is_assistant_not_user_threshold": 4,
+    "add_prior_blindspots": [
+      "鷄",
+      "羊"
+    ],
+    "retain_prior_actual_repeat": [
+      "狗",
+      "虎"
+    ],
+    "single_prior_formal_and_not_in_335_first_six": true,
+    "pair_and_triple_both_changed": true,
+    "triple_distinct_roads": 3,
+    "number_eligible": 20,
+    "highest_same_column_retained": 3,
+    "number_at_maximum": 4,
+    "number_after_old_pair_single": 2,
+    "number_after_pair_road_tiebreak": 1,
+    "eligible_plans": [
+      {
+        "single": "牛",
+        "pair": [
+          "兔",
+          "羊"
+        ],
+        "triple": [
+          "虎",
+          "鷄",
+          "狗"
+        ],
+        "formal_retained_count": 4,
+        "same_column_count": 1,
+        "single_from_prior_pair": false,
+        "pair_distinct_roads": 2,
+        "three_columns_changed": true
+      },
+      {
+        "single": "牛",
+        "pair": [
+          "兔",
+          "狗"
+        ],
+        "triple": [
+          "虎",
+          "羊",
+          "鷄"
+        ],
+        "formal_retained_count": 4,
+        "same_column_count": 2,
+        "single_from_prior_pair": false,
+        "pair_distinct_roads": 2,
+        "three_columns_changed": true
+      },
+      {
+        "single": "牛",
+        "pair": [
+          "羊",
+          "鷄"
+        ],
+        "triple": [
+          "虎",
+          "兔",
+          "狗"
+        ],
+        "formal_retained_count": 4,
+        "same_column_count": 2,
+        "single_from_prior_pair": false,
+        "pair_distinct_roads": 2,
+        "three_columns_changed": true
+      },
+      {
+        "single": "牛",
+        "pair": [
+          "鷄",
+          "狗"
+        ],
+        "triple": [
+          "虎",
+          "兔",
+          "羊"
+        ],
+        "formal_retained_count": 4,
+        "same_column_count": 3,
+        "single_from_prior_pair": false,
+        "pair_distinct_roads": 2,
+        "three_columns_changed": true
+      },
+      {
+        "single": "兔",
+        "pair": [
+          "牛",
+          "羊"
+        ],
+        "triple": [
+          "虎",
+          "鷄",
+          "狗"
+        ],
+        "formal_retained_count": 4,
+        "same_column_count": 1,
+        "single_from_prior_pair": false,
+        "pair_distinct_roads": 1,
+        "three_columns_changed": true
+      },
+      {
+        "single": "兔",
+        "pair": [
+          "牛",
+          "狗"
+        ],
+        "triple": [
+          "虎",
+          "羊",
+          "鷄"
+        ],
+        "formal_retained_count": 4,
+        "same_column_count": 2,
+        "single_from_prior_pair": false,
+        "pair_distinct_roads": 1,
+        "three_columns_changed": true
+      },
+      {
+        "single": "兔",
+        "pair": [
+          "羊",
+          "狗"
+        ],
+        "triple": [
+          "牛",
+          "虎",
+          "鷄"
+        ],
+        "formal_retained_count": 4,
+        "same_column_count": 3,
+        "single_from_prior_pair": false,
+        "pair_distinct_roads": 1,
+        "three_columns_changed": true
+      },
+      {
+        "single": "牛",
+        "pair": [
+          "虎",
+          "羊"
+        ],
+        "triple": [
+          "蛇",
+          "鷄",
+          "狗"
+        ],
+        "formal_retained_count": 4,
+        "same_column_count": 0,
+        "single_from_prior_pair": false,
+        "pair_distinct_roads": 2,
+        "three_columns_changed": true
+      },
+      {
+        "single": "牛",
+        "pair": [
+          "虎",
+          "狗"
+        ],
+        "triple": [
+          "蛇",
+          "羊",
+          "鷄"
+        ],
+        "formal_retained_count": 4,
+        "same_column_count": 1,
+        "single_from_prior_pair": false,
+        "pair_distinct_roads": 2,
+        "three_columns_changed": true
+      },
+      {
+        "single": "牛",
+        "pair": [
+          "蛇",
+          "羊"
+        ],
+        "triple": [
+          "虎",
+          "鷄",
+          "狗"
+        ],
+        "formal_retained_count": 4,
+        "same_column_count": 2,
+        "single_from_prior_pair": false,
+        "pair_distinct_roads": 2,
+        "three_columns_changed": true
+      },
+      {
+        "single": "蛇",
+        "pair": [
+          "牛",
+          "羊"
+        ],
+        "triple": [
+          "虎",
+          "鷄",
+          "狗"
+        ],
+        "formal_retained_count": 4,
+        "same_column_count": 1,
+        "single_from_prior_pair": true,
+        "pair_distinct_roads": 1,
+        "three_columns_changed": true
+      },
+      {
+        "single": "蛇",
+        "pair": [
+          "牛",
+          "狗"
+        ],
+        "triple": [
+          "虎",
+          "羊",
+          "鷄"
+        ],
+        "formal_retained_count": 4,
+        "same_column_count": 2,
+        "single_from_prior_pair": true,
+        "pair_distinct_roads": 1,
+        "three_columns_changed": true
+      },
+      {
+        "single": "蛇",
+        "pair": [
+          "羊",
+          "狗"
+        ],
+        "triple": [
+          "牛",
+          "虎",
+          "鷄"
+        ],
+        "formal_retained_count": 4,
+        "same_column_count": 3,
+        "single_from_prior_pair": true,
+        "pair_distinct_roads": 1,
+        "three_columns_changed": true
+      },
+      {
+        "single": "兔",
+        "pair": [
+          "虎",
+          "羊"
+        ],
+        "triple": [
+          "蛇",
+          "鷄",
+          "狗"
+        ],
+        "formal_retained_count": 4,
+        "same_column_count": 0,
+        "single_from_prior_pair": false,
+        "pair_distinct_roads": 2,
+        "three_columns_changed": true
+      },
+      {
+        "single": "兔",
+        "pair": [
+          "虎",
+          "狗"
+        ],
+        "triple": [
+          "蛇",
+          "羊",
+          "鷄"
+        ],
+        "formal_retained_count": 4,
+        "same_column_count": 1,
+        "single_from_prior_pair": false,
+        "pair_distinct_roads": 2,
+        "three_columns_changed": true
+      },
+      {
+        "single": "兔",
+        "pair": [
+          "蛇",
+          "羊"
+        ],
+        "triple": [
+          "虎",
+          "鷄",
+          "狗"
+        ],
+        "formal_retained_count": 4,
+        "same_column_count": 2,
+        "single_from_prior_pair": false,
+        "pair_distinct_roads": 2,
+        "three_columns_changed": true
+      },
+      {
+        "single": "蛇",
+        "pair": [
+          "兔",
+          "羊"
+        ],
+        "triple": [
+          "虎",
+          "鷄",
+          "狗"
+        ],
+        "formal_retained_count": 4,
+        "same_column_count": 1,
+        "single_from_prior_pair": true,
+        "pair_distinct_roads": 2,
+        "three_columns_changed": true
+      },
+      {
+        "single": "蛇",
+        "pair": [
+          "兔",
+          "狗"
+        ],
+        "triple": [
+          "虎",
+          "羊",
+          "鷄"
+        ],
+        "formal_retained_count": 4,
+        "same_column_count": 2,
+        "single_from_prior_pair": true,
+        "pair_distinct_roads": 2,
+        "three_columns_changed": true
+      },
+      {
+        "single": "蛇",
+        "pair": [
+          "羊",
+          "鷄"
+        ],
+        "triple": [
+          "虎",
+          "兔",
+          "狗"
+        ],
+        "formal_retained_count": 4,
+        "same_column_count": 2,
+        "single_from_prior_pair": true,
+        "pair_distinct_roads": 2,
+        "three_columns_changed": true
+      },
+      {
+        "single": "蛇",
+        "pair": [
+          "鷄",
+          "狗"
+        ],
+        "triple": [
+          "虎",
+          "兔",
+          "羊"
+        ],
+        "formal_retained_count": 4,
+        "same_column_count": 3,
+        "single_from_prior_pair": true,
+        "pair_distinct_roads": 2,
+        "three_columns_changed": true
+      }
+    ]
+  },
+  "fixed_tail_posthoc_replay": {
+    "NN01": {
+      "35": {
+        "first_period": 2026301,
+        "last_period": 2026335,
+        "record_count": 35,
+        "complete_columns_0_to_3": [
+          13,
+          17,
+          5,
+          0
+        ],
+        "single_pair_triple_complete": [
+          16,
+          10,
+          1
+        ],
+        "undated_records": 23
+      },
+      "40": {
+        "first_period": 2026296,
+        "last_period": 2026335,
+        "record_count": 40,
+        "complete_columns_0_to_3": [
+          15,
+          20,
+          5,
+          0
+        ],
+        "single_pair_triple_complete": [
+          18,
+          10,
+          2
+        ],
+        "undated_records": 23
+      },
+      "45": {
+        "first_period": 2026291,
+        "last_period": 2026335,
+        "record_count": 45,
+        "complete_columns_0_to_3": [
+          16,
+          23,
+          6,
+          0
+        ],
+        "single_pair_triple_complete": [
+          21,
+          12,
+          2
+        ],
+        "undated_records": 23
+      }
+    },
+    "NN02": {
+      "35": {
+        "first_period": 2026301,
+        "last_period": 2026335,
+        "record_count": 35,
+        "complete_columns_0_to_3": [
+          12,
+          18,
+          5,
+          0
+        ],
+        "single_pair_triple_complete": [
+          19,
+          8,
+          1
+        ],
+        "undated_records": 23
+      },
+      "40": {
+        "first_period": 2026296,
+        "last_period": 2026335,
+        "record_count": 40,
+        "complete_columns_0_to_3": [
+          14,
+          21,
+          5,
+          0
+        ],
+        "single_pair_triple_complete": [
+          21,
+          8,
+          2
+        ],
+        "undated_records": 23
+      },
+      "45": {
+        "first_period": 2026291,
+        "last_period": 2026335,
+        "record_count": 45,
+        "complete_columns_0_to_3": [
+          15,
+          24,
+          6,
+          0
+        ],
+        "single_pair_triple_complete": [
+          23,
+          11,
+          2
+        ],
+        "undated_records": 23
+      }
+    },
+    "MM01": {
+      "35": {
+        "first_period": 2026301,
+        "last_period": 2026335,
+        "record_count": 35,
+        "complete_columns_0_to_3": [
+          12,
+          17,
+          6,
+          0
+        ],
+        "single_pair_triple_complete": [
+          20,
+          8,
+          1
+        ],
+        "undated_records": 23
+      },
+      "40": {
+        "first_period": 2026296,
+        "last_period": 2026335,
+        "record_count": 40,
+        "complete_columns_0_to_3": [
+          12,
+          21,
+          7,
+          0
+        ],
+        "single_pair_triple_complete": [
+          23,
+          10,
+          2
+        ],
+        "undated_records": 23
+      },
+      "45": {
+        "first_period": 2026291,
+        "last_period": 2026335,
+        "record_count": 45,
+        "complete_columns_0_to_3": [
+          15,
+          22,
+          8,
+          0
+        ],
+        "single_pair_triple_complete": [
+          25,
+          11,
+          2
+        ],
+        "undated_records": 23
+      }
+    },
+    "NN03": {
+      "35": {
+        "first_period": 2026301,
+        "last_period": 2026335,
+        "record_count": 35,
+        "complete_columns_0_to_3": [
+          13,
+          17,
+          5,
+          0
+        ],
+        "single_pair_triple_complete": [
+          16,
+          10,
+          1
+        ],
+        "undated_records": 23
+      },
+      "40": {
+        "first_period": 2026296,
+        "last_period": 2026335,
+        "record_count": 40,
+        "complete_columns_0_to_3": [
+          16,
+          19,
+          5,
+          0
+        ],
+        "single_pair_triple_complete": [
+          18,
+          10,
+          1
+        ],
+        "undated_records": 23
+      },
+      "45": {
+        "first_period": 2026291,
+        "last_period": 2026335,
+        "record_count": 45,
+        "complete_columns_0_to_3": [
+          17,
+          22,
+          6,
+          0
+        ],
+        "single_pair_triple_complete": [
+          21,
+          12,
+          1
+        ],
+        "undated_records": 23
+      }
+    }
+  },
+  "ideal_model_scope": "Ideal hypothetical independent uniformly sampled 49 numbers without replacement in six positions, current zodiac mapping. Neither the real draw mechanism, payout, source data nor prediction skill is certified.",
+  "ideal_models": {
+    "NN01": {
+      "denominator": 13983816,
+      "complete_0_to_3": [
+        6178592,
+        6872688,
+        928440,
+        4096
+      ],
+      "complete_percent": [
+        44.18387656130487,
+        49.14744301555455,
+        6.639389419883671,
+        0.02929100325690784
+      ],
+      "slot_counts": [
+        5838756,
+        2190084,
+        713016
+      ],
+      "slot_complete_percent": [
+        41.753667239328664,
+        15.66156190842328,
+        5.098865717340674
+      ]
+    },
+    "NN02": {
+      "denominator": 13983816,
+      "complete_0_to_3": [
+        6178592,
+        6872688,
+        928440,
+        4096
+      ],
+      "complete_percent": [
+        44.18387656130487,
+        49.14744301555455,
+        6.639389419883671,
+        0.02929100325690784
+      ],
+      "slot_counts": [
+        5838756,
+        2190084,
+        713016
+      ],
+      "slot_complete_percent": [
+        41.753667239328664,
+        15.66156190842328,
+        5.098865717340674
+      ]
+    },
+    "MM01": {
+      "denominator": 13983816,
+      "complete_0_to_3": [
+        5280128,
+        7584632,
+        1113936,
+        5120
+      ],
+      "complete_percent": [
+        37.75884922970955,
+        54.23864272813658,
+        7.965894288082738,
+        0.036613754071134805
+      ],
+      "slot_counts": [
+        6924764,
+        2190084,
+        713016
+      ],
+      "slot_complete_percent": [
+        49.51984494075151,
+        15.66156190842328,
+        5.098865717340674
+      ]
+    },
+    "NN03": {
+      "denominator": 13983816,
+      "complete_0_to_3": [
+        6080872,
+        6922168,
+        975656,
+        5120
+      ],
+      "complete_percent": [
+        43.48506873946282,
+        49.50128062325763,
+        6.9770368832084175,
+        0.036613754071134805
+      ],
+      "slot_counts": [
+        5838756,
+        2190084,
+        860000
+      ],
+      "slot_complete_percent": [
+        41.753667239328664,
+        15.66156190842328,
+        6.149966504135924
+      ]
+    }
+  },
+  "five_of_six_and_seven_repeat_group": {
+    "scope": "Retrospective 5-distinct-first-six/5-distinct-seven group from 840 retained adjacent pairs through 334; timestamps and official sources not certified, overlapping pairs not independent, subgroup selected after seeing 335; NOT a forecast. The 335→336 pair is absent.",
+    "eligible_pairs": 227,
+    "six_repeat_0_to_5": [
+      7,
+      40,
+      106,
+      62,
+      11,
+      1
+    ],
+    "seven_repeat_0_to_5": [
+      4,
+      30,
+      95,
+      78,
+      19,
+      1
+    ],
+    "target_336_included": false
+  },
+  "target_336_result_used": false
+}

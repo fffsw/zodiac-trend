@@ -1,0 +1,770 @@
+{
+  "status": "PASS_STORED_DATE_LABEL_RECALCULATION_NOT_OFFICIAL",
+  "fixed_reference_boundary": "2026-10-13",
+  "scope": "Only unverified stored date labels are filtered; the 2026-12-01 boundary is a later hypothetical comparison, not a claim about the present time or actual draw timing. Undated 334/335 are excluded. The groups were defined after seeing 335 and overlap; this is not a forecast. User has since confirmed 335 year and six/seventh separation.",
+  "bounds": {
+    "2026-10-13": {
+      "cutoff_exclusive": "2026-10-13",
+      "date_filter_scope": "stored date labels only, not official or proof of past draw; unknown dates excluded",
+      "dated_rows_before": 1016,
+      "last_period_sorted_by_label_number": 2026285,
+      "last_date_label": "2026-10-12",
+      "retained_42_date_categories": {
+        "before": 0,
+        "on": 0,
+        "after": 22,
+        "undated": 20
+      },
+      "candidate_windows": {
+        "NN01": {
+          "35": {
+            "n": 35,
+            "first_period": 2026251,
+            "last_period": 2026285,
+            "complete_columns_0_to_3": [
+              15,
+              16,
+              4,
+              0
+            ],
+            "slot_complete_counts": [
+              14,
+              6,
+              4
+            ]
+          },
+          "40": {
+            "n": 40,
+            "first_period": 2026246,
+            "last_period": 2026285,
+            "complete_columns_0_to_3": [
+              17,
+              19,
+              4,
+              0
+            ],
+            "slot_complete_counts": [
+              16,
+              7,
+              4
+            ]
+          },
+          "45": {
+            "n": 45,
+            "first_period": 2026241,
+            "last_period": 2026285,
+            "complete_columns_0_to_3": [
+              19,
+              22,
+              4,
+              0
+            ],
+            "slot_complete_counts": [
+              18,
+              8,
+              4
+            ]
+          }
+        },
+        "MM01": {
+          "35": {
+            "n": 35,
+            "first_period": 2026251,
+            "last_period": 2026285,
+            "complete_columns_0_to_3": [
+              14,
+              18,
+              3,
+              0
+            ],
+            "slot_complete_counts": [
+              18,
+              4,
+              2
+            ]
+          },
+          "40": {
+            "n": 40,
+            "first_period": 2026246,
+            "last_period": 2026285,
+            "complete_columns_0_to_3": [
+              15,
+              22,
+              3,
+              0
+            ],
+            "slot_complete_counts": [
+              22,
+              4,
+              2
+            ]
+          },
+          "45": {
+            "n": 45,
+            "first_period": 2026241,
+            "last_period": 2026285,
+            "complete_columns_0_to_3": [
+              17,
+              25,
+              3,
+              0
+            ],
+            "slot_complete_counts": [
+              24,
+              5,
+              2
+            ]
+          }
+        },
+        "MM03": {
+          "35": {
+            "n": 35,
+            "first_period": 2026251,
+            "last_period": 2026285,
+            "complete_columns_0_to_3": [
+              12,
+              21,
+              2,
+              0
+            ],
+            "slot_complete_counts": [
+              18,
+              4,
+              3
+            ]
+          },
+          "40": {
+            "n": 40,
+            "first_period": 2026246,
+            "last_period": 2026285,
+            "complete_columns_0_to_3": [
+              13,
+              25,
+              2,
+              0
+            ],
+            "slot_complete_counts": [
+              22,
+              4,
+              3
+            ]
+          },
+          "45": {
+            "n": 45,
+            "first_period": 2026241,
+            "last_period": 2026285,
+            "complete_columns_0_to_3": [
+              15,
+              28,
+              2,
+              0
+            ],
+            "slot_complete_counts": [
+              24,
+              5,
+              3
+            ]
+          }
+        }
+      },
+      "eligible_prior_adjacent_pairs": 799,
+      "prior_adjacent_subgroups": {
+        "five_in_six_five_in_seven": {
+          "n": 222,
+          "six_repeat_0_to_5": [
+            7,
+            39,
+            102,
+            62,
+            11,
+            1
+          ],
+          "seven_repeat_0_to_5": [
+            4,
+            30,
+            91,
+            77,
+            19,
+            1
+          ]
+        },
+        "five_in_six_six_in_seven": {
+          "n": 325,
+          "six_repeat_0_to_5": [
+            8,
+            67,
+            131,
+            99,
+            20,
+            0
+          ],
+          "seven_repeat_0_to_6": [
+            0,
+            22,
+            78,
+            147,
+            67,
+            11,
+            0
+          ]
+        },
+        "six_in_six_six_in_seven": {
+          "n": 126,
+          "six_repeat_0_to_6": [
+            2,
+            7,
+            44,
+            47,
+            23,
+            3,
+            0
+          ],
+          "seven_repeat_0_to_6": [
+            0,
+            2,
+            31,
+            54,
+            33,
+            5,
+            1
+          ]
+        },
+        "six_in_six_seven_in_seven": {
+          "n": 126,
+          "six_repeat_0_to_6": [
+            2,
+            12,
+            48,
+            45,
+            16,
+            3,
+            0
+          ],
+          "seven_repeat_0_to_7": [
+            0,
+            7,
+            13,
+            51,
+            39,
+            13,
+            3,
+            0
+          ]
+        }
+      }
+    },
+    "2026-11-09": {
+      "cutoff_exclusive": "2026-11-09",
+      "date_filter_scope": "stored date labels only, not official or proof of past draw; unknown dates excluded",
+      "dated_rows_before": 1043,
+      "last_period_sorted_by_label_number": 2026312,
+      "last_date_label": "2026-11-08",
+      "retained_42_date_categories": {
+        "before": 22,
+        "on": 0,
+        "after": 0,
+        "undated": 20
+      },
+      "candidate_windows": {
+        "NN01": {
+          "35": {
+            "n": 35,
+            "first_period": 2026278,
+            "last_period": 2026312,
+            "complete_columns_0_to_3": [
+              11,
+              21,
+              3,
+              0
+            ],
+            "slot_complete_counts": [
+              19,
+              5,
+              3
+            ]
+          },
+          "40": {
+            "n": 40,
+            "first_period": 2026273,
+            "last_period": 2026312,
+            "complete_columns_0_to_3": [
+              12,
+              24,
+              4,
+              0
+            ],
+            "slot_complete_counts": [
+              22,
+              5,
+              5
+            ]
+          },
+          "45": {
+            "n": 45,
+            "first_period": 2026268,
+            "last_period": 2026312,
+            "complete_columns_0_to_3": [
+              14,
+              26,
+              5,
+              0
+            ],
+            "slot_complete_counts": [
+              24,
+              6,
+              6
+            ]
+          }
+        },
+        "MM01": {
+          "35": {
+            "n": 35,
+            "first_period": 2026278,
+            "last_period": 2026312,
+            "complete_columns_0_to_3": [
+              11,
+              18,
+              6,
+              0
+            ],
+            "slot_complete_counts": [
+              19,
+              8,
+              3
+            ]
+          },
+          "40": {
+            "n": 40,
+            "first_period": 2026273,
+            "last_period": 2026312,
+            "complete_columns_0_to_3": [
+              12,
+              21,
+              7,
+              0
+            ],
+            "slot_complete_counts": [
+              22,
+              9,
+              4
+            ]
+          },
+          "45": {
+            "n": 45,
+            "first_period": 2026268,
+            "last_period": 2026312,
+            "complete_columns_0_to_3": [
+              16,
+              22,
+              7,
+              0
+            ],
+            "slot_complete_counts": [
+              23,
+              9,
+              4
+            ]
+          }
+        },
+        "MM03": {
+          "35": {
+            "n": 35,
+            "first_period": 2026278,
+            "last_period": 2026312,
+            "complete_columns_0_to_3": [
+              11,
+              17,
+              7,
+              0
+            ],
+            "slot_complete_counts": [
+              19,
+              8,
+              4
+            ]
+          },
+          "40": {
+            "n": 40,
+            "first_period": 2026273,
+            "last_period": 2026312,
+            "complete_columns_0_to_3": [
+              12,
+              21,
+              7,
+              0
+            ],
+            "slot_complete_counts": [
+              22,
+              9,
+              4
+            ]
+          },
+          "45": {
+            "n": 45,
+            "first_period": 2026268,
+            "last_period": 2026312,
+            "complete_columns_0_to_3": [
+              15,
+              23,
+              7,
+              0
+            ],
+            "slot_complete_counts": [
+              23,
+              9,
+              5
+            ]
+          }
+        }
+      },
+      "eligible_prior_adjacent_pairs": 821,
+      "prior_adjacent_subgroups": {
+        "five_in_six_five_in_seven": {
+          "n": 224,
+          "six_repeat_0_to_5": [
+            7,
+            39,
+            104,
+            62,
+            11,
+            1
+          ],
+          "seven_repeat_0_to_5": [
+            4,
+            30,
+            93,
+            77,
+            19,
+            1
+          ]
+        },
+        "five_in_six_six_in_seven": {
+          "n": 337,
+          "six_repeat_0_to_5": [
+            8,
+            70,
+            136,
+            103,
+            20,
+            0
+          ],
+          "seven_repeat_0_to_6": [
+            0,
+            23,
+            83,
+            149,
+            70,
+            12,
+            0
+          ]
+        },
+        "six_in_six_six_in_seven": {
+          "n": 130,
+          "six_repeat_0_to_6": [
+            2,
+            8,
+            45,
+            47,
+            25,
+            3,
+            0
+          ],
+          "seven_repeat_0_to_6": [
+            0,
+            2,
+            33,
+            54,
+            34,
+            6,
+            1
+          ]
+        },
+        "six_in_six_seven_in_seven": {
+          "n": 130,
+          "six_repeat_0_to_6": [
+            2,
+            12,
+            50,
+            47,
+            16,
+            3,
+            0
+          ],
+          "seven_repeat_0_to_7": [
+            0,
+            7,
+            13,
+            53,
+            41,
+            13,
+            3,
+            0
+          ]
+        }
+      }
+    },
+    "2026-12-01": {
+      "cutoff_exclusive": "2026-12-01",
+      "date_filter_scope": "stored date labels only, not official or proof of past draw; unknown dates excluded",
+      "dated_rows_before": 1043,
+      "last_period_sorted_by_label_number": 2026312,
+      "last_date_label": "2026-11-08",
+      "retained_42_date_categories": {
+        "before": 22,
+        "on": 0,
+        "after": 0,
+        "undated": 20
+      },
+      "candidate_windows": {
+        "NN01": {
+          "35": {
+            "n": 35,
+            "first_period": 2026278,
+            "last_period": 2026312,
+            "complete_columns_0_to_3": [
+              11,
+              21,
+              3,
+              0
+            ],
+            "slot_complete_counts": [
+              19,
+              5,
+              3
+            ]
+          },
+          "40": {
+            "n": 40,
+            "first_period": 2026273,
+            "last_period": 2026312,
+            "complete_columns_0_to_3": [
+              12,
+              24,
+              4,
+              0
+            ],
+            "slot_complete_counts": [
+              22,
+              5,
+              5
+            ]
+          },
+          "45": {
+            "n": 45,
+            "first_period": 2026268,
+            "last_period": 2026312,
+            "complete_columns_0_to_3": [
+              14,
+              26,
+              5,
+              0
+            ],
+            "slot_complete_counts": [
+              24,
+              6,
+              6
+            ]
+          }
+        },
+        "MM01": {
+          "35": {
+            "n": 35,
+            "first_period": 2026278,
+            "last_period": 2026312,
+            "complete_columns_0_to_3": [
+              11,
+              18,
+              6,
+              0
+            ],
+            "slot_complete_counts": [
+              19,
+              8,
+              3
+            ]
+          },
+          "40": {
+            "n": 40,
+            "first_period": 2026273,
+            "last_period": 2026312,
+            "complete_columns_0_to_3": [
+              12,
+              21,
+              7,
+              0
+            ],
+            "slot_complete_counts": [
+              22,
+              9,
+              4
+            ]
+          },
+          "45": {
+            "n": 45,
+            "first_period": 2026268,
+            "last_period": 2026312,
+            "complete_columns_0_to_3": [
+              16,
+              22,
+              7,
+              0
+            ],
+            "slot_complete_counts": [
+              23,
+              9,
+              4
+            ]
+          }
+        },
+        "MM03": {
+          "35": {
+            "n": 35,
+            "first_period": 2026278,
+            "last_period": 2026312,
+            "complete_columns_0_to_3": [
+              11,
+              17,
+              7,
+              0
+            ],
+            "slot_complete_counts": [
+              19,
+              8,
+              4
+            ]
+          },
+          "40": {
+            "n": 40,
+            "first_period": 2026273,
+            "last_period": 2026312,
+            "complete_columns_0_to_3": [
+              12,
+              21,
+              7,
+              0
+            ],
+            "slot_complete_counts": [
+              22,
+              9,
+              4
+            ]
+          },
+          "45": {
+            "n": 45,
+            "first_period": 2026268,
+            "last_period": 2026312,
+            "complete_columns_0_to_3": [
+              15,
+              23,
+              7,
+              0
+            ],
+            "slot_complete_counts": [
+              23,
+              9,
+              5
+            ]
+          }
+        }
+      },
+      "eligible_prior_adjacent_pairs": 821,
+      "prior_adjacent_subgroups": {
+        "five_in_six_five_in_seven": {
+          "n": 224,
+          "six_repeat_0_to_5": [
+            7,
+            39,
+            104,
+            62,
+            11,
+            1
+          ],
+          "seven_repeat_0_to_5": [
+            4,
+            30,
+            93,
+            77,
+            19,
+            1
+          ]
+        },
+        "five_in_six_six_in_seven": {
+          "n": 337,
+          "six_repeat_0_to_5": [
+            8,
+            70,
+            136,
+            103,
+            20,
+            0
+          ],
+          "seven_repeat_0_to_6": [
+            0,
+            23,
+            83,
+            149,
+            70,
+            12,
+            0
+          ]
+        },
+        "six_in_six_six_in_seven": {
+          "n": 130,
+          "six_repeat_0_to_6": [
+            2,
+            8,
+            45,
+            47,
+            25,
+            3,
+            0
+          ],
+          "seven_repeat_0_to_6": [
+            0,
+            2,
+            33,
+            54,
+            34,
+            6,
+            1
+          ]
+        },
+        "six_in_six_seven_in_seven": {
+          "n": 130,
+          "six_repeat_0_to_6": [
+            2,
+            12,
+            50,
+            47,
+            16,
+            3,
+            0
+          ],
+          "seven_repeat_0_to_7": [
+            0,
+            7,
+            13,
+            53,
+            41,
+            13,
+            3,
+            0
+          ]
+        }
+      }
+    }
+  },
+  "all_840_pairs_5_5_group": {
+    "n": 227,
+    "six_repeat_0_to_5": [
+      7,
+      40,
+      106,
+      62,
+      11,
+      1
+    ],
+    "scope": "includes future-dated and undated labels; source not authenticated; selected after 335 and overlapping; not predictive"
+  },
+  "target_336_result_used": false
+}
