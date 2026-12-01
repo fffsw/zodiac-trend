@@ -1,0 +1,841 @@
+previous,next,previous_date,next_date,both_dated_strictly_before_system_today,prev6_distinct,prev7_distinct,prev6,prev7,next6,next7,repeat6,repeat6_count,repeat7,repeat7_count,scope
+2024001,2024002,2024-01-01,2024-01-02,True,5,6,鼠 牛 兔 馬 猴,鼠 牛 兔 馬 猴 狗,牛 龍 猴 鷄 狗,牛 虎 龍 猴 鷄 狗,牛 猴,2,牛 猴 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2024002,2024003,2024-01-02,2024-01-03,True,5,6,牛 龍 猴 鷄 狗,牛 虎 龍 猴 鷄 狗,鼠 虎 羊 狗 豬,鼠 虎 羊 鷄 狗 豬,狗,1,虎 鷄 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2024003,2024004,2024-01-03,2024-01-04,True,5,6,鼠 虎 羊 狗 豬,鼠 虎 羊 鷄 狗 豬,鼠 牛 兔 龍,鼠 牛 兔 龍,鼠,1,鼠,1,stored labels not officially authenticated; some are future-dated or undated
+2024005,2024006,2024-01-05,2024-01-06,True,5,6,鼠 虎 兔 馬 猴,鼠 虎 兔 馬 猴 鷄,兔 蛇 鷄 狗 豬,兔 蛇 鷄 狗 豬,兔,1,兔 鷄,2,stored labels not officially authenticated; some are future-dated or undated
+2024006,2024007,2024-01-06,2024-01-07,True,5,5,兔 蛇 鷄 狗 豬,兔 蛇 鷄 狗 豬,鼠 牛 龍 馬 猴 豬,鼠 牛 龍 馬 猴 鷄 豬,豬,1,鷄 豬,2,stored labels not officially authenticated; some are future-dated or undated
+2024007,2024008,2024-01-07,2024-01-08,True,6,7,鼠 牛 龍 馬 猴 豬,鼠 牛 龍 馬 猴 鷄 豬,牛 兔 馬 羊 豬,牛 兔 馬 羊 猴 豬,牛 馬 豬,3,牛 馬 猴 豬,4,stored labels not officially authenticated; some are future-dated or undated
+2024008,2024009,2024-01-08,2024-01-09,True,5,6,牛 兔 馬 羊 豬,牛 兔 馬 羊 猴 豬,牛 龍 蛇 馬 鷄 豬,牛 龍 蛇 馬 鷄 狗 豬,牛 馬 豬,3,牛 馬 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2024009,2024010,2024-01-09,2024-01-10,True,6,7,牛 龍 蛇 馬 鷄 豬,牛 龍 蛇 馬 鷄 狗 豬,鼠 虎 兔 馬 狗,鼠 虎 兔 龍 馬 狗,馬,1,龍 馬 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2024010,2024011,2024-01-10,2024-01-11,True,5,6,鼠 虎 兔 馬 狗,鼠 虎 兔 龍 馬 狗,虎 龍 羊 猴 豬,虎 龍 羊 猴 鷄 豬,虎,1,虎 龍,2,stored labels not officially authenticated; some are future-dated or undated
+2024011,2024012,2024-01-11,2024-01-12,True,5,6,虎 龍 羊 猴 豬,虎 龍 羊 猴 鷄 豬,牛 龍 羊 豬,牛 龍 馬 羊 豬,龍 羊 豬,3,龍 羊 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2024013,2024014,2024-01-13,2024-01-14,True,5,6,虎 龍 馬 猴 豬,虎 龍 馬 猴 狗 豬,虎 兔 猴 鷄 豬,虎 兔 猴 鷄 豬,虎 猴 豬,3,虎 猴 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2024014,2024015,2024-01-14,2024-01-15,True,5,5,虎 兔 猴 鷄 豬,虎 兔 猴 鷄 豬,虎 羊 猴 狗 豬,牛 虎 羊 猴 狗 豬,虎 猴 豬,3,虎 猴 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2024015,2024016,2024-01-15,2024-01-16,True,5,6,虎 羊 猴 狗 豬,牛 虎 羊 猴 狗 豬,牛 兔 馬 猴 鷄 豬,牛 兔 馬 猴 鷄 豬,猴 豬,2,牛 猴 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2024016,2024017,2024-01-16,2024-01-17,True,6,6,牛 兔 馬 猴 鷄 豬,牛 兔 馬 猴 鷄 豬,牛 兔 鷄 狗 豬,牛 兔 蛇 鷄 狗 豬,牛 兔 鷄 豬,4,牛 兔 鷄 豬,4,stored labels not officially authenticated; some are future-dated or undated
+2024017,2024018,2024-01-17,2024-01-18,True,5,6,牛 兔 鷄 狗 豬,牛 兔 蛇 鷄 狗 豬,鼠 牛 蛇 猴 豬,鼠 牛 蛇 猴 豬,牛 豬,2,牛 蛇 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2024018,2024019,2024-01-18,2024-01-19,True,5,5,鼠 牛 蛇 猴 豬,鼠 牛 蛇 猴 豬,牛 蛇 馬 羊 鷄,牛 蛇 馬 羊 鷄 豬,牛 蛇,2,牛 蛇 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2024019,2024020,2024-01-19,2024-01-20,True,5,6,牛 蛇 馬 羊 鷄,牛 蛇 馬 羊 鷄 豬,鼠 牛 龍 蛇 狗,鼠 牛 龍 蛇 狗 豬,牛 蛇,2,牛 蛇 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2024020,2024021,2024-01-20,2024-01-21,True,5,6,鼠 牛 龍 蛇 狗,鼠 牛 龍 蛇 狗 豬,牛 虎 龍 羊 猴,牛 虎 龍 蛇 羊 猴,牛 龍,2,牛 龍 蛇,3,stored labels not officially authenticated; some are future-dated or undated
+2024021,2024022,2024-01-21,2024-01-22,True,5,6,牛 虎 龍 羊 猴,牛 虎 龍 蛇 羊 猴,鼠 龍 馬 羊 猴 狗,鼠 龍 馬 羊 猴 狗 豬,龍 羊 猴,3,龍 羊 猴,3,stored labels not officially authenticated; some are future-dated or undated
+2024022,2024023,2024-01-22,2024-01-23,True,6,7,鼠 龍 馬 羊 猴 狗,鼠 龍 馬 羊 猴 狗 豬,龍 蛇 羊 鷄 豬,龍 蛇 羊 猴 鷄 豬,龍 羊,2,龍 羊 猴 豬,4,stored labels not officially authenticated; some are future-dated or undated
+2024023,2024024,2024-01-23,2024-01-24,True,5,6,龍 蛇 羊 鷄 豬,龍 蛇 羊 猴 鷄 豬,牛 兔 蛇 鷄 狗 豬,牛 兔 蛇 鷄 狗 豬,蛇 鷄 豬,3,蛇 鷄 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2024024,2024025,2024-01-24,2024-01-25,True,6,6,牛 兔 蛇 鷄 狗 豬,牛 兔 蛇 鷄 狗 豬,牛 虎 蛇 馬 羊,牛 虎 蛇 馬 羊 猴,牛 蛇,2,牛 蛇,2,stored labels not officially authenticated; some are future-dated or undated
+2024025,2024026,2024-01-25,2024-01-26,True,5,6,牛 虎 蛇 馬 羊,牛 虎 蛇 馬 羊 猴,牛 虎 龍 馬 狗,牛 虎 龍 馬 狗,牛 虎 馬,3,牛 虎 馬,3,stored labels not officially authenticated; some are future-dated or undated
+2024026,2024027,2024-01-26,2024-01-27,True,5,5,牛 虎 龍 馬 狗,牛 虎 龍 馬 狗,蛇 鷄 狗,鼠 蛇 鷄 狗,狗,1,狗,1,stored labels not officially authenticated; some are future-dated or undated
+2024028,2024029,2024-01-28,2024-01-29,True,5,6,鼠 兔 猴 狗 豬,鼠 兔 羊 猴 狗 豬,牛 虎 蛇 羊 鷄 狗,鼠 牛 虎 蛇 羊 鷄 狗,狗,1,鼠 羊 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2024029,2024030,2024-01-29,2024-01-30,True,6,7,牛 虎 蛇 羊 鷄 狗,鼠 牛 虎 蛇 羊 鷄 狗,牛 龍 蛇 馬 羊 猴,牛 龍 蛇 馬 羊 猴,牛 蛇 羊,3,牛 蛇 羊,3,stored labels not officially authenticated; some are future-dated or undated
+2024030,2024031,2024-01-30,2024-01-31,True,6,6,牛 龍 蛇 馬 羊 猴,牛 龍 蛇 馬 羊 猴,鼠 牛 虎 龍 鷄,鼠 牛 虎 龍 鷄,牛 龍,2,牛 龍,2,stored labels not officially authenticated; some are future-dated or undated
+2024031,2024032,2024-01-31,2024-02-01,True,5,5,鼠 牛 虎 龍 鷄,鼠 牛 虎 龍 鷄,牛 蛇 馬,鼠 牛 蛇 馬,牛,1,鼠 牛,2,stored labels not officially authenticated; some are future-dated or undated
+2024033,2024034,2024-02-02,2024-02-03,True,6,7,虎 兔 龍 羊 猴 豬,虎 兔 龍 羊 猴 狗 豬,牛 兔 龍 羊 猴 狗,牛 兔 龍 蛇 羊 猴 狗,兔 龍 羊 猴,4,兔 龍 羊 猴 狗,5,stored labels not officially authenticated; some are future-dated or undated
+2024034,2024035,2024-02-03,2024-02-04,True,6,7,牛 兔 龍 羊 猴 狗,牛 兔 龍 蛇 羊 猴 狗,牛 虎 龍 猴 狗,牛 虎 龍 猴 狗,牛 龍 猴 狗,4,牛 龍 猴 狗,4,stored labels not officially authenticated; some are future-dated or undated
+2024035,2024036,2024-02-04,2024-02-05,True,5,5,牛 虎 龍 猴 狗,牛 虎 龍 猴 狗,鼠 虎 兔 龍 豬,鼠 虎 兔 龍 豬,虎 龍,2,虎 龍,2,stored labels not officially authenticated; some are future-dated or undated
+2024036,2024037,2024-02-05,2024-02-06,True,5,5,鼠 虎 兔 龍 豬,鼠 虎 兔 龍 豬,鼠 牛 兔 猴 狗,鼠 牛 兔 馬 猴 狗,鼠 兔,2,鼠 兔,2,stored labels not officially authenticated; some are future-dated or undated
+2024037,2024038,2024-02-06,2024-02-07,True,5,6,鼠 牛 兔 猴 狗,鼠 牛 兔 馬 猴 狗,牛 虎 馬 鷄,牛 虎 馬 鷄 狗,牛,1,牛 馬 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2024039,2024040,2024-02-08,2024-02-09,True,5,6,牛 虎 馬 猴 豬,牛 虎 馬 猴 鷄 豬,牛 虎 兔 羊 猴 狗,鼠 牛 虎 兔 羊 猴 狗,牛 虎 猴,3,牛 虎 猴,3,stored labels not officially authenticated; some are future-dated or undated
+2024041,2024042,2024-02-10,2024-02-11,True,6,7,牛 虎 蛇 猴 狗 豬,鼠 牛 虎 蛇 猴 狗 豬,鼠 兔 蛇 馬 羊 狗,鼠 虎 兔 蛇 馬 羊 狗,蛇 狗,2,鼠 虎 蛇 狗,4,stored labels not officially authenticated; some are future-dated or undated
+2024042,2024043,2024-02-11,2024-02-12,True,6,7,鼠 兔 蛇 馬 羊 狗,鼠 虎 兔 蛇 馬 羊 狗,鼠 牛 虎 龍 狗,鼠 牛 虎 龍 狗 豬,鼠 狗,2,鼠 虎 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2024043,2024044,2024-02-12,2024-02-13,True,5,6,鼠 牛 虎 龍 狗,鼠 牛 虎 龍 狗 豬,鼠 牛 兔 羊 狗 豬,鼠 牛 兔 羊 狗 豬,鼠 牛 狗,3,鼠 牛 狗 豬,4,stored labels not officially authenticated; some are future-dated or undated
+2024044,2024045,2024-02-13,2024-02-14,True,6,6,鼠 牛 兔 羊 狗 豬,鼠 牛 兔 羊 狗 豬,鼠 牛 龍 羊 猴,鼠 牛 龍 羊 猴,鼠 牛 羊,3,鼠 牛 羊,3,stored labels not officially authenticated; some are future-dated or undated
+2024045,2024046,2024-02-14,2024-02-15,True,5,5,鼠 牛 龍 羊 猴,鼠 牛 龍 羊 猴,牛 龍 蛇 狗,牛 兔 龍 蛇 狗,牛 龍,2,牛 龍,2,stored labels not officially authenticated; some are future-dated or undated
+2024047,2024048,2024-02-16,2024-02-17,True,6,6,鼠 兔 龍 蛇 羊 猴,鼠 兔 龍 蛇 羊 猴,鼠 龍 羊 猴 豬,鼠 龍 羊 猴 豬,鼠 龍 羊 猴,4,鼠 龍 羊 猴,4,stored labels not officially authenticated; some are future-dated or undated
+2024048,2024049,2024-02-17,2024-02-18,True,5,5,鼠 龍 羊 猴 豬,鼠 龍 羊 猴 豬,鼠 牛 蛇 鷄 狗,鼠 牛 蛇 馬 鷄 狗,鼠,1,鼠,1,stored labels not officially authenticated; some are future-dated or undated
+2024049,2024050,2024-02-18,2024-02-19,True,5,6,鼠 牛 蛇 鷄 狗,鼠 牛 蛇 馬 鷄 狗,鼠 虎 龍 馬 鷄 豬,鼠 虎 龍 馬 鷄 豬,鼠 鷄,2,鼠 馬 鷄,3,stored labels not officially authenticated; some are future-dated or undated
+2024050,2024051,2024-02-19,2024-02-20,True,6,6,鼠 虎 龍 馬 鷄 豬,鼠 虎 龍 馬 鷄 豬,鼠 蛇 馬 鷄 狗 豬,鼠 蛇 馬 鷄 狗 豬,鼠 馬 鷄 豬,4,鼠 馬 鷄 豬,4,stored labels not officially authenticated; some are future-dated or undated
+2024051,2024052,2024-02-20,2024-02-21,True,6,6,鼠 蛇 馬 鷄 狗 豬,鼠 蛇 馬 鷄 狗 豬,鼠 兔 蛇 馬 羊,鼠 兔 蛇 馬 羊 猴,鼠 蛇 馬,3,鼠 蛇 馬,3,stored labels not officially authenticated; some are future-dated or undated
+2024052,2024053,2024-02-21,2024-02-22,True,5,6,鼠 兔 蛇 馬 羊,鼠 兔 蛇 馬 羊 猴,牛 虎 蛇 馬 羊 猴,牛 虎 龍 蛇 馬 羊 猴,蛇 馬 羊,3,蛇 馬 羊 猴,4,stored labels not officially authenticated; some are future-dated or undated
+2024053,2024054,2024-02-22,2024-02-23,True,6,7,牛 虎 蛇 馬 羊 猴,牛 虎 龍 蛇 馬 羊 猴,鼠 虎 兔 馬 豬,鼠 虎 兔 馬 猴 豬,虎 馬,2,虎 馬 猴,3,stored labels not officially authenticated; some are future-dated or undated
+2024054,2024055,2024-02-23,2024-02-24,True,5,6,鼠 虎 兔 馬 豬,鼠 虎 兔 馬 猴 豬,牛 蛇 馬 羊 豬,牛 蛇 馬 羊 狗 豬,馬 豬,2,馬 豬,2,stored labels not officially authenticated; some are future-dated or undated
+2024055,2024056,2024-02-24,2024-02-25,True,5,6,牛 蛇 馬 羊 豬,牛 蛇 馬 羊 狗 豬,鼠 兔 龍 蛇 豬,鼠 兔 龍 蛇 馬 豬,蛇 豬,2,蛇 馬 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2024056,2024057,2024-02-25,2024-02-26,True,5,6,鼠 兔 龍 蛇 豬,鼠 兔 龍 蛇 馬 豬,兔 馬 鷄 狗,兔 馬 羊 鷄 狗,兔,1,兔 馬,2,stored labels not officially authenticated; some are future-dated or undated
+2024059,2024060,2024-02-28,2024-02-29,True,5,6,虎 龍 羊 猴 狗,虎 龍 羊 猴 狗 豬,牛 虎 兔 猴 狗,牛 虎 兔 猴 鷄 狗,虎 猴 狗,3,虎 猴 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2024060,2024061,2024-02-29,2024-03-01,True,5,6,牛 虎 兔 猴 狗,牛 虎 兔 猴 鷄 狗,鼠 兔 龍 鷄,鼠 兔 龍 猴 鷄,兔,1,兔 猴 鷄,3,stored labels not officially authenticated; some are future-dated or undated
+2024063,2024064,2024-03-03,2024-03-04,True,5,5,龍 蛇 鷄 狗 豬,龍 蛇 鷄 狗 豬,鼠 牛 兔 龍 蛇,鼠 牛 兔 龍 蛇 羊,龍 蛇,2,龍 蛇,2,stored labels not officially authenticated; some are future-dated or undated
+2024064,2024065,2024-03-04,2024-03-05,True,5,6,鼠 牛 兔 龍 蛇,鼠 牛 兔 龍 蛇 羊,牛 兔 猴 狗 豬,牛 兔 猴 狗 豬,牛 兔,2,牛 兔,2,stored labels not officially authenticated; some are future-dated or undated
+2024065,2024066,2024-03-05,2024-03-06,True,5,5,牛 兔 猴 狗 豬,牛 兔 猴 狗 豬,鼠 牛 龍 馬 狗,鼠 牛 龍 馬 狗 豬,牛 狗,2,牛 狗 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2024066,2024067,2024-03-06,2024-03-07,True,5,6,鼠 牛 龍 馬 狗,鼠 牛 龍 馬 狗 豬,龍 馬 鷄 狗 豬,龍 馬 羊 鷄 狗 豬,龍 馬 狗,3,龍 馬 狗 豬,4,stored labels not officially authenticated; some are future-dated or undated
+2024067,2024068,2024-03-07,2024-03-08,True,5,6,龍 馬 鷄 狗 豬,龍 馬 羊 鷄 狗 豬,虎 兔 馬 猴 鷄 豬,虎 兔 馬 猴 鷄 豬,馬 鷄 豬,3,馬 鷄 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2024068,2024069,2024-03-08,2024-03-09,True,6,6,虎 兔 馬 猴 鷄 豬,虎 兔 馬 猴 鷄 豬,鼠 牛 虎 兔 狗,鼠 牛 虎 兔 鷄 狗,虎 兔,2,虎 兔 鷄,3,stored labels not officially authenticated; some are future-dated or undated
+2024069,2024070,2024-03-09,2024-03-10,True,5,6,鼠 牛 虎 兔 狗,鼠 牛 虎 兔 鷄 狗,虎 兔 蛇 羊 猴,虎 兔 蛇 羊 猴 豬,虎 兔,2,虎 兔,2,stored labels not officially authenticated; some are future-dated or undated
+2024070,2024071,2024-03-10,2024-03-11,True,5,6,虎 兔 蛇 羊 猴,虎 兔 蛇 羊 猴 豬,鼠 牛 兔 蛇 馬 豬,鼠 牛 虎 兔 蛇 馬 豬,兔 蛇,2,虎 兔 蛇 豬,4,stored labels not officially authenticated; some are future-dated or undated
+2024071,2024072,2024-03-11,2024-03-12,True,6,7,鼠 牛 兔 蛇 馬 豬,鼠 牛 虎 兔 蛇 馬 豬,虎 龍 羊 猴 鷄,虎 龍 羊 猴 鷄 狗,,0,虎,1,stored labels not officially authenticated; some are future-dated or undated
+2024072,2024073,2024-03-12,2024-03-13,True,5,6,虎 龍 羊 猴 鷄,虎 龍 羊 猴 鷄 狗,鼠 虎 兔 龍 狗,鼠 虎 兔 龍 羊 狗,虎 龍,2,虎 龍 羊 狗,4,stored labels not officially authenticated; some are future-dated or undated
+2024073,2024074,2024-03-13,2024-03-14,True,5,6,鼠 虎 兔 龍 狗,鼠 虎 兔 龍 羊 狗,鼠 兔 龍 猴 狗,鼠 牛 兔 龍 猴 狗,鼠 兔 龍 狗,4,鼠 兔 龍 狗,4,stored labels not officially authenticated; some are future-dated or undated
+2024074,2024075,2024-03-14,2024-03-15,True,5,6,鼠 兔 龍 猴 狗,鼠 牛 兔 龍 猴 狗,虎 兔 羊 鷄 狗,牛 虎 兔 羊 鷄 狗,兔 狗,2,牛 兔 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2024075,2024076,2024-03-15,2024-03-16,True,5,6,虎 兔 羊 鷄 狗,牛 虎 兔 羊 鷄 狗,虎 蛇 馬 鷄 豬,鼠 虎 蛇 馬 鷄 豬,虎 鷄,2,虎 鷄,2,stored labels not officially authenticated; some are future-dated or undated
+2024076,2024077,2024-03-16,2024-03-17,True,5,6,虎 蛇 馬 鷄 豬,鼠 虎 蛇 馬 鷄 豬,鼠 牛 龍 猴 狗,鼠 牛 龍 猴 鷄 狗,,0,鼠 鷄,2,stored labels not officially authenticated; some are future-dated or undated
+2024077,2024078,2024-03-17,2024-03-18,True,5,6,鼠 牛 龍 猴 狗,鼠 牛 龍 猴 鷄 狗,虎 龍 馬 鷄 狗 豬,鼠 虎 龍 馬 鷄 狗 豬,龍 狗,2,鼠 龍 鷄 狗,4,stored labels not officially authenticated; some are future-dated or undated
+2024078,2024079,2024-03-18,2024-03-19,True,6,7,虎 龍 馬 鷄 狗 豬,鼠 虎 龍 馬 鷄 狗 豬,虎 兔 蛇 羊 狗 豬,虎 兔 蛇 羊 鷄 狗 豬,虎 狗 豬,3,虎 鷄 狗 豬,4,stored labels not officially authenticated; some are future-dated or undated
+2024079,2024080,2024-03-19,2024-03-20,True,6,7,虎 兔 蛇 羊 狗 豬,虎 兔 蛇 羊 鷄 狗 豬,牛 虎 馬 羊 豬,牛 虎 兔 馬 羊 豬,虎 羊 豬,3,虎 兔 羊 豬,4,stored labels not officially authenticated; some are future-dated or undated
+2024080,2024081,2024-03-20,2024-03-21,True,5,6,牛 虎 馬 羊 豬,牛 虎 兔 馬 羊 豬,鼠 蛇 馬 羊 猴 狗,鼠 龍 蛇 馬 羊 猴 狗,馬 羊,2,馬 羊,2,stored labels not officially authenticated; some are future-dated or undated
+2024081,2024082,2024-03-21,2024-03-22,True,6,7,鼠 蛇 馬 羊 猴 狗,鼠 龍 蛇 馬 羊 猴 狗,虎 龍 蛇 馬 猴 狗,虎 龍 蛇 馬 羊 猴 狗,蛇 馬 猴 狗,4,龍 蛇 馬 羊 猴 狗,6,stored labels not officially authenticated; some are future-dated or undated
+2024082,2024083,2024-03-22,2024-03-23,True,6,7,虎 龍 蛇 馬 猴 狗,虎 龍 蛇 馬 羊 猴 狗,兔 龍 蛇 馬 鷄 狗,兔 龍 蛇 馬 羊 鷄 狗,龍 蛇 馬 狗,4,龍 蛇 馬 羊 狗,5,stored labels not officially authenticated; some are future-dated or undated
+2024083,2024084,2024-03-23,2024-03-24,True,6,7,兔 龍 蛇 馬 鷄 狗,兔 龍 蛇 馬 羊 鷄 狗,虎 龍 馬 猴 鷄,鼠 虎 龍 馬 猴 鷄,龍 馬 鷄,3,龍 馬 鷄,3,stored labels not officially authenticated; some are future-dated or undated
+2024084,2024085,2024-03-24,2024-03-25,True,5,6,虎 龍 馬 猴 鷄,鼠 虎 龍 馬 猴 鷄,鼠 兔 龍 蛇 馬,鼠 兔 龍 蛇 馬,龍 馬,2,鼠 龍 馬,3,stored labels not officially authenticated; some are future-dated or undated
+2024085,2024086,2024-03-25,2024-03-26,True,5,5,鼠 兔 龍 蛇 馬,鼠 兔 龍 蛇 馬,鼠 牛 兔 龍 羊 狗,鼠 牛 兔 龍 馬 羊 狗,鼠 兔 龍,3,鼠 兔 龍 馬,4,stored labels not officially authenticated; some are future-dated or undated
+2024086,2024087,2024-03-26,2024-03-27,True,6,7,鼠 牛 兔 龍 羊 狗,鼠 牛 兔 龍 馬 羊 狗,鼠 兔 龍 羊 猴 狗,鼠 兔 龍 羊 猴 狗 豬,鼠 兔 龍 羊 狗,5,鼠 兔 龍 羊 狗,5,stored labels not officially authenticated; some are future-dated or undated
+2024087,2024088,2024-03-27,2024-03-28,True,6,7,鼠 兔 龍 羊 猴 狗,鼠 兔 龍 羊 猴 狗 豬,蛇 羊 鷄 狗 豬,龍 蛇 羊 鷄 狗 豬,羊 狗,2,龍 羊 狗 豬,4,stored labels not officially authenticated; some are future-dated or undated
+2024088,2024089,2024-03-28,2024-03-29,True,5,6,蛇 羊 鷄 狗 豬,龍 蛇 羊 鷄 狗 豬,牛 蛇 猴 豬,牛 龍 蛇 猴 豬,蛇 豬,2,龍 蛇 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2024091,2024092,2024-03-31,2024-04-01,True,6,7,鼠 牛 兔 龍 馬 豬,鼠 牛 兔 龍 馬 羊 豬,虎 猴 鷄 狗 豬,虎 蛇 猴 鷄 狗 豬,豬,1,豬,1,stored labels not officially authenticated; some are future-dated or undated
+2024092,2024093,2024-04-01,2024-04-02,True,5,6,虎 猴 鷄 狗 豬,虎 蛇 猴 鷄 狗 豬,牛 虎 兔 馬 羊 豬,鼠 牛 虎 兔 馬 羊 豬,虎 豬,2,虎 豬,2,stored labels not officially authenticated; some are future-dated or undated
+2024093,2024094,2024-04-02,2024-04-03,True,6,7,牛 虎 兔 馬 羊 豬,鼠 牛 虎 兔 馬 羊 豬,兔 蛇 馬 羊 鷄 狗,兔 蛇 馬 羊 猴 鷄 狗,兔 馬 羊,3,兔 馬 羊,3,stored labels not officially authenticated; some are future-dated or undated
+2024094,2024095,2024-04-03,2024-04-04,True,6,7,兔 蛇 馬 羊 鷄 狗,兔 蛇 馬 羊 猴 鷄 狗,鼠 兔 龍 羊 狗 豬,鼠 兔 龍 蛇 羊 狗 豬,兔 羊 狗,3,兔 蛇 羊 狗,4,stored labels not officially authenticated; some are future-dated or undated
+2024095,2024096,2024-04-04,2024-04-05,True,6,7,鼠 兔 龍 羊 狗 豬,鼠 兔 龍 蛇 羊 狗 豬,鼠 牛 虎 狗 豬,鼠 牛 虎 狗 豬,鼠 狗 豬,3,鼠 狗 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2024096,2024097,2024-04-05,2024-04-06,True,5,5,鼠 牛 虎 狗 豬,鼠 牛 虎 狗 豬,虎 龍 馬 羊 豬,虎 龍 馬 羊 豬,虎 豬,2,虎 豬,2,stored labels not officially authenticated; some are future-dated or undated
+2024097,2024098,2024-04-06,2024-04-07,True,5,5,虎 龍 馬 羊 豬,虎 龍 馬 羊 豬,虎 龍 猴 狗 豬,虎 龍 羊 猴 狗 豬,虎 龍 豬,3,虎 龍 羊 豬,4,stored labels not officially authenticated; some are future-dated or undated
+2024098,2024099,2024-04-07,2024-04-08,True,5,6,虎 龍 猴 狗 豬,虎 龍 羊 猴 狗 豬,兔 馬 鷄 豬,牛 兔 馬 鷄 豬,豬,1,豬,1,stored labels not officially authenticated; some are future-dated or undated
+2024100,2024101,2024-04-09,2024-04-10,True,6,6,鼠 兔 蛇 馬 鷄 豬,鼠 兔 蛇 馬 鷄 豬,鼠 虎 兔 猴 狗 豬,鼠 虎 兔 猴 狗 豬,鼠 兔 豬,3,鼠 兔 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2024101,2024102,2024-04-10,2024-04-11,True,6,6,鼠 虎 兔 猴 狗 豬,鼠 虎 兔 猴 狗 豬,鼠 蛇 羊 鷄 狗 豬,鼠 蛇 羊 鷄 狗 豬,鼠 狗 豬,3,鼠 狗 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2024102,2024103,2024-04-11,2024-04-12,True,6,6,鼠 蛇 羊 鷄 狗 豬,鼠 蛇 羊 鷄 狗 豬,虎 蛇 猴 鷄 狗,鼠 虎 蛇 猴 鷄 狗,蛇 鷄 狗,3,鼠 蛇 鷄 狗,4,stored labels not officially authenticated; some are future-dated or undated
+2024103,2024104,2024-04-12,2024-04-13,True,5,6,虎 蛇 猴 鷄 狗,鼠 虎 蛇 猴 鷄 狗,鼠 虎 蛇 鷄 豬,鼠 虎 蛇 馬 鷄 豬,虎 蛇 鷄,3,鼠 虎 蛇 鷄,4,stored labels not officially authenticated; some are future-dated or undated
+2024104,2024105,2024-04-13,2024-04-14,True,5,6,鼠 虎 蛇 鷄 豬,鼠 虎 蛇 馬 鷄 豬,牛 兔 羊 狗 豬,牛 兔 龍 羊 狗 豬,豬,1,豬,1,stored labels not officially authenticated; some are future-dated or undated
+2024105,2024106,2024-04-14,2024-04-15,True,5,6,牛 兔 羊 狗 豬,牛 兔 龍 羊 狗 豬,龍 蛇 馬 羊,牛 龍 蛇 馬 羊,羊,1,牛 龍 羊,3,stored labels not officially authenticated; some are future-dated or undated
+2024109,2024110,2024-04-18,2024-04-19,True,6,7,鼠 牛 兔 龍 羊 豬,鼠 牛 兔 龍 羊 狗 豬,蛇 馬 羊 猴 豬,蛇 馬 羊 猴 豬,羊 豬,2,羊 豬,2,stored labels not officially authenticated; some are future-dated or undated
+2024110,2024111,2024-04-19,2024-04-20,True,5,5,蛇 馬 羊 猴 豬,蛇 馬 羊 猴 豬,牛 龍 羊 豬,牛 龍 羊 狗 豬,羊 豬,2,羊 豬,2,stored labels not officially authenticated; some are future-dated or undated
+2024112,2024113,2024-04-21,2024-04-22,True,5,6,鼠 蛇 馬 猴 鷄,鼠 蛇 馬 猴 鷄 狗,鼠 虎 龍 蛇 狗,鼠 虎 龍 蛇 狗,鼠 蛇,2,鼠 蛇 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2024113,2024114,2024-04-22,2024-04-23,True,5,5,鼠 虎 龍 蛇 狗,鼠 虎 龍 蛇 狗,虎 龍 羊 狗,虎 龍 羊 狗 豬,虎 龍 狗,3,虎 龍 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2024116,2024117,2024-04-25,2024-04-26,True,5,6,虎 兔 蛇 馬 鷄,虎 兔 蛇 馬 羊 鷄,鼠 兔 猴 狗,鼠 兔 龍 猴 狗,兔,1,兔,1,stored labels not officially authenticated; some are future-dated or undated
+2024118,2024119,2024-04-27,2024-04-28,True,6,7,鼠 牛 兔 龍 羊 狗,鼠 牛 兔 龍 羊 猴 狗,牛 虎 兔 猴 鷄,牛 虎 兔 猴 鷄,牛 兔,2,牛 兔 猴,3,stored labels not officially authenticated; some are future-dated or undated
+2024119,2024120,2024-04-28,2024-04-29,True,5,5,牛 虎 兔 猴 鷄,牛 虎 兔 猴 鷄,鼠 龍 羊 猴 鷄,鼠 龍 羊 猴 鷄,猴 鷄,2,猴 鷄,2,stored labels not officially authenticated; some are future-dated or undated
+2024120,2024121,2024-04-29,2024-04-30,True,5,5,鼠 龍 羊 猴 鷄,鼠 龍 羊 猴 鷄,虎 蛇 馬 猴 鷄 狗,虎 兔 蛇 馬 猴 鷄 狗,猴 鷄,2,猴 鷄,2,stored labels not officially authenticated; some are future-dated or undated
+2024121,2024122,2024-04-30,2024-05-01,True,6,7,虎 蛇 馬 猴 鷄 狗,虎 兔 蛇 馬 猴 鷄 狗,牛 虎 兔 龍 羊 鷄,牛 虎 兔 龍 蛇 羊 鷄,虎 鷄,2,虎 兔 蛇 鷄,4,stored labels not officially authenticated; some are future-dated or undated
+2024122,2024123,2024-05-01,2024-05-02,True,6,7,牛 虎 兔 龍 羊 鷄,牛 虎 兔 龍 蛇 羊 鷄,馬 羊 猴 狗,馬 羊 猴 狗,羊,1,羊,1,stored labels not officially authenticated; some are future-dated or undated
+2024125,2024126,2024-05-04,2024-05-05,True,6,7,鼠 虎 兔 馬 猴 狗,鼠 虎 兔 蛇 馬 猴 狗,兔 馬 猴 鷄,兔 馬 猴 鷄 狗,兔 馬 猴,3,兔 馬 猴 狗,4,stored labels not officially authenticated; some are future-dated or undated
+2024127,2024128,2024-05-06,2024-05-07,True,6,7,鼠 虎 羊 猴 狗 豬,鼠 虎 蛇 羊 猴 狗 豬,鼠 兔 龍 蛇 猴,鼠 兔 龍 蛇 猴,鼠 猴,2,鼠 蛇 猴,3,stored labels not officially authenticated; some are future-dated or undated
+2024128,2024129,2024-05-07,2024-05-08,True,5,5,鼠 兔 龍 蛇 猴,鼠 兔 龍 蛇 猴,牛 馬 猴 鷄 狗,牛 龍 馬 猴 鷄 狗,猴,1,龍 猴,2,stored labels not officially authenticated; some are future-dated or undated
+2024129,2024130,2024-05-08,2024-05-09,True,5,6,牛 馬 猴 鷄 狗,牛 龍 馬 猴 鷄 狗,龍 馬 猴 鷄 狗,鼠 龍 馬 猴 鷄 狗,馬 猴 鷄 狗,4,龍 馬 猴 鷄 狗,5,stored labels not officially authenticated; some are future-dated or undated
+2024130,2024131,2024-05-09,2024-05-10,True,5,6,龍 馬 猴 鷄 狗,鼠 龍 馬 猴 鷄 狗,鼠 虎 蛇 馬 狗,鼠 牛 虎 蛇 馬 狗,馬 狗,2,鼠 馬 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2024131,2024132,2024-05-10,2024-05-11,True,5,6,鼠 虎 蛇 馬 狗,鼠 牛 虎 蛇 馬 狗,虎 龍 羊 鷄 豬,虎 龍 羊 鷄 豬,虎,1,虎,1,stored labels not officially authenticated; some are future-dated or undated
+2024132,2024133,2024-05-11,2024-05-12,True,5,5,虎 龍 羊 鷄 豬,虎 龍 羊 鷄 豬,牛 虎 兔 馬 猴 鷄,牛 虎 兔 馬 猴 鷄 狗,虎 鷄,2,虎 鷄,2,stored labels not officially authenticated; some are future-dated or undated
+2024133,2024134,2024-05-12,2024-05-13,True,6,7,牛 虎 兔 馬 猴 鷄,牛 虎 兔 馬 猴 鷄 狗,鼠 兔 龍 馬 羊 狗,鼠 兔 龍 馬 羊 狗,兔 馬,2,兔 馬 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2024134,2024135,2024-05-13,2024-05-14,True,6,6,鼠 兔 龍 馬 羊 狗,鼠 兔 龍 馬 羊 狗,鼠 牛 虎 馬 羊 鷄,鼠 牛 虎 馬 羊 鷄,鼠 馬 羊,3,鼠 馬 羊,3,stored labels not officially authenticated; some are future-dated or undated
+2024135,2024136,2024-05-14,2024-05-15,True,6,6,鼠 牛 虎 馬 羊 鷄,鼠 牛 虎 馬 羊 鷄,兔 蛇 馬 羊 猴 狗,兔 蛇 馬 羊 猴 鷄 狗,馬 羊,2,馬 羊 鷄,3,stored labels not officially authenticated; some are future-dated or undated
+2024136,2024137,2024-05-15,2024-05-16,True,6,7,兔 蛇 馬 羊 猴 狗,兔 蛇 馬 羊 猴 鷄 狗,虎 兔 龍 羊 鷄 豬,牛 虎 兔 龍 羊 鷄 豬,兔 羊,2,兔 羊 鷄,3,stored labels not officially authenticated; some are future-dated or undated
+2024137,2024138,2024-05-16,2024-05-17,True,6,7,虎 兔 龍 羊 鷄 豬,牛 虎 兔 龍 羊 鷄 豬,鼠 兔 鷄 狗 豬,鼠 兔 鷄 狗 豬,兔 鷄 豬,3,兔 鷄 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2024138,2024139,2024-05-17,2024-05-18,True,5,5,鼠 兔 鷄 狗 豬,鼠 兔 鷄 狗 豬,兔 龍 蛇 羊 狗,兔 龍 蛇 羊 狗,兔 狗,2,兔 狗,2,stored labels not officially authenticated; some are future-dated or undated
+2024139,2024140,2024-05-18,2024-05-19,True,5,5,兔 龍 蛇 羊 狗,兔 龍 蛇 羊 狗,鼠 龍 蛇 馬 狗 豬,鼠 龍 蛇 馬 狗 豬,龍 蛇 狗,3,龍 蛇 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2024140,2024141,2024-05-19,2024-05-20,True,6,6,鼠 龍 蛇 馬 狗 豬,鼠 龍 蛇 馬 狗 豬,鼠 牛 馬 羊 狗 豬,鼠 牛 馬 羊 狗 豬,鼠 馬 狗 豬,4,鼠 馬 狗 豬,4,stored labels not officially authenticated; some are future-dated or undated
+2024141,2024142,2024-05-20,2024-05-21,True,6,6,鼠 牛 馬 羊 狗 豬,鼠 牛 馬 羊 狗 豬,鼠 兔 馬 羊 狗,鼠 虎 兔 馬 羊 狗,鼠 馬 羊 狗,4,鼠 馬 羊 狗,4,stored labels not officially authenticated; some are future-dated or undated
+2024142,2024143,2024-05-21,2024-05-22,True,5,6,鼠 兔 馬 羊 狗,鼠 虎 兔 馬 羊 狗,牛 兔 馬 羊 狗 豬,牛 兔 蛇 馬 羊 狗 豬,兔 馬 羊 狗,4,兔 馬 羊 狗,4,stored labels not officially authenticated; some are future-dated or undated
+2024143,2024144,2024-05-22,2024-05-23,True,6,7,牛 兔 馬 羊 狗 豬,牛 兔 蛇 馬 羊 狗 豬,鼠 牛 兔 羊 猴,鼠 牛 兔 羊 猴,牛 兔 羊,3,牛 兔 羊,3,stored labels not officially authenticated; some are future-dated or undated
+2024144,2024145,2024-05-23,2024-05-24,True,5,5,鼠 牛 兔 羊 猴,鼠 牛 兔 羊 猴,鼠 虎 兔 馬 猴,鼠 虎 兔 馬 猴,鼠 兔 猴,3,鼠 兔 猴,3,stored labels not officially authenticated; some are future-dated or undated
+2024145,2024146,2024-05-24,2024-05-25,True,5,5,鼠 虎 兔 馬 猴,鼠 虎 兔 馬 猴,牛 虎 兔 鷄,牛 虎 兔 鷄 狗,虎 兔,2,虎 兔,2,stored labels not officially authenticated; some are future-dated or undated
+2024147,2024148,2024-05-26,2024-05-27,True,5,5,鼠 兔 馬 猴 豬,鼠 兔 馬 猴 豬,虎 龍 馬 羊 猴,虎 龍 馬 羊 猴,馬 猴,2,馬 猴,2,stored labels not officially authenticated; some are future-dated or undated
+2024148,2024149,2024-05-27,2024-05-28,True,5,5,虎 龍 馬 羊 猴,虎 龍 馬 羊 猴,龍 蛇 羊 猴 鷄 豬,龍 蛇 羊 猴 鷄 豬,龍 羊 猴,3,龍 羊 猴,3,stored labels not officially authenticated; some are future-dated or undated
+2024149,2024150,2024-05-28,2024-05-29,True,6,6,龍 蛇 羊 猴 鷄 豬,龍 蛇 羊 猴 鷄 豬,牛 虎 蛇 猴,牛 虎 蛇 猴,蛇 猴,2,蛇 猴,2,stored labels not officially authenticated; some are future-dated or undated
+2024151,2024152,2024-05-30,2024-05-31,True,5,5,鼠 兔 蛇 猴 鷄,鼠 兔 蛇 猴 鷄,牛 虎 馬 豬,牛 虎 馬 猴 豬,,0,猴,1,stored labels not officially authenticated; some are future-dated or undated
+2024153,2024154,2024-06-01,2024-06-02,True,5,5,牛 虎 羊 鷄 豬,牛 虎 羊 鷄 豬,牛 兔 蛇 羊 鷄,牛 兔 蛇 羊 鷄,牛 羊 鷄,3,牛 羊 鷄,3,stored labels not officially authenticated; some are future-dated or undated
+2024154,2024155,2024-06-02,2024-06-03,True,5,5,牛 兔 蛇 羊 鷄,牛 兔 蛇 羊 鷄,鼠 牛 馬 鷄 狗,鼠 牛 馬 鷄 狗,牛 鷄,2,牛 鷄,2,stored labels not officially authenticated; some are future-dated or undated
+2024155,2024156,2024-06-03,2024-06-04,True,5,5,鼠 牛 馬 鷄 狗,鼠 牛 馬 鷄 狗,兔 龍 蛇 鷄 豬,兔 龍 蛇 鷄 豬,鷄,1,鷄,1,stored labels not officially authenticated; some are future-dated or undated
+2024156,2024157,2024-06-04,2024-06-05,True,5,5,兔 龍 蛇 鷄 豬,兔 龍 蛇 鷄 豬,鼠 龍 蛇 馬,鼠 龍 蛇 馬 猴,龍 蛇,2,龍 蛇,2,stored labels not officially authenticated; some are future-dated or undated
+2024158,2024159,2024-06-06,2024-06-07,True,5,6,鼠 虎 蛇 馬 豬,鼠 虎 蛇 馬 鷄 豬,鼠 龍 鷄 狗 豬,鼠 龍 鷄 狗 豬,鼠 豬,2,鼠 鷄 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2024159,2024160,2024-06-07,2024-06-08,True,5,5,鼠 龍 鷄 狗 豬,鼠 龍 鷄 狗 豬,虎 龍 蛇 鷄,虎 龍 蛇 鷄,龍 鷄,2,龍 鷄,2,stored labels not officially authenticated; some are future-dated or undated
+2024162,2024163,2024-06-10,2024-06-11,True,5,5,鼠 龍 馬 鷄 豬,鼠 龍 馬 鷄 豬,虎 龍 鷄 狗 豬,牛 虎 龍 鷄 狗 豬,龍 鷄 豬,3,龍 鷄 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2024163,2024164,2024-06-11,2024-06-12,True,5,6,虎 龍 鷄 狗 豬,牛 虎 龍 鷄 狗 豬,蛇 鷄 狗 豬,蛇 鷄 狗 豬,鷄 狗 豬,3,鷄 狗 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2024166,2024167,2024-06-14,2024-06-15,True,5,6,鼠 虎 蛇 猴 狗,鼠 虎 蛇 猴 鷄 狗,鼠 兔 龍 馬 羊 鷄,鼠 兔 龍 馬 羊 鷄,鼠,1,鼠 鷄,2,stored labels not officially authenticated; some are future-dated or undated
+2024167,2024168,2024-06-15,2024-06-16,True,6,6,鼠 兔 龍 馬 羊 鷄,鼠 兔 龍 馬 羊 鷄,兔 馬 羊 鷄,兔 馬 羊 鷄,兔 馬 羊 鷄,4,兔 馬 羊 鷄,4,stored labels not officially authenticated; some are future-dated or undated
+2024170,2024171,2024-06-18,2024-06-19,True,6,6,牛 龍 蛇 羊 鷄 狗,牛 龍 蛇 羊 鷄 狗,龍 猴 鷄 狗 豬,牛 龍 猴 鷄 狗 豬,龍 鷄 狗,3,牛 龍 鷄 狗,4,stored labels not officially authenticated; some are future-dated or undated
+2024171,2024172,2024-06-19,2024-06-20,True,5,6,龍 猴 鷄 狗 豬,牛 龍 猴 鷄 狗 豬,鼠 羊 鷄 狗 豬,鼠 羊 鷄 狗 豬,鷄 狗 豬,3,鷄 狗 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2024172,2024173,2024-06-20,2024-06-21,True,5,5,鼠 羊 鷄 狗 豬,鼠 羊 鷄 狗 豬,鼠 馬 羊 猴,鼠 龍 馬 羊 猴,鼠 羊,2,鼠 羊,2,stored labels not officially authenticated; some are future-dated or undated
+2024174,2024175,2024-06-22,2024-06-23,True,5,5,兔 蛇 馬 猴 狗,兔 蛇 馬 猴 狗,牛 兔 龍 豬,牛 兔 龍 豬,兔,1,兔,1,stored labels not officially authenticated; some are future-dated or undated
+2024176,2024177,2024-06-24,2024-06-25,True,5,5,牛 虎 龍 蛇 豬,牛 虎 龍 蛇 豬,鼠 龍 蛇,鼠 龍 蛇 馬,龍 蛇,2,龍 蛇,2,stored labels not officially authenticated; some are future-dated or undated
+2024178,2024179,2024-06-26,2024-06-27,True,6,6,虎 龍 蛇 馬 猴 鷄,虎 龍 蛇 馬 猴 鷄,牛 龍 蛇 馬,牛 龍 蛇 馬,龍 蛇 馬,3,龍 蛇 馬,3,stored labels not officially authenticated; some are future-dated or undated
+2024182,2024183,2024-06-30,2024-07-01,True,6,6,鼠 虎 羊 猴 鷄 豬,鼠 虎 羊 猴 鷄 豬,虎 兔 龍 馬 猴,虎 兔 龍 馬 猴,虎 猴,2,虎 猴,2,stored labels not officially authenticated; some are future-dated or undated
+2024183,2024184,2024-07-01,2024-07-02,True,5,5,虎 兔 龍 馬 猴,虎 兔 龍 馬 猴,鼠 虎 蛇 羊 猴 豬,鼠 虎 蛇 羊 猴 豬,虎 猴,2,虎 猴,2,stored labels not officially authenticated; some are future-dated or undated
+2024184,2024185,2024-07-02,2024-07-03,True,6,6,鼠 虎 蛇 羊 猴 豬,鼠 虎 蛇 羊 猴 豬,兔 龍 蛇 鷄 豬,兔 龍 蛇 鷄 豬,蛇 豬,2,蛇 豬,2,stored labels not officially authenticated; some are future-dated or undated
+2024185,2024186,2024-07-03,2024-07-04,True,5,5,兔 龍 蛇 鷄 豬,兔 龍 蛇 鷄 豬,鼠 虎 兔 馬 狗 豬,鼠 虎 兔 馬 狗 豬,兔 豬,2,兔 豬,2,stored labels not officially authenticated; some are future-dated or undated
+2024186,2024187,2024-07-04,2024-07-05,True,6,6,鼠 虎 兔 馬 狗 豬,鼠 虎 兔 馬 狗 豬,虎 兔 馬 羊 猴 狗,虎 兔 馬 羊 猴 狗,虎 兔 馬 狗,4,虎 兔 馬 狗,4,stored labels not officially authenticated; some are future-dated or undated
+2024187,2024188,2024-07-05,2024-07-06,True,6,6,虎 兔 馬 羊 猴 狗,虎 兔 馬 羊 猴 狗,鼠 牛 猴 鷄 狗,鼠 牛 羊 猴 鷄 狗,猴 狗,2,羊 猴 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2024188,2024189,2024-07-06,2024-07-07,True,5,6,鼠 牛 猴 鷄 狗,鼠 牛 羊 猴 鷄 狗,虎 兔 鷄 豬,虎 兔 鷄 狗 豬,鷄,1,鷄 狗,2,stored labels not officially authenticated; some are future-dated or undated
+2024190,2024191,2024-07-08,2024-07-09,True,5,6,牛 虎 兔 蛇 羊,鼠 牛 虎 兔 蛇 羊,兔 蛇 馬 羊 狗,虎 兔 蛇 馬 羊 狗,兔 蛇 羊,3,虎 兔 蛇 羊,4,stored labels not officially authenticated; some are future-dated or undated
+2024191,2024192,2024-07-09,2024-07-10,True,5,6,兔 蛇 馬 羊 狗,虎 兔 蛇 馬 羊 狗,虎 兔 羊 猴 鷄,虎 兔 羊 猴 鷄 狗,兔 羊,2,虎 兔 羊 狗,4,stored labels not officially authenticated; some are future-dated or undated
+2024192,2024193,2024-07-10,2024-07-11,True,5,6,虎 兔 羊 猴 鷄,虎 兔 羊 猴 鷄 狗,虎 兔 龍 馬 鷄,牛 虎 兔 龍 馬 鷄,虎 兔 鷄,3,虎 兔 鷄,3,stored labels not officially authenticated; some are future-dated or undated
+2024193,2024194,2024-07-11,2024-07-12,True,5,6,虎 兔 龍 馬 鷄,牛 虎 兔 龍 馬 鷄,虎 兔 羊 鷄 豬,鼠 虎 兔 羊 鷄 豬,虎 兔 鷄,3,虎 兔 鷄,3,stored labels not officially authenticated; some are future-dated or undated
+2024194,2024195,2024-07-12,2024-07-13,True,5,6,虎 兔 羊 鷄 豬,鼠 虎 兔 羊 鷄 豬,鼠 牛 虎 兔 羊,鼠 牛 虎 兔 羊 猴,虎 兔 羊,3,鼠 虎 兔 羊,4,stored labels not officially authenticated; some are future-dated or undated
+2024195,2024196,2024-07-13,2024-07-14,True,5,6,鼠 牛 虎 兔 羊,鼠 牛 虎 兔 羊 猴,蛇 鷄 狗 豬,虎 蛇 鷄 狗 豬,,0,虎,1,stored labels not officially authenticated; some are future-dated or undated
+2024197,2024198,2024-07-15,2024-07-16,True,5,5,鼠 虎 羊 猴 狗,鼠 虎 羊 猴 狗,馬 羊 鷄 狗,牛 馬 羊 鷄 狗,羊 狗,2,羊 狗,2,stored labels not officially authenticated; some are future-dated or undated
+2024199,2024200,2024-07-17,2024-07-18,True,5,6,牛 蛇 馬 猴 鷄,牛 虎 蛇 馬 猴 鷄,牛 虎 龍 羊,牛 虎 龍 羊 狗,牛,1,牛 虎,2,stored labels not officially authenticated; some are future-dated or undated
+2024201,2024202,2024-07-19,2024-07-20,True,5,5,牛 龍 蛇 鷄 狗,牛 龍 蛇 鷄 狗,鼠 牛 馬 猴 狗,鼠 牛 馬 猴 狗,牛 狗,2,牛 狗,2,stored labels not officially authenticated; some are future-dated or undated
+2024202,2024203,2024-07-20,2024-07-21,True,5,5,鼠 牛 馬 猴 狗,鼠 牛 馬 猴 狗,蛇 馬 猴 鷄 狗,蛇 馬 猴 鷄 狗,馬 猴 狗,3,馬 猴 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2024203,2024204,2024-07-21,2024-07-22,True,5,5,蛇 馬 猴 鷄 狗,蛇 馬 猴 鷄 狗,牛 虎 羊 狗 豬,鼠 牛 虎 羊 狗 豬,狗,1,狗,1,stored labels not officially authenticated; some are future-dated or undated
+2024204,2024205,2024-07-22,2024-07-23,True,5,6,牛 虎 羊 狗 豬,鼠 牛 虎 羊 狗 豬,牛 龍 羊 狗 豬,牛 龍 羊 狗 豬,牛 羊 狗 豬,4,牛 羊 狗 豬,4,stored labels not officially authenticated; some are future-dated or undated
+2024205,2024206,2024-07-23,2024-07-24,True,5,5,牛 龍 羊 狗 豬,牛 龍 羊 狗 豬,牛 兔 蛇 馬 狗,牛 兔 蛇 馬 狗,牛 狗,2,牛 狗,2,stored labels not officially authenticated; some are future-dated or undated
+2024206,2024207,2024-07-24,2024-07-25,True,5,5,牛 兔 蛇 馬 狗,牛 兔 蛇 馬 狗,鼠 虎 龍 蛇 馬,鼠 虎 龍 蛇 馬 豬,蛇 馬,2,蛇 馬,2,stored labels not officially authenticated; some are future-dated or undated
+2024207,2024208,2024-07-25,2024-07-26,True,5,6,鼠 虎 龍 蛇 馬,鼠 虎 龍 蛇 馬 豬,鼠 牛 虎 龍 馬 豬,鼠 牛 虎 龍 馬 豬,鼠 虎 龍 馬,4,鼠 虎 龍 馬 豬,5,stored labels not officially authenticated; some are future-dated or undated
+2024208,2024209,2024-07-26,2024-07-27,True,6,6,鼠 牛 虎 龍 馬 豬,鼠 牛 虎 龍 馬 豬,鼠 虎 蛇 羊 猴,鼠 虎 蛇 羊 猴,鼠 虎,2,鼠 虎,2,stored labels not officially authenticated; some are future-dated or undated
+2024209,2024210,2024-07-27,2024-07-28,True,5,5,鼠 虎 蛇 羊 猴,鼠 虎 蛇 羊 猴,兔 龍 蛇 猴 狗,兔 龍 蛇 猴 狗,蛇 猴,2,蛇 猴,2,stored labels not officially authenticated; some are future-dated or undated
+2024210,2024211,2024-07-28,2024-07-29,True,5,5,兔 龍 蛇 猴 狗,兔 龍 蛇 猴 狗,虎 蛇 猴 鷄 狗,虎 蛇 猴 鷄 狗,蛇 猴 狗,3,蛇 猴 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2024211,2024212,2024-07-29,2024-07-30,True,5,5,虎 蛇 猴 鷄 狗,虎 蛇 猴 鷄 狗,鼠 牛 龍 羊 鷄,鼠 牛 龍 羊 鷄,鷄,1,鷄,1,stored labels not officially authenticated; some are future-dated or undated
+2024212,2024213,2024-07-30,2024-07-31,True,5,5,鼠 牛 龍 羊 鷄,鼠 牛 龍 羊 鷄,鼠 牛 羊 狗,鼠 牛 兔 羊 狗,鼠 牛 羊,3,鼠 牛 羊,3,stored labels not officially authenticated; some are future-dated or undated
+2024216,2024217,2024-08-03,2024-08-04,True,5,6,牛 蛇 猴 狗 豬,牛 虎 蛇 猴 狗 豬,龍 馬 羊 豬,虎 龍 馬 羊 豬,豬,1,虎 豬,2,stored labels not officially authenticated; some are future-dated or undated
+2024218,2024219,2024-08-05,2024-08-06,True,5,5,虎 龍 蛇 鷄 狗,虎 龍 蛇 鷄 狗,鼠 牛 蛇 馬 猴 豬,鼠 牛 兔 蛇 馬 猴 豬,蛇,1,蛇,1,stored labels not officially authenticated; some are future-dated or undated
+2024219,2024220,2024-08-06,2024-08-07,True,6,7,鼠 牛 蛇 馬 猴 豬,鼠 牛 兔 蛇 馬 猴 豬,鼠 牛 龍 蛇 猴,鼠 牛 龍 蛇 猴,鼠 牛 蛇 猴,4,鼠 牛 蛇 猴,4,stored labels not officially authenticated; some are future-dated or undated
+2024220,2024221,2024-08-07,2024-08-08,True,5,5,鼠 牛 龍 蛇 猴,鼠 牛 龍 蛇 猴,牛 兔 蛇 狗 豬,牛 兔 龍 蛇 狗 豬,牛 蛇,2,牛 龍 蛇,3,stored labels not officially authenticated; some are future-dated or undated
+2024221,2024222,2024-08-08,2024-08-09,True,5,6,牛 兔 蛇 狗 豬,牛 兔 龍 蛇 狗 豬,鼠 兔 龍 蛇 猴 鷄,鼠 兔 龍 蛇 猴 鷄 狗,兔 蛇,2,兔 龍 蛇 狗,4,stored labels not officially authenticated; some are future-dated or undated
+2024222,2024223,2024-08-09,2024-08-10,True,6,7,鼠 兔 龍 蛇 猴 鷄,鼠 兔 龍 蛇 猴 鷄 狗,虎 蛇 馬 猴 豬,虎 蛇 馬 猴 豬,蛇 猴,2,蛇 猴,2,stored labels not officially authenticated; some are future-dated or undated
+2024223,2024224,2024-08-10,2024-08-11,True,5,5,虎 蛇 馬 猴 豬,虎 蛇 馬 猴 豬,鼠 牛 羊 狗 豬,鼠 牛 羊 狗 豬,豬,1,豬,1,stored labels not officially authenticated; some are future-dated or undated
+2024224,2024225,2024-08-11,2024-08-12,True,5,5,鼠 牛 羊 狗 豬,鼠 牛 羊 狗 豬,牛 虎 蛇 狗,鼠 牛 虎 蛇 狗,牛 狗,2,鼠 牛 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2024226,2024227,2024-08-13,2024-08-14,True,6,7,鼠 牛 虎 蛇 狗 豬,鼠 牛 虎 蛇 羊 狗 豬,鼠 牛 龍 蛇 羊,鼠 牛 龍 蛇 羊 鷄,鼠 牛 蛇,3,鼠 牛 蛇 羊,4,stored labels not officially authenticated; some are future-dated or undated
+2024227,2024228,2024-08-14,2024-08-15,True,5,6,鼠 牛 龍 蛇 羊,鼠 牛 龍 蛇 羊 鷄,牛 兔 羊 猴 狗 豬,牛 兔 龍 羊 猴 狗 豬,牛 羊,2,牛 龍 羊,3,stored labels not officially authenticated; some are future-dated or undated
+2024228,2024229,2024-08-15,2024-08-16,True,6,7,牛 兔 羊 猴 狗 豬,牛 兔 龍 羊 猴 狗 豬,牛 兔 龍 羊,鼠 牛 兔 龍 羊,牛 兔 羊,3,牛 兔 龍 羊,4,stored labels not officially authenticated; some are future-dated or undated
+2024230,2024231,2024-08-17,2024-08-18,True,5,5,鼠 龍 蛇 猴 狗,鼠 龍 蛇 猴 狗,鼠 虎 兔 龍 猴,鼠 虎 兔 龍 猴,鼠 龍 猴,3,鼠 龍 猴,3,stored labels not officially authenticated; some are future-dated or undated
+2024231,2024232,2024-08-18,2024-08-19,True,5,5,鼠 虎 兔 龍 猴,鼠 虎 兔 龍 猴,虎 龍 蛇 鷄,虎 兔 龍 蛇 鷄,虎 龍,2,虎 兔 龍,3,stored labels not officially authenticated; some are future-dated or undated
+2024233,2024234,2024-08-20,2024-08-21,True,6,7,虎 龍 羊 鷄 狗 豬,虎 龍 馬 羊 鷄 狗 豬,牛 猴 狗 豬,牛 猴 狗 豬,狗 豬,2,狗 豬,2,stored labels not officially authenticated; some are future-dated or undated
+2024236,2024237,2024-08-23,2024-08-24,True,6,6,鼠 虎 龍 馬 羊 豬,鼠 虎 龍 馬 羊 豬,龍 蛇 猴 鷄 狗,龍 蛇 猴 鷄 狗 豬,龍,1,龍 豬,2,stored labels not officially authenticated; some are future-dated or undated
+2024237,2024238,2024-08-24,2024-08-25,True,5,6,龍 蛇 猴 鷄 狗,龍 蛇 猴 鷄 狗 豬,鼠 兔 羊 鷄 豬,鼠 兔 羊 鷄 豬,鷄,1,鷄 豬,2,stored labels not officially authenticated; some are future-dated or undated
+2024238,2024239,2024-08-25,2024-08-26,True,5,5,鼠 兔 羊 鷄 豬,鼠 兔 羊 鷄 豬,兔 龍 蛇 猴 狗 豬,兔 龍 蛇 猴 狗 豬,兔 豬,2,兔 豬,2,stored labels not officially authenticated; some are future-dated or undated
+2024239,2024240,2024-08-26,2024-08-27,True,6,6,兔 龍 蛇 猴 狗 豬,兔 龍 蛇 猴 狗 豬,鼠 虎 兔 羊 猴 狗,鼠 虎 兔 蛇 羊 猴 狗,兔 猴 狗,3,兔 蛇 猴 狗,4,stored labels not officially authenticated; some are future-dated or undated
+2024240,2024241,2024-08-27,2024-08-28,True,6,7,鼠 虎 兔 羊 猴 狗,鼠 虎 兔 蛇 羊 猴 狗,虎 蛇 羊 猴 鷄 豬,牛 虎 蛇 羊 猴 鷄 豬,虎 羊 猴,3,虎 蛇 羊 猴,4,stored labels not officially authenticated; some are future-dated or undated
+2024241,2024242,2024-08-28,2024-08-29,True,6,7,虎 蛇 羊 猴 鷄 豬,牛 虎 蛇 羊 猴 鷄 豬,鼠 虎 兔 蛇 馬 狗,鼠 虎 兔 蛇 馬 狗 豬,虎 蛇,2,虎 蛇 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2024242,2024243,2024-08-29,2024-08-30,True,6,7,鼠 虎 兔 蛇 馬 狗,鼠 虎 兔 蛇 馬 狗 豬,兔 龍 馬 猴 狗,兔 龍 馬 猴 狗,兔 馬 狗,3,兔 馬 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2024243,2024244,2024-08-30,2024-08-31,True,5,5,兔 龍 馬 猴 狗,兔 龍 馬 猴 狗,虎 兔 龍 馬 狗,虎 兔 龍 馬 狗,兔 龍 馬 狗,4,兔 龍 馬 狗,4,stored labels not officially authenticated; some are future-dated or undated
+2024244,2024245,2024-08-31,2024-09-01,True,5,5,虎 兔 龍 馬 狗,虎 兔 龍 馬 狗,龍 馬 鷄 狗 豬,鼠 龍 馬 鷄 狗 豬,龍 馬 狗,3,龍 馬 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2024245,2024246,2024-09-01,2024-09-02,True,5,6,龍 馬 鷄 狗 豬,鼠 龍 馬 鷄 狗 豬,鼠 虎 兔 龍 羊,鼠 虎 兔 龍 羊,龍,1,鼠 龍,2,stored labels not officially authenticated; some are future-dated or undated
+2024246,2024247,2024-09-02,2024-09-03,True,5,5,鼠 虎 兔 龍 羊,鼠 虎 兔 龍 羊,鼠 龍 羊 猴,鼠 龍 羊 猴 狗,鼠 龍 羊,3,鼠 龍 羊,3,stored labels not officially authenticated; some are future-dated or undated
+2024248,2024249,2024-09-04,2024-09-05,True,5,6,鼠 兔 羊 鷄 狗,鼠 兔 馬 羊 鷄 狗,虎 兔 龍 鷄 豬,虎 兔 龍 鷄 豬,兔 鷄,2,兔 鷄,2,stored labels not officially authenticated; some are future-dated or undated
+2024249,2024250,2024-09-05,2024-09-06,True,5,5,虎 兔 龍 鷄 豬,虎 兔 龍 鷄 豬,鼠 牛 虎 兔 猴 狗,鼠 牛 虎 兔 蛇 猴 狗,虎 兔,2,虎 兔,2,stored labels not officially authenticated; some are future-dated or undated
+2024250,2024251,2024-09-06,2024-09-07,True,6,7,鼠 牛 虎 兔 猴 狗,鼠 牛 虎 兔 蛇 猴 狗,鼠 蛇 羊 狗 豬,鼠 兔 蛇 羊 狗 豬,鼠 狗,2,鼠 兔 蛇 狗,4,stored labels not officially authenticated; some are future-dated or undated
+2024251,2024252,2024-09-07,2024-09-08,True,5,6,鼠 蛇 羊 狗 豬,鼠 兔 蛇 羊 狗 豬,牛 龍 馬 鷄,牛 龍 蛇 馬 鷄,,0,蛇,1,stored labels not officially authenticated; some are future-dated or undated
+2024253,2024254,2024-09-09,2024-09-10,True,6,6,鼠 牛 虎 龍 馬 狗,鼠 牛 虎 龍 馬 狗,牛 龍 羊 猴 鷄,牛 虎 龍 羊 猴 鷄,牛 龍,2,牛 虎 龍,3,stored labels not officially authenticated; some are future-dated or undated
+2024254,2024255,2024-09-10,2024-09-11,True,5,6,牛 龍 羊 猴 鷄,牛 虎 龍 羊 猴 鷄,牛 蛇 馬 羊 猴,牛 蛇 馬 羊 猴 豬,牛 羊 猴,3,牛 羊 猴,3,stored labels not officially authenticated; some are future-dated or undated
+2024255,2024256,2024-09-11,2024-09-12,True,5,6,牛 蛇 馬 羊 猴,牛 蛇 馬 羊 猴 豬,牛 兔 龍 蛇 猴 豬,牛 虎 兔 龍 蛇 猴 豬,牛 蛇 猴,3,牛 蛇 猴 豬,4,stored labels not officially authenticated; some are future-dated or undated
+2024256,2024257,2024-09-12,2024-09-13,True,6,7,牛 兔 龍 蛇 猴 豬,牛 虎 兔 龍 蛇 猴 豬,虎 馬 羊 鷄,虎 馬 羊 鷄,,0,虎,1,stored labels not officially authenticated; some are future-dated or undated
+2024258,2024259,2024-09-14,2024-09-15,True,5,6,鼠 虎 龍 馬 豬,鼠 牛 虎 龍 馬 豬,虎 兔 猴 鷄 豬,鼠 虎 兔 猴 鷄 豬,虎 豬,2,鼠 虎 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2024259,2024260,2024-09-15,2024-09-16,True,5,6,虎 兔 猴 鷄 豬,鼠 虎 兔 猴 鷄 豬,鼠 龍 蛇 馬 狗,鼠 牛 龍 蛇 馬 狗,,0,鼠,1,stored labels not officially authenticated; some are future-dated or undated
+2024260,2024261,2024-09-16,2024-09-17,True,5,6,鼠 龍 蛇 馬 狗,鼠 牛 龍 蛇 馬 狗,蛇 羊 鷄 狗,龍 蛇 羊 鷄 狗,蛇 狗,2,龍 蛇 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2024262,2024263,2024-09-18,2024-09-19,True,6,7,鼠 牛 虎 龍 蛇 羊,鼠 牛 虎 龍 蛇 羊 鷄,鼠 馬 羊 鷄,鼠 龍 馬 羊 鷄,鼠 羊,2,鼠 龍 羊 鷄,4,stored labels not officially authenticated; some are future-dated or undated
+2024265,2024266,2024-09-21,2024-09-22,True,5,5,鼠 牛 兔 馬 狗,鼠 牛 兔 馬 狗,鼠 牛 虎 龍 狗,鼠 牛 虎 龍 狗,鼠 牛 狗,3,鼠 牛 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2024266,2024267,2024-09-22,2024-09-23,True,5,5,鼠 牛 虎 龍 狗,鼠 牛 虎 龍 狗,牛 兔 龍 羊 猴,牛 兔 龍 蛇 羊 猴,牛 龍,2,牛 龍,2,stored labels not officially authenticated; some are future-dated or undated
+2024267,2024268,2024-09-23,2024-09-24,True,5,6,牛 兔 龍 羊 猴,牛 兔 龍 蛇 羊 猴,鼠 虎 兔 馬 羊 猴,鼠 虎 兔 馬 羊 猴,兔 羊 猴,3,兔 羊 猴,3,stored labels not officially authenticated; some are future-dated or undated
+2024268,2024269,2024-09-24,2024-09-25,True,6,6,鼠 虎 兔 馬 羊 猴,鼠 虎 兔 馬 羊 猴,兔 蛇 馬 猴,兔 蛇 馬 猴,兔 馬 猴,3,兔 馬 猴,3,stored labels not officially authenticated; some are future-dated or undated
+2024271,2024272,2024-09-27,2024-09-28,True,5,5,鼠 牛 龍 蛇 羊,鼠 牛 龍 蛇 羊,鼠 蛇 羊 豬,鼠 蛇 羊 豬,鼠 蛇 羊,3,鼠 蛇 羊,3,stored labels not officially authenticated; some are future-dated or undated
+2024275,2024276,2024-10-01,2024-10-02,True,5,5,鼠 牛 龍 猴 豬,鼠 牛 龍 猴 豬,鼠 牛 虎 龍 猴,鼠 牛 虎 龍 猴,鼠 牛 龍 猴,4,鼠 牛 龍 猴,4,stored labels not officially authenticated; some are future-dated or undated
+2024276,2024277,2024-10-02,2024-10-03,True,5,5,鼠 牛 虎 龍 猴,鼠 牛 虎 龍 猴,虎 兔 馬 猴,虎 兔 馬 猴,虎 猴,2,虎 猴,2,stored labels not officially authenticated; some are future-dated or undated
+2024278,2024279,2024-10-04,2024-10-05,True,5,5,牛 兔 馬 羊 狗,牛 兔 馬 羊 狗,鼠 牛 兔 龍 猴,鼠 牛 兔 龍 猴,牛 兔,2,牛 兔,2,stored labels not officially authenticated; some are future-dated or undated
+2024279,2024280,2024-10-05,2024-10-06,True,5,5,鼠 牛 兔 龍 猴,鼠 牛 兔 龍 猴,鼠 牛 兔 龍,鼠 牛 兔 龍 羊,鼠 牛 兔 龍,4,鼠 牛 兔 龍,4,stored labels not officially authenticated; some are future-dated or undated
+2024282,2024283,2024-10-08,2024-10-09,True,6,7,牛 虎 馬 羊 猴 狗,牛 虎 龍 馬 羊 猴 狗,鼠 虎 兔 蛇 狗,鼠 虎 兔 蛇 馬 狗,虎 狗,2,虎 馬 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2024283,2024284,2024-10-09,2024-10-10,True,5,6,鼠 虎 兔 蛇 狗,鼠 虎 兔 蛇 馬 狗,鼠 牛 虎 龍 馬,鼠 牛 虎 龍 馬,鼠 虎,2,鼠 虎 馬,3,stored labels not officially authenticated; some are future-dated or undated
+2024284,2024285,2024-10-10,2024-10-11,True,5,5,鼠 牛 虎 龍 馬,鼠 牛 虎 龍 馬,牛 兔 羊 狗,牛 兔 羊 猴 狗,牛,1,牛,1,stored labels not officially authenticated; some are future-dated or undated
+2024286,2024287,2024-10-12,2024-10-13,True,6,6,虎 兔 龍 羊 猴 豬,虎 兔 龍 羊 猴 豬,鼠 龍 蛇 猴 豬,鼠 牛 龍 蛇 猴 豬,龍 猴 豬,3,龍 猴 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2024287,2024288,2024-10-13,2024-10-14,True,5,6,鼠 龍 蛇 猴 豬,鼠 牛 龍 蛇 猴 豬,虎 馬 猴 豬,虎 兔 馬 猴 豬,猴 豬,2,猴 豬,2,stored labels not officially authenticated; some are future-dated or undated
+2024289,2024290,2024-10-15,2024-10-16,True,5,6,虎 龍 蛇 鷄 豬,牛 虎 龍 蛇 鷄 豬,牛 兔 龍 馬 鷄 狗,牛 兔 龍 馬 鷄 狗,龍 鷄,2,牛 龍 鷄,3,stored labels not officially authenticated; some are future-dated or undated
+2024290,2024291,2024-10-16,2024-10-17,True,6,6,牛 兔 龍 馬 鷄 狗,牛 兔 龍 馬 鷄 狗,鼠 兔 龍 馬 鷄 狗,鼠 兔 龍 馬 鷄 狗,兔 龍 馬 鷄 狗,5,兔 龍 馬 鷄 狗,5,stored labels not officially authenticated; some are future-dated or undated
+2024291,2024292,2024-10-17,2024-10-18,True,6,6,鼠 兔 龍 馬 鷄 狗,鼠 兔 龍 馬 鷄 狗,兔 蛇 馬 狗 豬,兔 蛇 馬 鷄 狗 豬,兔 馬 狗,3,兔 馬 鷄 狗,4,stored labels not officially authenticated; some are future-dated or undated
+2024292,2024293,2024-10-18,2024-10-19,True,5,6,兔 蛇 馬 狗 豬,兔 蛇 馬 鷄 狗 豬,鼠 龍 蛇 羊 豬,鼠 龍 蛇 羊 豬,蛇 豬,2,蛇 豬,2,stored labels not officially authenticated; some are future-dated or undated
+2024293,2024294,2024-10-19,2024-10-20,True,5,5,鼠 龍 蛇 羊 豬,鼠 龍 蛇 羊 豬,虎 兔 龍 蛇 馬,虎 兔 龍 蛇 馬,龍 蛇,2,龍 蛇,2,stored labels not officially authenticated; some are future-dated or undated
+2024294,2024295,2024-10-20,2024-10-21,True,5,5,虎 兔 龍 蛇 馬,虎 兔 龍 蛇 馬,兔 龍 蛇 猴 豬,兔 龍 蛇 猴 豬,兔 龍 蛇,3,兔 龍 蛇,3,stored labels not officially authenticated; some are future-dated or undated
+2024295,2024296,2024-10-21,2024-10-22,True,5,5,兔 龍 蛇 猴 豬,兔 龍 蛇 猴 豬,鼠 牛 馬 羊,鼠 牛 馬 羊 猴,,0,猴,1,stored labels not officially authenticated; some are future-dated or undated
+2024297,2024298,2024-10-23,2024-10-24,True,5,6,虎 兔 蛇 狗 豬,虎 兔 龍 蛇 狗 豬,鼠 虎 鷄 狗 豬,鼠 虎 鷄 狗 豬,虎 狗 豬,3,虎 狗 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2024298,2024299,2024-10-24,2024-10-25,True,5,5,鼠 虎 鷄 狗 豬,鼠 虎 鷄 狗 豬,鼠 虎 龍 羊 狗,鼠 虎 龍 羊 猴 狗,鼠 虎 狗,3,鼠 虎 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2024299,2024300,2024-10-25,2024-10-26,True,5,6,鼠 虎 龍 羊 狗,鼠 虎 龍 羊 猴 狗,龍 羊 猴 狗 豬,龍 羊 猴 狗 豬,龍 羊 狗,3,龍 羊 猴 狗,4,stored labels not officially authenticated; some are future-dated or undated
+2024300,2024301,2024-10-26,2024-10-27,True,5,5,龍 羊 猴 狗 豬,龍 羊 猴 狗 豬,龍 羊 猴 鷄 狗 豬,牛 龍 羊 猴 鷄 狗 豬,龍 羊 猴 狗 豬,5,龍 羊 猴 狗 豬,5,stored labels not officially authenticated; some are future-dated or undated
+2024301,2024302,2024-10-27,2024-10-28,True,6,7,龍 羊 猴 鷄 狗 豬,牛 龍 羊 猴 鷄 狗 豬,牛 龍 蛇 鷄 豬,牛 龍 蛇 鷄 豬,龍 鷄 豬,3,牛 龍 鷄 豬,4,stored labels not officially authenticated; some are future-dated or undated
+2024302,2024303,2024-10-28,2024-10-29,True,5,5,牛 龍 蛇 鷄 豬,牛 龍 蛇 鷄 豬,鼠 牛 龍 馬 羊 鷄,鼠 牛 兔 龍 馬 羊 鷄,牛 龍 鷄,3,牛 龍 鷄,3,stored labels not officially authenticated; some are future-dated or undated
+2024303,2024304,2024-10-29,2024-10-30,True,6,7,鼠 牛 龍 馬 羊 鷄,鼠 牛 兔 龍 馬 羊 鷄,虎 兔 龍 蛇 猴,鼠 虎 兔 龍 蛇 猴,龍,1,鼠 兔 龍,3,stored labels not officially authenticated; some are future-dated or undated
+2024304,2024305,2024-10-30,2024-10-31,True,5,6,虎 兔 龍 蛇 猴,鼠 虎 兔 龍 蛇 猴,鼠 虎 兔 羊 猴 鷄,鼠 虎 兔 羊 猴 鷄,虎 兔 猴,3,鼠 虎 兔 猴,4,stored labels not officially authenticated; some are future-dated or undated
+2024305,2024306,2024-10-31,2024-11-01,True,6,6,鼠 虎 兔 羊 猴 鷄,鼠 虎 兔 羊 猴 鷄,鼠 兔 猴 狗 豬,鼠 兔 猴 鷄 狗 豬,鼠 兔 猴,3,鼠 兔 猴 鷄,4,stored labels not officially authenticated; some are future-dated or undated
+2024306,2024307,2024-11-01,2024-11-02,True,5,6,鼠 兔 猴 狗 豬,鼠 兔 猴 鷄 狗 豬,虎 龍 蛇 羊 鷄,虎 龍 蛇 羊 鷄,,0,鷄,1,stored labels not officially authenticated; some are future-dated or undated
+2024307,2024308,2024-11-02,2024-11-03,True,5,5,虎 龍 蛇 羊 鷄,虎 龍 蛇 羊 鷄,鼠 羊 猴 鷄 狗,鼠 羊 猴 鷄 狗,羊 鷄,2,羊 鷄,2,stored labels not officially authenticated; some are future-dated or undated
+2024308,2024309,2024-11-03,2024-11-04,True,5,5,鼠 羊 猴 鷄 狗,鼠 羊 猴 鷄 狗,鼠 虎 龍 馬 狗,鼠 虎 龍 馬 猴 狗,鼠 狗,2,鼠 猴 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2024309,2024310,2024-11-04,2024-11-05,True,5,6,鼠 虎 龍 馬 狗,鼠 虎 龍 馬 猴 狗,鼠 兔 蛇 馬 狗,鼠 牛 兔 蛇 馬 狗,鼠 馬 狗,3,鼠 馬 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2024310,2024311,2024-11-05,2024-11-06,True,5,6,鼠 兔 蛇 馬 狗,鼠 牛 兔 蛇 馬 狗,鼠 兔 龍 蛇,鼠 兔 龍 蛇 猴,鼠 兔 蛇,3,鼠 兔 蛇,3,stored labels not officially authenticated; some are future-dated or undated
+2024312,2024313,2024-11-07,2024-11-08,True,6,7,鼠 虎 兔 馬 猴 狗,鼠 虎 兔 蛇 馬 猴 狗,鼠 虎 兔 蛇 馬 狗,鼠 虎 兔 蛇 馬 羊 狗,鼠 虎 兔 馬 狗,5,鼠 虎 兔 蛇 馬 狗,6,stored labels not officially authenticated; some are future-dated or undated
+2024313,2024314,2024-11-08,2024-11-09,True,6,7,鼠 虎 兔 蛇 馬 狗,鼠 虎 兔 蛇 馬 羊 狗,鼠 牛 虎 蛇 豬,鼠 牛 虎 蛇 豬,鼠 虎 蛇,3,鼠 虎 蛇,3,stored labels not officially authenticated; some are future-dated or undated
+2024314,2024315,2024-11-09,2024-11-10,True,5,5,鼠 牛 虎 蛇 豬,鼠 牛 虎 蛇 豬,牛 馬 猴 狗 豬,牛 馬 猴 狗 豬,牛 豬,2,牛 豬,2,stored labels not officially authenticated; some are future-dated or undated
+2024315,2024316,2024-11-10,2024-11-11,True,5,5,牛 馬 猴 狗 豬,牛 馬 猴 狗 豬,鼠 虎 蛇 羊 鷄,鼠 虎 蛇 羊 鷄,,0,,0,stored labels not officially authenticated; some are future-dated or undated
+2024316,2024317,2024-11-11,2024-11-12,True,5,5,鼠 虎 蛇 羊 鷄,鼠 虎 蛇 羊 鷄,龍 猴 鷄 狗 豬,龍 猴 鷄 狗 豬,鷄,1,鷄,1,stored labels not officially authenticated; some are future-dated or undated
+2024317,2024318,2024-11-12,2024-11-13,True,5,5,龍 猴 鷄 狗 豬,龍 猴 鷄 狗 豬,虎 兔 龍 羊 猴,虎 兔 龍 羊 猴 鷄,龍 猴,2,龍 猴 鷄,3,stored labels not officially authenticated; some are future-dated or undated
+2024318,2024319,2024-11-13,2024-11-14,True,5,6,虎 兔 龍 羊 猴,虎 兔 龍 羊 猴 鷄,牛 猴 狗 豬,鼠 牛 猴 狗 豬,猴,1,猴,1,stored labels not officially authenticated; some are future-dated or undated
+2024320,2024321,2024-11-15,2024-11-16,True,5,6,牛 龍 羊 鷄 豬,牛 龍 蛇 羊 鷄 豬,龍 蛇 馬 羊 豬,龍 蛇 馬 羊 豬,龍 羊 豬,3,龍 蛇 羊 豬,4,stored labels not officially authenticated; some are future-dated or undated
+2024321,2024322,2024-11-16,2024-11-17,True,5,5,龍 蛇 馬 羊 豬,龍 蛇 馬 羊 豬,鼠 蛇 羊 猴,鼠 虎 蛇 羊 猴,蛇 羊,2,蛇 羊,2,stored labels not officially authenticated; some are future-dated or undated
+2024323,2024324,2024-11-18,2024-11-19,True,6,6,鼠 牛 虎 龍 狗 豬,鼠 牛 虎 龍 狗 豬,牛 兔 龍 蛇 鷄,牛 兔 龍 蛇 鷄,牛 龍,2,牛 龍,2,stored labels not officially authenticated; some are future-dated or undated
+2024324,2024325,2024-11-19,2024-11-20,True,5,5,牛 兔 龍 蛇 鷄,牛 兔 龍 蛇 鷄,鼠 虎 羊 猴 鷄 狗,鼠 牛 虎 羊 猴 鷄 狗,鷄,1,牛 鷄,2,stored labels not officially authenticated; some are future-dated or undated
+2024325,2024326,2024-11-20,2024-11-21,True,6,7,鼠 虎 羊 猴 鷄 狗,鼠 牛 虎 羊 猴 鷄 狗,鼠 虎 龍 馬 羊 豬,鼠 虎 龍 馬 羊 狗 豬,鼠 虎 羊,3,鼠 虎 羊 狗,4,stored labels not officially authenticated; some are future-dated or undated
+2024326,2024327,2024-11-21,2024-11-22,True,6,7,鼠 虎 龍 馬 羊 豬,鼠 虎 龍 馬 羊 狗 豬,虎 兔 龍 馬 狗,鼠 虎 兔 龍 馬 狗,虎 龍 馬,3,鼠 虎 龍 馬 狗,5,stored labels not officially authenticated; some are future-dated or undated
+2024327,2024328,2024-11-22,2024-11-23,True,5,6,虎 兔 龍 馬 狗,鼠 虎 兔 龍 馬 狗,鼠 牛 虎 蛇 鷄 狗,鼠 牛 虎 蛇 鷄 狗,虎 狗,2,鼠 虎 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2024328,2024329,2024-11-23,2024-11-24,True,6,6,鼠 牛 虎 蛇 鷄 狗,鼠 牛 虎 蛇 鷄 狗,鼠 牛 虎 兔 龍,鼠 牛 虎 兔 龍,鼠 牛 虎,3,鼠 牛 虎,3,stored labels not officially authenticated; some are future-dated or undated
+2024329,2024330,2024-11-24,2024-11-25,True,5,5,鼠 牛 虎 兔 龍,鼠 牛 虎 兔 龍,鼠 兔 蛇 狗 豬,鼠 兔 蛇 馬 狗 豬,鼠 兔,2,鼠 兔,2,stored labels not officially authenticated; some are future-dated or undated
+2024330,2024331,2024-11-25,2024-11-26,True,5,6,鼠 兔 蛇 狗 豬,鼠 兔 蛇 馬 狗 豬,鼠 牛 虎 鷄 狗,鼠 牛 虎 鷄 狗 豬,鼠 狗,2,鼠 狗 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2024331,2024332,2024-11-26,2024-11-27,True,5,6,鼠 牛 虎 鷄 狗,鼠 牛 虎 鷄 狗 豬,鼠 牛 龍 馬 鷄,鼠 牛 龍 馬 鷄,鼠 牛 鷄,3,鼠 牛 鷄,3,stored labels not officially authenticated; some are future-dated or undated
+2024332,2024333,2024-11-27,2024-11-28,True,5,5,鼠 牛 龍 馬 鷄,鼠 牛 龍 馬 鷄,鼠 龍 馬 狗 豬,鼠 牛 龍 馬 狗 豬,鼠 龍 馬,3,鼠 牛 龍 馬,4,stored labels not officially authenticated; some are future-dated or undated
+2024333,2024334,2024-11-28,2024-11-29,True,5,6,鼠 龍 馬 狗 豬,鼠 牛 龍 馬 狗 豬,虎 兔 蛇 馬 羊 豬,虎 兔 蛇 馬 羊 豬,馬 豬,2,馬 豬,2,stored labels not officially authenticated; some are future-dated or undated
+2024334,2024335,2024-11-29,2024-11-30,True,6,6,虎 兔 蛇 馬 羊 豬,虎 兔 蛇 馬 羊 豬,鼠 牛 龍 蛇 羊 豬,鼠 牛 龍 蛇 羊 豬,蛇 羊 豬,3,蛇 羊 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2024335,2024336,2024-11-30,2024-12-01,True,6,6,鼠 牛 龍 蛇 羊 豬,鼠 牛 龍 蛇 羊 豬,牛 虎 蛇 猴 鷄,鼠 牛 虎 蛇 猴 鷄,牛 蛇,2,鼠 牛 蛇,3,stored labels not officially authenticated; some are future-dated or undated
+2024336,2024337,2024-12-01,2024-12-02,True,5,6,牛 虎 蛇 猴 鷄,鼠 牛 虎 蛇 猴 鷄,鼠 牛 蛇 馬 猴 鷄,鼠 牛 蛇 馬 猴 鷄,牛 蛇 猴 鷄,4,鼠 牛 蛇 猴 鷄,5,stored labels not officially authenticated; some are future-dated or undated
+2024337,2024338,2024-12-02,2024-12-03,True,6,6,鼠 牛 蛇 馬 猴 鷄,鼠 牛 蛇 馬 猴 鷄,牛 虎 龍 羊 猴,牛 虎 龍 羊 猴,牛 猴,2,牛 猴,2,stored labels not officially authenticated; some are future-dated or undated
+2024338,2024339,2024-12-03,2024-12-04,True,5,5,牛 虎 龍 羊 猴,牛 虎 龍 羊 猴,鼠 牛 虎 龍 豬,鼠 牛 虎 兔 龍 豬,牛 虎 龍,3,牛 虎 龍,3,stored labels not officially authenticated; some are future-dated or undated
+2024339,2024340,2024-12-04,2024-12-05,True,5,6,鼠 牛 虎 龍 豬,鼠 牛 虎 兔 龍 豬,兔 猴 鷄 豬,兔 馬 猴 鷄 豬,豬,1,兔 豬,2,stored labels not officially authenticated; some are future-dated or undated
+2024341,2024342,2024-12-06,2024-12-07,True,5,5,兔 羊 猴 狗 豬,兔 羊 猴 狗 豬,鼠 牛 蛇 馬 猴,鼠 牛 龍 蛇 馬 猴,猴,1,猴,1,stored labels not officially authenticated; some are future-dated or undated
+2024342,2024343,2024-12-07,2024-12-08,True,5,6,鼠 牛 蛇 馬 猴,鼠 牛 龍 蛇 馬 猴,虎 兔 馬 鷄,虎 兔 馬 猴 鷄,馬,1,馬 猴,2,stored labels not officially authenticated; some are future-dated or undated
+2024344,2024345,2024-12-09,2024-12-10,True,5,6,牛 虎 龍 馬 豬,牛 虎 兔 龍 馬 豬,兔 蛇 羊 猴 鷄 豬,兔 蛇 羊 猴 鷄 豬,豬,1,兔 豬,2,stored labels not officially authenticated; some are future-dated or undated
+2024345,2024346,2024-12-10,2024-12-11,True,6,6,兔 蛇 羊 猴 鷄 豬,兔 蛇 羊 猴 鷄 豬,龍 馬 鷄 狗 豬,鼠 龍 馬 鷄 狗 豬,鷄 豬,2,鷄 豬,2,stored labels not officially authenticated; some are future-dated or undated
+2024346,2024347,2024-12-11,2024-12-12,True,5,6,龍 馬 鷄 狗 豬,鼠 龍 馬 鷄 狗 豬,牛 虎 兔 龍 馬 猴,牛 虎 兔 龍 馬 猴,龍 馬,2,龍 馬,2,stored labels not officially authenticated; some are future-dated or undated
+2024347,2024348,2024-12-12,2024-12-13,True,6,6,牛 虎 兔 龍 馬 猴,牛 虎 兔 龍 馬 猴,鼠 兔 龍 馬 猴 豬,鼠 兔 龍 馬 猴 豬,兔 龍 馬 猴,4,兔 龍 馬 猴,4,stored labels not officially authenticated; some are future-dated or undated
+2024348,2024349,2024-12-13,2024-12-14,True,6,6,鼠 兔 龍 馬 猴 豬,鼠 兔 龍 馬 猴 豬,鼠 蛇 馬 羊 鷄,鼠 龍 蛇 馬 羊 鷄,鼠 馬,2,鼠 龍 馬,3,stored labels not officially authenticated; some are future-dated or undated
+2024349,2024350,2024-12-14,2024-12-15,True,5,6,鼠 蛇 馬 羊 鷄,鼠 龍 蛇 馬 羊 鷄,鼠 虎 兔 羊 鷄 豬,鼠 牛 虎 兔 羊 鷄 豬,鼠 羊 鷄,3,鼠 羊 鷄,3,stored labels not officially authenticated; some are future-dated or undated
+2024350,2024351,2024-12-15,2024-12-16,True,6,7,鼠 虎 兔 羊 鷄 豬,鼠 牛 虎 兔 羊 鷄 豬,鼠 兔 龍 羊 鷄,鼠 虎 兔 龍 羊 鷄,鼠 兔 羊 鷄,4,鼠 虎 兔 羊 鷄,5,stored labels not officially authenticated; some are future-dated or undated
+2024351,2024352,2024-12-16,2024-12-17,True,5,6,鼠 兔 龍 羊 鷄,鼠 虎 兔 龍 羊 鷄,鼠 牛 兔 龍 猴 鷄,鼠 牛 兔 龍 羊 猴 鷄,鼠 兔 龍 鷄,4,鼠 兔 龍 羊 鷄,5,stored labels not officially authenticated; some are future-dated or undated
+2024352,2024353,2024-12-17,2024-12-18,True,6,7,鼠 牛 兔 龍 猴 鷄,鼠 牛 兔 龍 羊 猴 鷄,牛 虎 蛇 羊 猴,牛 虎 蛇 馬 羊 猴,牛 猴,2,牛 羊 猴,3,stored labels not officially authenticated; some are future-dated or undated
+2024353,2024354,2024-12-18,2024-12-19,True,5,6,牛 虎 蛇 羊 猴,牛 虎 蛇 馬 羊 猴,兔 蛇 羊 鷄 豬,兔 龍 蛇 羊 鷄 豬,蛇 羊,2,蛇 羊,2,stored labels not officially authenticated; some are future-dated or undated
+2024354,2024355,2024-12-19,2024-12-20,True,5,6,兔 蛇 羊 鷄 豬,兔 龍 蛇 羊 鷄 豬,牛 兔 龍 蛇 馬 猴,牛 兔 龍 蛇 馬 猴,兔 蛇,2,兔 龍 蛇,3,stored labels not officially authenticated; some are future-dated or undated
+2024355,2024356,2024-12-20,2024-12-21,True,6,6,牛 兔 龍 蛇 馬 猴,牛 兔 龍 蛇 馬 猴,兔 龍 馬 鷄 狗,兔 龍 馬 羊 鷄 狗,兔 龍 馬,3,兔 龍 馬,3,stored labels not officially authenticated; some are future-dated or undated
+2024356,2024357,2024-12-21,2024-12-22,True,5,6,兔 龍 馬 鷄 狗,兔 龍 馬 羊 鷄 狗,牛 兔 龍 鷄 狗,牛 兔 龍 猴 鷄 狗,兔 龍 鷄 狗,4,兔 龍 鷄 狗,4,stored labels not officially authenticated; some are future-dated or undated
+2024357,2024358,2024-12-22,2024-12-23,True,5,6,牛 兔 龍 鷄 狗,牛 兔 龍 猴 鷄 狗,鼠 牛 虎 羊 狗 豬,鼠 牛 虎 羊 猴 狗 豬,牛 狗,2,牛 猴 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2024358,2024359,2024-12-23,2024-12-24,True,6,7,鼠 牛 虎 羊 狗 豬,鼠 牛 虎 羊 猴 狗 豬,牛 兔 羊 狗 豬,牛 虎 兔 羊 狗 豬,牛 羊 狗 豬,4,牛 虎 羊 狗 豬,5,stored labels not officially authenticated; some are future-dated or undated
+2024359,2024360,2024-12-24,2024-12-25,True,5,6,牛 兔 羊 狗 豬,牛 虎 兔 羊 狗 豬,兔 龍 蛇 馬 狗,兔 龍 蛇 馬 狗,兔 狗,2,兔 狗,2,stored labels not officially authenticated; some are future-dated or undated
+2024360,2024361,2024-12-25,2024-12-26,True,5,5,兔 龍 蛇 馬 狗,兔 龍 蛇 馬 狗,牛 虎 羊 狗,牛 虎 羊 鷄 狗,狗,1,狗,1,stored labels not officially authenticated; some are future-dated or undated
+2024362,2024363,2024-12-27,2024-12-28,True,5,6,鼠 牛 蛇 羊 狗,鼠 牛 兔 蛇 羊 狗,鼠 牛 龍 蛇 鷄 豬,鼠 牛 龍 蛇 鷄 豬,鼠 牛 蛇,3,鼠 牛 蛇,3,stored labels not officially authenticated; some are future-dated or undated
+2024363,2024364,2024-12-28,2024-12-29,True,6,6,鼠 牛 龍 蛇 鷄 豬,鼠 牛 龍 蛇 鷄 豬,牛 虎 龍 馬 狗,牛 虎 龍 馬 狗,牛 龍,2,牛 龍,2,stored labels not officially authenticated; some are future-dated or undated
+2024364,2024365,2024-12-29,2024-12-30,True,5,5,牛 虎 龍 馬 狗,牛 虎 龍 馬 狗,鼠 牛 龍 蛇 豬,鼠 牛 龍 蛇 豬,牛 龍,2,牛 龍,2,stored labels not officially authenticated; some are future-dated or undated
+2024365,2024366,2024-12-30,2024-12-31,True,5,5,鼠 牛 龍 蛇 豬,鼠 牛 龍 蛇 豬,鼠 龍 蛇 猴 狗,鼠 龍 蛇 猴 狗 豬,鼠 龍 蛇,3,鼠 龍 蛇 豬,4,stored labels not officially authenticated; some are future-dated or undated
+2024366,2025001,2024-12-31,2025-01-01,True,5,6,鼠 龍 蛇 猴 狗,鼠 龍 蛇 猴 狗 豬,鼠 虎 兔 龍 豬,鼠 虎 兔 龍 羊 豬,鼠 龍,2,鼠 龍 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2025001,2025002,2025-01-01,2025-01-02,True,5,6,鼠 虎 兔 龍 豬,鼠 虎 兔 龍 羊 豬,鼠 牛 龍 羊 豬,鼠 牛 龍 羊 豬,鼠 龍 豬,3,鼠 龍 羊 豬,4,stored labels not officially authenticated; some are future-dated or undated
+2025002,2025003,2025-01-02,2025-01-03,True,5,5,鼠 牛 龍 羊 豬,鼠 牛 龍 羊 豬,牛 龍 馬 豬,牛 龍 馬 猴 豬,牛 龍 豬,3,牛 龍 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2025004,2025005,2025-01-04,2025-01-05,True,5,5,鼠 牛 龍 猴 狗,鼠 牛 龍 猴 狗,牛 虎 馬 羊 猴 鷄,牛 虎 馬 羊 猴 鷄,牛 猴,2,牛 猴,2,stored labels not officially authenticated; some are future-dated or undated
+2025005,2025006,2025-01-05,2025-01-06,True,6,6,牛 虎 馬 羊 猴 鷄,牛 虎 馬 羊 猴 鷄,牛 虎 龍 蛇 豬,牛 虎 龍 蛇 豬,牛 虎,2,牛 虎,2,stored labels not officially authenticated; some are future-dated or undated
+2025006,2025007,2025-01-06,2025-01-07,True,5,5,牛 虎 龍 蛇 豬,牛 虎 龍 蛇 豬,虎 蛇 猴 鷄 狗,虎 蛇 猴 鷄 狗,虎 蛇,2,虎 蛇,2,stored labels not officially authenticated; some are future-dated or undated
+2025007,2025008,2025-01-07,2025-01-08,True,5,5,虎 蛇 猴 鷄 狗,虎 蛇 猴 鷄 狗,龍 蛇 馬 鷄,龍 蛇 馬 羊 鷄,蛇 鷄,2,蛇 鷄,2,stored labels not officially authenticated; some are future-dated or undated
+2025009,2025010,2025-01-09,2025-01-10,True,5,6,鼠 龍 馬 羊 狗,鼠 龍 馬 羊 狗 豬,鼠 龍 馬 猴 豬,鼠 龍 馬 猴 豬,鼠 龍 馬,3,鼠 龍 馬 豬,4,stored labels not officially authenticated; some are future-dated or undated
+2025010,2025011,2025-01-10,2025-01-11,True,5,5,鼠 龍 馬 猴 豬,鼠 龍 馬 猴 豬,虎 龍 羊 猴 狗 豬,虎 龍 羊 猴 狗 豬,龍 猴 豬,3,龍 猴 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2025011,2025012,2025-01-11,2025-01-12,True,6,6,虎 龍 羊 猴 狗 豬,虎 龍 羊 猴 狗 豬,牛 虎 龍 蛇 羊 鷄,牛 虎 龍 蛇 羊 鷄,虎 龍 羊,3,虎 龍 羊,3,stored labels not officially authenticated; some are future-dated or undated
+2025012,2025013,2025-01-12,2025-01-13,True,6,6,牛 虎 龍 蛇 羊 鷄,牛 虎 龍 蛇 羊 鷄,龍 蛇 馬 狗 豬,龍 蛇 馬 狗 豬,龍 蛇,2,龍 蛇,2,stored labels not officially authenticated; some are future-dated or undated
+2025013,2025014,2025-01-13,2025-01-14,True,5,5,龍 蛇 馬 狗 豬,龍 蛇 馬 狗 豬,鼠 虎 蛇 鷄 豬,鼠 虎 蛇 鷄 豬,蛇 豬,2,蛇 豬,2,stored labels not officially authenticated; some are future-dated or undated
+2025014,2025015,2025-01-14,2025-01-15,True,5,5,鼠 虎 蛇 鷄 豬,鼠 虎 蛇 鷄 豬,虎 兔 龍 蛇 狗,虎 兔 龍 蛇 狗,虎 蛇,2,虎 蛇,2,stored labels not officially authenticated; some are future-dated or undated
+2025015,2025016,2025-01-15,2025-01-16,True,5,5,虎 兔 龍 蛇 狗,虎 兔 龍 蛇 狗,牛 虎 羊 狗 豬,牛 虎 羊 猴 狗 豬,虎 狗,2,虎 狗,2,stored labels not officially authenticated; some are future-dated or undated
+2025016,2025017,2025-01-16,2025-01-17,True,5,6,牛 虎 羊 狗 豬,牛 虎 羊 猴 狗 豬,鼠 龍 羊 鷄 豬,鼠 兔 龍 羊 鷄 豬,羊 豬,2,羊 豬,2,stored labels not officially authenticated; some are future-dated or undated
+2025017,2025018,2025-01-17,2025-01-18,True,5,6,鼠 龍 羊 鷄 豬,鼠 兔 龍 羊 鷄 豬,龍 蛇 猴 鷄,龍 蛇 羊 猴 鷄,龍 鷄,2,龍 羊 鷄,3,stored labels not officially authenticated; some are future-dated or undated
+2025020,2025021,2025-01-20,2025-01-21,True,5,6,牛 兔 龍 馬 鷄,牛 兔 龍 馬 羊 鷄,虎 蛇 鷄 狗 豬,虎 兔 蛇 鷄 狗 豬,鷄,1,兔 鷄,2,stored labels not officially authenticated; some are future-dated or undated
+2025021,2025022,2025-01-21,2025-01-22,True,5,6,虎 蛇 鷄 狗 豬,虎 兔 蛇 鷄 狗 豬,牛 虎 兔 馬 豬,牛 虎 兔 馬 豬,虎 豬,2,虎 兔 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2025022,2025023,2025-01-22,2025-01-23,True,5,5,牛 虎 兔 馬 豬,牛 虎 兔 馬 豬,牛 虎 猴 狗 豬,牛 虎 猴 狗 豬,牛 虎 豬,3,牛 虎 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2025023,2025024,2025-01-23,2025-01-24,True,5,5,牛 虎 猴 狗 豬,牛 虎 猴 狗 豬,牛 虎 兔 猴 豬,鼠 牛 虎 兔 猴 豬,牛 虎 猴 豬,4,牛 虎 猴 豬,4,stored labels not officially authenticated; some are future-dated or undated
+2025024,2025025,2025-01-24,2025-01-25,True,5,6,牛 虎 兔 猴 豬,鼠 牛 虎 兔 猴 豬,鼠 牛 鷄 豬,鼠 牛 鷄 豬,牛 豬,2,鼠 牛 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2025026,2025027,2025-01-26,2025-01-27,True,6,6,兔 龍 蛇 羊 猴 狗,兔 龍 蛇 羊 猴 狗,牛 兔 猴 鷄 豬,牛 兔 龍 猴 鷄 豬,兔 猴,2,兔 龍 猴,3,stored labels not officially authenticated; some are future-dated or undated
+2025027,2025028,2025-01-27,2025-01-28,True,5,6,牛 兔 猴 鷄 豬,牛 兔 龍 猴 鷄 豬,鼠 牛 兔 羊 猴,鼠 牛 兔 羊 猴,牛 兔 猴,3,牛 兔 猴,3,stored labels not officially authenticated; some are future-dated or undated
+2025029,2025030,2025-01-29,2025-01-30,True,5,6,兔 龍 羊 猴 豬,兔 龍 蛇 羊 猴 豬,兔 羊 猴 鷄 狗,兔 蛇 羊 猴 鷄 狗,兔 羊 猴,3,兔 蛇 羊 猴,4,stored labels not officially authenticated; some are future-dated or undated
+2025030,2025031,2025-01-30,2025-01-31,True,5,6,兔 羊 猴 鷄 狗,兔 蛇 羊 猴 鷄 狗,鼠 蛇 馬 羊 鷄 狗,鼠 蛇 馬 羊 猴 鷄 狗,羊 鷄 狗,3,蛇 羊 猴 鷄 狗,5,stored labels not officially authenticated; some are future-dated or undated
+2025031,2025032,2025-01-31,2025-02-01,True,6,7,鼠 蛇 馬 羊 鷄 狗,鼠 蛇 馬 羊 猴 鷄 狗,牛 兔 龍 蛇 猴 鷄,牛 兔 龍 蛇 猴 鷄,蛇 鷄,2,蛇 猴 鷄,3,stored labels not officially authenticated; some are future-dated or undated
+2025032,2025033,2025-02-01,2025-02-02,True,6,6,牛 兔 龍 蛇 猴 鷄,牛 兔 龍 蛇 猴 鷄,牛 虎 兔 猴 豬,牛 虎 兔 馬 猴 豬,牛 兔 猴,3,牛 兔 猴,3,stored labels not officially authenticated; some are future-dated or undated
+2025033,2025034,2025-02-02,2025-02-03,True,5,6,牛 虎 兔 猴 豬,牛 虎 兔 馬 猴 豬,虎 蛇 鷄,虎 蛇 羊 鷄,虎,1,虎,1,stored labels not officially authenticated; some are future-dated or undated
+2025035,2025036,2025-02-04,2025-02-05,True,5,6,鼠 兔 蛇 羊 狗,鼠 兔 蛇 羊 鷄 狗,虎 龍 羊 猴 豬,牛 虎 龍 羊 猴 豬,羊,1,羊,1,stored labels not officially authenticated; some are future-dated or undated
+2025036,2025037,2025-02-05,2025-02-06,True,5,6,虎 龍 羊 猴 豬,牛 虎 龍 羊 猴 豬,虎 蛇 羊 猴 狗,虎 蛇 羊 猴 狗,虎 羊 猴,3,虎 羊 猴,3,stored labels not officially authenticated; some are future-dated or undated
+2025037,2025038,2025-02-06,2025-02-07,True,5,5,虎 蛇 羊 猴 狗,虎 蛇 羊 猴 狗,兔 蛇 馬 羊,兔 蛇 馬 羊 狗,蛇 羊,2,蛇 羊 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2025040,2025041,2025-02-09,2025-02-10,True,5,5,鼠 虎 蛇 羊 狗,鼠 虎 蛇 羊 狗,鼠 虎 龍 馬 羊 猴,鼠 虎 龍 馬 羊 猴,鼠 虎 羊,3,鼠 虎 羊,3,stored labels not officially authenticated; some are future-dated or undated
+2025041,2025042,2025-02-10,2025-02-11,True,6,6,鼠 虎 龍 馬 羊 猴,鼠 虎 龍 馬 羊 猴,兔 蛇 羊 猴 狗,鼠 兔 蛇 羊 猴 狗,羊 猴,2,鼠 羊 猴,3,stored labels not officially authenticated; some are future-dated or undated
+2025042,2025043,2025-02-11,2025-02-12,True,5,6,兔 蛇 羊 猴 狗,鼠 兔 蛇 羊 猴 狗,虎 兔 龍 羊 豬,虎 兔 龍 蛇 羊 豬,兔 羊,2,兔 蛇 羊,3,stored labels not officially authenticated; some are future-dated or undated
+2025043,2025044,2025-02-12,2025-02-13,True,5,6,虎 兔 龍 羊 豬,虎 兔 龍 蛇 羊 豬,虎 龍 馬 猴 豬,虎 龍 馬 猴 豬,虎 龍 豬,3,虎 龍 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2025044,2025045,2025-02-13,2025-02-14,True,5,5,虎 龍 馬 猴 豬,虎 龍 馬 猴 豬,虎 兔 馬 狗 豬,鼠 虎 兔 馬 狗 豬,虎 馬 豬,3,虎 馬 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2025045,2025046,2025-02-14,2025-02-15,True,5,6,虎 兔 馬 狗 豬,鼠 虎 兔 馬 狗 豬,鼠 牛 蛇 馬 猴 鷄,鼠 牛 蛇 馬 猴 鷄,馬,1,鼠 馬,2,stored labels not officially authenticated; some are future-dated or undated
+2025046,2025047,2025-02-15,2025-02-16,True,6,6,鼠 牛 蛇 馬 猴 鷄,鼠 牛 蛇 馬 猴 鷄,虎 龍 蛇 猴 狗 豬,虎 龍 蛇 馬 猴 狗 豬,蛇 猴,2,蛇 馬 猴,3,stored labels not officially authenticated; some are future-dated or undated
+2025047,2025048,2025-02-16,2025-02-17,True,6,7,虎 龍 蛇 猴 狗 豬,虎 龍 蛇 馬 猴 狗 豬,兔 羊 猴 鷄 豬,鼠 兔 羊 猴 鷄 豬,猴 豬,2,猴 豬,2,stored labels not officially authenticated; some are future-dated or undated
+2025048,2025049,2025-02-17,2025-02-18,True,5,6,兔 羊 猴 鷄 豬,鼠 兔 羊 猴 鷄 豬,鼠 牛 蛇 豬,鼠 牛 蛇 豬,豬,1,鼠 豬,2,stored labels not officially authenticated; some are future-dated or undated
+2025050,2025051,2025-02-19,2025-02-20,True,5,5,牛 兔 馬 猴 鷄,牛 兔 馬 猴 鷄,鼠 兔 蛇 猴 豬,鼠 兔 蛇 猴 豬,兔 猴,2,兔 猴,2,stored labels not officially authenticated; some are future-dated or undated
+2025051,2025052,2025-02-20,2025-02-21,True,5,5,鼠 兔 蛇 猴 豬,鼠 兔 蛇 猴 豬,鼠 牛 蛇 猴 豬,鼠 牛 蛇 猴 豬,鼠 蛇 猴 豬,4,鼠 蛇 猴 豬,4,stored labels not officially authenticated; some are future-dated or undated
+2025052,2025053,2025-02-21,2025-02-22,True,5,5,鼠 牛 蛇 猴 豬,鼠 牛 蛇 猴 豬,牛 蛇 馬 鷄 豬,牛 蛇 馬 羊 鷄 豬,牛 蛇 豬,3,牛 蛇 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2025053,2025054,2025-02-22,2025-02-23,True,5,6,牛 蛇 馬 鷄 豬,牛 蛇 馬 羊 鷄 豬,鼠 虎 兔 羊 豬,鼠 虎 兔 蛇 羊 豬,豬,1,蛇 羊 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2025054,2025055,2025-02-23,2025-02-24,True,5,6,鼠 虎 兔 羊 豬,鼠 虎 兔 蛇 羊 豬,虎 蛇 馬 羊 豬,虎 蛇 馬 羊 狗 豬,虎 羊 豬,3,虎 蛇 羊 豬,4,stored labels not officially authenticated; some are future-dated or undated
+2025055,2025056,2025-02-24,2025-02-25,True,5,6,虎 蛇 馬 羊 豬,虎 蛇 馬 羊 狗 豬,鼠 牛 鷄 狗 豬,鼠 牛 鷄 狗 豬,豬,1,狗 豬,2,stored labels not officially authenticated; some are future-dated or undated
+2025056,2025057,2025-02-25,2025-02-26,True,5,5,鼠 牛 鷄 狗 豬,鼠 牛 鷄 狗 豬,虎 蛇 羊 猴,虎 蛇 羊 猴 狗,,0,狗,1,stored labels not officially authenticated; some are future-dated or undated
+2025058,2025059,2025-02-27,2025-02-28,True,5,5,蛇 羊 猴 鷄 豬,蛇 羊 猴 鷄 豬,牛 虎 龍 馬,牛 虎 龍 馬,,0,,0,stored labels not officially authenticated; some are future-dated or undated
+2025060,2025061,2025-03-01,2025-03-02,True,5,5,牛 蛇 羊 猴 狗,牛 蛇 羊 猴 狗,鼠 虎 兔 羊,鼠 虎 兔 羊 猴,羊,1,羊 猴,2,stored labels not officially authenticated; some are future-dated or undated
+2025062,2025063,2025-03-03,2025-03-04,True,5,6,兔 龍 蛇 馬 猴,兔 龍 蛇 馬 羊 猴,鼠 牛 兔 龍 蛇 鷄,鼠 牛 兔 龍 蛇 羊 鷄,兔 龍 蛇,3,兔 龍 蛇 羊,4,stored labels not officially authenticated; some are future-dated or undated
+2025063,2025064,2025-03-04,2025-03-05,True,6,7,鼠 牛 兔 龍 蛇 鷄,鼠 牛 兔 龍 蛇 羊 鷄,虎 兔 馬 羊 鷄,虎 兔 馬 羊 鷄 豬,兔 鷄,2,兔 羊 鷄,3,stored labels not officially authenticated; some are future-dated or undated
+2025064,2025065,2025-03-05,2025-03-06,True,5,6,虎 兔 馬 羊 鷄,虎 兔 馬 羊 鷄 豬,鼠 牛 虎 龍 蛇 羊,鼠 牛 虎 龍 蛇 馬 羊,虎 羊,2,虎 馬 羊,3,stored labels not officially authenticated; some are future-dated or undated
+2025065,2025066,2025-03-06,2025-03-07,True,6,7,鼠 牛 虎 龍 蛇 羊,鼠 牛 虎 龍 蛇 馬 羊,兔 龍 蛇 猴 鷄,兔 龍 蛇 馬 猴 鷄,龍 蛇,2,龍 蛇 馬,3,stored labels not officially authenticated; some are future-dated or undated
+2025066,2025067,2025-03-07,2025-03-08,True,5,6,兔 龍 蛇 猴 鷄,兔 龍 蛇 馬 猴 鷄,兔 馬 羊 鷄,兔 馬 羊 鷄 狗,兔 鷄,2,兔 馬 鷄,3,stored labels not officially authenticated; some are future-dated or undated
+2025068,2025069,2025-03-09,2025-03-10,True,5,6,鼠 虎 龍 羊 鷄,鼠 虎 龍 羊 鷄 狗,鼠 牛 虎 兔 狗,鼠 牛 虎 兔 狗,鼠 虎,2,鼠 虎 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2025069,2025070,2025-03-10,2025-03-11,True,5,5,鼠 牛 虎 兔 狗,鼠 牛 虎 兔 狗,鼠 虎 蛇 羊 猴 豬,鼠 虎 蛇 羊 猴 豬,鼠 虎,2,鼠 虎,2,stored labels not officially authenticated; some are future-dated or undated
+2025070,2025071,2025-03-11,2025-03-12,True,6,6,鼠 虎 蛇 羊 猴 豬,鼠 虎 蛇 羊 猴 豬,虎 馬 羊 鷄 狗,虎 蛇 馬 羊 鷄 狗,虎 羊,2,虎 蛇 羊,3,stored labels not officially authenticated; some are future-dated or undated
+2025071,2025072,2025-03-12,2025-03-13,True,5,6,虎 馬 羊 鷄 狗,虎 蛇 馬 羊 鷄 狗,龍 蛇 馬 羊 猴 鷄,虎 龍 蛇 馬 羊 猴 鷄,馬 羊 鷄,3,虎 蛇 馬 羊 鷄,5,stored labels not officially authenticated; some are future-dated or undated
+2025072,2025073,2025-03-13,2025-03-14,True,6,7,龍 蛇 馬 羊 猴 鷄,虎 龍 蛇 馬 羊 猴 鷄,馬 羊 猴 鷄 豬,兔 馬 羊 猴 鷄 豬,馬 羊 猴 鷄,4,馬 羊 猴 鷄,4,stored labels not officially authenticated; some are future-dated or undated
+2025073,2025074,2025-03-14,2025-03-15,True,5,6,馬 羊 猴 鷄 豬,兔 馬 羊 猴 鷄 豬,牛 蛇 羊 猴 鷄,牛 蛇 羊 猴 鷄,羊 猴 鷄,3,羊 猴 鷄,3,stored labels not officially authenticated; some are future-dated or undated
+2025074,2025075,2025-03-15,2025-03-16,True,5,5,牛 蛇 羊 猴 鷄,牛 蛇 羊 猴 鷄,鼠 牛 蛇 猴 狗 豬,鼠 牛 蛇 猴 鷄 狗 豬,牛 蛇 猴,3,牛 蛇 猴 鷄,4,stored labels not officially authenticated; some are future-dated or undated
+2025075,2025076,2025-03-16,2025-03-17,True,6,7,鼠 牛 蛇 猴 狗 豬,鼠 牛 蛇 猴 鷄 狗 豬,虎 龍 羊 猴,虎 兔 龍 羊 猴,猴,1,猴,1,stored labels not officially authenticated; some are future-dated or undated
+2025078,2025079,2025-03-19,2025-03-20,True,5,6,鼠 兔 龍 羊 狗,鼠 虎 兔 龍 羊 狗,牛 虎 鷄 狗,牛 虎 猴 鷄 狗,狗,1,虎 狗,2,stored labels not officially authenticated; some are future-dated or undated
+2025080,2025081,2025-03-21,2025-03-22,True,5,6,牛 兔 龍 狗 豬,牛 兔 龍 馬 狗 豬,鼠 虎 兔 馬 鷄 狗,鼠 虎 兔 龍 馬 鷄 狗,兔 狗,2,兔 龍 馬 狗,4,stored labels not officially authenticated; some are future-dated or undated
+2025081,2025082,2025-03-22,2025-03-23,True,6,7,鼠 虎 兔 馬 鷄 狗,鼠 虎 兔 龍 馬 鷄 狗,虎 馬 羊 猴 鷄,虎 馬 羊 猴 鷄,虎 馬 鷄,3,虎 馬 鷄,3,stored labels not officially authenticated; some are future-dated or undated
+2025082,2025083,2025-03-23,2025-03-24,True,5,5,虎 馬 羊 猴 鷄,虎 馬 羊 猴 鷄,鼠 虎 羊 猴 鷄,鼠 虎 羊 猴 鷄,虎 羊 猴 鷄,4,虎 羊 猴 鷄,4,stored labels not officially authenticated; some are future-dated or undated
+2025083,2025084,2025-03-24,2025-03-25,True,5,5,鼠 虎 羊 猴 鷄,鼠 虎 羊 猴 鷄,牛 虎 龍 馬 羊 鷄,牛 虎 龍 馬 羊 鷄 狗,虎 羊 鷄,3,虎 羊 鷄,3,stored labels not officially authenticated; some are future-dated or undated
+2025084,2025085,2025-03-25,2025-03-26,True,6,7,牛 虎 龍 馬 羊 鷄,牛 虎 龍 馬 羊 鷄 狗,鼠 龍 狗 豬,鼠 龍 羊 狗 豬,龍,1,龍 羊 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2025087,2025088,2025-03-28,2025-03-29,True,5,5,鼠 牛 虎 兔 龍,鼠 牛 虎 兔 龍,兔 龍 羊 猴 鷄,兔 龍 羊 猴 鷄,兔 龍,2,兔 龍,2,stored labels not officially authenticated; some are future-dated or undated
+2025088,2025089,2025-03-29,2025-03-30,True,5,5,兔 龍 羊 猴 鷄,兔 龍 羊 猴 鷄,兔 蛇 鷄 豬,兔 龍 蛇 鷄 豬,兔 鷄,2,兔 龍 鷄,3,stored labels not officially authenticated; some are future-dated or undated
+2025090,2025091,2025-03-31,2025-04-01,True,6,6,鼠 牛 龍 馬 羊 豬,鼠 牛 龍 馬 羊 豬,馬 羊 狗 豬,虎 馬 羊 狗 豬,馬 羊 豬,3,馬 羊 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2025092,2025093,2025-04-02,2025-04-03,True,5,5,虎 兔 馬 羊 狗,虎 兔 馬 羊 狗,虎 兔 羊 猴 鷄,虎 兔 羊 猴 鷄,虎 兔 羊,3,虎 兔 羊,3,stored labels not officially authenticated; some are future-dated or undated
+2025093,2025094,2025-04-03,2025-04-04,True,5,5,虎 兔 羊 猴 鷄,虎 兔 羊 猴 鷄,兔 蛇 羊 豬,兔 蛇 羊 鷄 豬,兔 羊,2,兔 羊 鷄,3,stored labels not officially authenticated; some are future-dated or undated
+2025096,2025097,2025-04-06,2025-04-07,True,5,5,鼠 牛 虎 蛇 猴,鼠 牛 虎 蛇 猴,虎 龍 蛇 馬 羊 狗,虎 龍 蛇 馬 羊 狗 豬,虎 蛇,2,虎 蛇,2,stored labels not officially authenticated; some are future-dated or undated
+2025097,2025098,2025-04-07,2025-04-08,True,6,7,虎 龍 蛇 馬 羊 狗,虎 龍 蛇 馬 羊 狗 豬,鼠 兔 鷄 狗 豬,鼠 兔 鷄 狗 豬,狗,1,狗 豬,2,stored labels not officially authenticated; some are future-dated or undated
+2025098,2025099,2025-04-08,2025-04-09,True,5,5,鼠 兔 鷄 狗 豬,鼠 兔 鷄 狗 豬,鼠 龍 蛇 猴 豬,鼠 龍 蛇 猴 狗 豬,鼠 豬,2,鼠 狗 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2025099,2025100,2025-04-09,2025-04-10,True,5,6,鼠 龍 蛇 猴 豬,鼠 龍 蛇 猴 狗 豬,牛 兔 蛇 猴 狗 豬,鼠 牛 兔 蛇 猴 狗 豬,蛇 猴 豬,3,鼠 蛇 猴 狗 豬,5,stored labels not officially authenticated; some are future-dated or undated
+2025100,2025101,2025-04-10,2025-04-11,True,6,7,牛 兔 蛇 猴 狗 豬,鼠 牛 兔 蛇 猴 狗 豬,鼠 蛇 馬 狗,鼠 蛇 馬 狗,蛇 狗,2,鼠 蛇 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2025102,2025103,2025-04-12,2025-04-13,True,6,7,鼠 虎 馬 羊 鷄 豬,鼠 虎 龍 馬 羊 鷄 豬,鼠 虎 兔 蛇,鼠 虎 兔 蛇 狗,鼠 虎,2,鼠 虎,2,stored labels not officially authenticated; some are future-dated or undated
+2025105,2025106,2025-04-15,2025-04-16,True,5,6,鼠 虎 蛇 馬 豬,鼠 虎 龍 蛇 馬 豬,鼠 羊 猴 鷄 狗,鼠 羊 猴 鷄 狗,鼠,1,鼠,1,stored labels not officially authenticated; some are future-dated or undated
+2025106,2025107,2025-04-16,2025-04-17,True,5,5,鼠 羊 猴 鷄 狗,鼠 羊 猴 鷄 狗,鼠 兔 馬 鷄 狗,鼠 兔 馬 猴 鷄 狗,鼠 鷄 狗,3,鼠 猴 鷄 狗,4,stored labels not officially authenticated; some are future-dated or undated
+2025107,2025108,2025-04-17,2025-04-18,True,5,6,鼠 兔 馬 鷄 狗,鼠 兔 馬 猴 鷄 狗,虎 兔 蛇 狗,虎 兔 蛇 狗,兔 狗,2,兔 狗,2,stored labels not officially authenticated; some are future-dated or undated
+2025109,2025110,2025-04-19,2025-04-20,True,6,7,鼠 牛 虎 羊 狗 豬,鼠 牛 虎 兔 羊 狗 豬,鼠 兔 龍 猴 狗 豬,鼠 兔 龍 羊 猴 狗 豬,鼠 狗 豬,3,鼠 兔 羊 狗 豬,5,stored labels not officially authenticated; some are future-dated or undated
+2025110,2025111,2025-04-20,2025-04-21,True,6,7,鼠 兔 龍 猴 狗 豬,鼠 兔 龍 羊 猴 狗 豬,牛 虎 龍 蛇 馬,牛 虎 龍 蛇 馬 鷄,龍,1,龍,1,stored labels not officially authenticated; some are future-dated or undated
+2025111,2025112,2025-04-21,2025-04-22,True,5,6,牛 虎 龍 蛇 馬,牛 虎 龍 蛇 馬 鷄,鼠 虎 兔 龍 馬 豬,鼠 虎 兔 龍 馬 鷄 豬,虎 龍 馬,3,虎 龍 馬 鷄,4,stored labels not officially authenticated; some are future-dated or undated
+2025112,2025113,2025-04-22,2025-04-23,True,6,7,鼠 虎 兔 龍 馬 豬,鼠 虎 兔 龍 馬 鷄 豬,兔 龍 鷄 豬,兔 龍 猴 鷄 豬,兔 龍 豬,3,兔 龍 鷄 豬,4,stored labels not officially authenticated; some are future-dated or undated
+2025114,2025115,2025-04-24,2025-04-25,True,5,6,鼠 牛 兔 猴 鷄,鼠 牛 兔 龍 猴 鷄,虎 龍 猴 鷄 豬,虎 兔 龍 猴 鷄 豬,猴 鷄,2,兔 龍 猴 鷄,4,stored labels not officially authenticated; some are future-dated or undated
+2025115,2025116,2025-04-25,2025-04-26,True,5,6,虎 龍 猴 鷄 豬,虎 兔 龍 猴 鷄 豬,虎 馬 羊 猴 豬,虎 馬 羊 猴 豬,虎 猴 豬,3,虎 猴 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2025116,2025117,2025-04-26,2025-04-27,True,5,5,虎 馬 羊 猴 豬,虎 馬 羊 猴 豬,鼠 虎 猴 鷄,鼠 虎 羊 猴 鷄,虎 猴,2,虎 羊 猴,3,stored labels not officially authenticated; some are future-dated or undated
+2025118,2025119,2025-04-28,2025-04-29,True,5,6,鼠 兔 羊 猴 豬,鼠 兔 馬 羊 猴 豬,鼠 蛇 猴 鷄 豬,鼠 龍 蛇 猴 鷄 豬,鼠 猴 豬,3,鼠 猴 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2025119,2025120,2025-04-29,2025-04-30,True,5,6,鼠 蛇 猴 鷄 豬,鼠 龍 蛇 猴 鷄 豬,鼠 牛 蛇 羊 豬,鼠 牛 虎 蛇 羊 豬,鼠 蛇 豬,3,鼠 蛇 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2025120,2025121,2025-04-30,2025-05-01,True,5,6,鼠 牛 蛇 羊 豬,鼠 牛 虎 蛇 羊 豬,兔 蛇 羊 猴 豬,兔 蛇 馬 羊 猴 豬,蛇 羊 豬,3,蛇 羊 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2025121,2025122,2025-05-01,2025-05-02,True,5,6,兔 蛇 羊 猴 豬,兔 蛇 馬 羊 猴 豬,兔 龍 羊 猴 豬,兔 龍 羊 猴 鷄 豬,兔 羊 猴 豬,4,兔 羊 猴 豬,4,stored labels not officially authenticated; some are future-dated or undated
+2025122,2025123,2025-05-02,2025-05-03,True,5,6,兔 龍 羊 猴 豬,兔 龍 羊 猴 鷄 豬,鼠 虎 蛇 馬 鷄,鼠 虎 蛇 馬 鷄,,0,鷄,1,stored labels not officially authenticated; some are future-dated or undated
+2025123,2025124,2025-05-03,2025-05-04,True,5,5,鼠 虎 蛇 馬 鷄,鼠 虎 蛇 馬 鷄,鼠 牛 兔 龍 鷄 豬,鼠 牛 兔 龍 猴 鷄 豬,鼠 鷄,2,鼠 鷄,2,stored labels not officially authenticated; some are future-dated or undated
+2025124,2025125,2025-05-04,2025-05-05,True,6,7,鼠 牛 兔 龍 鷄 豬,鼠 牛 兔 龍 猴 鷄 豬,鼠 虎 蛇 狗 豬,鼠 虎 蛇 狗 豬,鼠 豬,2,鼠 豬,2,stored labels not officially authenticated; some are future-dated or undated
+2025125,2025126,2025-05-05,2025-05-06,True,5,5,鼠 虎 蛇 狗 豬,鼠 虎 蛇 狗 豬,牛 虎 兔 蛇 猴 豬,牛 虎 兔 龍 蛇 猴 豬,虎 蛇 豬,3,虎 蛇 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2025126,2025127,2025-05-06,2025-05-07,True,6,7,牛 虎 兔 蛇 猴 豬,牛 虎 兔 龍 蛇 猴 豬,虎 羊 猴 鷄 狗,虎 蛇 羊 猴 鷄 狗,虎 猴,2,虎 蛇 猴,3,stored labels not officially authenticated; some are future-dated or undated
+2025127,2025128,2025-05-07,2025-05-08,True,5,6,虎 羊 猴 鷄 狗,虎 蛇 羊 猴 鷄 狗,鼠 虎 龍 鷄 豬,鼠 虎 龍 蛇 鷄 豬,虎 鷄,2,虎 蛇 鷄,3,stored labels not officially authenticated; some are future-dated or undated
+2025128,2025129,2025-05-08,2025-05-09,True,5,6,鼠 虎 龍 鷄 豬,鼠 虎 龍 蛇 鷄 豬,鼠 蛇 猴 鷄 狗 豬,鼠 虎 蛇 猴 鷄 狗 豬,鼠 鷄 豬,3,鼠 虎 蛇 鷄 豬,5,stored labels not officially authenticated; some are future-dated or undated
+2025129,2025130,2025-05-09,2025-05-10,True,6,7,鼠 蛇 猴 鷄 狗 豬,鼠 虎 蛇 猴 鷄 狗 豬,鼠 虎 猴 鷄 狗,鼠 虎 羊 猴 鷄 狗,鼠 猴 鷄 狗,4,鼠 虎 猴 鷄 狗,5,stored labels not officially authenticated; some are future-dated or undated
+2025130,2025131,2025-05-10,2025-05-11,True,5,6,鼠 虎 猴 鷄 狗,鼠 虎 羊 猴 鷄 狗,鼠 虎 蛇 馬 狗,鼠 虎 蛇 馬 羊 狗,鼠 虎 狗,3,鼠 虎 羊 狗,4,stored labels not officially authenticated; some are future-dated or undated
+2025131,2025132,2025-05-11,2025-05-12,True,5,6,鼠 虎 蛇 馬 狗,鼠 虎 蛇 馬 羊 狗,鼠 兔 龍 馬 羊 猴,鼠 兔 龍 馬 羊 猴,鼠 馬,2,鼠 馬 羊,3,stored labels not officially authenticated; some are future-dated or undated
+2025132,2025133,2025-05-12,2025-05-13,True,6,6,鼠 兔 龍 馬 羊 猴,鼠 兔 龍 馬 羊 猴,虎 兔 龍 蛇 鷄,虎 兔 龍 蛇 猴 鷄,兔 龍,2,兔 龍 猴,3,stored labels not officially authenticated; some are future-dated or undated
+2025133,2025134,2025-05-13,2025-05-14,True,5,6,虎 兔 龍 蛇 鷄,虎 兔 龍 蛇 猴 鷄,鼠 虎 兔 龍 羊 猴,鼠 虎 兔 龍 羊 猴,虎 兔 龍,3,虎 兔 龍 猴,4,stored labels not officially authenticated; some are future-dated or undated
+2025134,2025135,2025-05-14,2025-05-15,True,6,6,鼠 虎 兔 龍 羊 猴,鼠 虎 兔 龍 羊 猴,兔 蛇 猴 鷄 狗,兔 蛇 猴 鷄 狗,兔 猴,2,兔 猴,2,stored labels not officially authenticated; some are future-dated or undated
+2025135,2025136,2025-05-15,2025-05-16,True,5,5,兔 蛇 猴 鷄 狗,兔 蛇 猴 鷄 狗,龍 蛇 羊 鷄 豬,龍 蛇 羊 鷄 豬,蛇 鷄,2,蛇 鷄,2,stored labels not officially authenticated; some are future-dated or undated
+2025136,2025137,2025-05-16,2025-05-17,True,5,5,龍 蛇 羊 鷄 豬,龍 蛇 羊 鷄 豬,兔 蛇 馬 羊 猴 鷄,兔 蛇 馬 羊 猴 鷄,蛇 羊 鷄,3,蛇 羊 鷄,3,stored labels not officially authenticated; some are future-dated or undated
+2025137,2025138,2025-05-17,2025-05-18,True,6,6,兔 蛇 馬 羊 猴 鷄,兔 蛇 馬 羊 猴 鷄,牛 兔 羊 狗,牛 兔 羊 狗,兔 羊,2,兔 羊,2,stored labels not officially authenticated; some are future-dated or undated
+2025139,2025140,2025-05-19,2025-05-20,True,5,5,鼠 兔 龍 羊 鷄,鼠 兔 龍 羊 鷄,牛 兔 龍 猴 鷄 豬,牛 兔 龍 羊 猴 鷄 豬,兔 龍 鷄,3,兔 龍 羊 鷄,4,stored labels not officially authenticated; some are future-dated or undated
+2025140,2025141,2025-05-20,2025-05-21,True,6,7,牛 兔 龍 猴 鷄 豬,牛 兔 龍 羊 猴 鷄 豬,鼠 兔 猴 豬,鼠 兔 蛇 猴 豬,兔 猴 豬,3,兔 猴 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2025142,2025143,2025-05-22,2025-05-23,True,5,5,鼠 牛 羊 鷄 狗,鼠 牛 羊 鷄 狗,牛 兔 龍 馬 豬,牛 兔 龍 馬 猴 豬,牛,1,牛,1,stored labels not officially authenticated; some are future-dated or undated
+2025143,2025144,2025-05-23,2025-05-24,True,5,6,牛 兔 龍 馬 豬,牛 兔 龍 馬 猴 豬,牛 蛇 馬 猴 豬,牛 蛇 馬 猴 豬,牛 馬 豬,3,牛 馬 猴 豬,4,stored labels not officially authenticated; some are future-dated or undated
+2025144,2025145,2025-05-24,2025-05-25,True,5,5,牛 蛇 馬 猴 豬,牛 蛇 馬 猴 豬,鼠 牛 虎 蛇 猴,鼠 牛 虎 蛇 猴,牛 蛇 猴,3,牛 蛇 猴,3,stored labels not officially authenticated; some are future-dated or undated
+2025145,2025146,2025-05-25,2025-05-26,True,5,5,鼠 牛 虎 蛇 猴,鼠 牛 虎 蛇 猴,牛 兔 蛇 馬 羊,牛 兔 龍 蛇 馬 羊,牛 蛇,2,牛 蛇,2,stored labels not officially authenticated; some are future-dated or undated
+2025146,2025147,2025-05-26,2025-05-27,True,5,6,牛 兔 蛇 馬 羊,牛 兔 龍 蛇 馬 羊,龍 羊 豬,龍 羊 狗 豬,羊,1,龍 羊,2,stored labels not officially authenticated; some are future-dated or undated
+2025148,2025149,2025-05-28,2025-05-29,True,6,6,牛 龍 馬 鷄 狗 豬,牛 龍 馬 鷄 狗 豬,牛 兔 蛇 狗 豬,牛 兔 蛇 狗 豬,牛 狗 豬,3,牛 狗 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2025149,2025150,2025-05-29,2025-05-30,True,5,5,牛 兔 蛇 狗 豬,牛 兔 蛇 狗 豬,鼠 馬 鷄 豬,鼠 虎 馬 鷄 豬,豬,1,豬,1,stored labels not officially authenticated; some are future-dated or undated
+2025151,2025152,2025-05-31,2025-06-01,True,5,5,牛 兔 龍 蛇 羊,牛 兔 龍 蛇 羊,牛 馬 羊 猴 鷄,牛 馬 羊 猴 鷄,牛 羊,2,牛 羊,2,stored labels not officially authenticated; some are future-dated or undated
+2025152,2025153,2025-06-01,2025-06-02,True,5,5,牛 馬 羊 猴 鷄,牛 馬 羊 猴 鷄,鼠 蛇 羊 鷄 狗,鼠 蛇 羊 鷄 狗 豬,羊 鷄,2,羊 鷄,2,stored labels not officially authenticated; some are future-dated or undated
+2025153,2025154,2025-06-02,2025-06-03,True,5,6,鼠 蛇 羊 鷄 狗,鼠 蛇 羊 鷄 狗 豬,鼠 蛇 羊 鷄,鼠 龍 蛇 羊 鷄,鼠 蛇 羊 鷄,4,鼠 蛇 羊 鷄,4,stored labels not officially authenticated; some are future-dated or undated
+2025155,2025156,2025-06-04,2025-06-05,True,6,6,鼠 蛇 馬 猴 鷄 狗,鼠 蛇 馬 猴 鷄 狗,牛 虎 兔 龍 蛇 狗,鼠 牛 虎 兔 龍 蛇 狗,蛇 狗,2,鼠 蛇 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2025156,2025157,2025-06-05,2025-06-06,True,6,7,牛 虎 兔 龍 蛇 狗,鼠 牛 虎 兔 龍 蛇 狗,牛 虎 兔 蛇 馬,牛 虎 兔 蛇 馬 羊,牛 虎 兔 蛇,4,牛 虎 兔 蛇,4,stored labels not officially authenticated; some are future-dated or undated
+2025157,2025158,2025-06-06,2025-06-07,True,5,6,牛 虎 兔 蛇 馬,牛 虎 兔 蛇 馬 羊,鼠 牛 虎 兔 馬 鷄,鼠 牛 虎 兔 馬 鷄,牛 虎 兔 馬,4,牛 虎 兔 馬,4,stored labels not officially authenticated; some are future-dated or undated
+2025158,2025159,2025-06-07,2025-06-08,True,6,6,鼠 牛 虎 兔 馬 鷄,鼠 牛 虎 兔 馬 鷄,馬 羊 猴 鷄 狗,馬 羊 猴 鷄 狗 豬,馬 鷄,2,馬 鷄,2,stored labels not officially authenticated; some are future-dated or undated
+2025159,2025160,2025-06-08,2025-06-09,True,5,6,馬 羊 猴 鷄 狗,馬 羊 猴 鷄 狗 豬,鼠 虎 羊 猴 狗,鼠 虎 羊 猴 狗,羊 猴 狗,3,羊 猴 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2025160,2025161,2025-06-09,2025-06-10,True,5,5,鼠 虎 羊 猴 狗,鼠 虎 羊 猴 狗,鼠 牛 龍 蛇 狗,鼠 牛 虎 龍 蛇 狗,鼠 狗,2,鼠 虎 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2025161,2025162,2025-06-10,2025-06-11,True,5,6,鼠 牛 龍 蛇 狗,鼠 牛 虎 龍 蛇 狗,兔 龍 馬 猴,兔 龍 蛇 馬 猴,龍,1,龍 蛇,2,stored labels not officially authenticated; some are future-dated or undated
+2025163,2025164,2025-06-12,2025-06-13,True,6,7,鼠 牛 龍 猴 狗 豬,鼠 牛 龍 羊 猴 狗 豬,兔 龍 猴 狗,兔 龍 蛇 猴 狗,龍 猴 狗,3,龍 猴 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2025165,2025166,2025-06-14,2025-06-15,True,5,5,鼠 牛 蛇 羊 狗,鼠 牛 蛇 羊 狗,鼠 虎 龍,鼠 牛 虎 龍,鼠,1,鼠 牛,2,stored labels not officially authenticated; some are future-dated or undated
+2025168,2025169,2025-06-17,2025-06-18,True,5,5,虎 兔 蛇 鷄 豬,虎 兔 蛇 鷄 豬,牛 龍 羊 狗 豬,牛 龍 羊 狗 豬,豬,1,豬,1,stored labels not officially authenticated; some are future-dated or undated
+2025169,2025170,2025-06-18,2025-06-19,True,5,5,牛 龍 羊 狗 豬,牛 龍 羊 狗 豬,馬 猴 狗 豬,馬 猴 鷄 狗 豬,狗 豬,2,狗 豬,2,stored labels not officially authenticated; some are future-dated or undated
+2025171,2025172,2025-06-20,2025-06-21,True,5,5,虎 兔 馬 羊 豬,虎 兔 馬 羊 豬,虎 兔 龍,虎 兔 龍 馬,虎 兔,2,虎 兔 馬,3,stored labels not officially authenticated; some are future-dated or undated
+2025173,2025174,2025-06-22,2025-06-23,True,5,6,鼠 牛 虎 猴 狗,鼠 牛 虎 龍 猴 狗,馬 羊 猴 狗,兔 馬 羊 猴 狗,猴 狗,2,猴 狗,2,stored labels not officially authenticated; some are future-dated or undated
+2025175,2025176,2025-06-24,2025-06-25,True,5,6,牛 兔 蛇 馬 狗,鼠 牛 兔 蛇 馬 狗,牛 虎 馬 猴,牛 虎 馬 猴,牛 馬,2,牛 馬,2,stored labels not officially authenticated; some are future-dated or undated
+2025177,2025178,2025-06-26,2025-06-27,True,6,7,鼠 牛 蛇 羊 猴 豬,鼠 牛 虎 蛇 羊 猴 豬,鼠 蛇 狗 豬,鼠 兔 蛇 狗 豬,鼠 蛇 豬,3,鼠 蛇 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2025180,2025181,2025-06-29,2025-06-30,True,5,5,牛 虎 龍 蛇 豬,牛 虎 龍 蛇 豬,虎 兔 龍 蛇 猴 鷄,虎 兔 龍 蛇 羊 猴 鷄,虎 龍 蛇,3,虎 龍 蛇,3,stored labels not officially authenticated; some are future-dated or undated
+2025181,2025182,2025-06-30,2025-07-01,True,6,7,虎 兔 龍 蛇 猴 鷄,虎 兔 龍 蛇 羊 猴 鷄,鼠 兔 蛇 猴 鷄,鼠 兔 蛇 猴 鷄,兔 蛇 猴 鷄,4,兔 蛇 猴 鷄,4,stored labels not officially authenticated; some are future-dated or undated
+2025182,2025183,2025-07-01,2025-07-02,True,5,5,鼠 兔 蛇 猴 鷄,鼠 兔 蛇 猴 鷄,虎 兔 龍 馬 鷄 豬,虎 兔 龍 馬 鷄 豬,兔 鷄,2,兔 鷄,2,stored labels not officially authenticated; some are future-dated or undated
+2025183,2025184,2025-07-02,2025-07-03,True,6,6,虎 兔 龍 馬 鷄 豬,虎 兔 龍 馬 鷄 豬,鼠 羊 狗,鼠 虎 羊 狗,,0,虎,1,stored labels not officially authenticated; some are future-dated or undated
+2025185,2025186,2025-07-04,2025-07-05,True,6,6,牛 虎 蛇 羊 猴 鷄,牛 虎 蛇 羊 猴 鷄,牛 虎 蛇 猴 鷄 狗,牛 虎 蛇 猴 鷄 狗,牛 虎 蛇 猴 鷄,5,牛 虎 蛇 猴 鷄,5,stored labels not officially authenticated; some are future-dated or undated
+2025186,2025187,2025-07-05,2025-07-06,True,6,6,牛 虎 蛇 猴 鷄 狗,牛 虎 蛇 猴 鷄 狗,鼠 虎 龍 豬,鼠 虎 龍 鷄 豬,虎,1,虎 鷄,2,stored labels not officially authenticated; some are future-dated or undated
+2025188,2025189,2025-07-07,2025-07-08,True,5,5,兔 蛇 羊 狗 豬,兔 蛇 羊 狗 豬,牛 兔 馬 羊,牛 兔 馬 羊,兔 羊,2,兔 羊,2,stored labels not officially authenticated; some are future-dated or undated
+2025191,2025192,2025-07-10,2025-07-11,True,6,6,鼠 牛 虎 蛇 馬 鷄,鼠 牛 虎 蛇 馬 鷄,兔 猴 狗 豬,兔 猴 鷄 狗 豬,,0,鷄,1,stored labels not officially authenticated; some are future-dated or undated
+2025194,2025195,2025-07-13,2025-07-14,True,5,6,鼠 兔 羊 猴 豬,鼠 牛 兔 羊 猴 豬,鼠 兔 馬 猴 狗,鼠 兔 蛇 馬 猴 狗,鼠 兔 猴,3,鼠 兔 猴,3,stored labels not officially authenticated; some are future-dated or undated
+2025195,2025196,2025-07-14,2025-07-15,True,5,6,鼠 兔 馬 猴 狗,鼠 兔 蛇 馬 猴 狗,兔 馬 鷄 豬,兔 龍 馬 鷄 豬,兔 馬,2,兔 馬,2,stored labels not officially authenticated; some are future-dated or undated
+2025197,2025198,2025-07-16,2025-07-17,True,5,5,兔 蛇 馬 猴 豬,兔 蛇 馬 猴 豬,兔 鷄 豬,兔 鷄 豬,兔 豬,2,兔 豬,2,stored labels not officially authenticated; some are future-dated or undated
+2025199,2025200,2025-07-18,2025-07-19,True,5,6,牛 蛇 羊 鷄 狗,牛 蛇 羊 猴 鷄 狗,鼠 牛 兔 羊 猴 鷄,鼠 牛 兔 羊 猴 鷄,牛 羊 鷄,3,牛 羊 猴 鷄,4,stored labels not officially authenticated; some are future-dated or undated
+2025200,2025201,2025-07-19,2025-07-20,True,6,6,鼠 牛 兔 羊 猴 鷄,鼠 牛 兔 羊 猴 鷄,鼠 牛 蛇 猴,鼠 牛 蛇 羊 猴,鼠 牛 猴,3,鼠 牛 羊 猴,4,stored labels not officially authenticated; some are future-dated or undated
+2025203,2025204,2025-07-22,2025-07-23,True,5,6,兔 馬 羊 猴 狗,鼠 兔 馬 羊 猴 狗,鼠 牛 兔 馬 羊 豬,鼠 牛 兔 馬 羊 豬,兔 馬 羊,3,鼠 兔 馬 羊,4,stored labels not officially authenticated; some are future-dated or undated
+2025204,2025205,2025-07-23,2025-07-24,True,6,6,鼠 牛 兔 馬 羊 豬,鼠 牛 兔 馬 羊 豬,鼠 虎 蛇 馬 羊,鼠 虎 蛇 馬 羊,鼠 馬 羊,3,鼠 馬 羊,3,stored labels not officially authenticated; some are future-dated or undated
+2025205,2025206,2025-07-24,2025-07-25,True,5,5,鼠 虎 蛇 馬 羊,鼠 虎 蛇 馬 羊,虎 兔 羊 狗 豬,虎 兔 羊 猴 狗 豬,虎 羊,2,虎 羊,2,stored labels not officially authenticated; some are future-dated or undated
+2025206,2025207,2025-07-25,2025-07-26,True,5,6,虎 兔 羊 狗 豬,虎 兔 羊 猴 狗 豬,鼠 兔 蛇 鷄,鼠 兔 蛇 馬 鷄,兔,1,兔,1,stored labels not officially authenticated; some are future-dated or undated
+2025212,2025213,2025-07-31,2025-08-01,True,5,6,牛 蛇 馬 羊 狗,鼠 牛 蛇 馬 羊 狗,兔 龍 馬 羊 猴 豬,兔 龍 馬 羊 猴 豬,馬 羊,2,馬 羊,2,stored labels not officially authenticated; some are future-dated or undated
+2025213,2025214,2025-08-01,2025-08-02,True,6,6,兔 龍 馬 羊 猴 豬,兔 龍 馬 羊 猴 豬,虎 龍 蛇 馬 猴 豬,虎 兔 龍 蛇 馬 猴 豬,龍 馬 猴 豬,4,兔 龍 馬 猴 豬,5,stored labels not officially authenticated; some are future-dated or undated
+2025214,2025215,2025-08-02,2025-08-03,True,6,7,虎 龍 蛇 馬 猴 豬,虎 兔 龍 蛇 馬 猴 豬,兔 蛇 馬 羊 鷄 豬,兔 蛇 馬 羊 鷄 豬,蛇 馬 豬,3,兔 蛇 馬 豬,4,stored labels not officially authenticated; some are future-dated or undated
+2025215,2025216,2025-08-03,2025-08-04,True,6,6,兔 蛇 馬 羊 鷄 豬,兔 蛇 馬 羊 鷄 豬,牛 馬 猴 狗 豬,牛 馬 羊 猴 狗 豬,馬 豬,2,馬 羊 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2025216,2025217,2025-08-04,2025-08-05,True,5,6,牛 馬 猴 狗 豬,牛 馬 羊 猴 狗 豬,鼠 兔 蛇 羊 狗,鼠 兔 蛇 羊 猴 狗,狗,1,羊 猴 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2025217,2025218,2025-08-05,2025-08-06,True,5,6,鼠 兔 蛇 羊 狗,鼠 兔 蛇 羊 猴 狗,龍 馬 猴 狗,龍 馬 羊 猴 狗,狗,1,羊 猴 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2025219,2025220,2025-08-07,2025-08-08,True,5,6,牛 虎 蛇 羊 猴,牛 虎 蛇 羊 猴 鷄,虎 龍 羊 猴 豬,虎 龍 羊 猴 狗 豬,虎 羊 猴,3,虎 羊 猴,3,stored labels not officially authenticated; some are future-dated or undated
+2025220,2025221,2025-08-08,2025-08-09,True,5,6,虎 龍 羊 猴 豬,虎 龍 羊 猴 狗 豬,兔 蛇 馬 羊 猴,兔 蛇 馬 羊 猴 狗,羊 猴,2,羊 猴 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2025221,2025222,2025-08-09,2025-08-10,True,5,6,兔 蛇 馬 羊 猴,兔 蛇 馬 羊 猴 狗,牛 虎 蛇 猴 鷄,牛 虎 蛇 猴 鷄 豬,蛇 猴,2,蛇 猴,2,stored labels not officially authenticated; some are future-dated or undated
+2025222,2025223,2025-08-10,2025-08-11,True,5,6,牛 虎 蛇 猴 鷄,牛 虎 蛇 猴 鷄 豬,牛 馬 猴 狗 豬,牛 蛇 馬 猴 狗 豬,牛 猴,2,牛 蛇 猴 豬,4,stored labels not officially authenticated; some are future-dated or undated
+2025223,2025224,2025-08-11,2025-08-12,True,5,6,牛 馬 猴 狗 豬,牛 蛇 馬 猴 狗 豬,蛇 鷄 豬,虎 蛇 鷄 豬,豬,1,蛇 豬,2,stored labels not officially authenticated; some are future-dated or undated
+2025225,2025226,2025-08-13,2025-08-14,True,5,5,蛇 馬 羊 鷄 狗,蛇 馬 羊 鷄 狗,鼠 兔 龍 蛇 豬,鼠 兔 龍 蛇 豬,蛇,1,蛇,1,stored labels not officially authenticated; some are future-dated or undated
+2025226,2025227,2025-08-14,2025-08-15,True,5,5,鼠 兔 龍 蛇 豬,鼠 兔 龍 蛇 豬,虎 兔 羊 豬,虎 兔 羊 豬,兔 豬,2,兔 豬,2,stored labels not officially authenticated; some are future-dated or undated
+2025228,2025229,2025-08-16,2025-08-17,True,5,6,虎 龍 猴 鷄 狗,虎 兔 龍 猴 鷄 狗,鼠 牛 虎 馬,鼠 牛 虎 龍 馬,虎,1,虎 龍,2,stored labels not officially authenticated; some are future-dated or undated
+2025230,2025231,2025-08-18,2025-08-19,True,5,5,兔 蛇 馬 猴 狗,兔 蛇 馬 猴 狗,牛 虎 羊 狗 豬,牛 虎 龍 羊 狗 豬,狗,1,狗,1,stored labels not officially authenticated; some are future-dated or undated
+2025231,2025232,2025-08-19,2025-08-20,True,5,6,牛 虎 羊 狗 豬,牛 虎 龍 羊 狗 豬,鼠 虎 蛇 羊 狗 豬,鼠 虎 蛇 羊 狗 豬,虎 羊 狗 豬,4,虎 羊 狗 豬,4,stored labels not officially authenticated; some are future-dated or undated
+2025232,2025233,2025-08-20,2025-08-21,True,6,6,鼠 虎 蛇 羊 狗 豬,鼠 虎 蛇 羊 狗 豬,鼠 牛 兔 鷄 豬,鼠 牛 兔 蛇 鷄 豬,鼠 豬,2,鼠 蛇 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2025233,2025234,2025-08-21,2025-08-22,True,5,6,鼠 牛 兔 鷄 豬,鼠 牛 兔 蛇 鷄 豬,鼠 虎 龍 羊 豬,鼠 虎 龍 蛇 羊 豬,鼠 豬,2,鼠 蛇 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2025234,2025235,2025-08-22,2025-08-23,True,5,6,鼠 虎 龍 羊 豬,鼠 虎 龍 蛇 羊 豬,龍 蛇 馬 鷄 豬,鼠 龍 蛇 馬 鷄 豬,龍 豬,2,鼠 龍 蛇 豬,4,stored labels not officially authenticated; some are future-dated or undated
+2025235,2025236,2025-08-23,2025-08-24,True,5,6,龍 蛇 馬 鷄 豬,鼠 龍 蛇 馬 鷄 豬,鼠 蛇 猴 鷄,鼠 兔 蛇 猴 鷄,蛇 鷄,2,鼠 蛇 鷄,3,stored labels not officially authenticated; some are future-dated or undated
+2025238,2025239,2025-08-26,2025-08-27,True,5,5,兔 馬 猴 鷄 豬,兔 馬 猴 鷄 豬,牛 蛇 馬,牛 虎 蛇 馬,馬,1,馬,1,stored labels not officially authenticated; some are future-dated or undated
+2025240,2025241,2025-08-28,2025-08-29,True,6,6,鼠 虎 蛇 馬 猴 鷄,鼠 虎 蛇 馬 猴 鷄,牛 龍 羊 猴 鷄 豬,牛 龍 蛇 羊 猴 鷄 豬,猴 鷄,2,蛇 猴 鷄,3,stored labels not officially authenticated; some are future-dated or undated
+2025241,2025242,2025-08-29,2025-08-30,True,6,7,牛 龍 羊 猴 鷄 豬,牛 龍 蛇 羊 猴 鷄 豬,牛 龍 猴 鷄 豬,牛 龍 猴 鷄 豬,牛 龍 猴 鷄 豬,5,牛 龍 猴 鷄 豬,5,stored labels not officially authenticated; some are future-dated or undated
+2025242,2025243,2025-08-30,2025-08-31,True,5,5,牛 龍 猴 鷄 豬,牛 龍 猴 鷄 豬,鼠 虎 兔 羊,鼠 虎 兔 羊 狗,,0,,0,stored labels not officially authenticated; some are future-dated or undated
+2025244,2025245,2025-09-01,2025-09-02,True,5,5,虎 蛇 馬 猴 豬,虎 蛇 馬 猴 豬,牛 龍 蛇 猴 豬,牛 龍 蛇 猴 狗 豬,蛇 猴 豬,3,蛇 猴 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2025245,2025246,2025-09-02,2025-09-03,True,5,6,牛 龍 蛇 猴 豬,牛 龍 蛇 猴 狗 豬,鼠 虎 龍 蛇 羊,鼠 虎 龍 蛇 羊,龍 蛇,2,龍 蛇,2,stored labels not officially authenticated; some are future-dated or undated
+2025246,2025247,2025-09-03,2025-09-04,True,5,5,鼠 虎 龍 蛇 羊,鼠 虎 龍 蛇 羊,兔 龍 蛇 猴 狗,兔 龍 蛇 猴 狗,龍 蛇,2,龍 蛇,2,stored labels not officially authenticated; some are future-dated or undated
+2025247,2025248,2025-09-04,2025-09-05,True,5,5,兔 龍 蛇 猴 狗,兔 龍 蛇 猴 狗,鼠 兔 馬 猴 狗,鼠 兔 馬 猴 狗,兔 猴 狗,3,兔 猴 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2025248,2025249,2025-09-05,2025-09-06,True,5,5,鼠 兔 馬 猴 狗,鼠 兔 馬 猴 狗,虎 蛇 馬 鷄 豬,虎 龍 蛇 馬 鷄 豬,馬,1,馬,1,stored labels not officially authenticated; some are future-dated or undated
+2025249,2025250,2025-09-06,2025-09-07,True,5,6,虎 蛇 馬 鷄 豬,虎 龍 蛇 馬 鷄 豬,兔 羊 猴 鷄,兔 馬 羊 猴 鷄,鷄,1,馬 鷄,2,stored labels not officially authenticated; some are future-dated or undated
+2025252,2025253,2025-09-09,2025-09-10,True,5,5,虎 蛇 羊 猴 豬,虎 蛇 羊 猴 豬,鼠 兔 蛇 狗 豬,鼠 兔 蛇 鷄 狗 豬,蛇 豬,2,蛇 豬,2,stored labels not officially authenticated; some are future-dated or undated
+2025253,2025254,2025-09-10,2025-09-11,True,5,6,鼠 兔 蛇 狗 豬,鼠 兔 蛇 鷄 狗 豬,牛 兔 馬 狗 豬,牛 兔 馬 狗 豬,兔 狗 豬,3,兔 狗 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2025254,2025255,2025-09-11,2025-09-12,True,5,5,牛 兔 馬 狗 豬,牛 兔 馬 狗 豬,兔 蛇 馬 鷄 狗,鼠 兔 蛇 馬 鷄 狗,兔 馬 狗,3,兔 馬 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2025255,2025256,2025-09-12,2025-09-13,True,5,6,兔 蛇 馬 鷄 狗,鼠 兔 蛇 馬 鷄 狗,鼠 牛 馬 羊 鷄,鼠 牛 馬 羊 鷄,馬 鷄,2,鼠 馬 鷄,3,stored labels not officially authenticated; some are future-dated or undated
+2025256,2025257,2025-09-13,2025-09-14,True,5,5,鼠 牛 馬 羊 鷄,鼠 牛 馬 羊 鷄,鼠 虎 蛇 羊 鷄,鼠 虎 蛇 羊 鷄,鼠 羊 鷄,3,鼠 羊 鷄,3,stored labels not officially authenticated; some are future-dated or undated
+2025257,2025258,2025-09-14,2025-09-15,True,5,5,鼠 虎 蛇 羊 鷄,鼠 虎 蛇 羊 鷄,牛 龍 蛇 羊,牛 龍 蛇 羊,蛇 羊,2,蛇 羊,2,stored labels not officially authenticated; some are future-dated or undated
+2025261,2025262,2025-09-18,2025-09-19,True,5,5,鼠 虎 蛇 猴 鷄,鼠 虎 蛇 猴 鷄,虎 兔 龍 馬 鷄,虎 兔 龍 馬 鷄 狗,虎 鷄,2,虎 鷄,2,stored labels not officially authenticated; some are future-dated or undated
+2025262,2025263,2025-09-19,2025-09-20,True,5,6,虎 兔 龍 馬 鷄,虎 兔 龍 馬 鷄 狗,兔 蛇 馬 狗 豬,兔 龍 蛇 馬 狗 豬,兔 馬,2,兔 龍 馬 狗,4,stored labels not officially authenticated; some are future-dated or undated
+2025263,2025264,2025-09-20,2025-09-21,True,5,6,兔 蛇 馬 狗 豬,兔 龍 蛇 馬 狗 豬,鼠 羊 鷄 狗 豬,鼠 羊 鷄 狗 豬,狗 豬,2,狗 豬,2,stored labels not officially authenticated; some are future-dated or undated
+2025264,2025265,2025-09-21,2025-09-22,True,5,5,鼠 羊 鷄 狗 豬,鼠 羊 鷄 狗 豬,鼠 蛇 馬 羊 猴 狗,鼠 蛇 馬 羊 猴 狗,鼠 羊 狗,3,鼠 羊 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2025265,2025266,2025-09-22,2025-09-23,True,6,6,鼠 蛇 馬 羊 猴 狗,鼠 蛇 馬 羊 猴 狗,鼠 虎 龍 蛇 豬,鼠 牛 虎 龍 蛇 豬,鼠 蛇,2,鼠 蛇,2,stored labels not officially authenticated; some are future-dated or undated
+2025266,2025267,2025-09-23,2025-09-24,True,5,6,鼠 虎 龍 蛇 豬,鼠 牛 虎 龍 蛇 豬,牛 虎 蛇 馬 鷄 豬,牛 虎 蛇 馬 鷄 豬,虎 蛇 豬,3,牛 虎 蛇 豬,4,stored labels not officially authenticated; some are future-dated or undated
+2025267,2025268,2025-09-24,2025-09-25,True,6,6,牛 虎 蛇 馬 鷄 豬,牛 虎 蛇 馬 鷄 豬,牛 兔 蛇 鷄 豬,牛 兔 蛇 猴 鷄 豬,牛 蛇 鷄 豬,4,牛 蛇 鷄 豬,4,stored labels not officially authenticated; some are future-dated or undated
+2025268,2025269,2025-09-25,2025-09-26,True,5,6,牛 兔 蛇 鷄 豬,牛 兔 蛇 猴 鷄 豬,牛 龍 猴 鷄,牛 龍 猴 鷄 豬,牛 鷄,2,牛 猴 鷄 豬,4,stored labels not officially authenticated; some are future-dated or undated
+2025270,2025271,2025-09-27,2025-09-28,True,5,5,牛 兔 羊 猴 豬,牛 兔 羊 猴 豬,兔 馬 鷄 狗,鼠 兔 馬 鷄 狗,兔,1,兔,1,stored labels not officially authenticated; some are future-dated or undated
+2025272,2025273,2025-09-29,2025-09-30,True,5,6,牛 虎 蛇 猴 鷄,牛 虎 蛇 馬 猴 鷄,龍 蛇 猴 豬,虎 龍 蛇 猴 豬,蛇 猴,2,虎 蛇 猴,3,stored labels not officially authenticated; some are future-dated or undated
+2025274,2025275,2025-10-01,2025-10-02,True,6,6,牛 虎 兔 猴 狗 豬,牛 虎 兔 猴 狗 豬,牛 虎 蛇 羊 猴 鷄,牛 虎 蛇 羊 猴 鷄,牛 虎 猴,3,牛 虎 猴,3,stored labels not officially authenticated; some are future-dated or undated
+2025275,2025276,2025-10-02,2025-10-03,True,6,6,牛 虎 蛇 羊 猴 鷄,牛 虎 蛇 羊 猴 鷄,虎 蛇 猴 鷄,虎 蛇 猴 鷄,虎 蛇 猴 鷄,4,虎 蛇 猴 鷄,4,stored labels not officially authenticated; some are future-dated or undated
+2025277,2025278,2025-10-04,2025-10-05,True,6,7,牛 蛇 馬 羊 猴 鷄,牛 虎 蛇 馬 羊 猴 鷄,鼠 虎 兔 猴 鷄,鼠 虎 兔 猴 鷄,猴 鷄,2,虎 猴 鷄,3,stored labels not officially authenticated; some are future-dated or undated
+2025278,2025279,2025-10-05,2025-10-06,True,5,5,鼠 虎 兔 猴 鷄,鼠 虎 兔 猴 鷄,鼠 兔 龍 蛇,鼠 兔 龍 蛇,鼠 兔,2,鼠 兔,2,stored labels not officially authenticated; some are future-dated or undated
+2025280,2025281,2025-10-07,2025-10-08,True,5,6,虎 蛇 馬 羊 狗,鼠 虎 蛇 馬 羊 狗,蛇 馬 羊 猴 豬,蛇 馬 羊 猴 豬,蛇 馬 羊,3,蛇 馬 羊,3,stored labels not officially authenticated; some are future-dated or undated
+2025281,2025282,2025-10-08,2025-10-09,True,5,5,蛇 馬 羊 猴 豬,蛇 馬 羊 猴 豬,鼠 虎 龍 蛇 馬 鷄,鼠 牛 虎 龍 蛇 馬 鷄,蛇 馬,2,蛇 馬,2,stored labels not officially authenticated; some are future-dated or undated
+2025282,2025283,2025-10-09,2025-10-10,True,6,7,鼠 虎 龍 蛇 馬 鷄,鼠 牛 虎 龍 蛇 馬 鷄,鼠 牛 馬 羊 鷄 狗,鼠 牛 馬 羊 鷄 狗,鼠 馬 鷄,3,鼠 牛 馬 鷄,4,stored labels not officially authenticated; some are future-dated or undated
+2025283,2025284,2025-10-10,2025-10-11,True,6,6,鼠 牛 馬 羊 鷄 狗,鼠 牛 馬 羊 鷄 狗,鼠 龍 蛇 馬 鷄,鼠 牛 龍 蛇 馬 鷄,鼠 馬 鷄,3,鼠 牛 馬 鷄,4,stored labels not officially authenticated; some are future-dated or undated
+2025284,2025285,2025-10-11,2025-10-12,True,5,6,鼠 龍 蛇 馬 鷄,鼠 牛 龍 蛇 馬 鷄,牛 虎 兔 蛇 猴,牛 虎 兔 蛇 馬 猴,蛇,1,牛 蛇 馬,3,stored labels not officially authenticated; some are future-dated or undated
+2025285,2025286,2025-10-12,2025-10-13,True,5,6,牛 虎 兔 蛇 猴,牛 虎 兔 蛇 馬 猴,鼠 虎 兔 蛇 馬,鼠 虎 兔 蛇 馬,虎 兔 蛇,3,虎 兔 蛇 馬,4,stored labels not officially authenticated; some are future-dated or undated
+2025286,2025287,2025-10-13,2025-10-14,True,5,5,鼠 虎 兔 蛇 馬,鼠 虎 兔 蛇 馬,鼠 牛 虎 蛇 馬 猴,鼠 牛 虎 蛇 馬 猴,鼠 虎 蛇 馬,4,鼠 虎 蛇 馬,4,stored labels not officially authenticated; some are future-dated or undated
+2025287,2025288,2025-10-14,2025-10-15,True,6,6,鼠 牛 虎 蛇 馬 猴,鼠 牛 虎 蛇 馬 猴,牛 龍 蛇 羊 狗,牛 龍 蛇 羊 狗,牛 蛇,2,牛 蛇,2,stored labels not officially authenticated; some are future-dated or undated
+2025288,2025289,2025-10-15,2025-10-16,True,5,5,牛 龍 蛇 羊 狗,牛 龍 蛇 羊 狗,虎 馬 羊 猴 狗,鼠 虎 馬 羊 猴 狗,羊 狗,2,羊 狗,2,stored labels not officially authenticated; some are future-dated or undated
+2025289,2025290,2025-10-16,2025-10-17,True,5,6,虎 馬 羊 猴 狗,鼠 虎 馬 羊 猴 狗,鼠 牛 虎 龍 蛇,鼠 牛 虎 龍 蛇 豬,虎,1,鼠 虎,2,stored labels not officially authenticated; some are future-dated or undated
+2025290,2025291,2025-10-17,2025-10-18,True,5,6,鼠 牛 虎 龍 蛇,鼠 牛 虎 龍 蛇 豬,鼠 蛇 馬 猴 豬,鼠 蛇 馬 猴 狗 豬,鼠 蛇,2,鼠 蛇 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2025291,2025292,2025-10-18,2025-10-19,True,5,6,鼠 蛇 馬 猴 豬,鼠 蛇 馬 猴 狗 豬,虎 蛇 猴 豬,虎 龍 蛇 猴 豬,蛇 猴 豬,3,蛇 猴 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2025293,2025294,2025-10-20,2025-10-21,True,6,6,鼠 龍 蛇 羊 猴 狗,鼠 龍 蛇 羊 猴 狗,龍 羊 猴 狗,鼠 龍 羊 猴 狗,龍 羊 猴 狗,4,鼠 龍 羊 猴 狗,5,stored labels not officially authenticated; some are future-dated or undated
+2025297,2025298,2025-10-24,2025-10-25,True,5,6,牛 蛇 馬 羊 豬,牛 蛇 馬 羊 狗 豬,兔 蛇 羊 猴 狗,兔 蛇 羊 猴 狗,蛇 羊,2,蛇 羊 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2025298,2025299,2025-10-25,2025-10-26,True,5,5,兔 蛇 羊 猴 狗,兔 蛇 羊 猴 狗,兔 蛇 羊 鷄 豬,兔 蛇 羊 鷄 豬,兔 蛇 羊,3,兔 蛇 羊,3,stored labels not officially authenticated; some are future-dated or undated
+2025299,2025300,2025-10-26,2025-10-27,True,5,5,兔 蛇 羊 鷄 豬,兔 蛇 羊 鷄 豬,牛 兔 龍 馬 狗,牛 虎 兔 龍 馬 狗,兔,1,兔,1,stored labels not officially authenticated; some are future-dated or undated
+2025300,2025301,2025-10-27,2025-10-28,True,5,6,牛 兔 龍 馬 狗,牛 虎 兔 龍 馬 狗,牛 龍 羊 猴 鷄,牛 龍 羊 猴 鷄,牛 龍,2,牛 龍,2,stored labels not officially authenticated; some are future-dated or undated
+2025301,2025302,2025-10-28,2025-10-29,True,5,5,牛 龍 羊 猴 鷄,牛 龍 羊 猴 鷄,鼠 牛 兔 鷄 豬,鼠 牛 兔 猴 鷄 豬,牛 鷄,2,牛 猴 鷄,3,stored labels not officially authenticated; some are future-dated or undated
+2025302,2025303,2025-10-29,2025-10-30,True,5,6,鼠 牛 兔 鷄 豬,鼠 牛 兔 猴 鷄 豬,鼠 兔 龍 馬 羊 豬,鼠 兔 龍 馬 羊 豬,鼠 兔 豬,3,鼠 兔 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2025303,2025304,2025-10-30,2025-10-31,True,6,6,鼠 兔 龍 馬 羊 豬,鼠 兔 龍 馬 羊 豬,兔 馬 羊 猴 豬,兔 馬 羊 猴 豬,兔 馬 羊 豬,4,兔 馬 羊 豬,4,stored labels not officially authenticated; some are future-dated or undated
+2025304,2025305,2025-10-31,2025-11-01,True,5,5,兔 馬 羊 猴 豬,兔 馬 羊 猴 豬,牛 兔 馬 羊 鷄,鼠 牛 兔 馬 羊 鷄,兔 馬 羊,3,兔 馬 羊,3,stored labels not officially authenticated; some are future-dated or undated
+2025305,2025306,2025-11-01,2025-11-02,True,5,6,牛 兔 馬 羊 鷄,鼠 牛 兔 馬 羊 鷄,虎 龍 猴 鷄 豬,牛 虎 龍 猴 鷄 豬,鷄,1,牛 鷄,2,stored labels not officially authenticated; some are future-dated or undated
+2025306,2025307,2025-11-02,2025-11-03,True,5,6,虎 龍 猴 鷄 豬,牛 虎 龍 猴 鷄 豬,牛 虎 蛇 馬 鷄 狗,牛 虎 蛇 馬 鷄 狗,虎 鷄,2,牛 虎 鷄,3,stored labels not officially authenticated; some are future-dated or undated
+2025307,2025308,2025-11-03,2025-11-04,True,6,6,牛 虎 蛇 馬 鷄 狗,牛 虎 蛇 馬 鷄 狗,虎 龍 蛇 馬 猴 鷄,虎 兔 龍 蛇 馬 猴 鷄,虎 蛇 馬 鷄,4,虎 蛇 馬 鷄,4,stored labels not officially authenticated; some are future-dated or undated
+2025308,2025309,2025-11-04,2025-11-05,True,6,7,虎 龍 蛇 馬 猴 鷄,虎 兔 龍 蛇 馬 猴 鷄,虎 蛇 狗 豬,鼠 虎 蛇 狗 豬,虎 蛇,2,虎 蛇,2,stored labels not officially authenticated; some are future-dated or undated
+2025310,2025311,2025-11-06,2025-11-07,True,6,6,牛 虎 蛇 猴 鷄 豬,牛 虎 蛇 猴 鷄 豬,鼠 虎 兔 龍 狗 豬,鼠 虎 兔 龍 蛇 狗 豬,虎 豬,2,虎 蛇 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2025311,2025312,2025-11-07,2025-11-08,True,6,7,鼠 虎 兔 龍 狗 豬,鼠 虎 兔 龍 蛇 狗 豬,鼠 兔 蛇 羊 猴,鼠 兔 龍 蛇 羊 猴,鼠 兔,2,鼠 兔 龍 蛇,4,stored labels not officially authenticated; some are future-dated or undated
+2025312,2025313,2025-11-08,2025-11-09,True,5,6,鼠 兔 蛇 羊 猴,鼠 兔 龍 蛇 羊 猴,牛 兔 蛇 猴,牛 兔 龍 蛇 猴,兔 蛇 猴,3,兔 龍 蛇 猴,4,stored labels not officially authenticated; some are future-dated or undated
+2025314,2025315,2025-11-10,2025-11-11,True,5,6,牛 龍 蛇 狗 豬,牛 龍 蛇 羊 狗 豬,兔 蛇 狗 豬,虎 兔 蛇 狗 豬,蛇 狗 豬,3,蛇 狗 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2025316,2025317,2025-11-12,2025-11-13,True,5,6,鼠 牛 虎 蛇 狗,鼠 牛 虎 蛇 馬 狗,鼠 牛 兔 蛇 猴 狗,鼠 牛 兔 蛇 猴 狗,鼠 牛 蛇 狗,4,鼠 牛 蛇 狗,4,stored labels not officially authenticated; some are future-dated or undated
+2025317,2025318,2025-11-13,2025-11-14,True,6,6,鼠 牛 兔 蛇 猴 狗,鼠 牛 兔 蛇 猴 狗,鼠 龍 猴 狗 豬,鼠 龍 猴 狗 豬,鼠 猴 狗,3,鼠 猴 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2025318,2025319,2025-11-14,2025-11-15,True,5,5,鼠 龍 猴 狗 豬,鼠 龍 猴 狗 豬,牛 虎 猴 鷄 豬,牛 虎 猴 鷄 豬,猴 豬,2,猴 豬,2,stored labels not officially authenticated; some are future-dated or undated
+2025319,2025320,2025-11-15,2025-11-16,True,5,5,牛 虎 猴 鷄 豬,牛 虎 猴 鷄 豬,虎 馬 猴 鷄 狗 豬,虎 馬 猴 鷄 狗 豬,虎 猴 鷄 豬,4,虎 猴 鷄 豬,4,stored labels not officially authenticated; some are future-dated or undated
+2025320,2025321,2025-11-16,2025-11-17,True,6,6,虎 馬 猴 鷄 狗 豬,虎 馬 猴 鷄 狗 豬,虎 蛇 馬 猴 狗,虎 蛇 馬 羊 猴 狗,虎 馬 猴 狗,4,虎 馬 猴 狗,4,stored labels not officially authenticated; some are future-dated or undated
+2025321,2025322,2025-11-17,2025-11-18,True,5,6,虎 蛇 馬 猴 狗,虎 蛇 馬 羊 猴 狗,鼠 牛 猴 鷄,鼠 牛 羊 猴 鷄,猴,1,羊 猴,2,stored labels not officially authenticated; some are future-dated or undated
+2025323,2025324,2025-11-19,2025-11-20,True,5,6,牛 虎 馬 猴 豬,牛 虎 馬 猴 鷄 豬,鼠 虎 龍 蛇 猴 豬,鼠 虎 兔 龍 蛇 猴 豬,虎 猴 豬,3,虎 猴 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2025324,2025325,2025-11-20,2025-11-21,True,6,7,鼠 虎 龍 蛇 猴 豬,鼠 虎 兔 龍 蛇 猴 豬,牛 龍 蛇 馬 鷄,牛 虎 龍 蛇 馬 鷄,龍 蛇,2,虎 龍 蛇,3,stored labels not officially authenticated; some are future-dated or undated
+2025325,2025326,2025-11-21,2025-11-22,True,5,6,牛 龍 蛇 馬 鷄,牛 虎 龍 蛇 馬 鷄,虎 羊 猴 鷄 豬,虎 羊 猴 鷄 豬,鷄,1,虎 鷄,2,stored labels not officially authenticated; some are future-dated or undated
+2025326,2025327,2025-11-22,2025-11-23,True,5,5,虎 羊 猴 鷄 豬,虎 羊 猴 鷄 豬,蛇 猴 鷄 狗 豬,蛇 猴 鷄 狗 豬,猴 鷄 豬,3,猴 鷄 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2025327,2025328,2025-11-23,2025-11-24,True,5,5,蛇 猴 鷄 狗 豬,蛇 猴 鷄 狗 豬,虎 兔 蛇 猴 狗,虎 兔 蛇 猴 狗,蛇 猴 狗,3,蛇 猴 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2025328,2025329,2025-11-24,2025-11-25,True,5,5,虎 兔 蛇 猴 狗,虎 兔 蛇 猴 狗,蛇 猴 鷄 狗 豬,牛 蛇 猴 鷄 狗 豬,蛇 猴 狗,3,蛇 猴 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2025329,2025330,2025-11-25,2025-11-26,True,5,6,蛇 猴 鷄 狗 豬,牛 蛇 猴 鷄 狗 豬,鼠 蛇 羊 狗,鼠 蛇 馬 羊 狗,蛇 狗,2,蛇 狗,2,stored labels not officially authenticated; some are future-dated or undated
+2025331,2025332,2025-11-27,2025-11-28,True,6,6,鼠 龍 馬 羊 猴 鷄,鼠 龍 馬 羊 猴 鷄,鼠 羊 鷄 狗 豬,鼠 龍 羊 鷄 狗 豬,鼠 羊 鷄,3,鼠 龍 羊 鷄,4,stored labels not officially authenticated; some are future-dated or undated
+2025332,2025333,2025-11-28,2025-11-29,True,5,6,鼠 羊 鷄 狗 豬,鼠 龍 羊 鷄 狗 豬,兔 蛇 馬 羊 豬,鼠 兔 蛇 馬 羊 豬,羊 豬,2,鼠 羊 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2025333,2025334,2025-11-29,2025-11-30,True,5,6,兔 蛇 馬 羊 豬,鼠 兔 蛇 馬 羊 豬,牛 蛇 羊 鷄,牛 蛇 羊 猴 鷄,蛇 羊,2,蛇 羊,2,stored labels not officially authenticated; some are future-dated or undated
+2025335,2025336,2025-12-01,2025-12-02,True,5,6,兔 蛇 羊 猴 豬,兔 蛇 羊 猴 狗 豬,鼠 兔 蛇 猴 狗,鼠 牛 兔 蛇 猴 狗,兔 蛇 猴,3,兔 蛇 猴 狗,4,stored labels not officially authenticated; some are future-dated or undated
+2025336,2025337,2025-12-02,2025-12-03,True,5,6,鼠 兔 蛇 猴 狗,鼠 牛 兔 蛇 猴 狗,鼠 龍 蛇 馬 狗,鼠 龍 蛇 馬 鷄 狗,鼠 蛇 狗,3,鼠 蛇 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2025337,2025338,2025-12-03,2025-12-04,True,5,6,鼠 龍 蛇 馬 狗,鼠 龍 蛇 馬 鷄 狗,牛 兔 蛇 馬 猴,牛 兔 蛇 馬 猴 狗,蛇 馬,2,蛇 馬 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2025338,2025339,2025-12-04,2025-12-05,True,5,6,牛 兔 蛇 馬 猴,牛 兔 蛇 馬 猴 狗,虎 兔 馬 猴 豬,虎 兔 馬 猴 豬,兔 馬 猴,3,兔 馬 猴,3,stored labels not officially authenticated; some are future-dated or undated
+2025339,2025340,2025-12-05,2025-12-06,True,5,5,虎 兔 馬 猴 豬,虎 兔 馬 猴 豬,牛 虎 兔 猴 鷄,牛 虎 兔 猴 鷄,虎 兔 猴,3,虎 兔 猴,3,stored labels not officially authenticated; some are future-dated or undated
+2025340,2025341,2025-12-06,2025-12-07,True,5,5,牛 虎 兔 猴 鷄,牛 虎 兔 猴 鷄,鼠 牛 馬 羊 猴 豬,鼠 牛 馬 羊 猴 豬,牛 猴,2,牛 猴,2,stored labels not officially authenticated; some are future-dated or undated
+2025341,2025342,2025-12-07,2025-12-08,True,6,6,鼠 牛 馬 羊 猴 豬,鼠 牛 馬 羊 猴 豬,牛 兔 馬 狗 豬,牛 虎 兔 馬 狗 豬,牛 馬 豬,3,牛 馬 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2025342,2025343,2025-12-08,2025-12-09,True,5,6,牛 兔 馬 狗 豬,牛 虎 兔 馬 狗 豬,牛 虎 羊 猴 鷄,牛 虎 龍 羊 猴 鷄,牛,1,牛 虎,2,stored labels not officially authenticated; some are future-dated or undated
+2025343,2025344,2025-12-09,2025-12-10,True,5,6,牛 虎 羊 猴 鷄,牛 虎 龍 羊 猴 鷄,鼠 虎 羊 猴 鷄,鼠 虎 兔 羊 猴 鷄,虎 羊 猴 鷄,4,虎 羊 猴 鷄,4,stored labels not officially authenticated; some are future-dated or undated
+2025344,2025345,2025-12-10,2025-12-11,True,5,6,鼠 虎 羊 猴 鷄,鼠 虎 兔 羊 猴 鷄,牛 兔 羊 鷄 狗,牛 兔 馬 羊 鷄 狗,羊 鷄,2,兔 羊 鷄,3,stored labels not officially authenticated; some are future-dated or undated
+2025345,2025346,2025-12-11,2025-12-12,True,5,6,牛 兔 羊 鷄 狗,牛 兔 馬 羊 鷄 狗,虎 龍 羊 猴 狗,虎 兔 龍 羊 猴 狗,羊 狗,2,兔 羊 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2025346,2025347,2025-12-12,2025-12-13,True,5,6,虎 龍 羊 猴 狗,虎 兔 龍 羊 猴 狗,鼠 虎 龍 蛇 馬 狗,鼠 虎 龍 蛇 馬 狗,虎 龍 狗,3,虎 龍 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2025347,2025348,2025-12-13,2025-12-14,True,6,6,鼠 虎 龍 蛇 馬 狗,鼠 虎 龍 蛇 馬 狗,龍 猴 鷄 狗 豬,虎 龍 猴 鷄 狗 豬,龍 狗,2,虎 龍 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2025348,2025349,2025-12-14,2025-12-15,True,5,6,龍 猴 鷄 狗 豬,虎 龍 猴 鷄 狗 豬,虎 兔 羊 猴 鷄,虎 兔 羊 猴 鷄,猴 鷄,2,虎 猴 鷄,3,stored labels not officially authenticated; some are future-dated or undated
+2025349,2025350,2025-12-15,2025-12-16,True,5,5,虎 兔 羊 猴 鷄,虎 兔 羊 猴 鷄,鼠 虎 羊 猴 豬,鼠 虎 蛇 羊 猴 豬,虎 羊 猴,3,虎 羊 猴,3,stored labels not officially authenticated; some are future-dated or undated
+2025350,2025351,2025-12-16,2025-12-17,True,5,6,鼠 虎 羊 猴 豬,鼠 虎 蛇 羊 猴 豬,虎 兔 馬 羊 猴,虎 兔 馬 羊 猴,虎 羊 猴,3,虎 羊 猴,3,stored labels not officially authenticated; some are future-dated or undated
+2025351,2025352,2025-12-17,2025-12-18,True,5,5,虎 兔 馬 羊 猴,虎 兔 馬 羊 猴,牛 龍 蛇 猴 鷄,牛 龍 蛇 猴 鷄 狗,猴,1,猴,1,stored labels not officially authenticated; some are future-dated or undated
+2025352,2025353,2025-12-18,2025-12-19,True,5,6,牛 龍 蛇 猴 鷄,牛 龍 蛇 猴 鷄 狗,鼠 虎 龍 馬 猴,鼠 虎 龍 蛇 馬 猴,龍 猴,2,龍 蛇 猴,3,stored labels not officially authenticated; some are future-dated or undated
+2025353,2025354,2025-12-19,2025-12-20,True,5,6,鼠 虎 龍 馬 猴,鼠 虎 龍 蛇 馬 猴,牛 虎 兔 馬 鷄,鼠 牛 虎 兔 馬 鷄,虎 馬,2,鼠 虎 馬,3,stored labels not officially authenticated; some are future-dated or undated
+2025354,2025355,2025-12-20,2025-12-21,True,5,6,牛 虎 兔 馬 鷄,鼠 牛 虎 兔 馬 鷄,鼠 虎 兔 鷄 豬,鼠 虎 兔 鷄 狗 豬,虎 兔 鷄,3,鼠 虎 兔 鷄,4,stored labels not officially authenticated; some are future-dated or undated
+2025355,2025356,2025-12-21,2025-12-22,True,5,6,鼠 虎 兔 鷄 豬,鼠 虎 兔 鷄 狗 豬,虎 兔 蛇 馬 羊 狗,虎 兔 蛇 馬 羊 狗,虎 兔,2,虎 兔 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2025356,2025357,2025-12-22,2025-12-23,True,6,6,虎 兔 蛇 馬 羊 狗,虎 兔 蛇 馬 羊 狗,牛 龍 蛇 馬 羊 豬,牛 龍 蛇 馬 羊 豬,蛇 馬 羊,3,蛇 馬 羊,3,stored labels not officially authenticated; some are future-dated or undated
+2025357,2025358,2025-12-23,2025-12-24,True,6,6,牛 龍 蛇 馬 羊 豬,牛 龍 蛇 馬 羊 豬,鼠 龍 羊 猴 豬,鼠 龍 羊 猴 豬,龍 羊 豬,3,龍 羊 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2025358,2025359,2025-12-24,2025-12-25,True,5,5,鼠 龍 羊 猴 豬,鼠 龍 羊 猴 豬,鼠 龍 蛇 羊 鷄,鼠 龍 蛇 羊 鷄,鼠 龍 羊,3,鼠 龍 羊,3,stored labels not officially authenticated; some are future-dated or undated
+2025359,2025360,2025-12-25,2025-12-26,True,5,5,鼠 龍 蛇 羊 鷄,鼠 龍 蛇 羊 鷄,鼠 兔 馬 狗,鼠 牛 兔 馬 狗,鼠,1,鼠,1,stored labels not officially authenticated; some are future-dated or undated
+2025361,2025362,2025-12-27,2025-12-28,True,5,6,鼠 龍 羊 鷄 狗,鼠 龍 馬 羊 鷄 狗,鼠 蛇 羊 鷄 狗,鼠 蛇 羊 鷄 狗,鼠 羊 鷄 狗,4,鼠 羊 鷄 狗,4,stored labels not officially authenticated; some are future-dated or undated
+2025362,2025363,2025-12-28,2025-12-29,True,5,5,鼠 蛇 羊 鷄 狗,鼠 蛇 羊 鷄 狗,虎 兔 蛇 羊 鷄,虎 兔 龍 蛇 羊 鷄,蛇 羊 鷄,3,蛇 羊 鷄,3,stored labels not officially authenticated; some are future-dated or undated
+2025363,2025364,2025-12-29,2025-12-30,True,5,6,虎 兔 蛇 羊 鷄,虎 兔 龍 蛇 羊 鷄,虎 龍 羊 猴 豬,虎 龍 馬 羊 猴 豬,虎 羊,2,虎 龍 羊,3,stored labels not officially authenticated; some are future-dated or undated
+2025364,2025365,2025-12-30,2025-12-31,True,5,6,虎 龍 羊 猴 豬,虎 龍 馬 羊 猴 豬,牛 虎 蛇 猴 鷄 狗,牛 虎 龍 蛇 猴 鷄 狗,虎 猴,2,虎 龍 猴,3,stored labels not officially authenticated; some are future-dated or undated
+2025365,2026001,2025-12-31,2026-01-01,True,6,7,牛 虎 蛇 猴 鷄 狗,牛 虎 龍 蛇 猴 鷄 狗,鼠 兔 羊 鷄 狗 豬,鼠 牛 兔 羊 鷄 狗 豬,鷄 狗,2,牛 鷄 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2026001,2026002,2026-01-01,2026-01-02,True,6,7,鼠 兔 羊 鷄 狗 豬,鼠 牛 兔 羊 鷄 狗 豬,虎 兔 馬 羊 豬,虎 兔 馬 羊 猴 豬,兔 羊 豬,3,兔 羊 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2026002,2026003,2026-01-02,2026-01-03,True,5,6,虎 兔 馬 羊 豬,虎 兔 馬 羊 猴 豬,鼠 牛 兔 狗 豬,鼠 牛 兔 鷄 狗 豬,兔 豬,2,兔 豬,2,stored labels not officially authenticated; some are future-dated or undated
+2026003,2026004,2026-01-03,2026-01-04,True,5,6,鼠 牛 兔 狗 豬,鼠 牛 兔 鷄 狗 豬,蛇 馬 羊 猴 豬,蛇 馬 羊 猴 鷄 豬,豬,1,鷄 豬,2,stored labels not officially authenticated; some are future-dated or undated
+2026004,2026005,2026-01-04,2026-01-05,True,5,6,蛇 馬 羊 猴 豬,蛇 馬 羊 猴 鷄 豬,牛 蛇 馬 猴 狗 豬,牛 蛇 馬 猴 狗 豬,蛇 馬 猴 豬,4,蛇 馬 猴 豬,4,stored labels not officially authenticated; some are future-dated or undated
+2026005,2026006,2026-01-05,2026-01-06,True,6,6,牛 蛇 馬 猴 狗 豬,牛 蛇 馬 猴 狗 豬,鼠 牛 兔 羊 猴 鷄,鼠 牛 兔 蛇 羊 猴 鷄,牛 猴,2,牛 蛇 猴,3,stored labels not officially authenticated; some are future-dated or undated
+2026006,2026007,2026-01-06,2026-01-07,True,6,7,鼠 牛 兔 羊 猴 鷄,鼠 牛 兔 蛇 羊 猴 鷄,虎 兔 猴 鷄 狗,牛 虎 兔 猴 鷄 狗,兔 猴 鷄,3,牛 兔 猴 鷄,4,stored labels not officially authenticated; some are future-dated or undated
+2026007,2026008,2026-01-07,2026-01-08,True,5,6,虎 兔 猴 鷄 狗,牛 虎 兔 猴 鷄 狗,牛 兔 馬 鷄 豬,牛 兔 馬 鷄 豬,兔 鷄,2,牛 兔 鷄,3,stored labels not officially authenticated; some are future-dated or undated
+2026008,2026009,2026-01-08,2026-01-09,True,5,5,牛 兔 馬 鷄 豬,牛 兔 馬 鷄 豬,鼠 牛 蛇 猴 豬,鼠 牛 虎 蛇 猴 豬,牛 豬,2,牛 豬,2,stored labels not officially authenticated; some are future-dated or undated
+2026009,2026010,2026-01-09,2026-01-10,True,5,6,鼠 牛 蛇 猴 豬,鼠 牛 虎 蛇 猴 豬,鼠 龍 蛇 馬 羊,鼠 兔 龍 蛇 馬 羊,鼠 蛇,2,鼠 蛇,2,stored labels not officially authenticated; some are future-dated or undated
+2026010,2026011,2026-01-10,2026-01-11,True,5,6,鼠 龍 蛇 馬 羊,鼠 兔 龍 蛇 馬 羊,牛 兔 馬 猴 狗 豬,牛 兔 馬 羊 猴 狗 豬,馬,1,兔 馬 羊,3,stored labels not officially authenticated; some are future-dated or undated
+2026011,2026012,2026-01-11,2026-01-12,True,6,7,牛 兔 馬 猴 狗 豬,牛 兔 馬 羊 猴 狗 豬,牛 龍 蛇 鷄 狗,牛 龍 蛇 羊 鷄 狗,牛 狗,2,牛 羊 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2026012,2026013,2026-01-12,2026-01-13,True,5,6,牛 龍 蛇 鷄 狗,牛 龍 蛇 羊 鷄 狗,鼠 兔 蛇 鷄 狗 豬,鼠 兔 蛇 鷄 狗 豬,蛇 鷄 狗,3,蛇 鷄 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2026013,2026014,2026-01-13,2026-01-14,True,6,6,鼠 兔 蛇 鷄 狗 豬,鼠 兔 蛇 鷄 狗 豬,龍 蛇 馬 狗 豬,龍 蛇 馬 狗 豬,蛇 狗 豬,3,蛇 狗 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2026014,2026015,2026-01-14,2026-01-15,True,5,5,龍 蛇 馬 狗 豬,龍 蛇 馬 狗 豬,鼠 兔 猴 鷄 狗,鼠 兔 猴 鷄 狗 豬,狗,1,狗 豬,2,stored labels not officially authenticated; some are future-dated or undated
+2026015,2026016,2026-01-15,2026-01-16,True,5,6,鼠 兔 猴 鷄 狗,鼠 兔 猴 鷄 狗 豬,虎 龍 馬 猴,鼠 虎 龍 馬 猴,猴,1,鼠 猴,2,stored labels not officially authenticated; some are future-dated or undated
+2026017,2026018,2026-01-17,2026-01-18,True,6,6,鼠 牛 龍 鷄 狗 豬,鼠 牛 龍 鷄 狗 豬,鼠 虎 兔 蛇 豬,鼠 虎 兔 蛇 豬,鼠 豬,2,鼠 豬,2,stored labels not officially authenticated; some are future-dated or undated
+2026018,2026019,2026-01-18,2026-01-19,True,5,5,鼠 虎 兔 蛇 豬,鼠 虎 兔 蛇 豬,鼠 蛇 猴 鷄 豬,鼠 蛇 猴 鷄 豬,鼠 蛇 豬,3,鼠 蛇 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2026019,2026020,2026-01-19,2026-01-20,True,5,5,鼠 蛇 猴 鷄 豬,鼠 蛇 猴 鷄 豬,龍 蛇 馬 羊 鷄,龍 蛇 馬 羊 鷄,蛇 鷄,2,蛇 鷄,2,stored labels not officially authenticated; some are future-dated or undated
+2026020,2026021,2026-01-20,2026-01-21,True,5,5,龍 蛇 馬 羊 鷄,龍 蛇 馬 羊 鷄,馬 羊 猴 鷄 豬,鼠 馬 羊 猴 鷄 豬,馬 羊 鷄,3,馬 羊 鷄,3,stored labels not officially authenticated; some are future-dated or undated
+2026021,2026022,2026-01-21,2026-01-22,True,5,6,馬 羊 猴 鷄 豬,鼠 馬 羊 猴 鷄 豬,鼠 兔 蛇 猴 狗,鼠 兔 蛇 猴 狗,猴,1,鼠 猴,2,stored labels not officially authenticated; some are future-dated or undated
+2026022,2026023,2026-01-22,2026-01-23,True,5,5,鼠 兔 蛇 猴 狗,鼠 兔 蛇 猴 狗,鼠 牛 龍 馬 豬,鼠 牛 龍 馬 羊 豬,鼠,1,鼠,1,stored labels not officially authenticated; some are future-dated or undated
+2026023,2026024,2026-01-23,2026-01-24,True,5,6,鼠 牛 龍 馬 豬,鼠 牛 龍 馬 羊 豬,兔 蛇 羊 猴 鷄 狗,虎 兔 蛇 羊 猴 鷄 狗,,0,羊,1,stored labels not officially authenticated; some are future-dated or undated
+2026024,2026025,2026-01-24,2026-01-25,True,6,7,兔 蛇 羊 猴 鷄 狗,虎 兔 蛇 羊 猴 鷄 狗,鼠 牛 龍 猴 鷄,鼠 牛 龍 蛇 猴 鷄,猴 鷄,2,蛇 猴 鷄,3,stored labels not officially authenticated; some are future-dated or undated
+2026025,2026026,2026-01-25,2026-01-26,True,5,6,鼠 牛 龍 猴 鷄,鼠 牛 龍 蛇 猴 鷄,鼠 蛇 馬 猴 狗,鼠 蛇 馬 猴 狗 豬,鼠 猴,2,鼠 蛇 猴,3,stored labels not officially authenticated; some are future-dated or undated
+2026026,2026027,2026-01-26,2026-01-27,True,5,6,鼠 蛇 馬 猴 狗,鼠 蛇 馬 猴 狗 豬,鼠 虎 蛇 羊 猴,鼠 虎 蛇 羊 猴 鷄,鼠 蛇 猴,3,鼠 蛇 猴,3,stored labels not officially authenticated; some are future-dated or undated
+2026027,2026028,2026-01-27,2026-01-28,True,5,6,鼠 虎 蛇 羊 猴,鼠 虎 蛇 羊 猴 鷄,牛 虎 兔 蛇 羊 狗,牛 虎 兔 蛇 羊 狗,虎 蛇 羊,3,虎 蛇 羊,3,stored labels not officially authenticated; some are future-dated or undated
+2026028,2026029,2026-01-28,2026-01-29,True,6,6,牛 虎 兔 蛇 羊 狗,牛 虎 兔 蛇 羊 狗,鼠 牛 虎 兔 羊 狗,鼠 牛 虎 兔 蛇 羊 狗,牛 虎 兔 羊 狗,5,牛 虎 兔 蛇 羊 狗,6,stored labels not officially authenticated; some are future-dated or undated
+2026029,2026030,2026-01-29,2026-01-30,True,6,7,鼠 牛 虎 兔 羊 狗,鼠 牛 虎 兔 蛇 羊 狗,鼠 虎 兔 蛇 羊,鼠 牛 虎 兔 蛇 羊,鼠 虎 兔 羊,4,鼠 牛 虎 兔 蛇 羊,6,stored labels not officially authenticated; some are future-dated or undated
+2026030,2026031,2026-01-30,2026-01-31,True,5,6,鼠 虎 兔 蛇 羊,鼠 牛 虎 兔 蛇 羊,牛 龍 蛇 羊 豬,牛 龍 蛇 羊 豬,蛇 羊,2,牛 蛇 羊,3,stored labels not officially authenticated; some are future-dated or undated
+2026031,2026032,2026-01-31,2026-02-01,True,5,5,牛 龍 蛇 羊 豬,牛 龍 蛇 羊 豬,牛 兔 羊 猴 狗,鼠 牛 兔 羊 猴 狗,牛 羊,2,牛 羊,2,stored labels not officially authenticated; some are future-dated or undated
+2026032,2026033,2026-02-01,2026-02-02,True,5,6,牛 兔 羊 猴 狗,鼠 牛 兔 羊 猴 狗,龍 羊 猴 鷄 狗,牛 龍 羊 猴 鷄 狗,羊 猴 狗,3,牛 羊 猴 狗,4,stored labels not officially authenticated; some are future-dated or undated
+2026033,2026034,2026-02-02,2026-02-03,True,5,6,龍 羊 猴 鷄 狗,牛 龍 羊 猴 鷄 狗,鼠 龍 馬 羊 鷄,鼠 龍 馬 羊 鷄 豬,龍 羊 鷄,3,龍 羊 鷄,3,stored labels not officially authenticated; some are future-dated or undated
+2026034,2026035,2026-02-03,2026-02-04,True,5,6,鼠 龍 馬 羊 鷄,鼠 龍 馬 羊 鷄 豬,牛 馬 羊 狗 豬,牛 兔 馬 羊 狗 豬,馬 羊,2,馬 羊 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2026035,2026036,2026-02-04,2026-02-05,True,5,6,牛 馬 羊 狗 豬,牛 兔 馬 羊 狗 豬,兔 馬 羊 狗,兔 蛇 馬 羊 狗,馬 羊 狗,3,兔 馬 羊 狗,4,stored labels not officially authenticated; some are future-dated or undated
+2026037,2026038,2026-02-06,2026-02-07,True,6,7,鼠 兔 蛇 猴 鷄 狗,鼠 兔 蛇 猴 鷄 狗 豬,鼠 虎 蛇 馬 猴 狗,鼠 虎 蛇 馬 猴 狗,鼠 蛇 猴 狗,4,鼠 蛇 猴 狗,4,stored labels not officially authenticated; some are future-dated or undated
+2026038,2026039,2026-02-07,2026-02-08,True,6,6,鼠 虎 蛇 馬 猴 狗,鼠 虎 蛇 馬 猴 狗,牛 虎 猴 狗 豬,牛 虎 羊 猴 狗 豬,虎 猴 狗,3,虎 猴 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2026039,2026040,2026-02-08,2026-02-09,True,5,6,牛 虎 猴 狗 豬,牛 虎 羊 猴 狗 豬,鼠 牛 兔 蛇 羊 猴,鼠 牛 虎 兔 蛇 羊 猴,牛 猴,2,牛 虎 羊 猴,4,stored labels not officially authenticated; some are future-dated or undated
+2026040,2026041,2026-02-09,2026-02-10,True,6,7,鼠 牛 兔 蛇 羊 猴,鼠 牛 虎 兔 蛇 羊 猴,牛 兔 龍 狗,牛 兔 龍 馬 狗,牛 兔,2,牛 兔,2,stored labels not officially authenticated; some are future-dated or undated
+2026042,2026043,2026-02-11,2026-02-12,True,6,7,鼠 牛 龍 蛇 猴 豬,鼠 牛 虎 龍 蛇 猴 豬,鼠 虎 兔 羊 鷄,鼠 虎 兔 蛇 羊 鷄,鼠,1,鼠 虎 蛇,3,stored labels not officially authenticated; some are future-dated or undated
+2026043,2026044,2026-02-12,2026-02-13,True,5,6,鼠 虎 兔 羊 鷄,鼠 虎 兔 蛇 羊 鷄,牛 兔 龍 馬 羊 猴,牛 兔 龍 馬 羊 猴 豬,兔 羊,2,兔 羊,2,stored labels not officially authenticated; some are future-dated or undated
+2026044,2026045,2026-02-13,2026-02-14,True,6,7,牛 兔 龍 馬 羊 猴,牛 兔 龍 馬 羊 猴 豬,鼠 兔 龍 蛇 猴 狗,鼠 兔 龍 蛇 猴 狗,兔 龍 猴,3,兔 龍 猴,3,stored labels not officially authenticated; some are future-dated or undated
+2026045,2026046,2026-02-14,2026-02-15,True,6,6,鼠 兔 龍 蛇 猴 狗,鼠 兔 龍 蛇 猴 狗,兔 蛇 馬 猴 鷄 狗,兔 蛇 馬 猴 鷄 狗,兔 蛇 猴 狗,4,兔 蛇 猴 狗,4,stored labels not officially authenticated; some are future-dated or undated
+2026046,2026047,2026-02-15,2026-02-16,True,6,6,兔 蛇 馬 猴 鷄 狗,兔 蛇 馬 猴 鷄 狗,鼠 虎 羊 猴,鼠 虎 兔 羊 猴,猴,1,兔 猴,2,stored labels not officially authenticated; some are future-dated or undated
+2026048,2026049,2026-02-17,2026-02-18,True,5,6,虎 兔 蛇 鷄 豬,虎 兔 蛇 羊 鷄 豬,鼠 牛 兔 馬 羊 鷄,鼠 牛 兔 馬 羊 鷄,兔 鷄,2,兔 羊 鷄,3,stored labels not officially authenticated; some are future-dated or undated
+2026049,2026050,2026-02-18,2026-02-19,True,6,6,鼠 牛 兔 馬 羊 鷄,鼠 牛 兔 馬 羊 鷄,牛 馬 鷄 狗 豬,牛 馬 猴 鷄 狗 豬,牛 馬 鷄,3,牛 馬 鷄,3,stored labels not officially authenticated; some are future-dated or undated
+2026050,2026051,2026-02-19,2026-02-20,True,5,6,牛 馬 鷄 狗 豬,牛 馬 猴 鷄 狗 豬,牛 兔 蛇 豬,牛 兔 蛇 馬 豬,牛 豬,2,牛 馬 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2026052,2026053,2026-02-21,2026-02-22,True,6,6,兔 龍 蛇 馬 猴 鷄,兔 龍 蛇 馬 猴 鷄,牛 虎 兔 羊 狗,牛 虎 兔 龍 羊 狗,兔,1,兔 龍,2,stored labels not officially authenticated; some are future-dated or undated
+2026053,2026054,2026-02-22,2026-02-23,True,5,6,牛 虎 兔 羊 狗,牛 虎 兔 龍 羊 狗,鼠 牛 馬 猴 豬,鼠 牛 馬 羊 猴 豬,牛,1,牛 羊,2,stored labels not officially authenticated; some are future-dated or undated
+2026054,2026055,2026-02-23,2026-02-24,True,5,6,鼠 牛 馬 猴 豬,鼠 牛 馬 羊 猴 豬,鼠 兔 龍 狗 豬,鼠 兔 龍 蛇 狗 豬,鼠 豬,2,鼠 豬,2,stored labels not officially authenticated; some are future-dated or undated
+2026055,2026056,2026-02-24,2026-02-25,True,5,6,鼠 兔 龍 狗 豬,鼠 兔 龍 蛇 狗 豬,鼠 牛 蛇 鷄 狗,鼠 牛 蛇 羊 鷄 狗,鼠 狗,2,鼠 蛇 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2026056,2026057,2026-02-25,2026-02-26,True,5,6,鼠 牛 蛇 鷄 狗,鼠 牛 蛇 羊 鷄 狗,牛 虎 兔 蛇 鷄 狗,牛 虎 兔 蛇 猴 鷄 狗,牛 蛇 鷄 狗,4,牛 蛇 鷄 狗,4,stored labels not officially authenticated; some are future-dated or undated
+2026057,2026058,2026-02-26,2026-02-27,True,6,7,牛 虎 兔 蛇 鷄 狗,牛 虎 兔 蛇 猴 鷄 狗,兔 蛇 馬 狗 豬,鼠 兔 蛇 馬 狗 豬,兔 蛇 狗,3,兔 蛇 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2026058,2026059,2026-02-27,2026-02-28,True,5,6,兔 蛇 馬 狗 豬,鼠 兔 蛇 馬 狗 豬,鼠 虎 兔 羊,鼠 虎 兔 羊 鷄,兔,1,鼠 兔,2,stored labels not officially authenticated; some are future-dated or undated
+2026060,2026061,2026-03-01,2026-03-02,True,5,6,虎 兔 龍 馬 鷄,虎 兔 龍 馬 鷄 狗,虎 蛇 馬 鷄 豬,虎 蛇 馬 鷄 豬,虎 馬 鷄,3,虎 馬 鷄,3,stored labels not officially authenticated; some are future-dated or undated
+2026061,2026062,2026-03-02,2026-03-03,True,5,5,虎 蛇 馬 鷄 豬,虎 蛇 馬 鷄 豬,牛 虎 馬 猴 鷄,牛 虎 馬 羊 猴 鷄,虎 馬 鷄,3,虎 馬 鷄,3,stored labels not officially authenticated; some are future-dated or undated
+2026062,2026063,2026-03-03,2026-03-04,True,5,6,牛 虎 馬 猴 鷄,牛 虎 馬 羊 猴 鷄,鼠 蛇 馬 羊 豬,鼠 兔 蛇 馬 羊 豬,馬,1,馬 羊,2,stored labels not officially authenticated; some are future-dated or undated
+2026063,2026064,2026-03-04,2026-03-05,True,5,6,鼠 蛇 馬 羊 豬,鼠 兔 蛇 馬 羊 豬,兔 蛇 猴 鷄 豬,牛 兔 蛇 猴 鷄 豬,蛇 豬,2,兔 蛇 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2026064,2026065,2026-03-05,2026-03-06,True,5,6,兔 蛇 猴 鷄 豬,牛 兔 蛇 猴 鷄 豬,虎 蛇 羊 狗,虎 蛇 羊 狗,蛇,1,蛇,1,stored labels not officially authenticated; some are future-dated or undated
+2026067,2026068,2026-03-08,2026-03-09,True,5,6,牛 龍 蛇 馬 狗,牛 虎 龍 蛇 馬 狗,蛇 馬 狗,蛇 馬 猴 狗,蛇 馬 狗,3,蛇 馬 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2026069,2026070,2026-03-10,2026-03-11,True,5,5,兔 羊 猴 鷄 豬,兔 羊 猴 鷄 豬,鼠 虎 猴 鷄,鼠 虎 馬 猴 鷄,猴 鷄,2,猴 鷄,2,stored labels not officially authenticated; some are future-dated or undated
+2026072,2026073,2026-03-13,2026-03-14,True,5,6,牛 兔 馬 羊 豬,牛 兔 馬 羊 鷄 豬,鼠 虎 蛇 馬 羊 狗,鼠 虎 蛇 馬 羊 鷄 狗,馬 羊,2,馬 羊 鷄,3,stored labels not officially authenticated; some are future-dated or undated
+2026073,2026074,2026-03-14,2026-03-15,True,6,7,鼠 虎 蛇 馬 羊 狗,鼠 虎 蛇 馬 羊 鷄 狗,鼠 馬 羊 豬,鼠 馬 羊 鷄 豬,鼠 馬 羊,3,鼠 馬 羊 鷄,4,stored labels not officially authenticated; some are future-dated or undated
+2026075,2026076,2026-03-16,2026-03-17,True,6,7,鼠 虎 龍 蛇 鷄 豬,鼠 虎 龍 蛇 鷄 狗 豬,鼠 虎 龍 羊 鷄,鼠 虎 龍 蛇 羊 鷄,鼠 虎 龍 鷄,4,鼠 虎 龍 蛇 鷄,5,stored labels not officially authenticated; some are future-dated or undated
+2026076,2026077,2026-03-17,2026-03-18,True,5,6,鼠 虎 龍 羊 鷄,鼠 虎 龍 蛇 羊 鷄,牛 龍 馬 鷄 豬,牛 虎 龍 馬 鷄 豬,龍 鷄,2,虎 龍 鷄,3,stored labels not officially authenticated; some are future-dated or undated
+2026077,2026078,2026-03-18,2026-03-19,True,5,6,牛 龍 馬 鷄 豬,牛 虎 龍 馬 鷄 豬,牛 虎 蛇 鷄 狗 豬,牛 虎 蛇 鷄 狗 豬,牛 鷄 豬,3,牛 虎 鷄 豬,4,stored labels not officially authenticated; some are future-dated or undated
+2026078,2026079,2026-03-19,2026-03-20,True,6,6,牛 虎 蛇 鷄 狗 豬,牛 虎 蛇 鷄 狗 豬,鼠 牛 兔 馬 鷄 豬,鼠 牛 兔 馬 猴 鷄 豬,牛 鷄 豬,3,牛 鷄 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2026079,2026080,2026-03-20,2026-03-21,True,6,7,鼠 牛 兔 馬 鷄 豬,鼠 牛 兔 馬 猴 鷄 豬,牛 虎 羊 狗,牛 虎 龍 羊 狗,牛,1,牛,1,stored labels not officially authenticated; some are future-dated or undated
+2026081,2026082,2026-03-22,2026-03-23,True,6,6,虎 兔 龍 蛇 羊 猴,虎 兔 龍 蛇 羊 猴,虎 龍 馬 狗,虎 龍 馬 狗,虎 龍,2,虎 龍,2,stored labels not officially authenticated; some are future-dated or undated
+2026083,2026084,2026-03-24,2026-03-25,True,6,7,牛 馬 羊 猴 鷄 豬,牛 虎 馬 羊 猴 鷄 豬,鼠 虎 蛇 羊 豬,鼠 虎 兔 蛇 羊 豬,羊 豬,2,虎 羊 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2026084,2026085,2026-03-25,2026-03-26,True,5,6,鼠 虎 蛇 羊 豬,鼠 虎 兔 蛇 羊 豬,牛 龍 蛇 馬 狗 豬,鼠 牛 龍 蛇 馬 狗 豬,蛇 豬,2,鼠 蛇 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2026085,2026086,2026-03-26,2026-03-27,True,6,7,牛 龍 蛇 馬 狗 豬,鼠 牛 龍 蛇 馬 狗 豬,龍 蛇 羊 鷄,龍 蛇 羊 鷄,龍 蛇,2,龍 蛇,2,stored labels not officially authenticated; some are future-dated or undated
+2026087,2026088,2026-03-28,2026-03-29,True,5,5,虎 蛇 馬 猴 狗,虎 蛇 馬 猴 狗,牛 兔 羊 鷄,牛 兔 龍 羊 鷄,,0,,0,stored labels not officially authenticated; some are future-dated or undated
+2026089,2026090,2026-03-30,2026-03-31,True,5,6,虎 蛇 鷄 狗 豬,虎 蛇 馬 鷄 狗 豬,虎 馬 羊 豬,虎 馬 羊 豬,虎 豬,2,虎 馬 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2026092,2026093,2026-04-02,2026-04-03,True,6,6,鼠 牛 蛇 馬 猴 鷄,鼠 牛 蛇 馬 猴 鷄,牛 兔 蛇 馬 羊 猴,牛 兔 蛇 馬 羊 猴,牛 蛇 馬 猴,4,牛 蛇 馬 猴,4,stored labels not officially authenticated; some are future-dated or undated
+2026093,2026094,2026-04-03,2026-04-04,True,6,6,牛 兔 蛇 馬 羊 猴,牛 兔 蛇 馬 羊 猴,鼠 兔 蛇 馬,鼠 虎 兔 蛇 馬,兔 蛇 馬,3,兔 蛇 馬,3,stored labels not officially authenticated; some are future-dated or undated
+2026095,2026096,2026-04-05,2026-04-06,True,5,6,龍 蛇 馬 羊 狗,龍 蛇 馬 羊 猴 狗,虎 龍 蛇 馬 猴,鼠 虎 龍 蛇 馬 猴,龍 蛇 馬,3,龍 蛇 馬 猴,4,stored labels not officially authenticated; some are future-dated or undated
+2026096,2026097,2026-04-06,2026-04-07,True,5,6,虎 龍 蛇 馬 猴,鼠 虎 龍 蛇 馬 猴,虎 兔 蛇 鷄 豬,虎 兔 蛇 猴 鷄 豬,虎 蛇,2,虎 蛇 猴,3,stored labels not officially authenticated; some are future-dated or undated
+2026097,2026098,2026-04-07,2026-04-08,True,5,6,虎 兔 蛇 鷄 豬,虎 兔 蛇 猴 鷄 豬,龍 蛇 馬 羊 豬,虎 龍 蛇 馬 羊 豬,蛇 豬,2,虎 蛇 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2026098,2026099,2026-04-08,2026-04-09,True,5,6,龍 蛇 馬 羊 豬,虎 龍 蛇 馬 羊 豬,牛 虎 兔 鷄 豬,牛 虎 兔 羊 鷄 豬,豬,1,虎 羊 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2026099,2026100,2026-04-09,2026-04-10,True,5,6,牛 虎 兔 鷄 豬,牛 虎 兔 羊 鷄 豬,兔 龍 羊 狗 豬,兔 龍 羊 狗 豬,兔 豬,2,兔 羊 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2026100,2026101,2026-04-10,2026-04-11,True,5,5,兔 龍 羊 狗 豬,兔 龍 羊 狗 豬,蛇 羊 鷄 豬,龍 蛇 羊 鷄 豬,羊 豬,2,龍 羊 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2026102,2026103,2026-04-12,2026-04-13,True,5,5,龍 羊 猴 鷄 豬,龍 羊 猴 鷄 豬,牛 兔 龍 馬 鷄,牛 兔 龍 馬 鷄,龍 鷄,2,龍 鷄,2,stored labels not officially authenticated; some are future-dated or undated
+2026103,2026104,2026-04-13,2026-04-14,True,5,5,牛 兔 龍 馬 鷄,牛 兔 龍 馬 鷄,龍 馬 羊 狗 豬,龍 馬 羊 狗 豬,龍 馬,2,龍 馬,2,stored labels not officially authenticated; some are future-dated or undated
+2026104,2026105,2026-04-14,2026-04-15,True,5,5,龍 馬 羊 狗 豬,龍 馬 羊 狗 豬,鼠 虎 羊 猴 豬,鼠 虎 兔 羊 猴 豬,羊 豬,2,羊 豬,2,stored labels not officially authenticated; some are future-dated or undated
+2026105,2026106,2026-04-15,2026-04-16,True,5,6,鼠 虎 羊 猴 豬,鼠 虎 兔 羊 猴 豬,鼠 虎 兔 羊 猴 鷄,鼠 虎 兔 羊 猴 鷄,鼠 虎 羊 猴,4,鼠 虎 兔 羊 猴,5,stored labels not officially authenticated; some are future-dated or undated
+2026106,2026107,2026-04-16,2026-04-17,True,6,6,鼠 虎 兔 羊 猴 鷄,鼠 虎 兔 羊 猴 鷄,鼠 牛 虎 猴 鷄,鼠 牛 虎 馬 猴 鷄,鼠 虎 猴 鷄,4,鼠 虎 猴 鷄,4,stored labels not officially authenticated; some are future-dated or undated
+2026107,2026108,2026-04-17,2026-04-18,True,5,6,鼠 牛 虎 猴 鷄,鼠 牛 虎 馬 猴 鷄,牛 兔 蛇 羊,牛 兔 蛇 羊 狗,牛,1,牛,1,stored labels not officially authenticated; some are future-dated or undated
+2026110,2026111,2026-04-20,2026-04-21,True,5,6,鼠 虎 兔 龍 狗,鼠 牛 虎 兔 龍 狗,虎 蛇 羊 猴 狗,虎 蛇 馬 羊 猴 狗,虎 狗,2,虎 狗,2,stored labels not officially authenticated; some are future-dated or undated
+2026111,2026112,2026-04-21,2026-04-22,True,5,6,虎 蛇 羊 猴 狗,虎 蛇 馬 羊 猴 狗,鼠 牛 龍 鷄 豬,鼠 牛 龍 鷄 狗 豬,,0,狗,1,stored labels not officially authenticated; some are future-dated or undated
+2026112,2026113,2026-04-22,2026-04-23,True,5,6,鼠 牛 龍 鷄 豬,鼠 牛 龍 鷄 狗 豬,牛 虎 龍 馬 鷄 豬,牛 虎 龍 蛇 馬 鷄 豬,牛 龍 鷄 豬,4,牛 龍 鷄 豬,4,stored labels not officially authenticated; some are future-dated or undated
+2026113,2026114,2026-04-23,2026-04-24,True,6,7,牛 虎 龍 馬 鷄 豬,牛 虎 龍 蛇 馬 鷄 豬,虎 馬 羊 鷄 狗,牛 虎 馬 羊 鷄 狗,虎 馬 鷄,3,牛 虎 馬 鷄,4,stored labels not officially authenticated; some are future-dated or undated
+2026114,2026115,2026-04-24,2026-04-25,True,5,6,虎 馬 羊 鷄 狗,牛 虎 馬 羊 鷄 狗,鼠 虎 兔 馬 狗 豬,鼠 虎 兔 馬 狗 豬,虎 馬 狗,3,虎 馬 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2026115,2026116,2026-04-25,2026-04-26,True,6,6,鼠 虎 兔 馬 狗 豬,鼠 虎 兔 馬 狗 豬,兔 龍 羊 鷄 狗,兔 龍 羊 鷄 狗,兔 狗,2,兔 狗,2,stored labels not officially authenticated; some are future-dated or undated
+2026116,2026117,2026-04-26,2026-04-27,True,5,5,兔 龍 羊 鷄 狗,兔 龍 羊 鷄 狗,鼠 蛇 鷄 狗,鼠 兔 蛇 鷄 狗,鷄 狗,2,兔 鷄 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2026119,2026120,2026-04-29,2026-04-30,True,5,6,牛 兔 蛇 鷄 豬,牛 兔 蛇 猴 鷄 豬,鼠 牛 羊 猴 豬,鼠 牛 羊 猴 豬,牛 豬,2,牛 猴 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2026120,2026121,2026-04-30,2026-05-01,True,5,5,鼠 牛 羊 猴 豬,鼠 牛 羊 猴 豬,牛 羊 猴 狗 豬,牛 羊 猴 狗 豬,牛 羊 猴 豬,4,牛 羊 猴 豬,4,stored labels not officially authenticated; some are future-dated or undated
+2026121,2026122,2026-05-01,2026-05-02,True,5,5,牛 羊 猴 狗 豬,牛 羊 猴 狗 豬,牛 龍 馬 猴 鷄 狗,牛 龍 馬 猴 鷄 狗,牛 猴 狗,3,牛 猴 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2026122,2026123,2026-05-02,2026-05-03,True,6,6,牛 龍 馬 猴 鷄 狗,牛 龍 馬 猴 鷄 狗,牛 虎 龍 馬 猴 豬,牛 虎 龍 馬 猴 鷄 豬,牛 龍 馬 猴,4,牛 龍 馬 猴 鷄,5,stored labels not officially authenticated; some are future-dated or undated
+2026123,2026124,2026-05-03,2026-05-04,True,6,7,牛 虎 龍 馬 猴 豬,牛 虎 龍 馬 猴 鷄 豬,虎 羊 鷄,虎 龍 羊 鷄,虎,1,虎 龍 鷄,3,stored labels not officially authenticated; some are future-dated or undated
+2026125,2026126,2026-05-05,2026-05-06,True,5,5,鼠 牛 兔 龍 蛇,鼠 牛 兔 龍 蛇,虎 龍 馬 鷄 狗,虎 龍 馬 鷄 狗,龍,1,龍,1,stored labels not officially authenticated; some are future-dated or undated
+2026126,2026127,2026-05-06,2026-05-07,True,5,5,虎 龍 馬 鷄 狗,虎 龍 馬 鷄 狗,鼠 虎 龍 蛇 豬,鼠 虎 龍 蛇 狗 豬,虎 龍,2,虎 龍 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2026127,2026128,2026-05-07,2026-05-08,True,5,6,鼠 虎 龍 蛇 豬,鼠 虎 龍 蛇 狗 豬,鼠 牛 蛇 馬 鷄 狗,鼠 牛 蛇 馬 鷄 狗,鼠 蛇,2,鼠 蛇 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2026128,2026129,2026-05-08,2026-05-09,True,6,6,鼠 牛 蛇 馬 鷄 狗,鼠 牛 蛇 馬 鷄 狗,鼠 虎 兔 馬 鷄 狗,鼠 虎 兔 馬 鷄 狗,鼠 馬 鷄 狗,4,鼠 馬 鷄 狗,4,stored labels not officially authenticated; some are future-dated or undated
+2026129,2026130,2026-05-09,2026-05-10,True,6,6,鼠 虎 兔 馬 鷄 狗,鼠 虎 兔 馬 鷄 狗,虎 蛇 馬 猴 狗,虎 蛇 馬 猴 狗,虎 馬 狗,3,虎 馬 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2026130,2026131,2026-05-10,2026-05-11,True,5,5,虎 蛇 馬 猴 狗,虎 蛇 馬 猴 狗,兔 馬 羊 狗 豬,鼠 兔 馬 羊 狗 豬,馬 狗,2,馬 狗,2,stored labels not officially authenticated; some are future-dated or undated
+2026131,2026132,2026-05-11,2026-05-12,True,5,6,兔 馬 羊 狗 豬,鼠 兔 馬 羊 狗 豬,龍 羊 猴 豬,牛 龍 羊 猴 豬,羊 豬,2,羊 豬,2,stored labels not officially authenticated; some are future-dated or undated
+2026134,2026135,2026-05-14,2026-05-15,True,5,5,兔 馬 羊 鷄 豬,兔 馬 羊 鷄 豬,牛 猴 狗 豬,牛 猴 狗 豬,豬,1,豬,1,stored labels not officially authenticated; some are future-dated or undated
+2026136,2026137,2026-05-16,2026-05-17,True,5,5,虎 龍 蛇 馬 羊,虎 龍 蛇 馬 羊,鼠 虎 羊 豬,鼠 虎 蛇 羊 豬,虎 羊,2,虎 蛇 羊,3,stored labels not officially authenticated; some are future-dated or undated
+2026138,2026139,2026-05-18,2026-05-19,True,5,6,牛 蛇 羊 鷄 豬,牛 蛇 馬 羊 鷄 豬,牛 虎 馬 羊 狗,牛 虎 馬 羊 狗,牛 羊,2,牛 馬 羊,3,stored labels not officially authenticated; some are future-dated or undated
+2026139,2026140,2026-05-19,2026-05-20,True,5,5,牛 虎 馬 羊 狗,牛 虎 馬 羊 狗,牛 兔 馬 鷄,牛 兔 馬 鷄,牛 馬,2,牛 馬,2,stored labels not officially authenticated; some are future-dated or undated
+2026141,2026142,2026-05-21,2026-05-22,True,5,6,鼠 虎 蛇 鷄 豬,鼠 虎 蛇 鷄 狗 豬,牛 龍 蛇 猴 狗,牛 龍 蛇 猴 狗,蛇,1,蛇 狗,2,stored labels not officially authenticated; some are future-dated or undated
+2026142,2026143,2026-05-22,2026-05-23,True,5,5,牛 龍 蛇 猴 狗,牛 龍 蛇 猴 狗,牛 蛇 馬 狗 豬,牛 蛇 馬 狗 豬,牛 蛇 狗,3,牛 蛇 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2026143,2026144,2026-05-23,2026-05-24,True,5,5,牛 蛇 馬 狗 豬,牛 蛇 馬 狗 豬,鼠 虎 蛇 猴 鷄 狗,鼠 虎 蛇 猴 鷄 狗,蛇 狗,2,蛇 狗,2,stored labels not officially authenticated; some are future-dated or undated
+2026144,2026145,2026-05-24,2026-05-25,True,6,6,鼠 虎 蛇 猴 鷄 狗,鼠 虎 蛇 猴 鷄 狗,鼠 牛 馬 羊 豬,鼠 牛 虎 馬 羊 豬,鼠,1,鼠 虎,2,stored labels not officially authenticated; some are future-dated or undated
+2026145,2026146,2026-05-25,2026-05-26,True,5,6,鼠 牛 馬 羊 豬,鼠 牛 虎 馬 羊 豬,鼠 牛 虎 兔 猴 豬,鼠 牛 虎 兔 猴 豬,鼠 牛 豬,3,鼠 牛 虎 豬,4,stored labels not officially authenticated; some are future-dated or undated
+2026146,2026147,2026-05-26,2026-05-27,True,6,6,鼠 牛 虎 兔 猴 豬,鼠 牛 虎 兔 猴 豬,鼠 牛 虎 兔 鷄,鼠 牛 虎 兔 馬 鷄,鼠 牛 虎 兔,4,鼠 牛 虎 兔,4,stored labels not officially authenticated; some are future-dated or undated
+2026147,2026148,2026-05-27,2026-05-28,True,5,6,鼠 牛 虎 兔 鷄,鼠 牛 虎 兔 馬 鷄,鼠 兔 龍 羊 猴,鼠 兔 龍 羊 猴,鼠 兔,2,鼠 兔,2,stored labels not officially authenticated; some are future-dated or undated
+2026148,2026149,2026-05-28,2026-05-29,True,5,5,鼠 兔 龍 羊 猴,鼠 兔 龍 羊 猴,牛 兔 狗 豬,牛 兔 龍 狗 豬,兔,1,兔 龍,2,stored labels not officially authenticated; some are future-dated or undated
+2026150,2026151,2026-05-30,2026-05-31,True,6,7,鼠 兔 馬 猴 鷄 豬,鼠 兔 馬 猴 鷄 狗 豬,牛 虎 龍 豬,鼠 牛 虎 龍 豬,豬,1,鼠 豬,2,stored labels not officially authenticated; some are future-dated or undated
+2026152,2026153,2026-06-01,2026-06-02,True,6,7,兔 馬 羊 猴 鷄 豬,兔 馬 羊 猴 鷄 狗 豬,牛 兔 蛇 馬 狗,牛 虎 兔 蛇 馬 狗,兔 馬,2,兔 馬 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2026153,2026154,2026-06-02,2026-06-03,True,5,6,牛 兔 蛇 馬 狗,牛 虎 兔 蛇 馬 狗,鼠 牛 兔 猴 鷄,鼠 牛 虎 兔 猴 鷄,牛 兔,2,牛 虎 兔,3,stored labels not officially authenticated; some are future-dated or undated
+2026154,2026155,2026-06-03,2026-06-04,True,5,6,鼠 牛 兔 猴 鷄,鼠 牛 虎 兔 猴 鷄,兔 馬 猴 鷄 狗,鼠 兔 馬 猴 鷄 狗,兔 猴 鷄,3,鼠 兔 猴 鷄,4,stored labels not officially authenticated; some are future-dated or undated
+2026155,2026156,2026-06-04,2026-06-05,True,5,6,兔 馬 猴 鷄 狗,鼠 兔 馬 猴 鷄 狗,鼠 兔 龍 馬 羊 猴,鼠 兔 龍 馬 羊 猴,兔 馬 猴,3,鼠 兔 馬 猴,4,stored labels not officially authenticated; some are future-dated or undated
+2026156,2026157,2026-06-05,2026-06-06,True,6,6,鼠 兔 龍 馬 羊 猴,鼠 兔 龍 馬 羊 猴,鼠 虎 馬 猴 鷄,鼠 虎 兔 馬 猴 鷄,鼠 馬 猴,3,鼠 兔 馬 猴,4,stored labels not officially authenticated; some are future-dated or undated
+2026157,2026158,2026-06-06,2026-06-07,True,5,6,鼠 虎 馬 猴 鷄,鼠 虎 兔 馬 猴 鷄,鼠 龍 馬 羊 猴,鼠 兔 龍 馬 羊 猴,鼠 馬 猴,3,鼠 兔 馬 猴,4,stored labels not officially authenticated; some are future-dated or undated
+2026158,2026159,2026-06-07,2026-06-08,True,5,6,鼠 龍 馬 羊 猴,鼠 兔 龍 馬 羊 猴,虎 兔 羊 鷄 豬,虎 兔 龍 羊 鷄 豬,羊,1,兔 龍 羊,3,stored labels not officially authenticated; some are future-dated or undated
+2026159,2026160,2026-06-08,2026-06-09,True,5,6,虎 兔 羊 鷄 豬,虎 兔 龍 羊 鷄 豬,牛 虎 兔 蛇 馬 豬,牛 虎 兔 蛇 馬 豬,虎 兔 豬,3,虎 兔 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2026160,2026161,2026-06-09,2026-06-10,True,6,6,牛 虎 兔 蛇 馬 豬,牛 虎 兔 蛇 馬 豬,鼠 牛 兔 羊 鷄,鼠 牛 兔 羊 鷄 豬,牛 兔,2,牛 兔 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2026161,2026162,2026-06-10,2026-06-11,True,5,6,鼠 牛 兔 羊 鷄,鼠 牛 兔 羊 鷄 豬,鼠 虎 蛇 羊 猴 狗,鼠 虎 蛇 羊 猴 狗 豬,鼠 羊,2,鼠 羊 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2026162,2026163,2026-06-11,2026-06-12,True,6,7,鼠 虎 蛇 羊 猴 狗,鼠 虎 蛇 羊 猴 狗 豬,鼠 虎 龍 鷄 狗 豬,鼠 虎 龍 馬 鷄 狗 豬,鼠 虎 狗,3,鼠 虎 狗 豬,4,stored labels not officially authenticated; some are future-dated or undated
+2026163,2026164,2026-06-12,2026-06-13,True,6,7,鼠 虎 龍 鷄 狗 豬,鼠 虎 龍 馬 鷄 狗 豬,兔 龍 蛇 羊 鷄,兔 龍 蛇 羊 鷄 狗,龍 鷄,2,龍 鷄 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2026164,2026165,2026-06-13,2026-06-14,True,5,6,兔 龍 蛇 羊 鷄,兔 龍 蛇 羊 鷄 狗,蛇 馬 猴 狗,龍 蛇 馬 猴 狗,蛇,1,龍 蛇 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2026166,2026167,2026-06-15,2026-06-16,True,5,6,兔 龍 馬 狗 豬,牛 兔 龍 馬 狗 豬,鼠 兔 龍 猴,鼠 兔 龍 猴,兔 龍,2,兔 龍,2,stored labels not officially authenticated; some are future-dated or undated
+2026168,2026169,2026-06-17,2026-06-18,True,6,6,虎 兔 龍 羊 猴 狗,虎 兔 龍 羊 猴 狗,牛 兔 馬 鷄 豬,牛 兔 馬 羊 鷄 豬,兔,1,兔 羊,2,stored labels not officially authenticated; some are future-dated or undated
+2026169,2026170,2026-06-18,2026-06-19,True,5,6,牛 兔 馬 鷄 豬,牛 兔 馬 羊 鷄 豬,牛 龍 蛇 鷄 豬,牛 龍 蛇 鷄 豬,牛 鷄 豬,3,牛 鷄 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2026170,2026171,2026-06-19,2026-06-20,True,5,5,牛 龍 蛇 鷄 豬,牛 龍 蛇 鷄 豬,鼠 牛 兔 蛇 羊 鷄,鼠 牛 兔 蛇 羊 鷄,牛 蛇 鷄,3,牛 蛇 鷄,3,stored labels not officially authenticated; some are future-dated or undated
+2026171,2026172,2026-06-20,2026-06-21,True,6,6,鼠 牛 兔 蛇 羊 鷄,鼠 牛 兔 蛇 羊 鷄,牛 兔 馬 鷄 狗 豬,牛 兔 馬 鷄 狗 豬,牛 兔 鷄,3,牛 兔 鷄,3,stored labels not officially authenticated; some are future-dated or undated
+2026172,2026173,2026-06-21,2026-06-22,True,6,6,牛 兔 馬 鷄 狗 豬,牛 兔 馬 鷄 狗 豬,鼠 牛 兔 龍 馬,鼠 牛 兔 龍 蛇 馬,牛 兔 馬,3,牛 兔 馬,3,stored labels not officially authenticated; some are future-dated or undated
+2026173,2026174,2026-06-22,2026-06-23,True,5,6,鼠 牛 兔 龍 馬,鼠 牛 兔 龍 蛇 馬,兔 龍 馬 鷄 狗 豬,虎 兔 龍 馬 鷄 狗 豬,兔 龍 馬,3,兔 龍 馬,3,stored labels not officially authenticated; some are future-dated or undated
+2026174,2026175,2026-06-23,2026-06-24,True,6,7,兔 龍 馬 鷄 狗 豬,虎 兔 龍 馬 鷄 狗 豬,鼠 牛 虎 兔 馬,鼠 牛 虎 兔 蛇 馬,兔 馬,2,虎 兔 馬,3,stored labels not officially authenticated; some are future-dated or undated
+2026175,2026176,2026-06-24,2026-06-25,True,5,6,鼠 牛 虎 兔 馬,鼠 牛 虎 兔 蛇 馬,鼠 牛 龍 蛇 羊,鼠 牛 龍 蛇 羊 鷄,鼠 牛,2,鼠 牛 蛇,3,stored labels not officially authenticated; some are future-dated or undated
+2026176,2026177,2026-06-25,2026-06-26,True,5,6,鼠 牛 龍 蛇 羊,鼠 牛 龍 蛇 羊 鷄,鼠 虎 蛇 馬 狗 豬,鼠 虎 蛇 馬 狗 豬,鼠 蛇,2,鼠 蛇,2,stored labels not officially authenticated; some are future-dated or undated
+2026177,2026178,2026-06-26,2026-06-27,True,6,6,鼠 虎 蛇 馬 狗 豬,鼠 虎 蛇 馬 狗 豬,鼠 虎 蛇 鷄 豬,鼠 牛 虎 蛇 鷄 豬,鼠 虎 蛇 豬,4,鼠 虎 蛇 豬,4,stored labels not officially authenticated; some are future-dated or undated
+2026178,2026179,2026-06-27,2026-06-28,True,5,6,鼠 虎 蛇 鷄 豬,鼠 牛 虎 蛇 鷄 豬,鼠 牛 蛇 猴 鷄 狗,鼠 牛 龍 蛇 猴 鷄 狗,鼠 蛇 鷄,3,鼠 牛 蛇 鷄,4,stored labels not officially authenticated; some are future-dated or undated
+2026179,2026180,2026-06-28,2026-06-29,True,6,7,鼠 牛 蛇 猴 鷄 狗,鼠 牛 龍 蛇 猴 鷄 狗,鼠 牛 蛇 馬 鷄,鼠 牛 蛇 馬 鷄 狗,鼠 牛 蛇 鷄,4,鼠 牛 蛇 鷄 狗,5,stored labels not officially authenticated; some are future-dated or undated
+2026180,2026181,2026-06-29,2026-06-30,True,5,6,鼠 牛 蛇 馬 鷄,鼠 牛 蛇 馬 鷄 狗,牛 虎 龍 猴 鷄,鼠 牛 虎 龍 猴 鷄,牛 鷄,2,鼠 牛 鷄,3,stored labels not officially authenticated; some are future-dated or undated
+2026181,2026182,2026-06-30,2026-07-01,True,5,6,牛 虎 龍 猴 鷄,鼠 牛 虎 龍 猴 鷄,龍 羊 猴 狗,虎 龍 羊 猴 狗,龍 猴,2,虎 龍 猴,3,stored labels not officially authenticated; some are future-dated or undated
+2026183,2026184,2026-07-02,2026-07-03,True,6,7,牛 龍 馬 猴 鷄 狗,牛 龍 馬 羊 猴 鷄 狗,馬 羊 猴 豬,馬 羊 猴 豬,馬 猴,2,馬 羊 猴,3,stored labels not officially authenticated; some are future-dated or undated
+2026185,2026186,2026-07-04,2026-07-05,True,5,5,牛 虎 羊 猴 狗,牛 虎 羊 猴 狗,虎 蛇 馬 鷄,虎 蛇 馬 猴 鷄,虎,1,虎 猴,2,stored labels not officially authenticated; some are future-dated or undated
+2026187,2026188,2026-07-06,2026-07-07,True,5,6,龍 蛇 羊 猴 鷄,龍 蛇 馬 羊 猴 鷄,鼠 虎 蛇 馬 鷄,鼠 虎 兔 蛇 馬 鷄,蛇 鷄,2,蛇 馬 鷄,3,stored labels not officially authenticated; some are future-dated or undated
+2026188,2026189,2026-07-07,2026-07-08,True,5,6,鼠 虎 蛇 馬 鷄,鼠 虎 兔 蛇 馬 鷄,鼠 蛇 馬 羊 狗 豬,鼠 龍 蛇 馬 羊 狗 豬,鼠 蛇 馬,3,鼠 蛇 馬,3,stored labels not officially authenticated; some are future-dated or undated
+2026189,2026190,2026-07-08,2026-07-09,True,6,7,鼠 蛇 馬 羊 狗 豬,鼠 龍 蛇 馬 羊 狗 豬,鼠 虎 蛇 馬 羊 鷄,鼠 虎 兔 蛇 馬 羊 鷄,鼠 蛇 馬 羊,4,鼠 蛇 馬 羊,4,stored labels not officially authenticated; some are future-dated or undated
+2026190,2026191,2026-07-09,2026-07-10,True,6,7,鼠 虎 蛇 馬 羊 鷄,鼠 虎 兔 蛇 馬 羊 鷄,鼠 兔 龍 蛇 羊,鼠 虎 兔 龍 蛇 羊,鼠 蛇 羊,3,鼠 虎 兔 蛇 羊,5,stored labels not officially authenticated; some are future-dated or undated
+2026191,2026192,2026-07-10,2026-07-11,True,5,6,鼠 兔 龍 蛇 羊,鼠 虎 兔 龍 蛇 羊,牛 龍 馬 狗 豬,牛 龍 馬 狗 豬,龍,1,龍,1,stored labels not officially authenticated; some are future-dated or undated
+2026192,2026193,2026-07-11,2026-07-12,True,5,5,牛 龍 馬 狗 豬,牛 龍 馬 狗 豬,虎 蛇 馬 猴 狗,虎 蛇 馬 猴 狗,馬 狗,2,馬 狗,2,stored labels not officially authenticated; some are future-dated or undated
+2026193,2026194,2026-07-12,2026-07-13,True,5,5,虎 蛇 馬 猴 狗,虎 蛇 馬 猴 狗,牛 兔 龍 鷄 狗,牛 兔 龍 蛇 鷄 狗,狗,1,蛇 狗,2,stored labels not officially authenticated; some are future-dated or undated
+2026194,2026195,2026-07-13,2026-07-14,True,5,6,牛 兔 龍 鷄 狗,牛 兔 龍 蛇 鷄 狗,鼠 兔 龍 猴 鷄 狗,鼠 兔 龍 馬 猴 鷄 狗,兔 龍 鷄 狗,4,兔 龍 鷄 狗,4,stored labels not officially authenticated; some are future-dated or undated
+2026195,2026196,2026-07-14,2026-07-15,True,6,7,鼠 兔 龍 猴 鷄 狗,鼠 兔 龍 馬 猴 鷄 狗,鼠 虎 龍 馬 羊 鷄,鼠 虎 龍 馬 羊 鷄,鼠 龍 鷄,3,鼠 龍 馬 鷄,4,stored labels not officially authenticated; some are future-dated or undated
+2026196,2026197,2026-07-15,2026-07-16,True,6,6,鼠 虎 龍 馬 羊 鷄,鼠 虎 龍 馬 羊 鷄,鼠 牛 兔 羊 豬,鼠 牛 兔 羊 豬,鼠 羊,2,鼠 羊,2,stored labels not officially authenticated; some are future-dated or undated
+2026197,2026198,2026-07-16,2026-07-17,True,5,5,鼠 牛 兔 羊 豬,鼠 牛 兔 羊 豬,羊 猴 狗,鼠 羊 猴 狗,羊,1,鼠 羊,2,stored labels not officially authenticated; some are future-dated or undated
+2026199,2026200,2026-07-18,2026-07-19,True,5,6,牛 虎 蛇 馬 狗,牛 虎 蛇 馬 羊 狗,鼠 虎 猴 鷄 豬,鼠 虎 龍 猴 鷄 豬,虎,1,虎,1,stored labels not officially authenticated; some are future-dated or undated
+2026200,2026201,2026-07-19,2026-07-20,True,5,6,鼠 虎 猴 鷄 豬,鼠 虎 龍 猴 鷄 豬,鼠 兔 蛇 馬 鷄,鼠 兔 蛇 馬 鷄 豬,鼠 鷄,2,鼠 鷄 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2026201,2026202,2026-07-20,2026-07-21,True,5,6,鼠 兔 蛇 馬 鷄,鼠 兔 蛇 馬 鷄 豬,龍 馬 猴 狗,兔 龍 馬 猴 狗,馬,1,兔 馬,2,stored labels not officially authenticated; some are future-dated or undated
+2026203,2026204,2026-07-22,2026-07-23,True,6,6,鼠 龍 馬 羊 猴 豬,鼠 龍 馬 羊 猴 豬,鼠 虎 蛇 羊 猴 鷄,鼠 虎 蛇 羊 猴 鷄,鼠 羊 猴,3,鼠 羊 猴,3,stored labels not officially authenticated; some are future-dated or undated
+2026204,2026205,2026-07-23,2026-07-24,True,6,6,鼠 虎 蛇 羊 猴 鷄,鼠 虎 蛇 羊 猴 鷄,牛 虎 兔 龍 羊 猴,牛 虎 兔 龍 羊 猴,虎 羊 猴,3,虎 羊 猴,3,stored labels not officially authenticated; some are future-dated or undated
+2026205,2026206,2026-07-24,2026-07-25,True,6,6,牛 虎 兔 龍 羊 猴,牛 虎 兔 龍 羊 猴,兔 龍 馬 猴 狗,兔 龍 馬 猴 狗,兔 龍 猴,3,兔 龍 猴,3,stored labels not officially authenticated; some are future-dated or undated
+2026206,2026207,2026-07-25,2026-07-26,True,5,5,兔 龍 馬 猴 狗,兔 龍 馬 猴 狗,兔 蛇 馬 猴 狗 豬,鼠 兔 蛇 馬 猴 狗 豬,兔 馬 猴 狗,4,兔 馬 猴 狗,4,stored labels not officially authenticated; some are future-dated or undated
+2026207,2026208,2026-07-26,2026-07-27,True,6,7,兔 蛇 馬 猴 狗 豬,鼠 兔 蛇 馬 猴 狗 豬,鼠 兔 羊 猴,鼠 兔 羊 猴,兔 猴,2,鼠 兔 猴,3,stored labels not officially authenticated; some are future-dated or undated
+2026209,2026210,2026-07-28,2026-07-29,True,6,6,虎 龍 蛇 鷄 狗 豬,虎 龍 蛇 鷄 狗 豬,牛 虎 兔 龍 馬 羊,牛 虎 兔 龍 馬 羊,虎 龍,2,虎 龍,2,stored labels not officially authenticated; some are future-dated or undated
+2026210,2026211,2026-07-29,2026-07-30,True,6,6,牛 虎 兔 龍 馬 羊,牛 虎 兔 龍 馬 羊,龍 蛇 馬 羊 豬,龍 蛇 馬 羊 豬,龍 馬 羊,3,龍 馬 羊,3,stored labels not officially authenticated; some are future-dated or undated
+2026211,2026212,2026-07-30,2026-07-31,True,5,5,龍 蛇 馬 羊 豬,龍 蛇 馬 羊 豬,鼠 兔 龍 豬,鼠 牛 兔 龍 豬,龍 豬,2,龍 豬,2,stored labels not officially authenticated; some are future-dated or undated
+2026213,2026214,2026-08-01,2026-08-02,True,6,7,虎 龍 馬 羊 鷄 狗,虎 龍 馬 羊 猴 鷄 狗,鼠 牛 虎 龍 蛇,鼠 牛 虎 兔 龍 蛇,虎 龍,2,虎 龍,2,stored labels not officially authenticated; some are future-dated or undated
+2026214,2026215,2026-08-02,2026-08-03,True,5,6,鼠 牛 虎 龍 蛇,鼠 牛 虎 兔 龍 蛇,鼠 牛 蛇 馬 猴,鼠 牛 蛇 馬 猴,鼠 牛 蛇,3,鼠 牛 蛇,3,stored labels not officially authenticated; some are future-dated or undated
+2026215,2026216,2026-08-03,2026-08-04,True,5,5,鼠 牛 蛇 馬 猴,鼠 牛 蛇 馬 猴,牛 虎 羊 狗 豬,牛 虎 馬 羊 狗 豬,牛,1,牛 馬,2,stored labels not officially authenticated; some are future-dated or undated
+2026216,2026217,2026-08-04,2026-08-05,True,5,6,牛 虎 羊 狗 豬,牛 虎 馬 羊 狗 豬,鼠 牛 羊 猴 鷄,鼠 牛 蛇 羊 猴 鷄,牛 羊,2,牛 羊,2,stored labels not officially authenticated; some are future-dated or undated
+2026217,2026218,2026-08-05,2026-08-06,True,5,6,鼠 牛 羊 猴 鷄,鼠 牛 蛇 羊 猴 鷄,蛇 馬 猴 鷄,虎 蛇 馬 猴 鷄,猴 鷄,2,蛇 猴 鷄,3,stored labels not officially authenticated; some are future-dated or undated
+2026220,2026221,2026-08-08,2026-08-09,True,5,5,兔 龍 蛇 馬 羊,兔 龍 蛇 馬 羊,牛 兔 蛇 羊 鷄,牛 兔 蛇 馬 羊 鷄,兔 蛇 羊,3,兔 蛇 馬 羊,4,stored labels not officially authenticated; some are future-dated or undated
+2026221,2026222,2026-08-09,2026-08-10,True,5,6,牛 兔 蛇 羊 鷄,牛 兔 蛇 馬 羊 鷄,牛 龍 蛇 馬 猴,牛 龍 蛇 馬 猴,牛 蛇,2,牛 蛇 馬,3,stored labels not officially authenticated; some are future-dated or undated
+2026222,2026223,2026-08-10,2026-08-11,True,5,5,牛 龍 蛇 馬 猴,牛 龍 蛇 馬 猴,鼠 虎 蛇 馬 狗 豬,鼠 虎 蛇 馬 猴 狗 豬,蛇 馬,2,蛇 馬 猴,3,stored labels not officially authenticated; some are future-dated or undated
+2026223,2026224,2026-08-11,2026-08-12,True,6,7,鼠 虎 蛇 馬 狗 豬,鼠 虎 蛇 馬 猴 狗 豬,鼠 牛 馬 羊 豬,鼠 牛 馬 羊 狗 豬,鼠 馬 豬,3,鼠 馬 狗 豬,4,stored labels not officially authenticated; some are future-dated or undated
+2026224,2026225,2026-08-12,2026-08-13,True,5,6,鼠 牛 馬 羊 豬,鼠 牛 馬 羊 狗 豬,鼠 龍 蛇 鷄,鼠 龍 蛇 馬 鷄,鼠,1,鼠 馬,2,stored labels not officially authenticated; some are future-dated or undated
+2026226,2026227,2026-08-14,2026-08-15,True,6,6,虎 兔 蛇 馬 猴 狗,虎 兔 蛇 馬 猴 狗,鼠 虎 馬 羊 猴,鼠 虎 兔 馬 羊 猴,虎 馬 猴,3,虎 兔 馬 猴,4,stored labels not officially authenticated; some are future-dated or undated
+2026227,2026228,2026-08-15,2026-08-16,True,5,6,鼠 虎 馬 羊 猴,鼠 虎 兔 馬 羊 猴,牛 虎 蛇 豬,牛 虎 蛇 猴 豬,虎,1,虎 猴,2,stored labels not officially authenticated; some are future-dated or undated
+2026229,2026230,2026-08-17,2026-08-18,True,6,7,鼠 兔 龍 馬 猴 狗,鼠 兔 龍 蛇 馬 猴 狗,兔 蛇 馬 猴 鷄,兔 蛇 馬 猴 鷄,兔 馬 猴,3,兔 蛇 馬 猴,4,stored labels not officially authenticated; some are future-dated or undated
+2026230,2026231,2026-08-18,2026-08-19,True,5,5,兔 蛇 馬 猴 鷄,兔 蛇 馬 猴 鷄,龍 馬 猴 鷄 豬,龍 馬 猴 鷄 豬,馬 猴 鷄,3,馬 猴 鷄,3,stored labels not officially authenticated; some are future-dated or undated
+2026231,2026232,2026-08-19,2026-08-20,True,5,5,龍 馬 猴 鷄 豬,龍 馬 猴 鷄 豬,虎 兔 鷄 豬,牛 虎 兔 鷄 豬,鷄 豬,2,鷄 豬,2,stored labels not officially authenticated; some are future-dated or undated
+2026233,2026234,2026-08-21,2026-08-22,True,5,6,牛 虎 兔 馬 鷄,鼠 牛 虎 兔 馬 鷄,鼠 牛 虎 馬,鼠 牛 虎 龍 馬,牛 虎 馬,3,鼠 牛 虎 馬,4,stored labels not officially authenticated; some are future-dated or undated
+2026235,2026236,2026-08-23,2026-08-24,True,6,6,虎 龍 蛇 猴 狗 豬,虎 龍 蛇 猴 狗 豬,牛 虎 蛇 猴 狗,牛 虎 蛇 猴 狗,虎 蛇 猴 狗,4,虎 蛇 猴 狗,4,stored labels not officially authenticated; some are future-dated or undated
+2026236,2026237,2026-08-24,2026-08-25,True,5,5,牛 虎 蛇 猴 狗,牛 虎 蛇 猴 狗,牛 虎 蛇 馬 羊 猴,牛 虎 蛇 馬 羊 猴,牛 虎 蛇 猴,4,牛 虎 蛇 猴,4,stored labels not officially authenticated; some are future-dated or undated
+2026237,2026238,2026-08-25,2026-08-26,True,6,6,牛 虎 蛇 馬 羊 猴,牛 虎 蛇 馬 羊 猴,鼠 兔 猴 狗 豬,鼠 虎 兔 猴 狗 豬,猴,1,虎 猴,2,stored labels not officially authenticated; some are future-dated or undated
+2026238,2026239,2026-08-26,2026-08-27,True,5,6,鼠 兔 猴 狗 豬,鼠 虎 兔 猴 狗 豬,鼠 虎 猴 鷄,鼠 虎 猴 鷄,鼠 猴,2,鼠 虎 猴,3,stored labels not officially authenticated; some are future-dated or undated
+2026242,2026243,2026-08-30,2026-08-31,True,6,7,鼠 虎 馬 猴 鷄 豬,鼠 虎 馬 猴 鷄 狗 豬,牛 虎 羊 鷄 狗,牛 虎 羊 鷄 狗,虎 鷄,2,虎 鷄 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2026243,2026244,2026-08-31,2026-09-01,True,5,5,牛 虎 羊 鷄 狗,牛 虎 羊 鷄 狗,虎 兔 龍 蛇 狗,虎 兔 龍 蛇 鷄 狗,虎 狗,2,虎 鷄 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2026244,2026245,2026-09-01,2026-09-02,True,5,6,虎 兔 龍 蛇 狗,虎 兔 龍 蛇 鷄 狗,蛇 馬 猴 鷄,牛 蛇 馬 猴 鷄,蛇,1,蛇 鷄,2,stored labels not officially authenticated; some are future-dated or undated
+2026246,2026247,2026-09-03,2026-09-04,True,5,6,鼠 馬 羊 鷄 豬,鼠 牛 馬 羊 鷄 豬,鼠 虎 兔 龍 鷄 狗,鼠 虎 兔 龍 鷄 狗,鼠 鷄,2,鼠 鷄,2,stored labels not officially authenticated; some are future-dated or undated
+2026247,2026248,2026-09-04,2026-09-05,True,6,6,鼠 虎 兔 龍 鷄 狗,鼠 虎 兔 龍 鷄 狗,鼠 龍 蛇 馬,鼠 龍 蛇 馬 豬,鼠 龍,2,鼠 龍,2,stored labels not officially authenticated; some are future-dated or undated
+2026249,2026250,2026-09-06,2026-09-07,True,5,6,虎 蛇 馬 羊 鷄,虎 蛇 馬 羊 猴 鷄,牛 虎 龍 馬 猴 鷄,牛 虎 龍 蛇 馬 猴 鷄,虎 馬 鷄,3,虎 蛇 馬 猴 鷄,5,stored labels not officially authenticated; some are future-dated or undated
+2026250,2026251,2026-09-07,2026-09-08,True,6,7,牛 虎 龍 馬 猴 鷄,牛 虎 龍 蛇 馬 猴 鷄,牛 馬 猴 狗 豬,牛 馬 猴 狗 豬,牛 馬 猴,3,牛 馬 猴,3,stored labels not officially authenticated; some are future-dated or undated
+2026251,2026252,2026-09-08,2026-09-09,True,5,5,牛 馬 猴 狗 豬,牛 馬 猴 狗 豬,鼠 牛 虎 馬 羊 狗,鼠 牛 虎 馬 羊 鷄 狗,牛 馬 狗,3,牛 馬 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2026252,2026253,2026-09-09,2026-09-10,True,6,7,鼠 牛 虎 馬 羊 狗,鼠 牛 虎 馬 羊 鷄 狗,虎 兔 龍 馬 猴,虎 兔 龍 馬 猴,虎 馬,2,虎 馬,2,stored labels not officially authenticated; some are future-dated or undated
+2026253,2026254,2026-09-10,2026-09-11,True,5,5,虎 兔 龍 馬 猴,虎 兔 龍 馬 猴,牛 兔 蛇 猴 鷄 豬,牛 兔 蛇 猴 鷄 豬,兔 猴,2,兔 猴,2,stored labels not officially authenticated; some are future-dated or undated
+2026254,2026255,2026-09-11,2026-09-12,True,6,6,牛 兔 蛇 猴 鷄 豬,牛 兔 蛇 猴 鷄 豬,牛 龍 羊 猴 鷄,牛 龍 羊 猴 鷄 豬,牛 猴 鷄,3,牛 猴 鷄 豬,4,stored labels not officially authenticated; some are future-dated or undated
+2026255,2026256,2026-09-12,2026-09-13,True,5,6,牛 龍 羊 猴 鷄,牛 龍 羊 猴 鷄 豬,鼠 兔 龍 馬 狗,鼠 兔 龍 馬 狗,龍,1,龍,1,stored labels not officially authenticated; some are future-dated or undated
+2026256,2026257,2026-09-13,2026-09-14,True,5,5,鼠 兔 龍 馬 狗,鼠 兔 龍 馬 狗,龍 猴 鷄 狗 豬,鼠 龍 猴 鷄 狗 豬,龍 狗,2,鼠 龍 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2026257,2026258,2026-09-14,2026-09-15,True,5,6,龍 猴 鷄 狗 豬,鼠 龍 猴 鷄 狗 豬,鼠 虎 龍 猴 狗,鼠 虎 龍 猴 鷄 狗,龍 猴 狗,3,鼠 龍 猴 鷄 狗,5,stored labels not officially authenticated; some are future-dated or undated
+2026258,2026259,2026-09-15,2026-09-16,True,5,6,鼠 虎 龍 猴 狗,鼠 虎 龍 猴 鷄 狗,鼠 牛 馬 羊 狗,鼠 牛 馬 羊 鷄 狗,鼠 狗,2,鼠 鷄 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2026259,2026260,2026-09-16,2026-09-17,True,5,6,鼠 牛 馬 羊 狗,鼠 牛 馬 羊 鷄 狗,牛 蛇 馬 羊 豬,牛 蛇 馬 羊 豬,牛 馬 羊,3,牛 馬 羊,3,stored labels not officially authenticated; some are future-dated or undated
+2026260,2026261,2026-09-17,2026-09-18,True,5,5,牛 蛇 馬 羊 豬,牛 蛇 馬 羊 豬,鼠 牛 虎 馬 猴 鷄,鼠 牛 虎 馬 羊 猴 鷄,牛 馬,2,牛 馬 羊,3,stored labels not officially authenticated; some are future-dated or undated
+2026261,2026262,2026-09-18,2026-09-19,True,6,7,鼠 牛 虎 馬 猴 鷄,鼠 牛 虎 馬 羊 猴 鷄,鼠 蛇 羊 猴 鷄 狗,鼠 牛 蛇 羊 猴 鷄 狗,鼠 猴 鷄,3,鼠 牛 羊 猴 鷄,5,stored labels not officially authenticated; some are future-dated or undated
+2026262,2026263,2026-09-19,2026-09-20,True,6,7,鼠 蛇 羊 猴 鷄 狗,鼠 牛 蛇 羊 猴 鷄 狗,兔 龍 蛇 馬 羊 豬,兔 龍 蛇 馬 羊 狗 豬,蛇 羊,2,蛇 羊 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2026263,2026264,2026-09-20,2026-09-21,True,6,7,兔 龍 蛇 馬 羊 豬,兔 龍 蛇 馬 羊 狗 豬,鼠 牛 羊 鷄 豬,鼠 牛 羊 鷄 狗 豬,羊 豬,2,羊 狗 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2026264,2026265,2026-09-21,2026-09-22,True,5,6,鼠 牛 羊 鷄 豬,鼠 牛 羊 鷄 狗 豬,虎 兔 蛇 猴 鷄 豬,虎 兔 蛇 馬 猴 鷄 豬,鷄 豬,2,鷄 豬,2,stored labels not officially authenticated; some are future-dated or undated
+2026265,2026266,2026-09-22,2026-09-23,True,6,7,虎 兔 蛇 猴 鷄 豬,虎 兔 蛇 馬 猴 鷄 豬,牛 虎 蛇 馬 狗,牛 虎 蛇 馬 狗 豬,虎 蛇,2,虎 蛇 馬 豬,4,stored labels not officially authenticated; some are future-dated or undated
+2026266,2026267,2026-09-23,2026-09-24,True,5,6,牛 虎 蛇 馬 狗,牛 虎 蛇 馬 狗 豬,虎 兔 馬 鷄 狗 豬,虎 兔 馬 鷄 狗 豬,虎 馬 狗,3,虎 馬 狗 豬,4,stored labels not officially authenticated; some are future-dated or undated
+2026267,2026268,2026-09-24,2026-09-25,True,6,6,虎 兔 馬 鷄 狗 豬,虎 兔 馬 鷄 狗 豬,鼠 羊 猴 鷄 狗,鼠 兔 羊 猴 鷄 狗,鷄 狗,2,兔 鷄 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2026268,2026269,2026-09-25,2026-09-26,True,5,6,鼠 羊 猴 鷄 狗,鼠 兔 羊 猴 鷄 狗,鼠 虎 兔 蛇 羊,鼠 虎 兔 蛇 羊 鷄,鼠 羊,2,鼠 兔 羊 鷄,4,stored labels not officially authenticated; some are future-dated or undated
+2026269,2026270,2026-09-26,2026-09-27,True,5,6,鼠 虎 兔 蛇 羊,鼠 虎 兔 蛇 羊 鷄,牛 虎 龍 羊 鷄 豬,鼠 牛 虎 龍 羊 鷄 豬,虎 羊,2,鼠 虎 羊 鷄,4,stored labels not officially authenticated; some are future-dated or undated
+2026270,2026271,2026-09-27,2026-09-28,True,6,7,牛 虎 龍 羊 鷄 豬,鼠 牛 虎 龍 羊 鷄 豬,鼠 虎 蛇 馬 鷄 豬,鼠 虎 蛇 馬 猴 鷄 豬,虎 鷄 豬,3,鼠 虎 鷄 豬,4,stored labels not officially authenticated; some are future-dated or undated
+2026271,2026272,2026-09-28,2026-09-29,True,6,7,鼠 虎 蛇 馬 鷄 豬,鼠 虎 蛇 馬 猴 鷄 豬,鼠 牛 兔 龍 羊 豬,鼠 牛 兔 龍 蛇 羊 豬,鼠 豬,2,鼠 蛇 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2026272,2026273,2026-09-29,2026-09-30,True,6,7,鼠 牛 兔 龍 羊 豬,鼠 牛 兔 龍 蛇 羊 豬,牛 虎 兔 龍 馬,牛 虎 兔 龍 馬,牛 兔 龍,3,牛 兔 龍,3,stored labels not officially authenticated; some are future-dated or undated
+2026273,2026274,2026-09-30,2026-10-01,True,5,5,牛 虎 兔 龍 馬,牛 虎 兔 龍 馬,虎 兔 龍 羊 豬,虎 兔 龍 羊 狗 豬,虎 兔 龍,3,虎 兔 龍,3,stored labels not officially authenticated; some are future-dated or undated
+2026274,2026275,2026-10-01,2026-10-02,True,5,6,虎 兔 龍 羊 豬,虎 兔 龍 羊 狗 豬,鼠 牛 兔 蛇 馬 猴,鼠 牛 虎 兔 蛇 馬 猴,兔,1,虎 兔,2,stored labels not officially authenticated; some are future-dated or undated
+2026275,2026276,2026-10-02,2026-10-03,True,6,7,鼠 牛 兔 蛇 馬 猴,鼠 牛 虎 兔 蛇 馬 猴,虎 兔 蛇 羊 猴 狗,虎 兔 蛇 羊 猴 狗,兔 蛇 猴,3,虎 兔 蛇 猴,4,stored labels not officially authenticated; some are future-dated or undated
+2026276,2026277,2026-10-03,2026-10-04,True,6,6,虎 兔 蛇 羊 猴 狗,虎 兔 蛇 羊 猴 狗,鼠 虎 蛇 馬 猴 豬,鼠 虎 蛇 馬 猴 豬,虎 蛇 猴,3,虎 蛇 猴,3,stored labels not officially authenticated; some are future-dated or undated
+2026277,2026278,2026-10-04,2026-10-05,True,6,6,鼠 虎 蛇 馬 猴 豬,鼠 虎 蛇 馬 猴 豬,牛 虎 兔 馬 羊 豬,牛 虎 兔 蛇 馬 羊 豬,虎 馬 豬,3,虎 蛇 馬 豬,4,stored labels not officially authenticated; some are future-dated or undated
+2026278,2026279,2026-10-05,2026-10-06,True,6,7,牛 虎 兔 馬 羊 豬,牛 虎 兔 蛇 馬 羊 豬,牛 虎 蛇 猴 豬,牛 虎 蛇 猴 鷄 豬,牛 虎 豬,3,牛 虎 蛇 豬,4,stored labels not officially authenticated; some are future-dated or undated
+2026279,2026280,2026-10-06,2026-10-07,True,5,6,牛 虎 蛇 猴 豬,牛 虎 蛇 猴 鷄 豬,虎 兔 龍 蛇 馬,虎 兔 龍 蛇 馬,虎 蛇,2,虎 蛇,2,stored labels not officially authenticated; some are future-dated or undated
+2026280,2026281,2026-10-07,2026-10-08,True,5,5,虎 兔 龍 蛇 馬,虎 兔 龍 蛇 馬,鼠 蛇 羊 鷄 狗 豬,鼠 蛇 羊 鷄 狗 豬,蛇,1,蛇,1,stored labels not officially authenticated; some are future-dated or undated
+2026281,2026282,2026-10-08,2026-10-09,True,6,6,鼠 蛇 羊 鷄 狗 豬,鼠 蛇 羊 鷄 狗 豬,虎 龍 馬 鷄 豬,虎 龍 馬 猴 鷄 豬,鷄 豬,2,鷄 豬,2,stored labels not officially authenticated; some are future-dated or undated
+2026282,2026283,2026-10-09,2026-10-10,True,5,6,虎 龍 馬 鷄 豬,虎 龍 馬 猴 鷄 豬,牛 龍 馬 猴 狗 豬,牛 龍 馬 猴 狗 豬,龍 馬 豬,3,龍 馬 猴 豬,4,stored labels not officially authenticated; some are future-dated or undated
+2026283,2026284,2026-10-10,2026-10-11,True,6,6,牛 龍 馬 猴 狗 豬,牛 龍 馬 猴 狗 豬,牛 兔 龍 羊 猴 鷄,牛 兔 龍 羊 猴 鷄 豬,牛 龍 猴,3,牛 龍 猴 豬,4,stored labels not officially authenticated; some are future-dated or undated
+2026284,2026285,2026-10-11,2026-10-12,True,6,7,牛 兔 龍 羊 猴 鷄,牛 兔 龍 羊 猴 鷄 豬,鼠 兔 龍 鷄 狗 豬,鼠 兔 龍 鷄 狗 豬,兔 龍 鷄,3,兔 龍 鷄 豬,4,stored labels not officially authenticated; some are future-dated or undated
+2026285,2026286,2026-10-12,2026-10-13,False,6,6,鼠 兔 龍 鷄 狗 豬,鼠 兔 龍 鷄 狗 豬,虎 兔 馬 豬,虎 兔 馬 羊 豬,兔 豬,2,兔 豬,2,stored labels not officially authenticated; some are future-dated or undated
+2026287,2026288,2026-10-14,2026-10-15,False,5,6,鼠 牛 虎 蛇 猴,鼠 牛 虎 蛇 猴 豬,虎 蛇 羊 鷄 狗,虎 蛇 馬 羊 鷄 狗,虎 蛇,2,虎 蛇,2,stored labels not officially authenticated; some are future-dated or undated
+2026288,2026289,2026-10-15,2026-10-16,False,5,6,虎 蛇 羊 鷄 狗,虎 蛇 馬 羊 鷄 狗,鼠 虎 兔 羊 猴 鷄,鼠 虎 兔 蛇 羊 猴 鷄,虎 羊 鷄,3,虎 蛇 羊 鷄,4,stored labels not officially authenticated; some are future-dated or undated
+2026289,2026290,2026-10-16,2026-10-17,False,6,7,鼠 虎 兔 羊 猴 鷄,鼠 虎 兔 蛇 羊 猴 鷄,鼠 虎 龍 蛇 狗 豬,鼠 虎 兔 龍 蛇 狗 豬,鼠 虎,2,鼠 虎 兔 蛇,4,stored labels not officially authenticated; some are future-dated or undated
+2026290,2026291,2026-10-17,2026-10-18,False,6,7,鼠 虎 龍 蛇 狗 豬,鼠 虎 兔 龍 蛇 狗 豬,虎 蛇 鷄 豬,虎 蛇 鷄 豬,虎 蛇 豬,3,虎 蛇 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2026292,2026293,2026-10-19,2026-10-20,False,5,6,牛 兔 龍 猴 鷄,牛 兔 龍 羊 猴 鷄,蛇 馬 羊 鷄 狗,虎 蛇 馬 羊 鷄 狗,鷄,1,羊 鷄,2,stored labels not officially authenticated; some are future-dated or undated
+2026293,2026294,2026-10-20,2026-10-21,False,5,6,蛇 馬 羊 鷄 狗,虎 蛇 馬 羊 鷄 狗,鼠 虎 龍 蛇 鷄,鼠 虎 兔 龍 蛇 鷄,蛇 鷄,2,虎 蛇 鷄,3,stored labels not officially authenticated; some are future-dated or undated
+2026294,2026295,2026-10-21,2026-10-22,False,5,6,鼠 虎 龍 蛇 鷄,鼠 虎 兔 龍 蛇 鷄,虎 兔 馬 猴 鷄 狗,虎 兔 馬 猴 鷄 狗,虎 鷄,2,虎 兔 鷄,3,stored labels not officially authenticated; some are future-dated or undated
+2026295,2026296,2026-10-22,2026-10-23,False,6,6,虎 兔 馬 猴 鷄 狗,虎 兔 馬 猴 鷄 狗,鼠 龍 蛇 狗,鼠 龍 蛇 猴 狗,狗,1,猴 狗,2,stored labels not officially authenticated; some are future-dated or undated
+2026297,2026298,2026-10-24,2026-10-25,False,5,5,兔 龍 蛇 馬 狗,兔 龍 蛇 馬 狗,鼠 兔 馬 羊 鷄,鼠 兔 馬 羊 鷄 豬,兔 馬,2,兔 馬,2,stored labels not officially authenticated; some are future-dated or undated
+2026298,2026299,2026-10-25,2026-10-26,False,5,6,鼠 兔 馬 羊 鷄,鼠 兔 馬 羊 鷄 豬,鼠 牛 虎 兔 羊 豬,鼠 牛 虎 兔 羊 猴 豬,鼠 兔 羊,3,鼠 兔 羊 豬,4,stored labels not officially authenticated; some are future-dated or undated
+2026299,2026300,2026-10-26,2026-10-27,False,6,7,鼠 牛 虎 兔 羊 豬,鼠 牛 虎 兔 羊 猴 豬,牛 虎 馬 猴,牛 虎 蛇 馬 猴,牛 虎,2,牛 虎 猴,3,stored labels not officially authenticated; some are future-dated or undated
+2026301,2026302,2026-10-28,2026-10-29,False,5,5,鼠 虎 龍 蛇 猴,鼠 虎 龍 蛇 猴,蛇 馬 羊 猴 鷄,蛇 馬 羊 猴 鷄 狗,蛇 猴,2,蛇 猴,2,stored labels not officially authenticated; some are future-dated or undated
+2026302,2026303,2026-10-29,2026-10-30,False,5,6,蛇 馬 羊 猴 鷄,蛇 馬 羊 猴 鷄 狗,兔 龍 蛇 馬 豬,虎 兔 龍 蛇 馬 豬,蛇 馬,2,蛇 馬,2,stored labels not officially authenticated; some are future-dated or undated
+2026303,2026304,2026-10-30,2026-10-31,False,5,6,兔 龍 蛇 馬 豬,虎 兔 龍 蛇 馬 豬,鼠 馬 羊 猴 鷄,鼠 馬 羊 猴 鷄 狗,馬,1,馬,1,stored labels not officially authenticated; some are future-dated or undated
+2026304,2026305,2026-10-31,2026-11-01,False,5,6,鼠 馬 羊 猴 鷄,鼠 馬 羊 猴 鷄 狗,鼠 牛 虎 兔 馬 豬,鼠 牛 虎 兔 蛇 馬 豬,鼠 馬,2,鼠 馬,2,stored labels not officially authenticated; some are future-dated or undated
+2026305,2026306,2026-11-01,2026-11-02,False,6,7,鼠 牛 虎 兔 馬 豬,鼠 牛 虎 兔 蛇 馬 豬,兔 龍 蛇 馬 狗 豬,兔 龍 蛇 馬 狗 豬,兔 馬 豬,3,兔 蛇 馬 豬,4,stored labels not officially authenticated; some are future-dated or undated
+2026306,2026307,2026-11-02,2026-11-03,False,6,6,兔 龍 蛇 馬 狗 豬,兔 龍 蛇 馬 狗 豬,龍 蛇 馬 羊 狗,牛 龍 蛇 馬 羊 狗,龍 蛇 馬 狗,4,龍 蛇 馬 狗,4,stored labels not officially authenticated; some are future-dated or undated
+2026307,2026308,2026-11-03,2026-11-04,False,5,6,龍 蛇 馬 羊 狗,牛 龍 蛇 馬 羊 狗,牛 兔 馬 豬,牛 兔 馬 鷄 豬,馬,1,牛 馬,2,stored labels not officially authenticated; some are future-dated or undated
+2026309,2026310,2026-11-05,2026-11-06,False,5,6,牛 兔 龍 蛇 鷄,牛 兔 龍 蛇 馬 鷄,兔 蛇 馬 猴 鷄 豬,兔 蛇 馬 猴 鷄 豬,兔 蛇 鷄,3,兔 蛇 馬 鷄,4,stored labels not officially authenticated; some are future-dated or undated
+2026310,2026311,2026-11-06,2026-11-07,False,6,6,兔 蛇 馬 猴 鷄 豬,兔 蛇 馬 猴 鷄 豬,鼠 兔 蛇 馬 豬,鼠 兔 蛇 馬 鷄 豬,兔 蛇 馬 豬,4,兔 蛇 馬 鷄 豬,5,stored labels not officially authenticated; some are future-dated or undated
+2026311,2026312,2026-11-07,2026-11-08,False,5,6,鼠 兔 蛇 馬 豬,鼠 兔 蛇 馬 鷄 豬,鼠 兔 龍 鷄 豬,鼠 兔 龍 蛇 鷄 豬,鼠 兔 豬,3,鼠 兔 蛇 鷄 豬,5,stored labels not officially authenticated; some are future-dated or undated
+2026312,2026313,2026-11-08,,False,5,6,鼠 兔 龍 鷄 豬,鼠 兔 龍 蛇 鷄 豬,鼠 龍 狗 豬,鼠 龍 狗 豬,鼠 龍 豬,3,鼠 龍 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2026314,2026315,,,False,5,6,蛇 馬 鷄 狗 豬,鼠 蛇 馬 鷄 狗 豬,牛 龍 馬 鷄 狗,牛 龍 馬 羊 鷄 狗,馬 鷄 狗,3,馬 鷄 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2026315,2026316,,,False,5,6,牛 龍 馬 鷄 狗,牛 龍 馬 羊 鷄 狗,兔 蛇 馬 鷄 狗,兔 龍 蛇 馬 鷄 狗,馬 鷄 狗,3,龍 馬 鷄 狗,4,stored labels not officially authenticated; some are future-dated or undated
+2026316,2026317,,,False,5,6,兔 蛇 馬 鷄 狗,兔 龍 蛇 馬 鷄 狗,鼠 牛 馬 羊 鷄,鼠 牛 蛇 馬 羊 鷄,馬 鷄,2,蛇 馬 鷄,3,stored labels not officially authenticated; some are future-dated or undated
+2026317,2026318,,,False,5,6,鼠 牛 馬 羊 鷄,鼠 牛 蛇 馬 羊 鷄,蛇 馬 羊 鷄 狗,蛇 馬 羊 鷄 狗,馬 羊 鷄,3,蛇 馬 羊 鷄,4,stored labels not officially authenticated; some are future-dated or undated
+2026318,2026319,,,False,5,5,蛇 馬 羊 鷄 狗,蛇 馬 羊 鷄 狗,牛 龍 馬 狗,牛 虎 龍 馬 狗,馬 狗,2,馬 狗,2,stored labels not officially authenticated; some are future-dated or undated
+2026320,2026321,,,False,5,5,虎 蛇 羊 鷄 豬,虎 蛇 羊 鷄 豬,龍 馬 猴 狗 豬,虎 龍 馬 猴 狗 豬,豬,1,虎 豬,2,stored labels not officially authenticated; some are future-dated or undated
+2026321,2026322,,,False,5,6,龍 馬 猴 狗 豬,虎 龍 馬 猴 狗 豬,鼠 牛 虎 猴 豬,鼠 牛 虎 猴 豬,猴 豬,2,虎 猴 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2026322,2026323,,,False,5,5,鼠 牛 虎 猴 豬,鼠 牛 虎 猴 豬,虎 龍 蛇 狗 豬,虎 龍 蛇 猴 狗 豬,虎 豬,2,虎 猴 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2026323,2026324,,,False,5,6,虎 龍 蛇 狗 豬,虎 龍 蛇 猴 狗 豬,鼠 兔 蛇 羊 鷄 狗,鼠 兔 蛇 羊 鷄 狗,蛇 狗,2,蛇 狗,2,stored labels not officially authenticated; some are future-dated or undated
+2026324,2026325,,,False,6,6,鼠 兔 蛇 羊 鷄 狗,鼠 兔 蛇 羊 鷄 狗,虎 龍 馬 鷄,虎 龍 馬 鷄,鷄,1,鷄,1,stored labels not officially authenticated; some are future-dated or undated
+2026326,2026327,,,False,6,6,虎 兔 羊 猴 鷄 狗,虎 兔 羊 猴 鷄 狗,鼠 虎 馬 羊 鷄 狗,鼠 虎 馬 羊 鷄 狗,虎 羊 鷄 狗,4,虎 羊 鷄 狗,4,stored labels not officially authenticated; some are future-dated or undated
+2026327,2026328,,,False,6,6,鼠 虎 馬 羊 鷄 狗,鼠 虎 馬 羊 鷄 狗,鼠 虎 龍 羊 猴 狗,鼠 牛 虎 龍 羊 猴 狗,鼠 虎 羊 狗,4,鼠 虎 羊 狗,4,stored labels not officially authenticated; some are future-dated or undated
+2026328,2026329,,,False,6,7,鼠 虎 龍 羊 猴 狗,鼠 牛 虎 龍 羊 猴 狗,鼠 牛 兔 鷄 狗,鼠 牛 兔 鷄 狗 豬,鼠 狗,2,鼠 牛 狗,3,stored labels not officially authenticated; some are future-dated or undated
+2026329,2026330,,,False,5,6,鼠 牛 兔 鷄 狗,鼠 牛 兔 鷄 狗 豬,牛 馬 猴 鷄 豬,牛 蛇 馬 猴 鷄 豬,牛 鷄,2,牛 鷄 豬,3,stored labels not officially authenticated; some are future-dated or undated
+2026330,2026331,,,False,5,6,牛 馬 猴 鷄 豬,牛 蛇 馬 猴 鷄 豬,牛 兔 龍 蛇 猴,牛 兔 龍 蛇 馬 猴,牛 猴,2,牛 蛇 馬 猴,4,stored labels not officially authenticated; some are future-dated or undated
+2026331,2026332,,,False,5,6,牛 兔 龍 蛇 猴,牛 兔 龍 蛇 馬 猴,鼠 牛 兔 猴 鷄 狗,鼠 牛 兔 馬 猴 鷄 狗,牛 兔 猴,3,牛 兔 馬 猴,4,stored labels not officially authenticated; some are future-dated or undated
+2026332,2026333,,,False,6,7,鼠 牛 兔 猴 鷄 狗,鼠 牛 兔 馬 猴 鷄 狗,鼠 牛 龍 馬 狗 豬,鼠 牛 龍 馬 狗 豬,鼠 牛 狗,3,鼠 牛 馬 狗,4,stored labels not officially authenticated; some are future-dated or undated
+2026333,2026334,,,False,6,6,鼠 牛 龍 馬 狗 豬,鼠 牛 龍 馬 狗 豬,虎 兔 蛇 狗 豬,虎 兔 蛇 羊 狗 豬,狗 豬,2,狗 豬,2,stored labels not officially authenticated; some are future-dated or undated

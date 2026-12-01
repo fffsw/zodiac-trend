@@ -1,0 +1,2798 @@
+{
+  "status": "PASS_DRAFT_COMPARISONS_NOT_FORECAST_NOT_APPROVED",
+  "target": 2026335,
+  "draft_design_sha256": "109a9c0f1b9c19e091be437067b86eae4e918b8f9b4f3051acc99f9056f952c3",
+  "scope": "All scenarios are retrospective, unauthenticated and non-blind; candidate designs depend on inspected 334 data. Scenario latest 35/40/45 contain future-dated or undated rows; strict date-filter windows contain no after-today/missing dates but source and draw time remain unauthenticated. Overlapping windows are not independent experiments. Conditional probabilities are exactly calculated only for a hypothetical independent uniform 49-number no-replacement draw with the retained mapping; they are NOT actual odds or a forecast. No 335 result is used.",
+  "model_assumptions": [
+    "49 equally likely numbers",
+    "6 distinct numbers drawn without replacement",
+    "independent of previous draw",
+    "all 2026 number-to-zodiac mapping remains valid",
+    "columns complete only if all named identities occur among first six",
+    "seventh ball excluded"
+  ],
+  "previous_334_normal_for_condition": [
+    "虎",
+    "兔",
+    "蛇",
+    "狗",
+    "豬"
+  ],
+  "candidate_results": [
+    {
+      "id": "MM00",
+      "single": "馬",
+      "pair": [
+        "狗",
+        "蛇"
+      ],
+      "triple": [
+        "兔",
+        "鼠",
+        "牛"
+      ],
+      "numbers": {
+        "馬": [
+          1,
+          13,
+          25,
+          37,
+          49
+        ],
+        "狗": [
+          9,
+          21,
+          33,
+          45
+        ],
+        "蛇": [
+          2,
+          14,
+          26,
+          38
+        ],
+        "兔": [
+          4,
+          16,
+          28,
+          40
+        ],
+        "鼠": [
+          7,
+          19,
+          31,
+          43
+        ],
+        "牛": [
+          6,
+          18,
+          30,
+          42
+        ]
+      },
+      "uniform_unconditioned": {
+        "allowed_numbers": 49,
+        "denominator_combinations": 13983816,
+        "count_complete_0_to_3": [
+          5280128,
+          7584632,
+          1113936,
+          5120
+        ],
+        "percent_complete_0_to_3": [
+          37.75884922970955,
+          54.23864272813658,
+          7.965894288082738,
+          0.036613754071134805
+        ],
+        "column_complete_counts": [
+          6924764,
+          2190084,
+          713016
+        ],
+        "column_complete_percent": [
+          49.51984494075151,
+          15.66156190842328,
+          5.098865717340674
+        ]
+      },
+      "uniform_condition_no_overlap_with_334_normal": {
+        "allowed_numbers": 29,
+        "denominator_combinations": 475020,
+        "count_complete_0_to_3": [
+          134596,
+          340424,
+          0,
+          0
+        ],
+        "percent_complete_0_to_3": [
+          28.33480695549661,
+          71.66519304450338,
+          0.0,
+          0.0
+        ],
+        "column_complete_counts": [
+          340424,
+          0,
+          0
+        ],
+        "column_complete_percent": [
+          71.66519304450338,
+          0.0,
+          0.0
+        ]
+      },
+      "road_structure": {
+        "slot_road_0_1_2_required_minimum": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            0
+          ]
+        ],
+        "all_columns_road_0_1_2_required_exactly": [
+          2,
+          3,
+          1
+        ],
+        "all_columns_odd_even_required_exactly": [
+          3,
+          3
+        ]
+      },
+      "scenario_334_counterfactual": {
+        "period": 2026334,
+        "actual_present": [
+          "虎",
+          "兔",
+          "蛇",
+          "狗",
+          "豬"
+        ],
+        "hits": [
+          0,
+          2,
+          1
+        ],
+        "missing": [
+          [
+            "馬"
+          ],
+          [],
+          [
+            "鼠",
+            "牛"
+          ]
+        ],
+        "complete": [
+          false,
+          true,
+          false
+        ],
+        "n_complete": 1,
+        "unselected_actual": [
+          "虎",
+          "豬"
+        ]
+      },
+      "scenario_tail_windows": {
+        "35": {
+          "first_period": 2026300,
+          "last_period": 2026334,
+          "n": 35,
+          "complete_columns_0_to_3": [
+            9,
+            20,
+            6,
+            0
+          ],
+          "column_complete_counts": [
+            21,
+            8,
+            3
+          ],
+          "periods_all_six_distinct_or_more": 9,
+          "future_dated_or_unknown": 35
+        },
+        "40": {
+          "first_period": 2026295,
+          "last_period": 2026334,
+          "n": 40,
+          "complete_columns_0_to_3": [
+            9,
+            24,
+            7,
+            0
+          ],
+          "column_complete_counts": [
+            24,
+            10,
+            4
+          ],
+          "periods_all_six_distinct_or_more": 11,
+          "future_dated_or_unknown": 40
+        },
+        "45": {
+          "first_period": 2026290,
+          "last_period": 2026334,
+          "n": 45,
+          "complete_columns_0_to_3": [
+            12,
+            25,
+            8,
+            0
+          ],
+          "column_complete_counts": [
+            25,
+            12,
+            4
+          ],
+          "periods_all_six_distinct_or_more": 12,
+          "future_dated_or_unknown": 45
+        }
+      },
+      "dated_strict_before_today_windows": {
+        "35": {
+          "first_period": 2026251,
+          "last_period": 2026285,
+          "n": 35,
+          "complete_columns_0_to_3": [
+            13,
+            20,
+            2,
+            0
+          ],
+          "column_complete_counts": [
+            18,
+            4,
+            2
+          ],
+          "periods_all_six_distinct_or_more": 18,
+          "future_dated_or_unknown": 0
+        },
+        "40": {
+          "first_period": 2026246,
+          "last_period": 2026285,
+          "n": 40,
+          "complete_columns_0_to_3": [
+            14,
+            24,
+            2,
+            0
+          ],
+          "column_complete_counts": [
+            22,
+            4,
+            2
+          ],
+          "periods_all_six_distinct_or_more": 20,
+          "future_dated_or_unknown": 0
+        },
+        "45": {
+          "first_period": 2026241,
+          "last_period": 2026285,
+          "n": 45,
+          "complete_columns_0_to_3": [
+            16,
+            27,
+            2,
+            0
+          ],
+          "column_complete_counts": [
+            24,
+            5,
+            2
+          ],
+          "periods_all_six_distinct_or_more": 21,
+          "future_dated_or_unknown": 0
+        }
+      }
+    },
+    {
+      "id": "MM01",
+      "single": "馬",
+      "pair": [
+        "狗",
+        "蛇"
+      ],
+      "triple": [
+        "兔",
+        "牛",
+        "虎"
+      ],
+      "numbers": {
+        "馬": [
+          1,
+          13,
+          25,
+          37,
+          49
+        ],
+        "狗": [
+          9,
+          21,
+          33,
+          45
+        ],
+        "蛇": [
+          2,
+          14,
+          26,
+          38
+        ],
+        "兔": [
+          4,
+          16,
+          28,
+          40
+        ],
+        "牛": [
+          6,
+          18,
+          30,
+          42
+        ],
+        "虎": [
+          5,
+          17,
+          29,
+          41
+        ]
+      },
+      "uniform_unconditioned": {
+        "allowed_numbers": 49,
+        "denominator_combinations": 13983816,
+        "count_complete_0_to_3": [
+          5280128,
+          7584632,
+          1113936,
+          5120
+        ],
+        "percent_complete_0_to_3": [
+          37.75884922970955,
+          54.23864272813658,
+          7.965894288082738,
+          0.036613754071134805
+        ],
+        "column_complete_counts": [
+          6924764,
+          2190084,
+          713016
+        ],
+        "column_complete_percent": [
+          49.51984494075151,
+          15.66156190842328,
+          5.098865717340674
+        ]
+      },
+      "uniform_condition_no_overlap_with_334_normal": {
+        "allowed_numbers": 29,
+        "denominator_combinations": 475020,
+        "count_complete_0_to_3": [
+          134596,
+          340424,
+          0,
+          0
+        ],
+        "percent_complete_0_to_3": [
+          28.33480695549661,
+          71.66519304450338,
+          0.0,
+          0.0
+        ],
+        "column_complete_counts": [
+          340424,
+          0,
+          0
+        ],
+        "column_complete_percent": [
+          71.66519304450338,
+          0.0,
+          0.0
+        ]
+      },
+      "road_structure": {
+        "slot_road_0_1_2_required_minimum": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "all_columns_road_0_1_2_required_exactly": [
+          2,
+          2,
+          2
+        ],
+        "all_columns_odd_even_required_exactly": [
+          3,
+          3
+        ]
+      },
+      "scenario_334_counterfactual": {
+        "period": 2026334,
+        "actual_present": [
+          "虎",
+          "兔",
+          "蛇",
+          "狗",
+          "豬"
+        ],
+        "hits": [
+          0,
+          2,
+          2
+        ],
+        "missing": [
+          [
+            "馬"
+          ],
+          [],
+          [
+            "牛"
+          ]
+        ],
+        "complete": [
+          false,
+          true,
+          false
+        ],
+        "n_complete": 1,
+        "unselected_actual": [
+          "豬"
+        ]
+      },
+      "scenario_tail_windows": {
+        "35": {
+          "first_period": 2026300,
+          "last_period": 2026334,
+          "n": 35,
+          "complete_columns_0_to_3": [
+            11,
+            18,
+            6,
+            0
+          ],
+          "column_complete_counts": [
+            21,
+            8,
+            1
+          ],
+          "periods_all_six_distinct_or_more": 9,
+          "future_dated_or_unknown": 35
+        },
+        "40": {
+          "first_period": 2026295,
+          "last_period": 2026334,
+          "n": 40,
+          "complete_columns_0_to_3": [
+            11,
+            22,
+            7,
+            0
+          ],
+          "column_complete_counts": [
+            24,
+            10,
+            2
+          ],
+          "periods_all_six_distinct_or_more": 11,
+          "future_dated_or_unknown": 40
+        },
+        "45": {
+          "first_period": 2026290,
+          "last_period": 2026334,
+          "n": 45,
+          "complete_columns_0_to_3": [
+            14,
+            23,
+            8,
+            0
+          ],
+          "column_complete_counts": [
+            25,
+            12,
+            2
+          ],
+          "periods_all_six_distinct_or_more": 12,
+          "future_dated_or_unknown": 45
+        }
+      },
+      "dated_strict_before_today_windows": {
+        "35": {
+          "first_period": 2026251,
+          "last_period": 2026285,
+          "n": 35,
+          "complete_columns_0_to_3": [
+            14,
+            18,
+            3,
+            0
+          ],
+          "column_complete_counts": [
+            18,
+            4,
+            2
+          ],
+          "periods_all_six_distinct_or_more": 18,
+          "future_dated_or_unknown": 0
+        },
+        "40": {
+          "first_period": 2026246,
+          "last_period": 2026285,
+          "n": 40,
+          "complete_columns_0_to_3": [
+            15,
+            22,
+            3,
+            0
+          ],
+          "column_complete_counts": [
+            22,
+            4,
+            2
+          ],
+          "periods_all_six_distinct_or_more": 20,
+          "future_dated_or_unknown": 0
+        },
+        "45": {
+          "first_period": 2026241,
+          "last_period": 2026285,
+          "n": 45,
+          "complete_columns_0_to_3": [
+            17,
+            25,
+            3,
+            0
+          ],
+          "column_complete_counts": [
+            24,
+            5,
+            2
+          ],
+          "periods_all_six_distinct_or_more": 21,
+          "future_dated_or_unknown": 0
+        }
+      }
+    },
+    {
+      "id": "MM02",
+      "single": "馬",
+      "pair": [
+        "狗",
+        "蛇"
+      ],
+      "triple": [
+        "兔",
+        "虎",
+        "豬"
+      ],
+      "numbers": {
+        "馬": [
+          1,
+          13,
+          25,
+          37,
+          49
+        ],
+        "狗": [
+          9,
+          21,
+          33,
+          45
+        ],
+        "蛇": [
+          2,
+          14,
+          26,
+          38
+        ],
+        "兔": [
+          4,
+          16,
+          28,
+          40
+        ],
+        "虎": [
+          5,
+          17,
+          29,
+          41
+        ],
+        "豬": [
+          8,
+          20,
+          32,
+          44
+        ]
+      },
+      "uniform_unconditioned": {
+        "allowed_numbers": 49,
+        "denominator_combinations": 13983816,
+        "count_complete_0_to_3": [
+          5280128,
+          7584632,
+          1113936,
+          5120
+        ],
+        "percent_complete_0_to_3": [
+          37.75884922970955,
+          54.23864272813658,
+          7.965894288082738,
+          0.036613754071134805
+        ],
+        "column_complete_counts": [
+          6924764,
+          2190084,
+          713016
+        ],
+        "column_complete_percent": [
+          49.51984494075151,
+          15.66156190842328,
+          5.098865717340674
+        ]
+      },
+      "uniform_condition_no_overlap_with_334_normal": {
+        "allowed_numbers": 29,
+        "denominator_combinations": 475020,
+        "count_complete_0_to_3": [
+          134596,
+          340424,
+          0,
+          0
+        ],
+        "percent_complete_0_to_3": [
+          28.33480695549661,
+          71.66519304450338,
+          0.0,
+          0.0
+        ],
+        "column_complete_counts": [
+          340424,
+          0,
+          0
+        ],
+        "column_complete_percent": [
+          71.66519304450338,
+          0.0,
+          0.0
+        ]
+      },
+      "road_structure": {
+        "slot_road_0_1_2_required_minimum": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "all_columns_road_0_1_2_required_exactly": [
+          1,
+          2,
+          3
+        ],
+        "all_columns_odd_even_required_exactly": [
+          3,
+          3
+        ]
+      },
+      "scenario_334_counterfactual": {
+        "period": 2026334,
+        "actual_present": [
+          "虎",
+          "兔",
+          "蛇",
+          "狗",
+          "豬"
+        ],
+        "hits": [
+          0,
+          2,
+          3
+        ],
+        "missing": [
+          [
+            "馬"
+          ],
+          [],
+          []
+        ],
+        "complete": [
+          false,
+          true,
+          true
+        ],
+        "n_complete": 2,
+        "unselected_actual": []
+      },
+      "scenario_tail_windows": {
+        "35": {
+          "first_period": 2026300,
+          "last_period": 2026334,
+          "n": 35,
+          "complete_columns_0_to_3": [
+            11,
+            17,
+            7,
+            0
+          ],
+          "column_complete_counts": [
+            21,
+            8,
+            2
+          ],
+          "periods_all_six_distinct_or_more": 9,
+          "future_dated_or_unknown": 35
+        },
+        "40": {
+          "first_period": 2026295,
+          "last_period": 2026334,
+          "n": 40,
+          "complete_columns_0_to_3": [
+            11,
+            21,
+            8,
+            0
+          ],
+          "column_complete_counts": [
+            24,
+            10,
+            3
+          ],
+          "periods_all_six_distinct_or_more": 11,
+          "future_dated_or_unknown": 40
+        },
+        "45": {
+          "first_period": 2026290,
+          "last_period": 2026334,
+          "n": 45,
+          "complete_columns_0_to_3": [
+            14,
+            22,
+            9,
+            0
+          ],
+          "column_complete_counts": [
+            25,
+            12,
+            3
+          ],
+          "periods_all_six_distinct_or_more": 12,
+          "future_dated_or_unknown": 45
+        }
+      },
+      "dated_strict_before_today_windows": {
+        "35": {
+          "first_period": 2026251,
+          "last_period": 2026285,
+          "n": 35,
+          "complete_columns_0_to_3": [
+            12,
+            20,
+            3,
+            0
+          ],
+          "column_complete_counts": [
+            18,
+            4,
+            4
+          ],
+          "periods_all_six_distinct_or_more": 18,
+          "future_dated_or_unknown": 0
+        },
+        "40": {
+          "first_period": 2026246,
+          "last_period": 2026285,
+          "n": 40,
+          "complete_columns_0_to_3": [
+            13,
+            24,
+            3,
+            0
+          ],
+          "column_complete_counts": [
+            22,
+            4,
+            4
+          ],
+          "periods_all_six_distinct_or_more": 20,
+          "future_dated_or_unknown": 0
+        },
+        "45": {
+          "first_period": 2026241,
+          "last_period": 2026285,
+          "n": 45,
+          "complete_columns_0_to_3": [
+            15,
+            27,
+            3,
+            0
+          ],
+          "column_complete_counts": [
+            24,
+            5,
+            4
+          ],
+          "periods_all_six_distinct_or_more": 21,
+          "future_dated_or_unknown": 0
+        }
+      }
+    },
+    {
+      "id": "MM03",
+      "single": "馬",
+      "pair": [
+        "狗",
+        "蛇"
+      ],
+      "triple": [
+        "兔",
+        "牛",
+        "豬"
+      ],
+      "numbers": {
+        "馬": [
+          1,
+          13,
+          25,
+          37,
+          49
+        ],
+        "狗": [
+          9,
+          21,
+          33,
+          45
+        ],
+        "蛇": [
+          2,
+          14,
+          26,
+          38
+        ],
+        "兔": [
+          4,
+          16,
+          28,
+          40
+        ],
+        "牛": [
+          6,
+          18,
+          30,
+          42
+        ],
+        "豬": [
+          8,
+          20,
+          32,
+          44
+        ]
+      },
+      "uniform_unconditioned": {
+        "allowed_numbers": 49,
+        "denominator_combinations": 13983816,
+        "count_complete_0_to_3": [
+          5280128,
+          7584632,
+          1113936,
+          5120
+        ],
+        "percent_complete_0_to_3": [
+          37.75884922970955,
+          54.23864272813658,
+          7.965894288082738,
+          0.036613754071134805
+        ],
+        "column_complete_counts": [
+          6924764,
+          2190084,
+          713016
+        ],
+        "column_complete_percent": [
+          49.51984494075151,
+          15.66156190842328,
+          5.098865717340674
+        ]
+      },
+      "uniform_condition_no_overlap_with_334_normal": {
+        "allowed_numbers": 29,
+        "denominator_combinations": 475020,
+        "count_complete_0_to_3": [
+          134596,
+          340424,
+          0,
+          0
+        ],
+        "percent_complete_0_to_3": [
+          28.33480695549661,
+          71.66519304450338,
+          0.0,
+          0.0
+        ],
+        "column_complete_counts": [
+          340424,
+          0,
+          0
+        ],
+        "column_complete_percent": [
+          71.66519304450338,
+          0.0,
+          0.0
+        ]
+      },
+      "road_structure": {
+        "slot_road_0_1_2_required_minimum": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "all_columns_road_0_1_2_required_exactly": [
+          2,
+          2,
+          2
+        ],
+        "all_columns_odd_even_required_exactly": [
+          2,
+          4
+        ]
+      },
+      "scenario_334_counterfactual": {
+        "period": 2026334,
+        "actual_present": [
+          "虎",
+          "兔",
+          "蛇",
+          "狗",
+          "豬"
+        ],
+        "hits": [
+          0,
+          2,
+          2
+        ],
+        "missing": [
+          [
+            "馬"
+          ],
+          [],
+          [
+            "牛"
+          ]
+        ],
+        "complete": [
+          false,
+          true,
+          false
+        ],
+        "n_complete": 1,
+        "unselected_actual": [
+          "虎"
+        ]
+      },
+      "scenario_tail_windows": {
+        "35": {
+          "first_period": 2026300,
+          "last_period": 2026334,
+          "n": 35,
+          "complete_columns_0_to_3": [
+            11,
+            17,
+            7,
+            0
+          ],
+          "column_complete_counts": [
+            21,
+            8,
+            2
+          ],
+          "periods_all_six_distinct_or_more": 9,
+          "future_dated_or_unknown": 35
+        },
+        "40": {
+          "first_period": 2026295,
+          "last_period": 2026334,
+          "n": 40,
+          "complete_columns_0_to_3": [
+            11,
+            21,
+            8,
+            0
+          ],
+          "column_complete_counts": [
+            24,
+            10,
+            3
+          ],
+          "periods_all_six_distinct_or_more": 11,
+          "future_dated_or_unknown": 40
+        },
+        "45": {
+          "first_period": 2026290,
+          "last_period": 2026334,
+          "n": 45,
+          "complete_columns_0_to_3": [
+            14,
+            22,
+            9,
+            0
+          ],
+          "column_complete_counts": [
+            25,
+            12,
+            3
+          ],
+          "periods_all_six_distinct_or_more": 12,
+          "future_dated_or_unknown": 45
+        }
+      },
+      "dated_strict_before_today_windows": {
+        "35": {
+          "first_period": 2026251,
+          "last_period": 2026285,
+          "n": 35,
+          "complete_columns_0_to_3": [
+            12,
+            21,
+            2,
+            0
+          ],
+          "column_complete_counts": [
+            18,
+            4,
+            3
+          ],
+          "periods_all_six_distinct_or_more": 18,
+          "future_dated_or_unknown": 0
+        },
+        "40": {
+          "first_period": 2026246,
+          "last_period": 2026285,
+          "n": 40,
+          "complete_columns_0_to_3": [
+            13,
+            25,
+            2,
+            0
+          ],
+          "column_complete_counts": [
+            22,
+            4,
+            3
+          ],
+          "periods_all_six_distinct_or_more": 20,
+          "future_dated_or_unknown": 0
+        },
+        "45": {
+          "first_period": 2026241,
+          "last_period": 2026285,
+          "n": 45,
+          "complete_columns_0_to_3": [
+            15,
+            28,
+            2,
+            0
+          ],
+          "column_complete_counts": [
+            24,
+            5,
+            3
+          ],
+          "periods_all_six_distinct_or_more": 21,
+          "future_dated_or_unknown": 0
+        }
+      }
+    },
+    {
+      "id": "MM04",
+      "single": "馬",
+      "pair": [
+        "狗",
+        "蛇"
+      ],
+      "triple": [
+        "鼠",
+        "牛",
+        "虎"
+      ],
+      "numbers": {
+        "馬": [
+          1,
+          13,
+          25,
+          37,
+          49
+        ],
+        "狗": [
+          9,
+          21,
+          33,
+          45
+        ],
+        "蛇": [
+          2,
+          14,
+          26,
+          38
+        ],
+        "鼠": [
+          7,
+          19,
+          31,
+          43
+        ],
+        "牛": [
+          6,
+          18,
+          30,
+          42
+        ],
+        "虎": [
+          5,
+          17,
+          29,
+          41
+        ]
+      },
+      "uniform_unconditioned": {
+        "allowed_numbers": 49,
+        "denominator_combinations": 13983816,
+        "count_complete_0_to_3": [
+          5280128,
+          7584632,
+          1113936,
+          5120
+        ],
+        "percent_complete_0_to_3": [
+          37.75884922970955,
+          54.23864272813658,
+          7.965894288082738,
+          0.036613754071134805
+        ],
+        "column_complete_counts": [
+          6924764,
+          2190084,
+          713016
+        ],
+        "column_complete_percent": [
+          49.51984494075151,
+          15.66156190842328,
+          5.098865717340674
+        ]
+      },
+      "uniform_condition_no_overlap_with_334_normal": {
+        "allowed_numbers": 29,
+        "denominator_combinations": 475020,
+        "count_complete_0_to_3": [
+          134596,
+          340424,
+          0,
+          0
+        ],
+        "percent_complete_0_to_3": [
+          28.33480695549661,
+          71.66519304450338,
+          0.0,
+          0.0
+        ],
+        "column_complete_counts": [
+          340424,
+          0,
+          0
+        ],
+        "column_complete_percent": [
+          71.66519304450338,
+          0.0,
+          0.0
+        ]
+      },
+      "road_structure": {
+        "slot_road_0_1_2_required_minimum": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "all_columns_road_0_1_2_required_exactly": [
+          2,
+          2,
+          2
+        ],
+        "all_columns_odd_even_required_exactly": [
+          4,
+          2
+        ]
+      },
+      "scenario_334_counterfactual": {
+        "period": 2026334,
+        "actual_present": [
+          "虎",
+          "兔",
+          "蛇",
+          "狗",
+          "豬"
+        ],
+        "hits": [
+          0,
+          2,
+          1
+        ],
+        "missing": [
+          [
+            "馬"
+          ],
+          [],
+          [
+            "鼠",
+            "牛"
+          ]
+        ],
+        "complete": [
+          false,
+          true,
+          false
+        ],
+        "n_complete": 1,
+        "unselected_actual": [
+          "兔",
+          "豬"
+        ]
+      },
+      "scenario_tail_windows": {
+        "35": {
+          "first_period": 2026300,
+          "last_period": 2026334,
+          "n": 35,
+          "complete_columns_0_to_3": [
+            10,
+            19,
+            6,
+            0
+          ],
+          "column_complete_counts": [
+            21,
+            8,
+            2
+          ],
+          "periods_all_six_distinct_or_more": 9,
+          "future_dated_or_unknown": 35
+        },
+        "40": {
+          "first_period": 2026295,
+          "last_period": 2026334,
+          "n": 40,
+          "complete_columns_0_to_3": [
+            10,
+            23,
+            7,
+            0
+          ],
+          "column_complete_counts": [
+            24,
+            10,
+            3
+          ],
+          "periods_all_six_distinct_or_more": 11,
+          "future_dated_or_unknown": 40
+        },
+        "45": {
+          "first_period": 2026290,
+          "last_period": 2026334,
+          "n": 45,
+          "complete_columns_0_to_3": [
+            13,
+            24,
+            8,
+            0
+          ],
+          "column_complete_counts": [
+            25,
+            12,
+            3
+          ],
+          "periods_all_six_distinct_or_more": 12,
+          "future_dated_or_unknown": 45
+        }
+      },
+      "dated_strict_before_today_windows": {
+        "35": {
+          "first_period": 2026251,
+          "last_period": 2026285,
+          "n": 35,
+          "complete_columns_0_to_3": [
+            14,
+            18,
+            3,
+            0
+          ],
+          "column_complete_counts": [
+            18,
+            4,
+            2
+          ],
+          "periods_all_six_distinct_or_more": 18,
+          "future_dated_or_unknown": 0
+        },
+        "40": {
+          "first_period": 2026246,
+          "last_period": 2026285,
+          "n": 40,
+          "complete_columns_0_to_3": [
+            15,
+            22,
+            3,
+            0
+          ],
+          "column_complete_counts": [
+            22,
+            4,
+            2
+          ],
+          "periods_all_six_distinct_or_more": 20,
+          "future_dated_or_unknown": 0
+        },
+        "45": {
+          "first_period": 2026241,
+          "last_period": 2026285,
+          "n": 45,
+          "complete_columns_0_to_3": [
+            17,
+            25,
+            3,
+            0
+          ],
+          "column_complete_counts": [
+            24,
+            5,
+            2
+          ],
+          "periods_all_six_distinct_or_more": 21,
+          "future_dated_or_unknown": 0
+        }
+      }
+    },
+    {
+      "id": "MM05",
+      "single": "馬",
+      "pair": [
+        "鼠",
+        "牛"
+      ],
+      "triple": [
+        "狗",
+        "蛇",
+        "虎"
+      ],
+      "numbers": {
+        "馬": [
+          1,
+          13,
+          25,
+          37,
+          49
+        ],
+        "鼠": [
+          7,
+          19,
+          31,
+          43
+        ],
+        "牛": [
+          6,
+          18,
+          30,
+          42
+        ],
+        "狗": [
+          9,
+          21,
+          33,
+          45
+        ],
+        "蛇": [
+          2,
+          14,
+          26,
+          38
+        ],
+        "虎": [
+          5,
+          17,
+          29,
+          41
+        ]
+      },
+      "uniform_unconditioned": {
+        "allowed_numbers": 49,
+        "denominator_combinations": 13983816,
+        "count_complete_0_to_3": [
+          5280128,
+          7584632,
+          1113936,
+          5120
+        ],
+        "percent_complete_0_to_3": [
+          37.75884922970955,
+          54.23864272813658,
+          7.965894288082738,
+          0.036613754071134805
+        ],
+        "column_complete_counts": [
+          6924764,
+          2190084,
+          713016
+        ],
+        "column_complete_percent": [
+          49.51984494075151,
+          15.66156190842328,
+          5.098865717340674
+        ]
+      },
+      "uniform_condition_no_overlap_with_334_normal": {
+        "allowed_numbers": 29,
+        "denominator_combinations": 475020,
+        "count_complete_0_to_3": [
+          69512,
+          295508,
+          110000,
+          0
+        ],
+        "percent_complete_0_to_3": [
+          14.633489116247738,
+          62.209591175108415,
+          23.156919708643848,
+          0.0
+        ],
+        "column_complete_counts": [
+          340424,
+          175084,
+          0
+        ],
+        "column_complete_percent": [
+          71.66519304450338,
+          36.85823754789272,
+          0.0
+        ]
+      },
+      "road_structure": {
+        "slot_road_0_1_2_required_minimum": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            2
+          ]
+        ],
+        "all_columns_road_0_1_2_required_exactly": [
+          2,
+          2,
+          2
+        ],
+        "all_columns_odd_even_required_exactly": [
+          4,
+          2
+        ]
+      },
+      "scenario_334_counterfactual": {
+        "period": 2026334,
+        "actual_present": [
+          "虎",
+          "兔",
+          "蛇",
+          "狗",
+          "豬"
+        ],
+        "hits": [
+          0,
+          0,
+          3
+        ],
+        "missing": [
+          [
+            "馬"
+          ],
+          [
+            "鼠",
+            "牛"
+          ],
+          []
+        ],
+        "complete": [
+          false,
+          false,
+          true
+        ],
+        "n_complete": 1,
+        "unselected_actual": [
+          "兔",
+          "豬"
+        ]
+      },
+      "scenario_tail_windows": {
+        "35": {
+          "first_period": 2026300,
+          "last_period": 2026334,
+          "n": 35,
+          "complete_columns_0_to_3": [
+            9,
+            23,
+            3,
+            0
+          ],
+          "column_complete_counts": [
+            21,
+            6,
+            2
+          ],
+          "periods_all_six_distinct_or_more": 9,
+          "future_dated_or_unknown": 35
+        },
+        "40": {
+          "first_period": 2026295,
+          "last_period": 2026334,
+          "n": 40,
+          "complete_columns_0_to_3": [
+            10,
+            27,
+            3,
+            0
+          ],
+          "column_complete_counts": [
+            24,
+            7,
+            2
+          ],
+          "periods_all_six_distinct_or_more": 11,
+          "future_dated_or_unknown": 40
+        },
+        "45": {
+          "first_period": 2026290,
+          "last_period": 2026334,
+          "n": 45,
+          "complete_columns_0_to_3": [
+            13,
+            29,
+            3,
+            0
+          ],
+          "column_complete_counts": [
+            25,
+            7,
+            3
+          ],
+          "periods_all_six_distinct_or_more": 12,
+          "future_dated_or_unknown": 45
+        }
+      },
+      "dated_strict_before_today_windows": {
+        "35": {
+          "first_period": 2026251,
+          "last_period": 2026285,
+          "n": 35,
+          "complete_columns_0_to_3": [
+            14,
+            16,
+            5,
+            0
+          ],
+          "column_complete_counts": [
+            18,
+            6,
+            2
+          ],
+          "periods_all_six_distinct_or_more": 18,
+          "future_dated_or_unknown": 0
+        },
+        "40": {
+          "first_period": 2026246,
+          "last_period": 2026285,
+          "n": 40,
+          "complete_columns_0_to_3": [
+            15,
+            20,
+            5,
+            0
+          ],
+          "column_complete_counts": [
+            22,
+            6,
+            2
+          ],
+          "periods_all_six_distinct_or_more": 20,
+          "future_dated_or_unknown": 0
+        },
+        "45": {
+          "first_period": 2026241,
+          "last_period": 2026285,
+          "n": 45,
+          "complete_columns_0_to_3": [
+            17,
+            23,
+            5,
+            0
+          ],
+          "column_complete_counts": [
+            24,
+            6,
+            3
+          ],
+          "periods_all_six_distinct_or_more": 21,
+          "future_dated_or_unknown": 0
+        }
+      }
+    },
+    {
+      "id": "MM06",
+      "single": "馬",
+      "pair": [
+        "狗",
+        "蛇"
+      ],
+      "triple": [
+        "鼠",
+        "虎",
+        "豬"
+      ],
+      "numbers": {
+        "馬": [
+          1,
+          13,
+          25,
+          37,
+          49
+        ],
+        "狗": [
+          9,
+          21,
+          33,
+          45
+        ],
+        "蛇": [
+          2,
+          14,
+          26,
+          38
+        ],
+        "鼠": [
+          7,
+          19,
+          31,
+          43
+        ],
+        "虎": [
+          5,
+          17,
+          29,
+          41
+        ],
+        "豬": [
+          8,
+          20,
+          32,
+          44
+        ]
+      },
+      "uniform_unconditioned": {
+        "allowed_numbers": 49,
+        "denominator_combinations": 13983816,
+        "count_complete_0_to_3": [
+          5280128,
+          7584632,
+          1113936,
+          5120
+        ],
+        "percent_complete_0_to_3": [
+          37.75884922970955,
+          54.23864272813658,
+          7.965894288082738,
+          0.036613754071134805
+        ],
+        "column_complete_counts": [
+          6924764,
+          2190084,
+          713016
+        ],
+        "column_complete_percent": [
+          49.51984494075151,
+          15.66156190842328,
+          5.098865717340674
+        ]
+      },
+      "uniform_condition_no_overlap_with_334_normal": {
+        "allowed_numbers": 29,
+        "denominator_combinations": 475020,
+        "count_complete_0_to_3": [
+          134596,
+          340424,
+          0,
+          0
+        ],
+        "percent_complete_0_to_3": [
+          28.33480695549661,
+          71.66519304450338,
+          0.0,
+          0.0
+        ],
+        "column_complete_counts": [
+          340424,
+          0,
+          0
+        ],
+        "column_complete_percent": [
+          71.66519304450338,
+          0.0,
+          0.0
+        ]
+      },
+      "road_structure": {
+        "slot_road_0_1_2_required_minimum": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "all_columns_road_0_1_2_required_exactly": [
+          1,
+          2,
+          3
+        ],
+        "all_columns_odd_even_required_exactly": [
+          4,
+          2
+        ]
+      },
+      "scenario_334_counterfactual": {
+        "period": 2026334,
+        "actual_present": [
+          "虎",
+          "兔",
+          "蛇",
+          "狗",
+          "豬"
+        ],
+        "hits": [
+          0,
+          2,
+          2
+        ],
+        "missing": [
+          [
+            "馬"
+          ],
+          [],
+          [
+            "鼠"
+          ]
+        ],
+        "complete": [
+          false,
+          true,
+          false
+        ],
+        "n_complete": 1,
+        "unselected_actual": [
+          "兔"
+        ]
+      },
+      "scenario_tail_windows": {
+        "35": {
+          "first_period": 2026300,
+          "last_period": 2026334,
+          "n": 35,
+          "complete_columns_0_to_3": [
+            10,
+            19,
+            6,
+            0
+          ],
+          "column_complete_counts": [
+            21,
+            8,
+            2
+          ],
+          "periods_all_six_distinct_or_more": 9,
+          "future_dated_or_unknown": 35
+        },
+        "40": {
+          "first_period": 2026295,
+          "last_period": 2026334,
+          "n": 40,
+          "complete_columns_0_to_3": [
+            10,
+            23,
+            7,
+            0
+          ],
+          "column_complete_counts": [
+            24,
+            10,
+            3
+          ],
+          "periods_all_six_distinct_or_more": 11,
+          "future_dated_or_unknown": 40
+        },
+        "45": {
+          "first_period": 2026290,
+          "last_period": 2026334,
+          "n": 45,
+          "complete_columns_0_to_3": [
+            13,
+            23,
+            9,
+            0
+          ],
+          "column_complete_counts": [
+            25,
+            12,
+            4
+          ],
+          "periods_all_six_distinct_or_more": 12,
+          "future_dated_or_unknown": 45
+        }
+      },
+      "dated_strict_before_today_windows": {
+        "35": {
+          "first_period": 2026251,
+          "last_period": 2026285,
+          "n": 35,
+          "complete_columns_0_to_3": [
+            14,
+            18,
+            3,
+            0
+          ],
+          "column_complete_counts": [
+            18,
+            4,
+            2
+          ],
+          "periods_all_six_distinct_or_more": 18,
+          "future_dated_or_unknown": 0
+        },
+        "40": {
+          "first_period": 2026246,
+          "last_period": 2026285,
+          "n": 40,
+          "complete_columns_0_to_3": [
+            15,
+            22,
+            3,
+            0
+          ],
+          "column_complete_counts": [
+            22,
+            4,
+            2
+          ],
+          "periods_all_six_distinct_or_more": 20,
+          "future_dated_or_unknown": 0
+        },
+        "45": {
+          "first_period": 2026241,
+          "last_period": 2026285,
+          "n": 45,
+          "complete_columns_0_to_3": [
+            17,
+            24,
+            4,
+            0
+          ],
+          "column_complete_counts": [
+            24,
+            5,
+            3
+          ],
+          "periods_all_six_distinct_or_more": 21,
+          "future_dated_or_unknown": 0
+        }
+      }
+    },
+    {
+      "id": "MM07",
+      "single": "馬",
+      "pair": [
+        "狗",
+        "蛇"
+      ],
+      "triple": [
+        "兔",
+        "牛",
+        "龍"
+      ],
+      "numbers": {
+        "馬": [
+          1,
+          13,
+          25,
+          37,
+          49
+        ],
+        "狗": [
+          9,
+          21,
+          33,
+          45
+        ],
+        "蛇": [
+          2,
+          14,
+          26,
+          38
+        ],
+        "兔": [
+          4,
+          16,
+          28,
+          40
+        ],
+        "牛": [
+          6,
+          18,
+          30,
+          42
+        ],
+        "龍": [
+          3,
+          15,
+          27,
+          39
+        ]
+      },
+      "uniform_unconditioned": {
+        "allowed_numbers": 49,
+        "denominator_combinations": 13983816,
+        "count_complete_0_to_3": [
+          5280128,
+          7584632,
+          1113936,
+          5120
+        ],
+        "percent_complete_0_to_3": [
+          37.75884922970955,
+          54.23864272813658,
+          7.965894288082738,
+          0.036613754071134805
+        ],
+        "column_complete_counts": [
+          6924764,
+          2190084,
+          713016
+        ],
+        "column_complete_percent": [
+          49.51984494075151,
+          15.66156190842328,
+          5.098865717340674
+        ]
+      },
+      "uniform_condition_no_overlap_with_334_normal": {
+        "allowed_numbers": 29,
+        "denominator_combinations": 475020,
+        "count_complete_0_to_3": [
+          134596,
+          340424,
+          0,
+          0
+        ],
+        "percent_complete_0_to_3": [
+          28.33480695549661,
+          71.66519304450338,
+          0.0,
+          0.0
+        ],
+        "column_complete_counts": [
+          340424,
+          0,
+          0
+        ],
+        "column_complete_percent": [
+          71.66519304450338,
+          0.0,
+          0.0
+        ]
+      },
+      "road_structure": {
+        "slot_road_0_1_2_required_minimum": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            2,
+            1,
+            0
+          ]
+        ],
+        "all_columns_road_0_1_2_required_exactly": [
+          3,
+          2,
+          1
+        ],
+        "all_columns_odd_even_required_exactly": [
+          3,
+          3
+        ]
+      },
+      "scenario_334_counterfactual": {
+        "period": 2026334,
+        "actual_present": [
+          "虎",
+          "兔",
+          "蛇",
+          "狗",
+          "豬"
+        ],
+        "hits": [
+          0,
+          2,
+          1
+        ],
+        "missing": [
+          [
+            "馬"
+          ],
+          [],
+          [
+            "牛",
+            "龍"
+          ]
+        ],
+        "complete": [
+          false,
+          true,
+          false
+        ],
+        "n_complete": 1,
+        "unselected_actual": [
+          "虎",
+          "豬"
+        ]
+      },
+      "scenario_tail_windows": {
+        "35": {
+          "first_period": 2026300,
+          "last_period": 2026334,
+          "n": 35,
+          "complete_columns_0_to_3": [
+            9,
+            21,
+            5,
+            0
+          ],
+          "column_complete_counts": [
+            21,
+            8,
+            2
+          ],
+          "periods_all_six_distinct_or_more": 9,
+          "future_dated_or_unknown": 35
+        },
+        "40": {
+          "first_period": 2026295,
+          "last_period": 2026334,
+          "n": 40,
+          "complete_columns_0_to_3": [
+            10,
+            24,
+            6,
+            0
+          ],
+          "column_complete_counts": [
+            24,
+            10,
+            2
+          ],
+          "periods_all_six_distinct_or_more": 11,
+          "future_dated_or_unknown": 40
+        },
+        "45": {
+          "first_period": 2026290,
+          "last_period": 2026334,
+          "n": 45,
+          "complete_columns_0_to_3": [
+            12,
+            26,
+            7,
+            0
+          ],
+          "column_complete_counts": [
+            25,
+            12,
+            3
+          ],
+          "periods_all_six_distinct_or_more": 12,
+          "future_dated_or_unknown": 45
+        }
+      },
+      "dated_strict_before_today_windows": {
+        "35": {
+          "first_period": 2026251,
+          "last_period": 2026285,
+          "n": 35,
+          "complete_columns_0_to_3": [
+            12,
+            21,
+            2,
+            0
+          ],
+          "column_complete_counts": [
+            18,
+            4,
+            3
+          ],
+          "periods_all_six_distinct_or_more": 18,
+          "future_dated_or_unknown": 0
+        },
+        "40": {
+          "first_period": 2026246,
+          "last_period": 2026285,
+          "n": 40,
+          "complete_columns_0_to_3": [
+            13,
+            25,
+            2,
+            0
+          ],
+          "column_complete_counts": [
+            22,
+            4,
+            3
+          ],
+          "periods_all_six_distinct_or_more": 20,
+          "future_dated_or_unknown": 0
+        },
+        "45": {
+          "first_period": 2026241,
+          "last_period": 2026285,
+          "n": 45,
+          "complete_columns_0_to_3": [
+            15,
+            28,
+            2,
+            0
+          ],
+          "column_complete_counts": [
+            24,
+            5,
+            3
+          ],
+          "periods_all_six_distinct_or_more": 21,
+          "future_dated_or_unknown": 0
+        }
+      }
+    },
+    {
+      "id": "MM08",
+      "single": "馬",
+      "pair": [
+        "兔",
+        "牛"
+      ],
+      "triple": [
+        "狗",
+        "蛇",
+        "虎"
+      ],
+      "numbers": {
+        "馬": [
+          1,
+          13,
+          25,
+          37,
+          49
+        ],
+        "兔": [
+          4,
+          16,
+          28,
+          40
+        ],
+        "牛": [
+          6,
+          18,
+          30,
+          42
+        ],
+        "狗": [
+          9,
+          21,
+          33,
+          45
+        ],
+        "蛇": [
+          2,
+          14,
+          26,
+          38
+        ],
+        "虎": [
+          5,
+          17,
+          29,
+          41
+        ]
+      },
+      "uniform_unconditioned": {
+        "allowed_numbers": 49,
+        "denominator_combinations": 13983816,
+        "count_complete_0_to_3": [
+          5280128,
+          7584632,
+          1113936,
+          5120
+        ],
+        "percent_complete_0_to_3": [
+          37.75884922970955,
+          54.23864272813658,
+          7.965894288082738,
+          0.036613754071134805
+        ],
+        "column_complete_counts": [
+          6924764,
+          2190084,
+          713016
+        ],
+        "column_complete_percent": [
+          49.51984494075151,
+          15.66156190842328,
+          5.098865717340674
+        ]
+      },
+      "uniform_condition_no_overlap_with_334_normal": {
+        "allowed_numbers": 29,
+        "denominator_combinations": 475020,
+        "count_complete_0_to_3": [
+          134596,
+          340424,
+          0,
+          0
+        ],
+        "percent_complete_0_to_3": [
+          28.33480695549661,
+          71.66519304450338,
+          0.0,
+          0.0
+        ],
+        "column_complete_counts": [
+          340424,
+          0,
+          0
+        ],
+        "column_complete_percent": [
+          71.66519304450338,
+          0.0,
+          0.0
+        ]
+      },
+      "road_structure": {
+        "slot_road_0_1_2_required_minimum": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            2
+          ]
+        ],
+        "all_columns_road_0_1_2_required_exactly": [
+          2,
+          2,
+          2
+        ],
+        "all_columns_odd_even_required_exactly": [
+          3,
+          3
+        ]
+      },
+      "scenario_334_counterfactual": {
+        "period": 2026334,
+        "actual_present": [
+          "虎",
+          "兔",
+          "蛇",
+          "狗",
+          "豬"
+        ],
+        "hits": [
+          0,
+          1,
+          3
+        ],
+        "missing": [
+          [
+            "馬"
+          ],
+          [
+            "牛"
+          ],
+          []
+        ],
+        "complete": [
+          false,
+          false,
+          true
+        ],
+        "n_complete": 1,
+        "unselected_actual": [
+          "豬"
+        ]
+      },
+      "scenario_tail_windows": {
+        "35": {
+          "first_period": 2026300,
+          "last_period": 2026334,
+          "n": 35,
+          "complete_columns_0_to_3": [
+            8,
+            25,
+            2,
+            0
+          ],
+          "column_complete_counts": [
+            21,
+            6,
+            2
+          ],
+          "periods_all_six_distinct_or_more": 9,
+          "future_dated_or_unknown": 35
+        },
+        "40": {
+          "first_period": 2026295,
+          "last_period": 2026334,
+          "n": 40,
+          "complete_columns_0_to_3": [
+            9,
+            29,
+            2,
+            0
+          ],
+          "column_complete_counts": [
+            24,
+            7,
+            2
+          ],
+          "periods_all_six_distinct_or_more": 11,
+          "future_dated_or_unknown": 40
+        },
+        "45": {
+          "first_period": 2026290,
+          "last_period": 2026334,
+          "n": 45,
+          "complete_columns_0_to_3": [
+            11,
+            32,
+            2,
+            0
+          ],
+          "column_complete_counts": [
+            25,
+            8,
+            3
+          ],
+          "periods_all_six_distinct_or_more": 12,
+          "future_dated_or_unknown": 45
+        }
+      },
+      "dated_strict_before_today_windows": {
+        "35": {
+          "first_period": 2026251,
+          "last_period": 2026285,
+          "n": 35,
+          "complete_columns_0_to_3": [
+            13,
+            18,
+            4,
+            0
+          ],
+          "column_complete_counts": [
+            18,
+            6,
+            2
+          ],
+          "periods_all_six_distinct_or_more": 18,
+          "future_dated_or_unknown": 0
+        },
+        "40": {
+          "first_period": 2026246,
+          "last_period": 2026285,
+          "n": 40,
+          "complete_columns_0_to_3": [
+            14,
+            22,
+            4,
+            0
+          ],
+          "column_complete_counts": [
+            22,
+            6,
+            2
+          ],
+          "periods_all_six_distinct_or_more": 20,
+          "future_dated_or_unknown": 0
+        },
+        "45": {
+          "first_period": 2026241,
+          "last_period": 2026285,
+          "n": 45,
+          "complete_columns_0_to_3": [
+            16,
+            25,
+            4,
+            0
+          ],
+          "column_complete_counts": [
+            24,
+            6,
+            3
+          ],
+          "periods_all_six_distinct_or_more": 21,
+          "future_dated_or_unknown": 0
+        }
+      }
+    },
+    {
+      "id": "MM09",
+      "single": "虎",
+      "pair": [
+        "狗",
+        "蛇"
+      ],
+      "triple": [
+        "馬",
+        "兔",
+        "牛"
+      ],
+      "numbers": {
+        "虎": [
+          5,
+          17,
+          29,
+          41
+        ],
+        "狗": [
+          9,
+          21,
+          33,
+          45
+        ],
+        "蛇": [
+          2,
+          14,
+          26,
+          38
+        ],
+        "馬": [
+          1,
+          13,
+          25,
+          37,
+          49
+        ],
+        "兔": [
+          4,
+          16,
+          28,
+          40
+        ],
+        "牛": [
+          6,
+          18,
+          30,
+          42
+        ]
+      },
+      "uniform_unconditioned": {
+        "allowed_numbers": 49,
+        "denominator_combinations": 13983816,
+        "count_complete_0_to_3": [
+          6080872,
+          6922168,
+          975656,
+          5120
+        ],
+        "percent_complete_0_to_3": [
+          43.48506873946282,
+          49.50128062325763,
+          6.9770368832084175,
+          0.036613754071134805
+        ],
+        "column_complete_counts": [
+          5838756,
+          2190084,
+          860000
+        ],
+        "column_complete_percent": [
+          41.753667239328664,
+          15.66156190842328,
+          6.149966504135924
+        ]
+      },
+      "uniform_condition_no_overlap_with_334_normal": {
+        "allowed_numbers": 29,
+        "denominator_combinations": 475020,
+        "count_complete_0_to_3": [
+          475020,
+          0,
+          0,
+          0
+        ],
+        "percent_complete_0_to_3": [
+          100.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "column_complete_counts": [
+          0,
+          0,
+          0
+        ],
+        "column_complete_percent": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "road_structure": {
+        "slot_road_0_1_2_required_minimum": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            0
+          ]
+        ],
+        "all_columns_road_0_1_2_required_exactly": [
+          2,
+          2,
+          2
+        ],
+        "all_columns_odd_even_required_exactly": [
+          3,
+          3
+        ]
+      },
+      "scenario_334_counterfactual": {
+        "period": 2026334,
+        "actual_present": [
+          "虎",
+          "兔",
+          "蛇",
+          "狗",
+          "豬"
+        ],
+        "hits": [
+          1,
+          2,
+          1
+        ],
+        "missing": [
+          [],
+          [],
+          [
+            "牛",
+            "馬"
+          ]
+        ],
+        "complete": [
+          true,
+          true,
+          false
+        ],
+        "n_complete": 2,
+        "unselected_actual": [
+          "豬"
+        ]
+      },
+      "scenario_tail_windows": {
+        "35": {
+          "first_period": 2026300,
+          "last_period": 2026334,
+          "n": 35,
+          "complete_columns_0_to_3": [
+            17,
+            15,
+            3,
+            0
+          ],
+          "column_complete_counts": [
+            11,
+            8,
+            2
+          ],
+          "periods_all_six_distinct_or_more": 9,
+          "future_dated_or_unknown": 35
+        },
+        "40": {
+          "first_period": 2026295,
+          "last_period": 2026334,
+          "n": 40,
+          "complete_columns_0_to_3": [
+            18,
+            19,
+            3,
+            0
+          ],
+          "column_complete_counts": [
+            13,
+            10,
+            2
+          ],
+          "periods_all_six_distinct_or_more": 11,
+          "future_dated_or_unknown": 40
+        },
+        "45": {
+          "first_period": 2026290,
+          "last_period": 2026334,
+          "n": 45,
+          "complete_columns_0_to_3": [
+            19,
+            22,
+            4,
+            0
+          ],
+          "column_complete_counts": [
+            16,
+            12,
+            2
+          ],
+          "periods_all_six_distinct_or_more": 12,
+          "future_dated_or_unknown": 45
+        }
+      },
+      "dated_strict_before_today_windows": {
+        "35": {
+          "first_period": 2026251,
+          "last_period": 2026285,
+          "n": 35,
+          "complete_columns_0_to_3": [
+            14,
+            17,
+            4,
+            0
+          ],
+          "column_complete_counts": [
+            18,
+            4,
+            3
+          ],
+          "periods_all_six_distinct_or_more": 18,
+          "future_dated_or_unknown": 0
+        },
+        "40": {
+          "first_period": 2026246,
+          "last_period": 2026285,
+          "n": 40,
+          "complete_columns_0_to_3": [
+            16,
+            20,
+            4,
+            0
+          ],
+          "column_complete_counts": [
+            21,
+            4,
+            3
+          ],
+          "periods_all_six_distinct_or_more": 20,
+          "future_dated_or_unknown": 0
+        },
+        "45": {
+          "first_period": 2026241,
+          "last_period": 2026285,
+          "n": 45,
+          "complete_columns_0_to_3": [
+            17,
+            23,
+            5,
+            0
+          ],
+          "column_complete_counts": [
+            25,
+            5,
+            3
+          ],
+          "periods_all_six_distinct_or_more": 21,
+          "future_dated_or_unknown": 0
+        }
+      }
+    }
+  ],
+  "target_335_result_used": false,
+  "publication_authorized": false
+}
