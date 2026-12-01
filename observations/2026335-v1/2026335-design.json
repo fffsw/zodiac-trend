@@ -1,0 +1,694 @@
+{
+  "status": "DRAFT_AWAITING_EXPLICIT_USER_APPROVAL_NOT_PUBLISHED",
+  "target": 2026335,
+  "choice_proposed": "MM01",
+  "selection_basis": "主观连续性折中：延续先前用户选择的六肖全正式、互不重复、无替补；相对334修订保留五肖且同栏五肖，在两只漏选中纳入虎，但保留334同样未出的牛，不能声称虎优于豬或牛优于鼠。因仅六席，若只换一肖就不可能同时补入两只新漏肖；这不是用户指定固定保留五肖。三栏兔牛虎在当前假定映射中分别处于1、0、2路，避免334三栏需要两颗1路这一特定必要条件，代价是三栏也依赖2路，仍可能完全不命中。虎与豬都是四号码且同属2路，虎在完整六肖条件下使奇偶组成3:3，豬替代则为2:4；奇偶结构是描述性约束，不是更准或更大总体命中概率的证明。",
+  "selection_disclosure": "已查看334用户给定结果、存档数据和此前候选后才设计，非赛前预注册、非盲测、非公平胜率证据；未主动查询或使用335开奖结果，不代表335尚未开奖。",
+  "scope": "继续用户明确选择的334手工资料情景；来源和日期未认证。待用户就具体335生肖明确批准后才可更改或发布网页。",
+  "user_fixed_retention_count": false,
+  "target_335_result_used": false,
+  "previous_334_formal_by_column": {
+    "single": [
+      "馬"
+    ],
+    "pair": [
+      "狗",
+      "蛇"
+    ],
+    "triple": [
+      "兔",
+      "鼠",
+      "牛"
+    ]
+  },
+  "previous_334_first_six_distinct": [
+    "虎",
+    "兔",
+    "蛇",
+    "狗",
+    "豬"
+  ],
+  "previous_334_missed": [
+    "虎",
+    "豬"
+  ],
+  "candidates": [
+    {
+      "id": "MM00",
+      "single": "馬",
+      "pair": [
+        "狗",
+        "蛇"
+      ],
+      "triple": [
+        "兔",
+        "鼠",
+        "牛"
+      ],
+      "reserves": [],
+      "formal": [
+        "鼠",
+        "牛",
+        "兔",
+        "蛇",
+        "馬",
+        "狗"
+      ],
+      "retained_previous_formal": [
+        "鼠",
+        "牛",
+        "兔",
+        "蛇",
+        "馬",
+        "狗"
+      ],
+      "retained_previous_formal_count": 6,
+      "same_column_with_334": {
+        "single": [
+          "馬"
+        ],
+        "pair": [
+          "蛇",
+          "狗"
+        ],
+        "triple": [
+          "鼠",
+          "牛",
+          "兔"
+        ]
+      },
+      "same_column_count": 6,
+      "selected_from_previous_334_normal": [
+        "兔",
+        "蛇",
+        "狗"
+      ],
+      "selected_from_previous_334_normal_count": 3,
+      "chosen_from_334_missed": [],
+      "last_normal_identities_still_unselected": [
+        "虎",
+        "豬"
+      ],
+      "old_formal_removed": [],
+      "formal_new_since_334": [],
+      "zero_previous_normal_repeat_possible_complete_columns": [
+        "single"
+      ],
+      "reason": "334修订方案原样保留；保持旧身份和栏目，但334漏选虎豬仍然都不选。"
+    },
+    {
+      "id": "MM01",
+      "single": "馬",
+      "pair": [
+        "狗",
+        "蛇"
+      ],
+      "triple": [
+        "兔",
+        "牛",
+        "虎"
+      ],
+      "reserves": [],
+      "formal": [
+        "牛",
+        "虎",
+        "兔",
+        "蛇",
+        "馬",
+        "狗"
+      ],
+      "retained_previous_formal": [
+        "牛",
+        "兔",
+        "蛇",
+        "馬",
+        "狗"
+      ],
+      "retained_previous_formal_count": 5,
+      "same_column_with_334": {
+        "single": [
+          "馬"
+        ],
+        "pair": [
+          "蛇",
+          "狗"
+        ],
+        "triple": [
+          "牛",
+          "兔"
+        ]
+      },
+      "same_column_count": 5,
+      "selected_from_previous_334_normal": [
+        "虎",
+        "兔",
+        "蛇",
+        "狗"
+      ],
+      "selected_from_previous_334_normal_count": 4,
+      "chosen_from_334_missed": [
+        "虎"
+      ],
+      "last_normal_identities_still_unselected": [
+        "豬"
+      ],
+      "old_formal_removed": [
+        "鼠"
+      ],
+      "formal_new_since_334": [
+        "虎"
+      ],
+      "zero_previous_normal_repeat_possible_complete_columns": [
+        "single"
+      ],
+      "reason": "拟议主案：保留五个上期正式身份且同栏，保留二狗蛇；仅以虎换鼠。此前未出的馬牛仍保留，避免仅按上期缺失逐一删去；仍不选豬。三栏当前映射覆盖0、1、2路各一肖，而原三栏含两肖1路；不是更可能的证据。"
+    },
+    {
+      "id": "MM02",
+      "single": "馬",
+      "pair": [
+        "狗",
+        "蛇"
+      ],
+      "triple": [
+        "兔",
+        "虎",
+        "豬"
+      ],
+      "reserves": [],
+      "formal": [
+        "虎",
+        "兔",
+        "蛇",
+        "馬",
+        "狗",
+        "豬"
+      ],
+      "retained_previous_formal": [
+        "兔",
+        "蛇",
+        "馬",
+        "狗"
+      ],
+      "retained_previous_formal_count": 4,
+      "same_column_with_334": {
+        "single": [
+          "馬"
+        ],
+        "pair": [
+          "蛇",
+          "狗"
+        ],
+        "triple": [
+          "兔"
+        ]
+      },
+      "same_column_count": 4,
+      "selected_from_previous_334_normal": [
+        "虎",
+        "兔",
+        "蛇",
+        "狗",
+        "豬"
+      ],
+      "selected_from_previous_334_normal_count": 5,
+      "chosen_from_334_missed": [
+        "虎",
+        "豬"
+      ],
+      "last_normal_identities_still_unselected": [],
+      "old_formal_removed": [
+        "鼠",
+        "牛"
+      ],
+      "formal_new_since_334": [
+        "虎",
+        "豬"
+      ],
+      "zero_previous_normal_repeat_possible_complete_columns": [
+        "single"
+      ],
+      "reason": "同时纳入334漏选虎豬，保留四个旧正式身份且同栏；必须移除鼠牛，且334前六出现的五个身份全部在选案内。"
+    },
+    {
+      "id": "MM03",
+      "single": "馬",
+      "pair": [
+        "狗",
+        "蛇"
+      ],
+      "triple": [
+        "兔",
+        "牛",
+        "豬"
+      ],
+      "reserves": [],
+      "formal": [
+        "牛",
+        "兔",
+        "蛇",
+        "馬",
+        "狗",
+        "豬"
+      ],
+      "retained_previous_formal": [
+        "牛",
+        "兔",
+        "蛇",
+        "馬",
+        "狗"
+      ],
+      "retained_previous_formal_count": 5,
+      "same_column_with_334": {
+        "single": [
+          "馬"
+        ],
+        "pair": [
+          "蛇",
+          "狗"
+        ],
+        "triple": [
+          "牛",
+          "兔"
+        ]
+      },
+      "same_column_count": 5,
+      "selected_from_previous_334_normal": [
+        "兔",
+        "蛇",
+        "狗",
+        "豬"
+      ],
+      "selected_from_previous_334_normal_count": 4,
+      "chosen_from_334_missed": [
+        "豬"
+      ],
+      "last_normal_identities_still_unselected": [
+        "虎"
+      ],
+      "old_formal_removed": [
+        "鼠"
+      ],
+      "formal_new_since_334": [
+        "豬"
+      ],
+      "zero_previous_normal_repeat_possible_complete_columns": [
+        "single"
+      ],
+      "reason": "与MM01一比一更换虎为豬；保留五个旧正式身份且同栏，仍不选虎。虎豬无可证实的优劣。"
+    },
+    {
+      "id": "MM04",
+      "single": "馬",
+      "pair": [
+        "狗",
+        "蛇"
+      ],
+      "triple": [
+        "鼠",
+        "牛",
+        "虎"
+      ],
+      "reserves": [],
+      "formal": [
+        "鼠",
+        "牛",
+        "虎",
+        "蛇",
+        "馬",
+        "狗"
+      ],
+      "retained_previous_formal": [
+        "鼠",
+        "牛",
+        "蛇",
+        "馬",
+        "狗"
+      ],
+      "retained_previous_formal_count": 5,
+      "same_column_with_334": {
+        "single": [
+          "馬"
+        ],
+        "pair": [
+          "蛇",
+          "狗"
+        ],
+        "triple": [
+          "鼠",
+          "牛"
+        ]
+      },
+      "same_column_count": 5,
+      "selected_from_previous_334_normal": [
+        "虎",
+        "蛇",
+        "狗"
+      ],
+      "selected_from_previous_334_normal_count": 3,
+      "chosen_from_334_missed": [
+        "虎"
+      ],
+      "last_normal_identities_still_unselected": [
+        "兔",
+        "豬"
+      ],
+      "old_formal_removed": [
+        "兔"
+      ],
+      "formal_new_since_334": [
+        "虎"
+      ],
+      "zero_previous_normal_repeat_possible_complete_columns": [
+        "single"
+      ],
+      "reason": "与MM01对照：保留鼠牛、将兔换为虎；保留五个旧正式身份且同栏，仍不选兔豬。"
+    },
+    {
+      "id": "MM05",
+      "single": "馬",
+      "pair": [
+        "鼠",
+        "牛"
+      ],
+      "triple": [
+        "狗",
+        "蛇",
+        "虎"
+      ],
+      "reserves": [],
+      "formal": [
+        "鼠",
+        "牛",
+        "虎",
+        "蛇",
+        "馬",
+        "狗"
+      ],
+      "retained_previous_formal": [
+        "鼠",
+        "牛",
+        "蛇",
+        "馬",
+        "狗"
+      ],
+      "retained_previous_formal_count": 5,
+      "same_column_with_334": {
+        "single": [
+          "馬"
+        ],
+        "pair": [],
+        "triple": []
+      },
+      "same_column_count": 1,
+      "selected_from_previous_334_normal": [
+        "虎",
+        "蛇",
+        "狗"
+      ],
+      "selected_from_previous_334_normal_count": 3,
+      "chosen_from_334_missed": [
+        "虎"
+      ],
+      "last_normal_identities_still_unselected": [
+        "兔",
+        "豬"
+      ],
+      "old_formal_removed": [
+        "兔"
+      ],
+      "formal_new_since_334": [
+        "虎"
+      ],
+      "zero_previous_normal_repeat_possible_complete_columns": [
+        "single",
+        "pair"
+      ],
+      "reason": "与MM04完全同六肖，调整栏位；保留正式五肖但同栏只有單馬，若与334前六零重，二鼠牛理论上仍可能完整。"
+    },
+    {
+      "id": "MM06",
+      "single": "馬",
+      "pair": [
+        "狗",
+        "蛇"
+      ],
+      "triple": [
+        "鼠",
+        "虎",
+        "豬"
+      ],
+      "reserves": [],
+      "formal": [
+        "鼠",
+        "虎",
+        "蛇",
+        "馬",
+        "狗",
+        "豬"
+      ],
+      "retained_previous_formal": [
+        "鼠",
+        "蛇",
+        "馬",
+        "狗"
+      ],
+      "retained_previous_formal_count": 4,
+      "same_column_with_334": {
+        "single": [
+          "馬"
+        ],
+        "pair": [
+          "蛇",
+          "狗"
+        ],
+        "triple": [
+          "鼠"
+        ]
+      },
+      "same_column_count": 4,
+      "selected_from_previous_334_normal": [
+        "虎",
+        "蛇",
+        "狗",
+        "豬"
+      ],
+      "selected_from_previous_334_normal_count": 4,
+      "chosen_from_334_missed": [
+        "虎",
+        "豬"
+      ],
+      "last_normal_identities_still_unselected": [
+        "兔"
+      ],
+      "old_formal_removed": [
+        "牛",
+        "兔"
+      ],
+      "formal_new_since_334": [
+        "虎",
+        "豬"
+      ],
+      "zero_previous_normal_repeat_possible_complete_columns": [
+        "single"
+      ],
+      "reason": "同时纳入虎豬，保留四个旧正式身份；为了给虎豬腾位，移除兔牛并保留鼠。仍不选334曾出现的兔。"
+    },
+    {
+      "id": "MM07",
+      "single": "馬",
+      "pair": [
+        "狗",
+        "蛇"
+      ],
+      "triple": [
+        "兔",
+        "牛",
+        "龍"
+      ],
+      "reserves": [],
+      "formal": [
+        "牛",
+        "兔",
+        "龍",
+        "蛇",
+        "馬",
+        "狗"
+      ],
+      "retained_previous_formal": [
+        "牛",
+        "兔",
+        "蛇",
+        "馬",
+        "狗"
+      ],
+      "retained_previous_formal_count": 5,
+      "same_column_with_334": {
+        "single": [
+          "馬"
+        ],
+        "pair": [
+          "蛇",
+          "狗"
+        ],
+        "triple": [
+          "牛",
+          "兔"
+        ]
+      },
+      "same_column_count": 5,
+      "selected_from_previous_334_normal": [
+        "兔",
+        "蛇",
+        "狗"
+      ],
+      "selected_from_previous_334_normal_count": 3,
+      "chosen_from_334_missed": [],
+      "last_normal_identities_still_unselected": [
+        "虎",
+        "豬"
+      ],
+      "old_formal_removed": [
+        "鼠"
+      ],
+      "formal_new_since_334": [
+        "龍"
+      ],
+      "zero_previous_normal_repeat_possible_complete_columns": [
+        "single"
+      ],
+      "reason": "只换鼠为龍，不纳入虎豬；展示高保留不等于覆盖两只上期漏肖。"
+    },
+    {
+      "id": "MM08",
+      "single": "馬",
+      "pair": [
+        "兔",
+        "牛"
+      ],
+      "triple": [
+        "狗",
+        "蛇",
+        "虎"
+      ],
+      "reserves": [],
+      "formal": [
+        "牛",
+        "虎",
+        "兔",
+        "蛇",
+        "馬",
+        "狗"
+      ],
+      "retained_previous_formal": [
+        "牛",
+        "兔",
+        "蛇",
+        "馬",
+        "狗"
+      ],
+      "retained_previous_formal_count": 5,
+      "same_column_with_334": {
+        "single": [
+          "馬"
+        ],
+        "pair": [],
+        "triple": []
+      },
+      "same_column_count": 1,
+      "selected_from_previous_334_normal": [
+        "虎",
+        "兔",
+        "蛇",
+        "狗"
+      ],
+      "selected_from_previous_334_normal_count": 4,
+      "chosen_from_334_missed": [
+        "虎"
+      ],
+      "last_normal_identities_still_unselected": [
+        "豬"
+      ],
+      "old_formal_removed": [
+        "鼠"
+      ],
+      "formal_new_since_334": [
+        "虎"
+      ],
+      "zero_previous_normal_repeat_possible_complete_columns": [
+        "single"
+      ],
+      "reason": "与MM01相同六肖而换栏；保留正式五肖但同栏只有單馬，改变依赖和风险并不证明更准。"
+    },
+    {
+      "id": "MM09",
+      "single": "虎",
+      "pair": [
+        "狗",
+        "蛇"
+      ],
+      "triple": [
+        "馬",
+        "兔",
+        "牛"
+      ],
+      "reserves": [],
+      "formal": [
+        "牛",
+        "虎",
+        "兔",
+        "蛇",
+        "馬",
+        "狗"
+      ],
+      "retained_previous_formal": [
+        "牛",
+        "兔",
+        "蛇",
+        "馬",
+        "狗"
+      ],
+      "retained_previous_formal_count": 5,
+      "same_column_with_334": {
+        "single": [],
+        "pair": [
+          "蛇",
+          "狗"
+        ],
+        "triple": [
+          "牛",
+          "兔"
+        ]
+      },
+      "same_column_count": 4,
+      "selected_from_previous_334_normal": [
+        "虎",
+        "兔",
+        "蛇",
+        "狗"
+      ],
+      "selected_from_previous_334_normal_count": 4,
+      "chosen_from_334_missed": [
+        "虎"
+      ],
+      "last_normal_identities_still_unselected": [
+        "豬"
+      ],
+      "old_formal_removed": [
+        "鼠"
+      ],
+      "formal_new_since_334": [
+        "虎"
+      ],
+      "zero_previous_normal_repeat_possible_complete_columns": [],
+      "reason": "与MM01相同六肖，将虎放单栏、馬放三栏；保留正式五肖、同栏四肖，單虎只能覆盖四个号码且若馬缺则三栏缺失。"
+    }
+  ],
+  "input_sha256": {
+    "frozen_manifest": "cc2173a12964207530d092fccb3b9a6a0ffd0597ae10d130f00a4ac2bc5785d9",
+    "confirmed_manual_user_input": "6d314f722d0e62812ef82c2065fba15bc1c33ec70c48b920620ac9ea879528a9",
+    "retrospective": "d2e93eca4a20ff58f1a590d9ed9cff8b7ad4b7c6efe77a2b4492a91773e62b65",
+    "evidence": "9659a73e4605de6b739a7de46a629dd0fa1577c66d7bf723893e1109a638cda7",
+    "study": "03531d8d8481c2bdef45c35396dfd7c40253546fa4f6054796c473e98db48ecf"
+  }
+}

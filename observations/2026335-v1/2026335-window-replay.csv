@@ -1,0 +1,901 @@
+id,window,period,actual_present,hits,missing,complete,n_complete,unselected_actual,scope
+MM00,scenario_last45,2026290,鼠 虎 龍 蛇 狗 豬,0 2 1,"['馬'] [] ['牛', '兔']",False True False,1,虎 龍 豬,retrospective unverified; not a real-time trial
+MM00,scenario_last45,2026291,虎 蛇 鷄 豬,0 1 0,"['馬'] ['狗'] ['鼠', '牛', '兔']",False False False,0,虎 鷄 豬,retrospective unverified; not a real-time trial
+MM00,scenario_last45,2026292,牛 兔 龍 猴 鷄,0 0 2,"['馬'] ['蛇', '狗'] ['鼠']",False False False,0,龍 猴 鷄,retrospective unverified; not a real-time trial
+MM00,scenario_last45,2026293,蛇 馬 羊 鷄 狗,1 2 0,"[] [] ['鼠', '牛', '兔']",True True False,2,羊 鷄,retrospective unverified; not a real-time trial
+MM00,scenario_last45,2026294,鼠 虎 龍 蛇 鷄,0 1 1,"['馬'] ['狗'] ['牛', '兔']",False False False,0,虎 龍 鷄,retrospective unverified; not a real-time trial
+MM00,scenario_last45,2026295,虎 兔 馬 猴 鷄 狗,1 1 1,"[] ['蛇'] ['鼠', '牛']",True False False,1,虎 猴 鷄,retrospective unverified; not a real-time trial
+MM00,scenario_last45,2026296,鼠 龍 蛇 狗,0 2 1,"['馬'] [] ['牛', '兔']",False True False,1,龍,retrospective unverified; not a real-time trial
+MM00,scenario_last45,2026297,兔 龍 蛇 馬 狗,1 2 1,"[] [] ['鼠', '牛']",True True False,2,龍,retrospective unverified; not a real-time trial
+MM00,scenario_last45,2026298,鼠 兔 馬 羊 鷄,1 0 2,"[] ['蛇', '狗'] ['牛']",True False False,1,羊 鷄,retrospective unverified; not a real-time trial
+MM00,scenario_last45,2026299,鼠 牛 虎 兔 羊 豬,0 0 3,"['馬'] ['蛇', '狗'] []",False False True,1,虎 羊 豬,retrospective unverified; not a real-time trial
+MM00,scenario_last45,2026300,牛 虎 馬 猴,1 0 1,"[] ['蛇', '狗'] ['鼠', '兔']",True False False,1,虎 猴,retrospective unverified; not a real-time trial
+MM00,scenario_last45,2026301,鼠 虎 龍 蛇 猴,0 1 1,"['馬'] ['狗'] ['牛', '兔']",False False False,0,虎 龍 猴,retrospective unverified; not a real-time trial
+MM00,scenario_last45,2026302,蛇 馬 羊 猴 鷄,1 1 0,"[] ['狗'] ['鼠', '牛', '兔']",True False False,1,羊 猴 鷄,retrospective unverified; not a real-time trial
+MM00,scenario_last45,2026303,兔 龍 蛇 馬 豬,1 1 1,"[] ['狗'] ['鼠', '牛']",True False False,1,龍 豬,retrospective unverified; not a real-time trial
+MM00,scenario_last45,2026304,鼠 馬 羊 猴 鷄,1 0 1,"[] ['蛇', '狗'] ['牛', '兔']",True False False,1,羊 猴 鷄,retrospective unverified; not a real-time trial
+MM00,scenario_last45,2026305,鼠 牛 虎 兔 馬 豬,1 0 3,"[] ['蛇', '狗'] []",True False True,2,虎 豬,retrospective unverified; not a real-time trial
+MM00,scenario_last45,2026306,兔 龍 蛇 馬 狗 豬,1 2 1,"[] [] ['鼠', '牛']",True True False,2,龍 豬,retrospective unverified; not a real-time trial
+MM00,scenario_last45,2026307,龍 蛇 馬 羊 狗,1 2 0,"[] [] ['鼠', '牛', '兔']",True True False,2,龍 羊,retrospective unverified; not a real-time trial
+MM00,scenario_last45,2026308,牛 兔 馬 豬,1 0 2,"[] ['蛇', '狗'] ['鼠']",True False False,1,豬,retrospective unverified; not a real-time trial
+MM00,scenario_last45,2026309,牛 兔 龍 蛇 鷄,0 1 2,['馬'] ['狗'] ['鼠'],False False False,0,龍 鷄,retrospective unverified; not a real-time trial
+MM00,scenario_last45,2026310,兔 蛇 馬 猴 鷄 豬,1 1 1,"[] ['狗'] ['鼠', '牛']",True False False,1,猴 鷄 豬,retrospective unverified; not a real-time trial
+MM00,scenario_last45,2026311,鼠 兔 蛇 馬 豬,1 1 2,[] ['狗'] ['牛'],True False False,1,豬,retrospective unverified; not a real-time trial
+MM00,scenario_last45,2026312,鼠 兔 龍 鷄 豬,0 0 2,"['馬'] ['蛇', '狗'] ['牛']",False False False,0,龍 鷄 豬,retrospective unverified; not a real-time trial
+MM00,scenario_last45,2026313,鼠 龍 狗 豬,0 1 1,"['馬'] ['蛇'] ['牛', '兔']",False False False,0,龍 豬,retrospective unverified; not a real-time trial
+MM00,scenario_last45,2026314,蛇 馬 鷄 狗 豬,1 2 0,"[] [] ['鼠', '牛', '兔']",True True False,2,鷄 豬,retrospective unverified; not a real-time trial
+MM00,scenario_last45,2026315,牛 龍 馬 鷄 狗,1 1 1,"[] ['蛇'] ['鼠', '兔']",True False False,1,龍 鷄,retrospective unverified; not a real-time trial
+MM00,scenario_last45,2026316,兔 蛇 馬 鷄 狗,1 2 1,"[] [] ['鼠', '牛']",True True False,2,鷄,retrospective unverified; not a real-time trial
+MM00,scenario_last45,2026317,鼠 牛 馬 羊 鷄,1 0 2,"[] ['蛇', '狗'] ['兔']",True False False,1,羊 鷄,retrospective unverified; not a real-time trial
+MM00,scenario_last45,2026318,蛇 馬 羊 鷄 狗,1 2 0,"[] [] ['鼠', '牛', '兔']",True True False,2,羊 鷄,retrospective unverified; not a real-time trial
+MM00,scenario_last45,2026319,牛 龍 馬 狗,1 1 1,"[] ['蛇'] ['鼠', '兔']",True False False,1,龍,retrospective unverified; not a real-time trial
+MM00,scenario_last45,2026320,虎 蛇 羊 鷄 豬,0 1 0,"['馬'] ['狗'] ['鼠', '牛', '兔']",False False False,0,虎 羊 鷄 豬,retrospective unverified; not a real-time trial
+MM00,scenario_last45,2026321,龍 馬 猴 狗 豬,1 1 0,"[] ['蛇'] ['鼠', '牛', '兔']",True False False,1,龍 猴 豬,retrospective unverified; not a real-time trial
+MM00,scenario_last45,2026322,鼠 牛 虎 猴 豬,0 0 2,"['馬'] ['蛇', '狗'] ['兔']",False False False,0,虎 猴 豬,retrospective unverified; not a real-time trial
+MM00,scenario_last45,2026323,虎 龍 蛇 狗 豬,0 2 0,"['馬'] [] ['鼠', '牛', '兔']",False True False,1,虎 龍 豬,retrospective unverified; not a real-time trial
+MM00,scenario_last45,2026324,鼠 兔 蛇 羊 鷄 狗,0 2 2,['馬'] [] ['牛'],False True False,1,羊 鷄,retrospective unverified; not a real-time trial
+MM00,scenario_last45,2026325,虎 龍 馬 鷄,1 0 0,"[] ['蛇', '狗'] ['鼠', '牛', '兔']",True False False,1,虎 龍 鷄,retrospective unverified; not a real-time trial
+MM00,scenario_last45,2026326,虎 兔 羊 猴 鷄 狗,0 1 1,"['馬'] ['蛇'] ['鼠', '牛']",False False False,0,虎 羊 猴 鷄,retrospective unverified; not a real-time trial
+MM00,scenario_last45,2026327,鼠 虎 馬 羊 鷄 狗,1 1 1,"[] ['蛇'] ['牛', '兔']",True False False,1,虎 羊 鷄,retrospective unverified; not a real-time trial
+MM00,scenario_last45,2026328,鼠 虎 龍 羊 猴 狗,0 1 1,"['馬'] ['蛇'] ['牛', '兔']",False False False,0,虎 龍 羊 猴,retrospective unverified; not a real-time trial
+MM00,scenario_last45,2026329,鼠 牛 兔 鷄 狗,0 1 3,['馬'] ['蛇'] [],False False True,1,鷄,retrospective unverified; not a real-time trial
+MM00,scenario_last45,2026330,牛 馬 猴 鷄 豬,1 0 1,"[] ['蛇', '狗'] ['鼠', '兔']",True False False,1,猴 鷄 豬,retrospective unverified; not a real-time trial
+MM00,scenario_last45,2026331,牛 兔 龍 蛇 猴,0 1 2,['馬'] ['狗'] ['鼠'],False False False,0,龍 猴,retrospective unverified; not a real-time trial
+MM00,scenario_last45,2026332,鼠 牛 兔 猴 鷄 狗,0 1 3,['馬'] ['蛇'] [],False False True,1,猴 鷄,retrospective unverified; not a real-time trial
+MM00,scenario_last45,2026333,鼠 牛 龍 馬 狗 豬,1 1 2,[] ['蛇'] ['兔'],True False False,1,龍 豬,retrospective unverified; not a real-time trial
+MM00,scenario_last45,2026334,虎 兔 蛇 狗 豬,0 2 1,"['馬'] [] ['鼠', '牛']",False True False,1,虎 豬,retrospective unverified; not a real-time trial
+MM00,strict_before_today_dated_last45,2026241,牛 虎 龍 狗,0 1 1,"['馬'] ['蛇'] ['鼠', '兔']",False False False,0,虎 龍,retrospective unverified; not a real-time trial
+MM00,strict_before_today_dated_last45,2026242,鼠 虎 馬 猴 鷄 豬,1 0 1,"[] ['蛇', '狗'] ['牛', '兔']",True False False,1,虎 猴 鷄 豬,retrospective unverified; not a real-time trial
+MM00,strict_before_today_dated_last45,2026243,牛 虎 羊 鷄 狗,0 1 1,"['馬'] ['蛇'] ['鼠', '兔']",False False False,0,虎 羊 鷄,retrospective unverified; not a real-time trial
+MM00,strict_before_today_dated_last45,2026244,虎 兔 龍 蛇 狗,0 2 1,"['馬'] [] ['鼠', '牛']",False True False,1,虎 龍,retrospective unverified; not a real-time trial
+MM00,strict_before_today_dated_last45,2026245,蛇 馬 猴 鷄,1 1 0,"[] ['狗'] ['鼠', '牛', '兔']",True False False,1,猴 鷄,retrospective unverified; not a real-time trial
+MM00,strict_before_today_dated_last45,2026246,鼠 馬 羊 鷄 豬,1 0 1,"[] ['蛇', '狗'] ['牛', '兔']",True False False,1,羊 鷄 豬,retrospective unverified; not a real-time trial
+MM00,strict_before_today_dated_last45,2026247,鼠 虎 兔 龍 鷄 狗,0 1 2,['馬'] ['蛇'] ['牛'],False False False,0,虎 龍 鷄,retrospective unverified; not a real-time trial
+MM00,strict_before_today_dated_last45,2026248,鼠 龍 蛇 馬,1 1 1,"[] ['狗'] ['牛', '兔']",True False False,1,龍,retrospective unverified; not a real-time trial
+MM00,strict_before_today_dated_last45,2026249,虎 蛇 馬 羊 鷄,1 1 0,"[] ['狗'] ['鼠', '牛', '兔']",True False False,1,虎 羊 鷄,retrospective unverified; not a real-time trial
+MM00,strict_before_today_dated_last45,2026250,牛 虎 龍 馬 猴 鷄,1 0 1,"[] ['蛇', '狗'] ['鼠', '兔']",True False False,1,虎 龍 猴 鷄,retrospective unverified; not a real-time trial
+MM00,strict_before_today_dated_last45,2026251,牛 馬 猴 狗 豬,1 1 1,"[] ['蛇'] ['鼠', '兔']",True False False,1,猴 豬,retrospective unverified; not a real-time trial
+MM00,strict_before_today_dated_last45,2026252,鼠 牛 虎 馬 羊 狗,1 1 2,[] ['蛇'] ['兔'],True False False,1,虎 羊,retrospective unverified; not a real-time trial
+MM00,strict_before_today_dated_last45,2026253,虎 兔 龍 馬 猴,1 0 1,"[] ['蛇', '狗'] ['鼠', '牛']",True False False,1,虎 龍 猴,retrospective unverified; not a real-time trial
+MM00,strict_before_today_dated_last45,2026254,牛 兔 蛇 猴 鷄 豬,0 1 2,['馬'] ['狗'] ['鼠'],False False False,0,猴 鷄 豬,retrospective unverified; not a real-time trial
+MM00,strict_before_today_dated_last45,2026255,牛 龍 羊 猴 鷄,0 0 1,"['馬'] ['蛇', '狗'] ['鼠', '兔']",False False False,0,龍 羊 猴 鷄,retrospective unverified; not a real-time trial
+MM00,strict_before_today_dated_last45,2026256,鼠 兔 龍 馬 狗,1 1 2,[] ['蛇'] ['牛'],True False False,1,龍,retrospective unverified; not a real-time trial
+MM00,strict_before_today_dated_last45,2026257,龍 猴 鷄 狗 豬,0 1 0,"['馬'] ['蛇'] ['鼠', '牛', '兔']",False False False,0,龍 猴 鷄 豬,retrospective unverified; not a real-time trial
+MM00,strict_before_today_dated_last45,2026258,鼠 虎 龍 猴 狗,0 1 1,"['馬'] ['蛇'] ['牛', '兔']",False False False,0,虎 龍 猴,retrospective unverified; not a real-time trial
+MM00,strict_before_today_dated_last45,2026259,鼠 牛 馬 羊 狗,1 1 2,[] ['蛇'] ['兔'],True False False,1,羊,retrospective unverified; not a real-time trial
+MM00,strict_before_today_dated_last45,2026260,牛 蛇 馬 羊 豬,1 1 1,"[] ['狗'] ['鼠', '兔']",True False False,1,羊 豬,retrospective unverified; not a real-time trial
+MM00,strict_before_today_dated_last45,2026261,鼠 牛 虎 馬 猴 鷄,1 0 2,"[] ['蛇', '狗'] ['兔']",True False False,1,虎 猴 鷄,retrospective unverified; not a real-time trial
+MM00,strict_before_today_dated_last45,2026262,鼠 蛇 羊 猴 鷄 狗,0 2 1,"['馬'] [] ['牛', '兔']",False True False,1,羊 猴 鷄,retrospective unverified; not a real-time trial
+MM00,strict_before_today_dated_last45,2026263,兔 龍 蛇 馬 羊 豬,1 1 1,"[] ['狗'] ['鼠', '牛']",True False False,1,龍 羊 豬,retrospective unverified; not a real-time trial
+MM00,strict_before_today_dated_last45,2026264,鼠 牛 羊 鷄 豬,0 0 2,"['馬'] ['蛇', '狗'] ['兔']",False False False,0,羊 鷄 豬,retrospective unverified; not a real-time trial
+MM00,strict_before_today_dated_last45,2026265,虎 兔 蛇 猴 鷄 豬,0 1 1,"['馬'] ['狗'] ['鼠', '牛']",False False False,0,虎 猴 鷄 豬,retrospective unverified; not a real-time trial
+MM00,strict_before_today_dated_last45,2026266,牛 虎 蛇 馬 狗,1 2 1,"[] [] ['鼠', '兔']",True True False,2,虎,retrospective unverified; not a real-time trial
+MM00,strict_before_today_dated_last45,2026267,虎 兔 馬 鷄 狗 豬,1 1 1,"[] ['蛇'] ['鼠', '牛']",True False False,1,虎 鷄 豬,retrospective unverified; not a real-time trial
+MM00,strict_before_today_dated_last45,2026268,鼠 羊 猴 鷄 狗,0 1 1,"['馬'] ['蛇'] ['牛', '兔']",False False False,0,羊 猴 鷄,retrospective unverified; not a real-time trial
+MM00,strict_before_today_dated_last45,2026269,鼠 虎 兔 蛇 羊,0 1 2,['馬'] ['狗'] ['牛'],False False False,0,虎 羊,retrospective unverified; not a real-time trial
+MM00,strict_before_today_dated_last45,2026270,牛 虎 龍 羊 鷄 豬,0 0 1,"['馬'] ['蛇', '狗'] ['鼠', '兔']",False False False,0,虎 龍 羊 鷄 豬,retrospective unverified; not a real-time trial
+MM00,strict_before_today_dated_last45,2026271,鼠 虎 蛇 馬 鷄 豬,1 1 1,"[] ['狗'] ['牛', '兔']",True False False,1,虎 鷄 豬,retrospective unverified; not a real-time trial
+MM00,strict_before_today_dated_last45,2026272,鼠 牛 兔 龍 羊 豬,0 0 3,"['馬'] ['蛇', '狗'] []",False False True,1,龍 羊 豬,retrospective unverified; not a real-time trial
+MM00,strict_before_today_dated_last45,2026273,牛 虎 兔 龍 馬,1 0 2,"[] ['蛇', '狗'] ['鼠']",True False False,1,虎 龍,retrospective unverified; not a real-time trial
+MM00,strict_before_today_dated_last45,2026274,虎 兔 龍 羊 豬,0 0 1,"['馬'] ['蛇', '狗'] ['鼠', '牛']",False False False,0,虎 龍 羊 豬,retrospective unverified; not a real-time trial
+MM00,strict_before_today_dated_last45,2026275,鼠 牛 兔 蛇 馬 猴,1 1 3,[] ['狗'] [],True False True,2,猴,retrospective unverified; not a real-time trial
+MM00,strict_before_today_dated_last45,2026276,虎 兔 蛇 羊 猴 狗,0 2 1,"['馬'] [] ['鼠', '牛']",False True False,1,虎 羊 猴,retrospective unverified; not a real-time trial
+MM00,strict_before_today_dated_last45,2026277,鼠 虎 蛇 馬 猴 豬,1 1 1,"[] ['狗'] ['牛', '兔']",True False False,1,虎 猴 豬,retrospective unverified; not a real-time trial
+MM00,strict_before_today_dated_last45,2026278,牛 虎 兔 馬 羊 豬,1 0 2,"[] ['蛇', '狗'] ['鼠']",True False False,1,虎 羊 豬,retrospective unverified; not a real-time trial
+MM00,strict_before_today_dated_last45,2026279,牛 虎 蛇 猴 豬,0 1 1,"['馬'] ['狗'] ['鼠', '兔']",False False False,0,虎 猴 豬,retrospective unverified; not a real-time trial
+MM00,strict_before_today_dated_last45,2026280,虎 兔 龍 蛇 馬,1 1 1,"[] ['狗'] ['鼠', '牛']",True False False,1,虎 龍,retrospective unverified; not a real-time trial
+MM00,strict_before_today_dated_last45,2026281,鼠 蛇 羊 鷄 狗 豬,0 2 1,"['馬'] [] ['牛', '兔']",False True False,1,羊 鷄 豬,retrospective unverified; not a real-time trial
+MM00,strict_before_today_dated_last45,2026282,虎 龍 馬 鷄 豬,1 0 0,"[] ['蛇', '狗'] ['鼠', '牛', '兔']",True False False,1,虎 龍 鷄 豬,retrospective unverified; not a real-time trial
+MM00,strict_before_today_dated_last45,2026283,牛 龍 馬 猴 狗 豬,1 1 1,"[] ['蛇'] ['鼠', '兔']",True False False,1,龍 猴 豬,retrospective unverified; not a real-time trial
+MM00,strict_before_today_dated_last45,2026284,牛 兔 龍 羊 猴 鷄,0 0 2,"['馬'] ['蛇', '狗'] ['鼠']",False False False,0,龍 羊 猴 鷄,retrospective unverified; not a real-time trial
+MM00,strict_before_today_dated_last45,2026285,鼠 兔 龍 鷄 狗 豬,0 1 2,['馬'] ['蛇'] ['牛'],False False False,0,龍 鷄 豬,retrospective unverified; not a real-time trial
+MM01,scenario_last45,2026290,鼠 虎 龍 蛇 狗 豬,0 2 1,"['馬'] [] ['牛', '兔']",False True False,1,鼠 龍 豬,retrospective unverified; not a real-time trial
+MM01,scenario_last45,2026291,虎 蛇 鷄 豬,0 1 1,"['馬'] ['狗'] ['牛', '兔']",False False False,0,鷄 豬,retrospective unverified; not a real-time trial
+MM01,scenario_last45,2026292,牛 兔 龍 猴 鷄,0 0 2,"['馬'] ['蛇', '狗'] ['虎']",False False False,0,龍 猴 鷄,retrospective unverified; not a real-time trial
+MM01,scenario_last45,2026293,蛇 馬 羊 鷄 狗,1 2 0,"[] [] ['牛', '虎', '兔']",True True False,2,羊 鷄,retrospective unverified; not a real-time trial
+MM01,scenario_last45,2026294,鼠 虎 龍 蛇 鷄,0 1 1,"['馬'] ['狗'] ['牛', '兔']",False False False,0,鼠 龍 鷄,retrospective unverified; not a real-time trial
+MM01,scenario_last45,2026295,虎 兔 馬 猴 鷄 狗,1 1 2,[] ['蛇'] ['牛'],True False False,1,猴 鷄,retrospective unverified; not a real-time trial
+MM01,scenario_last45,2026296,鼠 龍 蛇 狗,0 2 0,"['馬'] [] ['牛', '虎', '兔']",False True False,1,鼠 龍,retrospective unverified; not a real-time trial
+MM01,scenario_last45,2026297,兔 龍 蛇 馬 狗,1 2 1,"[] [] ['牛', '虎']",True True False,2,龍,retrospective unverified; not a real-time trial
+MM01,scenario_last45,2026298,鼠 兔 馬 羊 鷄,1 0 1,"[] ['蛇', '狗'] ['牛', '虎']",True False False,1,鼠 羊 鷄,retrospective unverified; not a real-time trial
+MM01,scenario_last45,2026299,鼠 牛 虎 兔 羊 豬,0 0 3,"['馬'] ['蛇', '狗'] []",False False True,1,鼠 羊 豬,retrospective unverified; not a real-time trial
+MM01,scenario_last45,2026300,牛 虎 馬 猴,1 0 2,"[] ['蛇', '狗'] ['兔']",True False False,1,猴,retrospective unverified; not a real-time trial
+MM01,scenario_last45,2026301,鼠 虎 龍 蛇 猴,0 1 1,"['馬'] ['狗'] ['牛', '兔']",False False False,0,鼠 龍 猴,retrospective unverified; not a real-time trial
+MM01,scenario_last45,2026302,蛇 馬 羊 猴 鷄,1 1 0,"[] ['狗'] ['牛', '虎', '兔']",True False False,1,羊 猴 鷄,retrospective unverified; not a real-time trial
+MM01,scenario_last45,2026303,兔 龍 蛇 馬 豬,1 1 1,"[] ['狗'] ['牛', '虎']",True False False,1,龍 豬,retrospective unverified; not a real-time trial
+MM01,scenario_last45,2026304,鼠 馬 羊 猴 鷄,1 0 0,"[] ['蛇', '狗'] ['牛', '虎', '兔']",True False False,1,鼠 羊 猴 鷄,retrospective unverified; not a real-time trial
+MM01,scenario_last45,2026305,鼠 牛 虎 兔 馬 豬,1 0 3,"[] ['蛇', '狗'] []",True False True,2,鼠 豬,retrospective unverified; not a real-time trial
+MM01,scenario_last45,2026306,兔 龍 蛇 馬 狗 豬,1 2 1,"[] [] ['牛', '虎']",True True False,2,龍 豬,retrospective unverified; not a real-time trial
+MM01,scenario_last45,2026307,龍 蛇 馬 羊 狗,1 2 0,"[] [] ['牛', '虎', '兔']",True True False,2,龍 羊,retrospective unverified; not a real-time trial
+MM01,scenario_last45,2026308,牛 兔 馬 豬,1 0 2,"[] ['蛇', '狗'] ['虎']",True False False,1,豬,retrospective unverified; not a real-time trial
+MM01,scenario_last45,2026309,牛 兔 龍 蛇 鷄,0 1 2,['馬'] ['狗'] ['虎'],False False False,0,龍 鷄,retrospective unverified; not a real-time trial
+MM01,scenario_last45,2026310,兔 蛇 馬 猴 鷄 豬,1 1 1,"[] ['狗'] ['牛', '虎']",True False False,1,猴 鷄 豬,retrospective unverified; not a real-time trial
+MM01,scenario_last45,2026311,鼠 兔 蛇 馬 豬,1 1 1,"[] ['狗'] ['牛', '虎']",True False False,1,鼠 豬,retrospective unverified; not a real-time trial
+MM01,scenario_last45,2026312,鼠 兔 龍 鷄 豬,0 0 1,"['馬'] ['蛇', '狗'] ['牛', '虎']",False False False,0,鼠 龍 鷄 豬,retrospective unverified; not a real-time trial
+MM01,scenario_last45,2026313,鼠 龍 狗 豬,0 1 0,"['馬'] ['蛇'] ['牛', '虎', '兔']",False False False,0,鼠 龍 豬,retrospective unverified; not a real-time trial
+MM01,scenario_last45,2026314,蛇 馬 鷄 狗 豬,1 2 0,"[] [] ['牛', '虎', '兔']",True True False,2,鷄 豬,retrospective unverified; not a real-time trial
+MM01,scenario_last45,2026315,牛 龍 馬 鷄 狗,1 1 1,"[] ['蛇'] ['虎', '兔']",True False False,1,龍 鷄,retrospective unverified; not a real-time trial
+MM01,scenario_last45,2026316,兔 蛇 馬 鷄 狗,1 2 1,"[] [] ['牛', '虎']",True True False,2,鷄,retrospective unverified; not a real-time trial
+MM01,scenario_last45,2026317,鼠 牛 馬 羊 鷄,1 0 1,"[] ['蛇', '狗'] ['虎', '兔']",True False False,1,鼠 羊 鷄,retrospective unverified; not a real-time trial
+MM01,scenario_last45,2026318,蛇 馬 羊 鷄 狗,1 2 0,"[] [] ['牛', '虎', '兔']",True True False,2,羊 鷄,retrospective unverified; not a real-time trial
+MM01,scenario_last45,2026319,牛 龍 馬 狗,1 1 1,"[] ['蛇'] ['虎', '兔']",True False False,1,龍,retrospective unverified; not a real-time trial
+MM01,scenario_last45,2026320,虎 蛇 羊 鷄 豬,0 1 1,"['馬'] ['狗'] ['牛', '兔']",False False False,0,羊 鷄 豬,retrospective unverified; not a real-time trial
+MM01,scenario_last45,2026321,龍 馬 猴 狗 豬,1 1 0,"[] ['蛇'] ['牛', '虎', '兔']",True False False,1,龍 猴 豬,retrospective unverified; not a real-time trial
+MM01,scenario_last45,2026322,鼠 牛 虎 猴 豬,0 0 2,"['馬'] ['蛇', '狗'] ['兔']",False False False,0,鼠 猴 豬,retrospective unverified; not a real-time trial
+MM01,scenario_last45,2026323,虎 龍 蛇 狗 豬,0 2 1,"['馬'] [] ['牛', '兔']",False True False,1,龍 豬,retrospective unverified; not a real-time trial
+MM01,scenario_last45,2026324,鼠 兔 蛇 羊 鷄 狗,0 2 1,"['馬'] [] ['牛', '虎']",False True False,1,鼠 羊 鷄,retrospective unverified; not a real-time trial
+MM01,scenario_last45,2026325,虎 龍 馬 鷄,1 0 1,"[] ['蛇', '狗'] ['牛', '兔']",True False False,1,龍 鷄,retrospective unverified; not a real-time trial
+MM01,scenario_last45,2026326,虎 兔 羊 猴 鷄 狗,0 1 2,['馬'] ['蛇'] ['牛'],False False False,0,羊 猴 鷄,retrospective unverified; not a real-time trial
+MM01,scenario_last45,2026327,鼠 虎 馬 羊 鷄 狗,1 1 1,"[] ['蛇'] ['牛', '兔']",True False False,1,鼠 羊 鷄,retrospective unverified; not a real-time trial
+MM01,scenario_last45,2026328,鼠 虎 龍 羊 猴 狗,0 1 1,"['馬'] ['蛇'] ['牛', '兔']",False False False,0,鼠 龍 羊 猴,retrospective unverified; not a real-time trial
+MM01,scenario_last45,2026329,鼠 牛 兔 鷄 狗,0 1 2,['馬'] ['蛇'] ['虎'],False False False,0,鼠 鷄,retrospective unverified; not a real-time trial
+MM01,scenario_last45,2026330,牛 馬 猴 鷄 豬,1 0 1,"[] ['蛇', '狗'] ['虎', '兔']",True False False,1,猴 鷄 豬,retrospective unverified; not a real-time trial
+MM01,scenario_last45,2026331,牛 兔 龍 蛇 猴,0 1 2,['馬'] ['狗'] ['虎'],False False False,0,龍 猴,retrospective unverified; not a real-time trial
+MM01,scenario_last45,2026332,鼠 牛 兔 猴 鷄 狗,0 1 2,['馬'] ['蛇'] ['虎'],False False False,0,鼠 猴 鷄,retrospective unverified; not a real-time trial
+MM01,scenario_last45,2026333,鼠 牛 龍 馬 狗 豬,1 1 1,"[] ['蛇'] ['虎', '兔']",True False False,1,鼠 龍 豬,retrospective unverified; not a real-time trial
+MM01,scenario_last45,2026334,虎 兔 蛇 狗 豬,0 2 2,['馬'] [] ['牛'],False True False,1,豬,retrospective unverified; not a real-time trial
+MM01,strict_before_today_dated_last45,2026241,牛 虎 龍 狗,0 1 2,['馬'] ['蛇'] ['兔'],False False False,0,龍,retrospective unverified; not a real-time trial
+MM01,strict_before_today_dated_last45,2026242,鼠 虎 馬 猴 鷄 豬,1 0 1,"[] ['蛇', '狗'] ['牛', '兔']",True False False,1,鼠 猴 鷄 豬,retrospective unverified; not a real-time trial
+MM01,strict_before_today_dated_last45,2026243,牛 虎 羊 鷄 狗,0 1 2,['馬'] ['蛇'] ['兔'],False False False,0,羊 鷄,retrospective unverified; not a real-time trial
+MM01,strict_before_today_dated_last45,2026244,虎 兔 龍 蛇 狗,0 2 2,['馬'] [] ['牛'],False True False,1,龍,retrospective unverified; not a real-time trial
+MM01,strict_before_today_dated_last45,2026245,蛇 馬 猴 鷄,1 1 0,"[] ['狗'] ['牛', '虎', '兔']",True False False,1,猴 鷄,retrospective unverified; not a real-time trial
+MM01,strict_before_today_dated_last45,2026246,鼠 馬 羊 鷄 豬,1 0 0,"[] ['蛇', '狗'] ['牛', '虎', '兔']",True False False,1,鼠 羊 鷄 豬,retrospective unverified; not a real-time trial
+MM01,strict_before_today_dated_last45,2026247,鼠 虎 兔 龍 鷄 狗,0 1 2,['馬'] ['蛇'] ['牛'],False False False,0,鼠 龍 鷄,retrospective unverified; not a real-time trial
+MM01,strict_before_today_dated_last45,2026248,鼠 龍 蛇 馬,1 1 0,"[] ['狗'] ['牛', '虎', '兔']",True False False,1,鼠 龍,retrospective unverified; not a real-time trial
+MM01,strict_before_today_dated_last45,2026249,虎 蛇 馬 羊 鷄,1 1 1,"[] ['狗'] ['牛', '兔']",True False False,1,羊 鷄,retrospective unverified; not a real-time trial
+MM01,strict_before_today_dated_last45,2026250,牛 虎 龍 馬 猴 鷄,1 0 2,"[] ['蛇', '狗'] ['兔']",True False False,1,龍 猴 鷄,retrospective unverified; not a real-time trial
+MM01,strict_before_today_dated_last45,2026251,牛 馬 猴 狗 豬,1 1 1,"[] ['蛇'] ['虎', '兔']",True False False,1,猴 豬,retrospective unverified; not a real-time trial
+MM01,strict_before_today_dated_last45,2026252,鼠 牛 虎 馬 羊 狗,1 1 2,[] ['蛇'] ['兔'],True False False,1,鼠 羊,retrospective unverified; not a real-time trial
+MM01,strict_before_today_dated_last45,2026253,虎 兔 龍 馬 猴,1 0 2,"[] ['蛇', '狗'] ['牛']",True False False,1,龍 猴,retrospective unverified; not a real-time trial
+MM01,strict_before_today_dated_last45,2026254,牛 兔 蛇 猴 鷄 豬,0 1 2,['馬'] ['狗'] ['虎'],False False False,0,猴 鷄 豬,retrospective unverified; not a real-time trial
+MM01,strict_before_today_dated_last45,2026255,牛 龍 羊 猴 鷄,0 0 1,"['馬'] ['蛇', '狗'] ['虎', '兔']",False False False,0,龍 羊 猴 鷄,retrospective unverified; not a real-time trial
+MM01,strict_before_today_dated_last45,2026256,鼠 兔 龍 馬 狗,1 1 1,"[] ['蛇'] ['牛', '虎']",True False False,1,鼠 龍,retrospective unverified; not a real-time trial
+MM01,strict_before_today_dated_last45,2026257,龍 猴 鷄 狗 豬,0 1 0,"['馬'] ['蛇'] ['牛', '虎', '兔']",False False False,0,龍 猴 鷄 豬,retrospective unverified; not a real-time trial
+MM01,strict_before_today_dated_last45,2026258,鼠 虎 龍 猴 狗,0 1 1,"['馬'] ['蛇'] ['牛', '兔']",False False False,0,鼠 龍 猴,retrospective unverified; not a real-time trial
+MM01,strict_before_today_dated_last45,2026259,鼠 牛 馬 羊 狗,1 1 1,"[] ['蛇'] ['虎', '兔']",True False False,1,鼠 羊,retrospective unverified; not a real-time trial
+MM01,strict_before_today_dated_last45,2026260,牛 蛇 馬 羊 豬,1 1 1,"[] ['狗'] ['虎', '兔']",True False False,1,羊 豬,retrospective unverified; not a real-time trial
+MM01,strict_before_today_dated_last45,2026261,鼠 牛 虎 馬 猴 鷄,1 0 2,"[] ['蛇', '狗'] ['兔']",True False False,1,鼠 猴 鷄,retrospective unverified; not a real-time trial
+MM01,strict_before_today_dated_last45,2026262,鼠 蛇 羊 猴 鷄 狗,0 2 0,"['馬'] [] ['牛', '虎', '兔']",False True False,1,鼠 羊 猴 鷄,retrospective unverified; not a real-time trial
+MM01,strict_before_today_dated_last45,2026263,兔 龍 蛇 馬 羊 豬,1 1 1,"[] ['狗'] ['牛', '虎']",True False False,1,龍 羊 豬,retrospective unverified; not a real-time trial
+MM01,strict_before_today_dated_last45,2026264,鼠 牛 羊 鷄 豬,0 0 1,"['馬'] ['蛇', '狗'] ['虎', '兔']",False False False,0,鼠 羊 鷄 豬,retrospective unverified; not a real-time trial
+MM01,strict_before_today_dated_last45,2026265,虎 兔 蛇 猴 鷄 豬,0 1 2,['馬'] ['狗'] ['牛'],False False False,0,猴 鷄 豬,retrospective unverified; not a real-time trial
+MM01,strict_before_today_dated_last45,2026266,牛 虎 蛇 馬 狗,1 2 2,[] [] ['兔'],True True False,2,,retrospective unverified; not a real-time trial
+MM01,strict_before_today_dated_last45,2026267,虎 兔 馬 鷄 狗 豬,1 1 2,[] ['蛇'] ['牛'],True False False,1,鷄 豬,retrospective unverified; not a real-time trial
+MM01,strict_before_today_dated_last45,2026268,鼠 羊 猴 鷄 狗,0 1 0,"['馬'] ['蛇'] ['牛', '虎', '兔']",False False False,0,鼠 羊 猴 鷄,retrospective unverified; not a real-time trial
+MM01,strict_before_today_dated_last45,2026269,鼠 虎 兔 蛇 羊,0 1 2,['馬'] ['狗'] ['牛'],False False False,0,鼠 羊,retrospective unverified; not a real-time trial
+MM01,strict_before_today_dated_last45,2026270,牛 虎 龍 羊 鷄 豬,0 0 2,"['馬'] ['蛇', '狗'] ['兔']",False False False,0,龍 羊 鷄 豬,retrospective unverified; not a real-time trial
+MM01,strict_before_today_dated_last45,2026271,鼠 虎 蛇 馬 鷄 豬,1 1 1,"[] ['狗'] ['牛', '兔']",True False False,1,鼠 鷄 豬,retrospective unverified; not a real-time trial
+MM01,strict_before_today_dated_last45,2026272,鼠 牛 兔 龍 羊 豬,0 0 2,"['馬'] ['蛇', '狗'] ['虎']",False False False,0,鼠 龍 羊 豬,retrospective unverified; not a real-time trial
+MM01,strict_before_today_dated_last45,2026273,牛 虎 兔 龍 馬,1 0 3,"[] ['蛇', '狗'] []",True False True,2,龍,retrospective unverified; not a real-time trial
+MM01,strict_before_today_dated_last45,2026274,虎 兔 龍 羊 豬,0 0 2,"['馬'] ['蛇', '狗'] ['牛']",False False False,0,龍 羊 豬,retrospective unverified; not a real-time trial
+MM01,strict_before_today_dated_last45,2026275,鼠 牛 兔 蛇 馬 猴,1 1 2,[] ['狗'] ['虎'],True False False,1,鼠 猴,retrospective unverified; not a real-time trial
+MM01,strict_before_today_dated_last45,2026276,虎 兔 蛇 羊 猴 狗,0 2 2,['馬'] [] ['牛'],False True False,1,羊 猴,retrospective unverified; not a real-time trial
+MM01,strict_before_today_dated_last45,2026277,鼠 虎 蛇 馬 猴 豬,1 1 1,"[] ['狗'] ['牛', '兔']",True False False,1,鼠 猴 豬,retrospective unverified; not a real-time trial
+MM01,strict_before_today_dated_last45,2026278,牛 虎 兔 馬 羊 豬,1 0 3,"[] ['蛇', '狗'] []",True False True,2,羊 豬,retrospective unverified; not a real-time trial
+MM01,strict_before_today_dated_last45,2026279,牛 虎 蛇 猴 豬,0 1 2,['馬'] ['狗'] ['兔'],False False False,0,猴 豬,retrospective unverified; not a real-time trial
+MM01,strict_before_today_dated_last45,2026280,虎 兔 龍 蛇 馬,1 1 2,[] ['狗'] ['牛'],True False False,1,龍,retrospective unverified; not a real-time trial
+MM01,strict_before_today_dated_last45,2026281,鼠 蛇 羊 鷄 狗 豬,0 2 0,"['馬'] [] ['牛', '虎', '兔']",False True False,1,鼠 羊 鷄 豬,retrospective unverified; not a real-time trial
+MM01,strict_before_today_dated_last45,2026282,虎 龍 馬 鷄 豬,1 0 1,"[] ['蛇', '狗'] ['牛', '兔']",True False False,1,龍 鷄 豬,retrospective unverified; not a real-time trial
+MM01,strict_before_today_dated_last45,2026283,牛 龍 馬 猴 狗 豬,1 1 1,"[] ['蛇'] ['虎', '兔']",True False False,1,龍 猴 豬,retrospective unverified; not a real-time trial
+MM01,strict_before_today_dated_last45,2026284,牛 兔 龍 羊 猴 鷄,0 0 2,"['馬'] ['蛇', '狗'] ['虎']",False False False,0,龍 羊 猴 鷄,retrospective unverified; not a real-time trial
+MM01,strict_before_today_dated_last45,2026285,鼠 兔 龍 鷄 狗 豬,0 1 1,"['馬'] ['蛇'] ['牛', '虎']",False False False,0,鼠 龍 鷄 豬,retrospective unverified; not a real-time trial
+MM02,scenario_last45,2026290,鼠 虎 龍 蛇 狗 豬,0 2 2,['馬'] [] ['兔'],False True False,1,鼠 龍,retrospective unverified; not a real-time trial
+MM02,scenario_last45,2026291,虎 蛇 鷄 豬,0 1 2,['馬'] ['狗'] ['兔'],False False False,0,鷄,retrospective unverified; not a real-time trial
+MM02,scenario_last45,2026292,牛 兔 龍 猴 鷄,0 0 1,"['馬'] ['蛇', '狗'] ['虎', '豬']",False False False,0,牛 龍 猴 鷄,retrospective unverified; not a real-time trial
+MM02,scenario_last45,2026293,蛇 馬 羊 鷄 狗,1 2 0,"[] [] ['虎', '兔', '豬']",True True False,2,羊 鷄,retrospective unverified; not a real-time trial
+MM02,scenario_last45,2026294,鼠 虎 龍 蛇 鷄,0 1 1,"['馬'] ['狗'] ['兔', '豬']",False False False,0,鼠 龍 鷄,retrospective unverified; not a real-time trial
+MM02,scenario_last45,2026295,虎 兔 馬 猴 鷄 狗,1 1 2,[] ['蛇'] ['豬'],True False False,1,猴 鷄,retrospective unverified; not a real-time trial
+MM02,scenario_last45,2026296,鼠 龍 蛇 狗,0 2 0,"['馬'] [] ['虎', '兔', '豬']",False True False,1,鼠 龍,retrospective unverified; not a real-time trial
+MM02,scenario_last45,2026297,兔 龍 蛇 馬 狗,1 2 1,"[] [] ['虎', '豬']",True True False,2,龍,retrospective unverified; not a real-time trial
+MM02,scenario_last45,2026298,鼠 兔 馬 羊 鷄,1 0 1,"[] ['蛇', '狗'] ['虎', '豬']",True False False,1,鼠 羊 鷄,retrospective unverified; not a real-time trial
+MM02,scenario_last45,2026299,鼠 牛 虎 兔 羊 豬,0 0 3,"['馬'] ['蛇', '狗'] []",False False True,1,鼠 牛 羊,retrospective unverified; not a real-time trial
+MM02,scenario_last45,2026300,牛 虎 馬 猴,1 0 1,"[] ['蛇', '狗'] ['兔', '豬']",True False False,1,牛 猴,retrospective unverified; not a real-time trial
+MM02,scenario_last45,2026301,鼠 虎 龍 蛇 猴,0 1 1,"['馬'] ['狗'] ['兔', '豬']",False False False,0,鼠 龍 猴,retrospective unverified; not a real-time trial
+MM02,scenario_last45,2026302,蛇 馬 羊 猴 鷄,1 1 0,"[] ['狗'] ['虎', '兔', '豬']",True False False,1,羊 猴 鷄,retrospective unverified; not a real-time trial
+MM02,scenario_last45,2026303,兔 龍 蛇 馬 豬,1 1 2,[] ['狗'] ['虎'],True False False,1,龍,retrospective unverified; not a real-time trial
+MM02,scenario_last45,2026304,鼠 馬 羊 猴 鷄,1 0 0,"[] ['蛇', '狗'] ['虎', '兔', '豬']",True False False,1,鼠 羊 猴 鷄,retrospective unverified; not a real-time trial
+MM02,scenario_last45,2026305,鼠 牛 虎 兔 馬 豬,1 0 3,"[] ['蛇', '狗'] []",True False True,2,鼠 牛,retrospective unverified; not a real-time trial
+MM02,scenario_last45,2026306,兔 龍 蛇 馬 狗 豬,1 2 2,[] [] ['虎'],True True False,2,龍,retrospective unverified; not a real-time trial
+MM02,scenario_last45,2026307,龍 蛇 馬 羊 狗,1 2 0,"[] [] ['虎', '兔', '豬']",True True False,2,龍 羊,retrospective unverified; not a real-time trial
+MM02,scenario_last45,2026308,牛 兔 馬 豬,1 0 2,"[] ['蛇', '狗'] ['虎']",True False False,1,牛,retrospective unverified; not a real-time trial
+MM02,scenario_last45,2026309,牛 兔 龍 蛇 鷄,0 1 1,"['馬'] ['狗'] ['虎', '豬']",False False False,0,牛 龍 鷄,retrospective unverified; not a real-time trial
+MM02,scenario_last45,2026310,兔 蛇 馬 猴 鷄 豬,1 1 2,[] ['狗'] ['虎'],True False False,1,猴 鷄,retrospective unverified; not a real-time trial
+MM02,scenario_last45,2026311,鼠 兔 蛇 馬 豬,1 1 2,[] ['狗'] ['虎'],True False False,1,鼠,retrospective unverified; not a real-time trial
+MM02,scenario_last45,2026312,鼠 兔 龍 鷄 豬,0 0 2,"['馬'] ['蛇', '狗'] ['虎']",False False False,0,鼠 龍 鷄,retrospective unverified; not a real-time trial
+MM02,scenario_last45,2026313,鼠 龍 狗 豬,0 1 1,"['馬'] ['蛇'] ['虎', '兔']",False False False,0,鼠 龍,retrospective unverified; not a real-time trial
+MM02,scenario_last45,2026314,蛇 馬 鷄 狗 豬,1 2 1,"[] [] ['虎', '兔']",True True False,2,鷄,retrospective unverified; not a real-time trial
+MM02,scenario_last45,2026315,牛 龍 馬 鷄 狗,1 1 0,"[] ['蛇'] ['虎', '兔', '豬']",True False False,1,牛 龍 鷄,retrospective unverified; not a real-time trial
+MM02,scenario_last45,2026316,兔 蛇 馬 鷄 狗,1 2 1,"[] [] ['虎', '豬']",True True False,2,鷄,retrospective unverified; not a real-time trial
+MM02,scenario_last45,2026317,鼠 牛 馬 羊 鷄,1 0 0,"[] ['蛇', '狗'] ['虎', '兔', '豬']",True False False,1,鼠 牛 羊 鷄,retrospective unverified; not a real-time trial
+MM02,scenario_last45,2026318,蛇 馬 羊 鷄 狗,1 2 0,"[] [] ['虎', '兔', '豬']",True True False,2,羊 鷄,retrospective unverified; not a real-time trial
+MM02,scenario_last45,2026319,牛 龍 馬 狗,1 1 0,"[] ['蛇'] ['虎', '兔', '豬']",True False False,1,牛 龍,retrospective unverified; not a real-time trial
+MM02,scenario_last45,2026320,虎 蛇 羊 鷄 豬,0 1 2,['馬'] ['狗'] ['兔'],False False False,0,羊 鷄,retrospective unverified; not a real-time trial
+MM02,scenario_last45,2026321,龍 馬 猴 狗 豬,1 1 1,"[] ['蛇'] ['虎', '兔']",True False False,1,龍 猴,retrospective unverified; not a real-time trial
+MM02,scenario_last45,2026322,鼠 牛 虎 猴 豬,0 0 2,"['馬'] ['蛇', '狗'] ['兔']",False False False,0,鼠 牛 猴,retrospective unverified; not a real-time trial
+MM02,scenario_last45,2026323,虎 龍 蛇 狗 豬,0 2 2,['馬'] [] ['兔'],False True False,1,龍,retrospective unverified; not a real-time trial
+MM02,scenario_last45,2026324,鼠 兔 蛇 羊 鷄 狗,0 2 1,"['馬'] [] ['虎', '豬']",False True False,1,鼠 羊 鷄,retrospective unverified; not a real-time trial
+MM02,scenario_last45,2026325,虎 龍 馬 鷄,1 0 1,"[] ['蛇', '狗'] ['兔', '豬']",True False False,1,龍 鷄,retrospective unverified; not a real-time trial
+MM02,scenario_last45,2026326,虎 兔 羊 猴 鷄 狗,0 1 2,['馬'] ['蛇'] ['豬'],False False False,0,羊 猴 鷄,retrospective unverified; not a real-time trial
+MM02,scenario_last45,2026327,鼠 虎 馬 羊 鷄 狗,1 1 1,"[] ['蛇'] ['兔', '豬']",True False False,1,鼠 羊 鷄,retrospective unverified; not a real-time trial
+MM02,scenario_last45,2026328,鼠 虎 龍 羊 猴 狗,0 1 1,"['馬'] ['蛇'] ['兔', '豬']",False False False,0,鼠 龍 羊 猴,retrospective unverified; not a real-time trial
+MM02,scenario_last45,2026329,鼠 牛 兔 鷄 狗,0 1 1,"['馬'] ['蛇'] ['虎', '豬']",False False False,0,鼠 牛 鷄,retrospective unverified; not a real-time trial
+MM02,scenario_last45,2026330,牛 馬 猴 鷄 豬,1 0 1,"[] ['蛇', '狗'] ['虎', '兔']",True False False,1,牛 猴 鷄,retrospective unverified; not a real-time trial
+MM02,scenario_last45,2026331,牛 兔 龍 蛇 猴,0 1 1,"['馬'] ['狗'] ['虎', '豬']",False False False,0,牛 龍 猴,retrospective unverified; not a real-time trial
+MM02,scenario_last45,2026332,鼠 牛 兔 猴 鷄 狗,0 1 1,"['馬'] ['蛇'] ['虎', '豬']",False False False,0,鼠 牛 猴 鷄,retrospective unverified; not a real-time trial
+MM02,scenario_last45,2026333,鼠 牛 龍 馬 狗 豬,1 1 1,"[] ['蛇'] ['虎', '兔']",True False False,1,鼠 牛 龍,retrospective unverified; not a real-time trial
+MM02,scenario_last45,2026334,虎 兔 蛇 狗 豬,0 2 3,['馬'] [] [],False True True,2,,retrospective unverified; not a real-time trial
+MM02,strict_before_today_dated_last45,2026241,牛 虎 龍 狗,0 1 1,"['馬'] ['蛇'] ['兔', '豬']",False False False,0,牛 龍,retrospective unverified; not a real-time trial
+MM02,strict_before_today_dated_last45,2026242,鼠 虎 馬 猴 鷄 豬,1 0 2,"[] ['蛇', '狗'] ['兔']",True False False,1,鼠 猴 鷄,retrospective unverified; not a real-time trial
+MM02,strict_before_today_dated_last45,2026243,牛 虎 羊 鷄 狗,0 1 1,"['馬'] ['蛇'] ['兔', '豬']",False False False,0,牛 羊 鷄,retrospective unverified; not a real-time trial
+MM02,strict_before_today_dated_last45,2026244,虎 兔 龍 蛇 狗,0 2 2,['馬'] [] ['豬'],False True False,1,龍,retrospective unverified; not a real-time trial
+MM02,strict_before_today_dated_last45,2026245,蛇 馬 猴 鷄,1 1 0,"[] ['狗'] ['虎', '兔', '豬']",True False False,1,猴 鷄,retrospective unverified; not a real-time trial
+MM02,strict_before_today_dated_last45,2026246,鼠 馬 羊 鷄 豬,1 0 1,"[] ['蛇', '狗'] ['虎', '兔']",True False False,1,鼠 羊 鷄,retrospective unverified; not a real-time trial
+MM02,strict_before_today_dated_last45,2026247,鼠 虎 兔 龍 鷄 狗,0 1 2,['馬'] ['蛇'] ['豬'],False False False,0,鼠 龍 鷄,retrospective unverified; not a real-time trial
+MM02,strict_before_today_dated_last45,2026248,鼠 龍 蛇 馬,1 1 0,"[] ['狗'] ['虎', '兔', '豬']",True False False,1,鼠 龍,retrospective unverified; not a real-time trial
+MM02,strict_before_today_dated_last45,2026249,虎 蛇 馬 羊 鷄,1 1 1,"[] ['狗'] ['兔', '豬']",True False False,1,羊 鷄,retrospective unverified; not a real-time trial
+MM02,strict_before_today_dated_last45,2026250,牛 虎 龍 馬 猴 鷄,1 0 1,"[] ['蛇', '狗'] ['兔', '豬']",True False False,1,牛 龍 猴 鷄,retrospective unverified; not a real-time trial
+MM02,strict_before_today_dated_last45,2026251,牛 馬 猴 狗 豬,1 1 1,"[] ['蛇'] ['虎', '兔']",True False False,1,牛 猴,retrospective unverified; not a real-time trial
+MM02,strict_before_today_dated_last45,2026252,鼠 牛 虎 馬 羊 狗,1 1 1,"[] ['蛇'] ['兔', '豬']",True False False,1,鼠 牛 羊,retrospective unverified; not a real-time trial
+MM02,strict_before_today_dated_last45,2026253,虎 兔 龍 馬 猴,1 0 2,"[] ['蛇', '狗'] ['豬']",True False False,1,龍 猴,retrospective unverified; not a real-time trial
+MM02,strict_before_today_dated_last45,2026254,牛 兔 蛇 猴 鷄 豬,0 1 2,['馬'] ['狗'] ['虎'],False False False,0,牛 猴 鷄,retrospective unverified; not a real-time trial
+MM02,strict_before_today_dated_last45,2026255,牛 龍 羊 猴 鷄,0 0 0,"['馬'] ['蛇', '狗'] ['虎', '兔', '豬']",False False False,0,牛 龍 羊 猴 鷄,retrospective unverified; not a real-time trial
+MM02,strict_before_today_dated_last45,2026256,鼠 兔 龍 馬 狗,1 1 1,"[] ['蛇'] ['虎', '豬']",True False False,1,鼠 龍,retrospective unverified; not a real-time trial
+MM02,strict_before_today_dated_last45,2026257,龍 猴 鷄 狗 豬,0 1 1,"['馬'] ['蛇'] ['虎', '兔']",False False False,0,龍 猴 鷄,retrospective unverified; not a real-time trial
+MM02,strict_before_today_dated_last45,2026258,鼠 虎 龍 猴 狗,0 1 1,"['馬'] ['蛇'] ['兔', '豬']",False False False,0,鼠 龍 猴,retrospective unverified; not a real-time trial
+MM02,strict_before_today_dated_last45,2026259,鼠 牛 馬 羊 狗,1 1 0,"[] ['蛇'] ['虎', '兔', '豬']",True False False,1,鼠 牛 羊,retrospective unverified; not a real-time trial
+MM02,strict_before_today_dated_last45,2026260,牛 蛇 馬 羊 豬,1 1 1,"[] ['狗'] ['虎', '兔']",True False False,1,牛 羊,retrospective unverified; not a real-time trial
+MM02,strict_before_today_dated_last45,2026261,鼠 牛 虎 馬 猴 鷄,1 0 1,"[] ['蛇', '狗'] ['兔', '豬']",True False False,1,鼠 牛 猴 鷄,retrospective unverified; not a real-time trial
+MM02,strict_before_today_dated_last45,2026262,鼠 蛇 羊 猴 鷄 狗,0 2 0,"['馬'] [] ['虎', '兔', '豬']",False True False,1,鼠 羊 猴 鷄,retrospective unverified; not a real-time trial
+MM02,strict_before_today_dated_last45,2026263,兔 龍 蛇 馬 羊 豬,1 1 2,[] ['狗'] ['虎'],True False False,1,龍 羊,retrospective unverified; not a real-time trial
+MM02,strict_before_today_dated_last45,2026264,鼠 牛 羊 鷄 豬,0 0 1,"['馬'] ['蛇', '狗'] ['虎', '兔']",False False False,0,鼠 牛 羊 鷄,retrospective unverified; not a real-time trial
+MM02,strict_before_today_dated_last45,2026265,虎 兔 蛇 猴 鷄 豬,0 1 3,['馬'] ['狗'] [],False False True,1,猴 鷄,retrospective unverified; not a real-time trial
+MM02,strict_before_today_dated_last45,2026266,牛 虎 蛇 馬 狗,1 2 1,"[] [] ['兔', '豬']",True True False,2,牛,retrospective unverified; not a real-time trial
+MM02,strict_before_today_dated_last45,2026267,虎 兔 馬 鷄 狗 豬,1 1 3,[] ['蛇'] [],True False True,2,鷄,retrospective unverified; not a real-time trial
+MM02,strict_before_today_dated_last45,2026268,鼠 羊 猴 鷄 狗,0 1 0,"['馬'] ['蛇'] ['虎', '兔', '豬']",False False False,0,鼠 羊 猴 鷄,retrospective unverified; not a real-time trial
+MM02,strict_before_today_dated_last45,2026269,鼠 虎 兔 蛇 羊,0 1 2,['馬'] ['狗'] ['豬'],False False False,0,鼠 羊,retrospective unverified; not a real-time trial
+MM02,strict_before_today_dated_last45,2026270,牛 虎 龍 羊 鷄 豬,0 0 2,"['馬'] ['蛇', '狗'] ['兔']",False False False,0,牛 龍 羊 鷄,retrospective unverified; not a real-time trial
+MM02,strict_before_today_dated_last45,2026271,鼠 虎 蛇 馬 鷄 豬,1 1 2,[] ['狗'] ['兔'],True False False,1,鼠 鷄,retrospective unverified; not a real-time trial
+MM02,strict_before_today_dated_last45,2026272,鼠 牛 兔 龍 羊 豬,0 0 2,"['馬'] ['蛇', '狗'] ['虎']",False False False,0,鼠 牛 龍 羊,retrospective unverified; not a real-time trial
+MM02,strict_before_today_dated_last45,2026273,牛 虎 兔 龍 馬,1 0 2,"[] ['蛇', '狗'] ['豬']",True False False,1,牛 龍,retrospective unverified; not a real-time trial
+MM02,strict_before_today_dated_last45,2026274,虎 兔 龍 羊 豬,0 0 3,"['馬'] ['蛇', '狗'] []",False False True,1,龍 羊,retrospective unverified; not a real-time trial
+MM02,strict_before_today_dated_last45,2026275,鼠 牛 兔 蛇 馬 猴,1 1 1,"[] ['狗'] ['虎', '豬']",True False False,1,鼠 牛 猴,retrospective unverified; not a real-time trial
+MM02,strict_before_today_dated_last45,2026276,虎 兔 蛇 羊 猴 狗,0 2 2,['馬'] [] ['豬'],False True False,1,羊 猴,retrospective unverified; not a real-time trial
+MM02,strict_before_today_dated_last45,2026277,鼠 虎 蛇 馬 猴 豬,1 1 2,[] ['狗'] ['兔'],True False False,1,鼠 猴,retrospective unverified; not a real-time trial
+MM02,strict_before_today_dated_last45,2026278,牛 虎 兔 馬 羊 豬,1 0 3,"[] ['蛇', '狗'] []",True False True,2,牛 羊,retrospective unverified; not a real-time trial
+MM02,strict_before_today_dated_last45,2026279,牛 虎 蛇 猴 豬,0 1 2,['馬'] ['狗'] ['兔'],False False False,0,牛 猴,retrospective unverified; not a real-time trial
+MM02,strict_before_today_dated_last45,2026280,虎 兔 龍 蛇 馬,1 1 2,[] ['狗'] ['豬'],True False False,1,龍,retrospective unverified; not a real-time trial
+MM02,strict_before_today_dated_last45,2026281,鼠 蛇 羊 鷄 狗 豬,0 2 1,"['馬'] [] ['虎', '兔']",False True False,1,鼠 羊 鷄,retrospective unverified; not a real-time trial
+MM02,strict_before_today_dated_last45,2026282,虎 龍 馬 鷄 豬,1 0 2,"[] ['蛇', '狗'] ['兔']",True False False,1,龍 鷄,retrospective unverified; not a real-time trial
+MM02,strict_before_today_dated_last45,2026283,牛 龍 馬 猴 狗 豬,1 1 1,"[] ['蛇'] ['虎', '兔']",True False False,1,牛 龍 猴,retrospective unverified; not a real-time trial
+MM02,strict_before_today_dated_last45,2026284,牛 兔 龍 羊 猴 鷄,0 0 1,"['馬'] ['蛇', '狗'] ['虎', '豬']",False False False,0,牛 龍 羊 猴 鷄,retrospective unverified; not a real-time trial
+MM02,strict_before_today_dated_last45,2026285,鼠 兔 龍 鷄 狗 豬,0 1 2,['馬'] ['蛇'] ['虎'],False False False,0,鼠 龍 鷄,retrospective unverified; not a real-time trial
+MM03,scenario_last45,2026290,鼠 虎 龍 蛇 狗 豬,0 2 1,"['馬'] [] ['牛', '兔']",False True False,1,鼠 虎 龍,retrospective unverified; not a real-time trial
+MM03,scenario_last45,2026291,虎 蛇 鷄 豬,0 1 1,"['馬'] ['狗'] ['牛', '兔']",False False False,0,虎 鷄,retrospective unverified; not a real-time trial
+MM03,scenario_last45,2026292,牛 兔 龍 猴 鷄,0 0 2,"['馬'] ['蛇', '狗'] ['豬']",False False False,0,龍 猴 鷄,retrospective unverified; not a real-time trial
+MM03,scenario_last45,2026293,蛇 馬 羊 鷄 狗,1 2 0,"[] [] ['牛', '兔', '豬']",True True False,2,羊 鷄,retrospective unverified; not a real-time trial
+MM03,scenario_last45,2026294,鼠 虎 龍 蛇 鷄,0 1 0,"['馬'] ['狗'] ['牛', '兔', '豬']",False False False,0,鼠 虎 龍 鷄,retrospective unverified; not a real-time trial
+MM03,scenario_last45,2026295,虎 兔 馬 猴 鷄 狗,1 1 1,"[] ['蛇'] ['牛', '豬']",True False False,1,虎 猴 鷄,retrospective unverified; not a real-time trial
+MM03,scenario_last45,2026296,鼠 龍 蛇 狗,0 2 0,"['馬'] [] ['牛', '兔', '豬']",False True False,1,鼠 龍,retrospective unverified; not a real-time trial
+MM03,scenario_last45,2026297,兔 龍 蛇 馬 狗,1 2 1,"[] [] ['牛', '豬']",True True False,2,龍,retrospective unverified; not a real-time trial
+MM03,scenario_last45,2026298,鼠 兔 馬 羊 鷄,1 0 1,"[] ['蛇', '狗'] ['牛', '豬']",True False False,1,鼠 羊 鷄,retrospective unverified; not a real-time trial
+MM03,scenario_last45,2026299,鼠 牛 虎 兔 羊 豬,0 0 3,"['馬'] ['蛇', '狗'] []",False False True,1,鼠 虎 羊,retrospective unverified; not a real-time trial
+MM03,scenario_last45,2026300,牛 虎 馬 猴,1 0 1,"[] ['蛇', '狗'] ['兔', '豬']",True False False,1,虎 猴,retrospective unverified; not a real-time trial
+MM03,scenario_last45,2026301,鼠 虎 龍 蛇 猴,0 1 0,"['馬'] ['狗'] ['牛', '兔', '豬']",False False False,0,鼠 虎 龍 猴,retrospective unverified; not a real-time trial
+MM03,scenario_last45,2026302,蛇 馬 羊 猴 鷄,1 1 0,"[] ['狗'] ['牛', '兔', '豬']",True False False,1,羊 猴 鷄,retrospective unverified; not a real-time trial
+MM03,scenario_last45,2026303,兔 龍 蛇 馬 豬,1 1 2,[] ['狗'] ['牛'],True False False,1,龍,retrospective unverified; not a real-time trial
+MM03,scenario_last45,2026304,鼠 馬 羊 猴 鷄,1 0 0,"[] ['蛇', '狗'] ['牛', '兔', '豬']",True False False,1,鼠 羊 猴 鷄,retrospective unverified; not a real-time trial
+MM03,scenario_last45,2026305,鼠 牛 虎 兔 馬 豬,1 0 3,"[] ['蛇', '狗'] []",True False True,2,鼠 虎,retrospective unverified; not a real-time trial
+MM03,scenario_last45,2026306,兔 龍 蛇 馬 狗 豬,1 2 2,[] [] ['牛'],True True False,2,龍,retrospective unverified; not a real-time trial
+MM03,scenario_last45,2026307,龍 蛇 馬 羊 狗,1 2 0,"[] [] ['牛', '兔', '豬']",True True False,2,龍 羊,retrospective unverified; not a real-time trial
+MM03,scenario_last45,2026308,牛 兔 馬 豬,1 0 3,"[] ['蛇', '狗'] []",True False True,2,,retrospective unverified; not a real-time trial
+MM03,scenario_last45,2026309,牛 兔 龍 蛇 鷄,0 1 2,['馬'] ['狗'] ['豬'],False False False,0,龍 鷄,retrospective unverified; not a real-time trial
+MM03,scenario_last45,2026310,兔 蛇 馬 猴 鷄 豬,1 1 2,[] ['狗'] ['牛'],True False False,1,猴 鷄,retrospective unverified; not a real-time trial
+MM03,scenario_last45,2026311,鼠 兔 蛇 馬 豬,1 1 2,[] ['狗'] ['牛'],True False False,1,鼠,retrospective unverified; not a real-time trial
+MM03,scenario_last45,2026312,鼠 兔 龍 鷄 豬,0 0 2,"['馬'] ['蛇', '狗'] ['牛']",False False False,0,鼠 龍 鷄,retrospective unverified; not a real-time trial
+MM03,scenario_last45,2026313,鼠 龍 狗 豬,0 1 1,"['馬'] ['蛇'] ['牛', '兔']",False False False,0,鼠 龍,retrospective unverified; not a real-time trial
+MM03,scenario_last45,2026314,蛇 馬 鷄 狗 豬,1 2 1,"[] [] ['牛', '兔']",True True False,2,鷄,retrospective unverified; not a real-time trial
+MM03,scenario_last45,2026315,牛 龍 馬 鷄 狗,1 1 1,"[] ['蛇'] ['兔', '豬']",True False False,1,龍 鷄,retrospective unverified; not a real-time trial
+MM03,scenario_last45,2026316,兔 蛇 馬 鷄 狗,1 2 1,"[] [] ['牛', '豬']",True True False,2,鷄,retrospective unverified; not a real-time trial
+MM03,scenario_last45,2026317,鼠 牛 馬 羊 鷄,1 0 1,"[] ['蛇', '狗'] ['兔', '豬']",True False False,1,鼠 羊 鷄,retrospective unverified; not a real-time trial
+MM03,scenario_last45,2026318,蛇 馬 羊 鷄 狗,1 2 0,"[] [] ['牛', '兔', '豬']",True True False,2,羊 鷄,retrospective unverified; not a real-time trial
+MM03,scenario_last45,2026319,牛 龍 馬 狗,1 1 1,"[] ['蛇'] ['兔', '豬']",True False False,1,龍,retrospective unverified; not a real-time trial
+MM03,scenario_last45,2026320,虎 蛇 羊 鷄 豬,0 1 1,"['馬'] ['狗'] ['牛', '兔']",False False False,0,虎 羊 鷄,retrospective unverified; not a real-time trial
+MM03,scenario_last45,2026321,龍 馬 猴 狗 豬,1 1 1,"[] ['蛇'] ['牛', '兔']",True False False,1,龍 猴,retrospective unverified; not a real-time trial
+MM03,scenario_last45,2026322,鼠 牛 虎 猴 豬,0 0 2,"['馬'] ['蛇', '狗'] ['兔']",False False False,0,鼠 虎 猴,retrospective unverified; not a real-time trial
+MM03,scenario_last45,2026323,虎 龍 蛇 狗 豬,0 2 1,"['馬'] [] ['牛', '兔']",False True False,1,虎 龍,retrospective unverified; not a real-time trial
+MM03,scenario_last45,2026324,鼠 兔 蛇 羊 鷄 狗,0 2 1,"['馬'] [] ['牛', '豬']",False True False,1,鼠 羊 鷄,retrospective unverified; not a real-time trial
+MM03,scenario_last45,2026325,虎 龍 馬 鷄,1 0 0,"[] ['蛇', '狗'] ['牛', '兔', '豬']",True False False,1,虎 龍 鷄,retrospective unverified; not a real-time trial
+MM03,scenario_last45,2026326,虎 兔 羊 猴 鷄 狗,0 1 1,"['馬'] ['蛇'] ['牛', '豬']",False False False,0,虎 羊 猴 鷄,retrospective unverified; not a real-time trial
+MM03,scenario_last45,2026327,鼠 虎 馬 羊 鷄 狗,1 1 0,"[] ['蛇'] ['牛', '兔', '豬']",True False False,1,鼠 虎 羊 鷄,retrospective unverified; not a real-time trial
+MM03,scenario_last45,2026328,鼠 虎 龍 羊 猴 狗,0 1 0,"['馬'] ['蛇'] ['牛', '兔', '豬']",False False False,0,鼠 虎 龍 羊 猴,retrospective unverified; not a real-time trial
+MM03,scenario_last45,2026329,鼠 牛 兔 鷄 狗,0 1 2,['馬'] ['蛇'] ['豬'],False False False,0,鼠 鷄,retrospective unverified; not a real-time trial
+MM03,scenario_last45,2026330,牛 馬 猴 鷄 豬,1 0 2,"[] ['蛇', '狗'] ['兔']",True False False,1,猴 鷄,retrospective unverified; not a real-time trial
+MM03,scenario_last45,2026331,牛 兔 龍 蛇 猴,0 1 2,['馬'] ['狗'] ['豬'],False False False,0,龍 猴,retrospective unverified; not a real-time trial
+MM03,scenario_last45,2026332,鼠 牛 兔 猴 鷄 狗,0 1 2,['馬'] ['蛇'] ['豬'],False False False,0,鼠 猴 鷄,retrospective unverified; not a real-time trial
+MM03,scenario_last45,2026333,鼠 牛 龍 馬 狗 豬,1 1 2,[] ['蛇'] ['兔'],True False False,1,鼠 龍,retrospective unverified; not a real-time trial
+MM03,scenario_last45,2026334,虎 兔 蛇 狗 豬,0 2 2,['馬'] [] ['牛'],False True False,1,虎,retrospective unverified; not a real-time trial
+MM03,strict_before_today_dated_last45,2026241,牛 虎 龍 狗,0 1 1,"['馬'] ['蛇'] ['兔', '豬']",False False False,0,虎 龍,retrospective unverified; not a real-time trial
+MM03,strict_before_today_dated_last45,2026242,鼠 虎 馬 猴 鷄 豬,1 0 1,"[] ['蛇', '狗'] ['牛', '兔']",True False False,1,鼠 虎 猴 鷄,retrospective unverified; not a real-time trial
+MM03,strict_before_today_dated_last45,2026243,牛 虎 羊 鷄 狗,0 1 1,"['馬'] ['蛇'] ['兔', '豬']",False False False,0,虎 羊 鷄,retrospective unverified; not a real-time trial
+MM03,strict_before_today_dated_last45,2026244,虎 兔 龍 蛇 狗,0 2 1,"['馬'] [] ['牛', '豬']",False True False,1,虎 龍,retrospective unverified; not a real-time trial
+MM03,strict_before_today_dated_last45,2026245,蛇 馬 猴 鷄,1 1 0,"[] ['狗'] ['牛', '兔', '豬']",True False False,1,猴 鷄,retrospective unverified; not a real-time trial
+MM03,strict_before_today_dated_last45,2026246,鼠 馬 羊 鷄 豬,1 0 1,"[] ['蛇', '狗'] ['牛', '兔']",True False False,1,鼠 羊 鷄,retrospective unverified; not a real-time trial
+MM03,strict_before_today_dated_last45,2026247,鼠 虎 兔 龍 鷄 狗,0 1 1,"['馬'] ['蛇'] ['牛', '豬']",False False False,0,鼠 虎 龍 鷄,retrospective unverified; not a real-time trial
+MM03,strict_before_today_dated_last45,2026248,鼠 龍 蛇 馬,1 1 0,"[] ['狗'] ['牛', '兔', '豬']",True False False,1,鼠 龍,retrospective unverified; not a real-time trial
+MM03,strict_before_today_dated_last45,2026249,虎 蛇 馬 羊 鷄,1 1 0,"[] ['狗'] ['牛', '兔', '豬']",True False False,1,虎 羊 鷄,retrospective unverified; not a real-time trial
+MM03,strict_before_today_dated_last45,2026250,牛 虎 龍 馬 猴 鷄,1 0 1,"[] ['蛇', '狗'] ['兔', '豬']",True False False,1,虎 龍 猴 鷄,retrospective unverified; not a real-time trial
+MM03,strict_before_today_dated_last45,2026251,牛 馬 猴 狗 豬,1 1 2,[] ['蛇'] ['兔'],True False False,1,猴,retrospective unverified; not a real-time trial
+MM03,strict_before_today_dated_last45,2026252,鼠 牛 虎 馬 羊 狗,1 1 1,"[] ['蛇'] ['兔', '豬']",True False False,1,鼠 虎 羊,retrospective unverified; not a real-time trial
+MM03,strict_before_today_dated_last45,2026253,虎 兔 龍 馬 猴,1 0 1,"[] ['蛇', '狗'] ['牛', '豬']",True False False,1,虎 龍 猴,retrospective unverified; not a real-time trial
+MM03,strict_before_today_dated_last45,2026254,牛 兔 蛇 猴 鷄 豬,0 1 3,['馬'] ['狗'] [],False False True,1,猴 鷄,retrospective unverified; not a real-time trial
+MM03,strict_before_today_dated_last45,2026255,牛 龍 羊 猴 鷄,0 0 1,"['馬'] ['蛇', '狗'] ['兔', '豬']",False False False,0,龍 羊 猴 鷄,retrospective unverified; not a real-time trial
+MM03,strict_before_today_dated_last45,2026256,鼠 兔 龍 馬 狗,1 1 1,"[] ['蛇'] ['牛', '豬']",True False False,1,鼠 龍,retrospective unverified; not a real-time trial
+MM03,strict_before_today_dated_last45,2026257,龍 猴 鷄 狗 豬,0 1 1,"['馬'] ['蛇'] ['牛', '兔']",False False False,0,龍 猴 鷄,retrospective unverified; not a real-time trial
+MM03,strict_before_today_dated_last45,2026258,鼠 虎 龍 猴 狗,0 1 0,"['馬'] ['蛇'] ['牛', '兔', '豬']",False False False,0,鼠 虎 龍 猴,retrospective unverified; not a real-time trial
+MM03,strict_before_today_dated_last45,2026259,鼠 牛 馬 羊 狗,1 1 1,"[] ['蛇'] ['兔', '豬']",True False False,1,鼠 羊,retrospective unverified; not a real-time trial
+MM03,strict_before_today_dated_last45,2026260,牛 蛇 馬 羊 豬,1 1 2,[] ['狗'] ['兔'],True False False,1,羊,retrospective unverified; not a real-time trial
+MM03,strict_before_today_dated_last45,2026261,鼠 牛 虎 馬 猴 鷄,1 0 1,"[] ['蛇', '狗'] ['兔', '豬']",True False False,1,鼠 虎 猴 鷄,retrospective unverified; not a real-time trial
+MM03,strict_before_today_dated_last45,2026262,鼠 蛇 羊 猴 鷄 狗,0 2 0,"['馬'] [] ['牛', '兔', '豬']",False True False,1,鼠 羊 猴 鷄,retrospective unverified; not a real-time trial
+MM03,strict_before_today_dated_last45,2026263,兔 龍 蛇 馬 羊 豬,1 1 2,[] ['狗'] ['牛'],True False False,1,龍 羊,retrospective unverified; not a real-time trial
+MM03,strict_before_today_dated_last45,2026264,鼠 牛 羊 鷄 豬,0 0 2,"['馬'] ['蛇', '狗'] ['兔']",False False False,0,鼠 羊 鷄,retrospective unverified; not a real-time trial
+MM03,strict_before_today_dated_last45,2026265,虎 兔 蛇 猴 鷄 豬,0 1 2,['馬'] ['狗'] ['牛'],False False False,0,虎 猴 鷄,retrospective unverified; not a real-time trial
+MM03,strict_before_today_dated_last45,2026266,牛 虎 蛇 馬 狗,1 2 1,"[] [] ['兔', '豬']",True True False,2,虎,retrospective unverified; not a real-time trial
+MM03,strict_before_today_dated_last45,2026267,虎 兔 馬 鷄 狗 豬,1 1 2,[] ['蛇'] ['牛'],True False False,1,虎 鷄,retrospective unverified; not a real-time trial
+MM03,strict_before_today_dated_last45,2026268,鼠 羊 猴 鷄 狗,0 1 0,"['馬'] ['蛇'] ['牛', '兔', '豬']",False False False,0,鼠 羊 猴 鷄,retrospective unverified; not a real-time trial
+MM03,strict_before_today_dated_last45,2026269,鼠 虎 兔 蛇 羊,0 1 1,"['馬'] ['狗'] ['牛', '豬']",False False False,0,鼠 虎 羊,retrospective unverified; not a real-time trial
+MM03,strict_before_today_dated_last45,2026270,牛 虎 龍 羊 鷄 豬,0 0 2,"['馬'] ['蛇', '狗'] ['兔']",False False False,0,虎 龍 羊 鷄,retrospective unverified; not a real-time trial
+MM03,strict_before_today_dated_last45,2026271,鼠 虎 蛇 馬 鷄 豬,1 1 1,"[] ['狗'] ['牛', '兔']",True False False,1,鼠 虎 鷄,retrospective unverified; not a real-time trial
+MM03,strict_before_today_dated_last45,2026272,鼠 牛 兔 龍 羊 豬,0 0 3,"['馬'] ['蛇', '狗'] []",False False True,1,鼠 龍 羊,retrospective unverified; not a real-time trial
+MM03,strict_before_today_dated_last45,2026273,牛 虎 兔 龍 馬,1 0 2,"[] ['蛇', '狗'] ['豬']",True False False,1,虎 龍,retrospective unverified; not a real-time trial
+MM03,strict_before_today_dated_last45,2026274,虎 兔 龍 羊 豬,0 0 2,"['馬'] ['蛇', '狗'] ['牛']",False False False,0,虎 龍 羊,retrospective unverified; not a real-time trial
+MM03,strict_before_today_dated_last45,2026275,鼠 牛 兔 蛇 馬 猴,1 1 2,[] ['狗'] ['豬'],True False False,1,鼠 猴,retrospective unverified; not a real-time trial
+MM03,strict_before_today_dated_last45,2026276,虎 兔 蛇 羊 猴 狗,0 2 1,"['馬'] [] ['牛', '豬']",False True False,1,虎 羊 猴,retrospective unverified; not a real-time trial
+MM03,strict_before_today_dated_last45,2026277,鼠 虎 蛇 馬 猴 豬,1 1 1,"[] ['狗'] ['牛', '兔']",True False False,1,鼠 虎 猴,retrospective unverified; not a real-time trial
+MM03,strict_before_today_dated_last45,2026278,牛 虎 兔 馬 羊 豬,1 0 3,"[] ['蛇', '狗'] []",True False True,2,虎 羊,retrospective unverified; not a real-time trial
+MM03,strict_before_today_dated_last45,2026279,牛 虎 蛇 猴 豬,0 1 2,['馬'] ['狗'] ['兔'],False False False,0,虎 猴,retrospective unverified; not a real-time trial
+MM03,strict_before_today_dated_last45,2026280,虎 兔 龍 蛇 馬,1 1 1,"[] ['狗'] ['牛', '豬']",True False False,1,虎 龍,retrospective unverified; not a real-time trial
+MM03,strict_before_today_dated_last45,2026281,鼠 蛇 羊 鷄 狗 豬,0 2 1,"['馬'] [] ['牛', '兔']",False True False,1,鼠 羊 鷄,retrospective unverified; not a real-time trial
+MM03,strict_before_today_dated_last45,2026282,虎 龍 馬 鷄 豬,1 0 1,"[] ['蛇', '狗'] ['牛', '兔']",True False False,1,虎 龍 鷄,retrospective unverified; not a real-time trial
+MM03,strict_before_today_dated_last45,2026283,牛 龍 馬 猴 狗 豬,1 1 2,[] ['蛇'] ['兔'],True False False,1,龍 猴,retrospective unverified; not a real-time trial
+MM03,strict_before_today_dated_last45,2026284,牛 兔 龍 羊 猴 鷄,0 0 2,"['馬'] ['蛇', '狗'] ['豬']",False False False,0,龍 羊 猴 鷄,retrospective unverified; not a real-time trial
+MM03,strict_before_today_dated_last45,2026285,鼠 兔 龍 鷄 狗 豬,0 1 2,['馬'] ['蛇'] ['牛'],False False False,0,鼠 龍 鷄,retrospective unverified; not a real-time trial
+MM04,scenario_last45,2026290,鼠 虎 龍 蛇 狗 豬,0 2 2,['馬'] [] ['牛'],False True False,1,龍 豬,retrospective unverified; not a real-time trial
+MM04,scenario_last45,2026291,虎 蛇 鷄 豬,0 1 1,"['馬'] ['狗'] ['鼠', '牛']",False False False,0,鷄 豬,retrospective unverified; not a real-time trial
+MM04,scenario_last45,2026292,牛 兔 龍 猴 鷄,0 0 1,"['馬'] ['蛇', '狗'] ['鼠', '虎']",False False False,0,兔 龍 猴 鷄,retrospective unverified; not a real-time trial
+MM04,scenario_last45,2026293,蛇 馬 羊 鷄 狗,1 2 0,"[] [] ['鼠', '牛', '虎']",True True False,2,羊 鷄,retrospective unverified; not a real-time trial
+MM04,scenario_last45,2026294,鼠 虎 龍 蛇 鷄,0 1 2,['馬'] ['狗'] ['牛'],False False False,0,龍 鷄,retrospective unverified; not a real-time trial
+MM04,scenario_last45,2026295,虎 兔 馬 猴 鷄 狗,1 1 1,"[] ['蛇'] ['鼠', '牛']",True False False,1,兔 猴 鷄,retrospective unverified; not a real-time trial
+MM04,scenario_last45,2026296,鼠 龍 蛇 狗,0 2 1,"['馬'] [] ['牛', '虎']",False True False,1,龍,retrospective unverified; not a real-time trial
+MM04,scenario_last45,2026297,兔 龍 蛇 馬 狗,1 2 0,"[] [] ['鼠', '牛', '虎']",True True False,2,兔 龍,retrospective unverified; not a real-time trial
+MM04,scenario_last45,2026298,鼠 兔 馬 羊 鷄,1 0 1,"[] ['蛇', '狗'] ['牛', '虎']",True False False,1,兔 羊 鷄,retrospective unverified; not a real-time trial
+MM04,scenario_last45,2026299,鼠 牛 虎 兔 羊 豬,0 0 3,"['馬'] ['蛇', '狗'] []",False False True,1,兔 羊 豬,retrospective unverified; not a real-time trial
+MM04,scenario_last45,2026300,牛 虎 馬 猴,1 0 2,"[] ['蛇', '狗'] ['鼠']",True False False,1,猴,retrospective unverified; not a real-time trial
+MM04,scenario_last45,2026301,鼠 虎 龍 蛇 猴,0 1 2,['馬'] ['狗'] ['牛'],False False False,0,龍 猴,retrospective unverified; not a real-time trial
+MM04,scenario_last45,2026302,蛇 馬 羊 猴 鷄,1 1 0,"[] ['狗'] ['鼠', '牛', '虎']",True False False,1,羊 猴 鷄,retrospective unverified; not a real-time trial
+MM04,scenario_last45,2026303,兔 龍 蛇 馬 豬,1 1 0,"[] ['狗'] ['鼠', '牛', '虎']",True False False,1,兔 龍 豬,retrospective unverified; not a real-time trial
+MM04,scenario_last45,2026304,鼠 馬 羊 猴 鷄,1 0 1,"[] ['蛇', '狗'] ['牛', '虎']",True False False,1,羊 猴 鷄,retrospective unverified; not a real-time trial
+MM04,scenario_last45,2026305,鼠 牛 虎 兔 馬 豬,1 0 3,"[] ['蛇', '狗'] []",True False True,2,兔 豬,retrospective unverified; not a real-time trial
+MM04,scenario_last45,2026306,兔 龍 蛇 馬 狗 豬,1 2 0,"[] [] ['鼠', '牛', '虎']",True True False,2,兔 龍 豬,retrospective unverified; not a real-time trial
+MM04,scenario_last45,2026307,龍 蛇 馬 羊 狗,1 2 0,"[] [] ['鼠', '牛', '虎']",True True False,2,龍 羊,retrospective unverified; not a real-time trial
+MM04,scenario_last45,2026308,牛 兔 馬 豬,1 0 1,"[] ['蛇', '狗'] ['鼠', '虎']",True False False,1,兔 豬,retrospective unverified; not a real-time trial
+MM04,scenario_last45,2026309,牛 兔 龍 蛇 鷄,0 1 1,"['馬'] ['狗'] ['鼠', '虎']",False False False,0,兔 龍 鷄,retrospective unverified; not a real-time trial
+MM04,scenario_last45,2026310,兔 蛇 馬 猴 鷄 豬,1 1 0,"[] ['狗'] ['鼠', '牛', '虎']",True False False,1,兔 猴 鷄 豬,retrospective unverified; not a real-time trial
+MM04,scenario_last45,2026311,鼠 兔 蛇 馬 豬,1 1 1,"[] ['狗'] ['牛', '虎']",True False False,1,兔 豬,retrospective unverified; not a real-time trial
+MM04,scenario_last45,2026312,鼠 兔 龍 鷄 豬,0 0 1,"['馬'] ['蛇', '狗'] ['牛', '虎']",False False False,0,兔 龍 鷄 豬,retrospective unverified; not a real-time trial
+MM04,scenario_last45,2026313,鼠 龍 狗 豬,0 1 1,"['馬'] ['蛇'] ['牛', '虎']",False False False,0,龍 豬,retrospective unverified; not a real-time trial
+MM04,scenario_last45,2026314,蛇 馬 鷄 狗 豬,1 2 0,"[] [] ['鼠', '牛', '虎']",True True False,2,鷄 豬,retrospective unverified; not a real-time trial
+MM04,scenario_last45,2026315,牛 龍 馬 鷄 狗,1 1 1,"[] ['蛇'] ['鼠', '虎']",True False False,1,龍 鷄,retrospective unverified; not a real-time trial
+MM04,scenario_last45,2026316,兔 蛇 馬 鷄 狗,1 2 0,"[] [] ['鼠', '牛', '虎']",True True False,2,兔 鷄,retrospective unverified; not a real-time trial
+MM04,scenario_last45,2026317,鼠 牛 馬 羊 鷄,1 0 2,"[] ['蛇', '狗'] ['虎']",True False False,1,羊 鷄,retrospective unverified; not a real-time trial
+MM04,scenario_last45,2026318,蛇 馬 羊 鷄 狗,1 2 0,"[] [] ['鼠', '牛', '虎']",True True False,2,羊 鷄,retrospective unverified; not a real-time trial
+MM04,scenario_last45,2026319,牛 龍 馬 狗,1 1 1,"[] ['蛇'] ['鼠', '虎']",True False False,1,龍,retrospective unverified; not a real-time trial
+MM04,scenario_last45,2026320,虎 蛇 羊 鷄 豬,0 1 1,"['馬'] ['狗'] ['鼠', '牛']",False False False,0,羊 鷄 豬,retrospective unverified; not a real-time trial
+MM04,scenario_last45,2026321,龍 馬 猴 狗 豬,1 1 0,"[] ['蛇'] ['鼠', '牛', '虎']",True False False,1,龍 猴 豬,retrospective unverified; not a real-time trial
+MM04,scenario_last45,2026322,鼠 牛 虎 猴 豬,0 0 3,"['馬'] ['蛇', '狗'] []",False False True,1,猴 豬,retrospective unverified; not a real-time trial
+MM04,scenario_last45,2026323,虎 龍 蛇 狗 豬,0 2 1,"['馬'] [] ['鼠', '牛']",False True False,1,龍 豬,retrospective unverified; not a real-time trial
+MM04,scenario_last45,2026324,鼠 兔 蛇 羊 鷄 狗,0 2 1,"['馬'] [] ['牛', '虎']",False True False,1,兔 羊 鷄,retrospective unverified; not a real-time trial
+MM04,scenario_last45,2026325,虎 龍 馬 鷄,1 0 1,"[] ['蛇', '狗'] ['鼠', '牛']",True False False,1,龍 鷄,retrospective unverified; not a real-time trial
+MM04,scenario_last45,2026326,虎 兔 羊 猴 鷄 狗,0 1 1,"['馬'] ['蛇'] ['鼠', '牛']",False False False,0,兔 羊 猴 鷄,retrospective unverified; not a real-time trial
+MM04,scenario_last45,2026327,鼠 虎 馬 羊 鷄 狗,1 1 2,[] ['蛇'] ['牛'],True False False,1,羊 鷄,retrospective unverified; not a real-time trial
+MM04,scenario_last45,2026328,鼠 虎 龍 羊 猴 狗,0 1 2,['馬'] ['蛇'] ['牛'],False False False,0,龍 羊 猴,retrospective unverified; not a real-time trial
+MM04,scenario_last45,2026329,鼠 牛 兔 鷄 狗,0 1 2,['馬'] ['蛇'] ['虎'],False False False,0,兔 鷄,retrospective unverified; not a real-time trial
+MM04,scenario_last45,2026330,牛 馬 猴 鷄 豬,1 0 1,"[] ['蛇', '狗'] ['鼠', '虎']",True False False,1,猴 鷄 豬,retrospective unverified; not a real-time trial
+MM04,scenario_last45,2026331,牛 兔 龍 蛇 猴,0 1 1,"['馬'] ['狗'] ['鼠', '虎']",False False False,0,兔 龍 猴,retrospective unverified; not a real-time trial
+MM04,scenario_last45,2026332,鼠 牛 兔 猴 鷄 狗,0 1 2,['馬'] ['蛇'] ['虎'],False False False,0,兔 猴 鷄,retrospective unverified; not a real-time trial
+MM04,scenario_last45,2026333,鼠 牛 龍 馬 狗 豬,1 1 2,[] ['蛇'] ['虎'],True False False,1,龍 豬,retrospective unverified; not a real-time trial
+MM04,scenario_last45,2026334,虎 兔 蛇 狗 豬,0 2 1,"['馬'] [] ['鼠', '牛']",False True False,1,兔 豬,retrospective unverified; not a real-time trial
+MM04,strict_before_today_dated_last45,2026241,牛 虎 龍 狗,0 1 2,['馬'] ['蛇'] ['鼠'],False False False,0,龍,retrospective unverified; not a real-time trial
+MM04,strict_before_today_dated_last45,2026242,鼠 虎 馬 猴 鷄 豬,1 0 2,"[] ['蛇', '狗'] ['牛']",True False False,1,猴 鷄 豬,retrospective unverified; not a real-time trial
+MM04,strict_before_today_dated_last45,2026243,牛 虎 羊 鷄 狗,0 1 2,['馬'] ['蛇'] ['鼠'],False False False,0,羊 鷄,retrospective unverified; not a real-time trial
+MM04,strict_before_today_dated_last45,2026244,虎 兔 龍 蛇 狗,0 2 1,"['馬'] [] ['鼠', '牛']",False True False,1,兔 龍,retrospective unverified; not a real-time trial
+MM04,strict_before_today_dated_last45,2026245,蛇 馬 猴 鷄,1 1 0,"[] ['狗'] ['鼠', '牛', '虎']",True False False,1,猴 鷄,retrospective unverified; not a real-time trial
+MM04,strict_before_today_dated_last45,2026246,鼠 馬 羊 鷄 豬,1 0 1,"[] ['蛇', '狗'] ['牛', '虎']",True False False,1,羊 鷄 豬,retrospective unverified; not a real-time trial
+MM04,strict_before_today_dated_last45,2026247,鼠 虎 兔 龍 鷄 狗,0 1 2,['馬'] ['蛇'] ['牛'],False False False,0,兔 龍 鷄,retrospective unverified; not a real-time trial
+MM04,strict_before_today_dated_last45,2026248,鼠 龍 蛇 馬,1 1 1,"[] ['狗'] ['牛', '虎']",True False False,1,龍,retrospective unverified; not a real-time trial
+MM04,strict_before_today_dated_last45,2026249,虎 蛇 馬 羊 鷄,1 1 1,"[] ['狗'] ['鼠', '牛']",True False False,1,羊 鷄,retrospective unverified; not a real-time trial
+MM04,strict_before_today_dated_last45,2026250,牛 虎 龍 馬 猴 鷄,1 0 2,"[] ['蛇', '狗'] ['鼠']",True False False,1,龍 猴 鷄,retrospective unverified; not a real-time trial
+MM04,strict_before_today_dated_last45,2026251,牛 馬 猴 狗 豬,1 1 1,"[] ['蛇'] ['鼠', '虎']",True False False,1,猴 豬,retrospective unverified; not a real-time trial
+MM04,strict_before_today_dated_last45,2026252,鼠 牛 虎 馬 羊 狗,1 1 3,[] ['蛇'] [],True False True,2,羊,retrospective unverified; not a real-time trial
+MM04,strict_before_today_dated_last45,2026253,虎 兔 龍 馬 猴,1 0 1,"[] ['蛇', '狗'] ['鼠', '牛']",True False False,1,兔 龍 猴,retrospective unverified; not a real-time trial
+MM04,strict_before_today_dated_last45,2026254,牛 兔 蛇 猴 鷄 豬,0 1 1,"['馬'] ['狗'] ['鼠', '虎']",False False False,0,兔 猴 鷄 豬,retrospective unverified; not a real-time trial
+MM04,strict_before_today_dated_last45,2026255,牛 龍 羊 猴 鷄,0 0 1,"['馬'] ['蛇', '狗'] ['鼠', '虎']",False False False,0,龍 羊 猴 鷄,retrospective unverified; not a real-time trial
+MM04,strict_before_today_dated_last45,2026256,鼠 兔 龍 馬 狗,1 1 1,"[] ['蛇'] ['牛', '虎']",True False False,1,兔 龍,retrospective unverified; not a real-time trial
+MM04,strict_before_today_dated_last45,2026257,龍 猴 鷄 狗 豬,0 1 0,"['馬'] ['蛇'] ['鼠', '牛', '虎']",False False False,0,龍 猴 鷄 豬,retrospective unverified; not a real-time trial
+MM04,strict_before_today_dated_last45,2026258,鼠 虎 龍 猴 狗,0 1 2,['馬'] ['蛇'] ['牛'],False False False,0,龍 猴,retrospective unverified; not a real-time trial
+MM04,strict_before_today_dated_last45,2026259,鼠 牛 馬 羊 狗,1 1 2,[] ['蛇'] ['虎'],True False False,1,羊,retrospective unverified; not a real-time trial
+MM04,strict_before_today_dated_last45,2026260,牛 蛇 馬 羊 豬,1 1 1,"[] ['狗'] ['鼠', '虎']",True False False,1,羊 豬,retrospective unverified; not a real-time trial
+MM04,strict_before_today_dated_last45,2026261,鼠 牛 虎 馬 猴 鷄,1 0 3,"[] ['蛇', '狗'] []",True False True,2,猴 鷄,retrospective unverified; not a real-time trial
+MM04,strict_before_today_dated_last45,2026262,鼠 蛇 羊 猴 鷄 狗,0 2 1,"['馬'] [] ['牛', '虎']",False True False,1,羊 猴 鷄,retrospective unverified; not a real-time trial
+MM04,strict_before_today_dated_last45,2026263,兔 龍 蛇 馬 羊 豬,1 1 0,"[] ['狗'] ['鼠', '牛', '虎']",True False False,1,兔 龍 羊 豬,retrospective unverified; not a real-time trial
+MM04,strict_before_today_dated_last45,2026264,鼠 牛 羊 鷄 豬,0 0 2,"['馬'] ['蛇', '狗'] ['虎']",False False False,0,羊 鷄 豬,retrospective unverified; not a real-time trial
+MM04,strict_before_today_dated_last45,2026265,虎 兔 蛇 猴 鷄 豬,0 1 1,"['馬'] ['狗'] ['鼠', '牛']",False False False,0,兔 猴 鷄 豬,retrospective unverified; not a real-time trial
+MM04,strict_before_today_dated_last45,2026266,牛 虎 蛇 馬 狗,1 2 2,[] [] ['鼠'],True True False,2,,retrospective unverified; not a real-time trial
+MM04,strict_before_today_dated_last45,2026267,虎 兔 馬 鷄 狗 豬,1 1 1,"[] ['蛇'] ['鼠', '牛']",True False False,1,兔 鷄 豬,retrospective unverified; not a real-time trial
+MM04,strict_before_today_dated_last45,2026268,鼠 羊 猴 鷄 狗,0 1 1,"['馬'] ['蛇'] ['牛', '虎']",False False False,0,羊 猴 鷄,retrospective unverified; not a real-time trial
+MM04,strict_before_today_dated_last45,2026269,鼠 虎 兔 蛇 羊,0 1 2,['馬'] ['狗'] ['牛'],False False False,0,兔 羊,retrospective unverified; not a real-time trial
+MM04,strict_before_today_dated_last45,2026270,牛 虎 龍 羊 鷄 豬,0 0 2,"['馬'] ['蛇', '狗'] ['鼠']",False False False,0,龍 羊 鷄 豬,retrospective unverified; not a real-time trial
+MM04,strict_before_today_dated_last45,2026271,鼠 虎 蛇 馬 鷄 豬,1 1 2,[] ['狗'] ['牛'],True False False,1,鷄 豬,retrospective unverified; not a real-time trial
+MM04,strict_before_today_dated_last45,2026272,鼠 牛 兔 龍 羊 豬,0 0 2,"['馬'] ['蛇', '狗'] ['虎']",False False False,0,兔 龍 羊 豬,retrospective unverified; not a real-time trial
+MM04,strict_before_today_dated_last45,2026273,牛 虎 兔 龍 馬,1 0 2,"[] ['蛇', '狗'] ['鼠']",True False False,1,兔 龍,retrospective unverified; not a real-time trial
+MM04,strict_before_today_dated_last45,2026274,虎 兔 龍 羊 豬,0 0 1,"['馬'] ['蛇', '狗'] ['鼠', '牛']",False False False,0,兔 龍 羊 豬,retrospective unverified; not a real-time trial
+MM04,strict_before_today_dated_last45,2026275,鼠 牛 兔 蛇 馬 猴,1 1 2,[] ['狗'] ['虎'],True False False,1,兔 猴,retrospective unverified; not a real-time trial
+MM04,strict_before_today_dated_last45,2026276,虎 兔 蛇 羊 猴 狗,0 2 1,"['馬'] [] ['鼠', '牛']",False True False,1,兔 羊 猴,retrospective unverified; not a real-time trial
+MM04,strict_before_today_dated_last45,2026277,鼠 虎 蛇 馬 猴 豬,1 1 2,[] ['狗'] ['牛'],True False False,1,猴 豬,retrospective unverified; not a real-time trial
+MM04,strict_before_today_dated_last45,2026278,牛 虎 兔 馬 羊 豬,1 0 2,"[] ['蛇', '狗'] ['鼠']",True False False,1,兔 羊 豬,retrospective unverified; not a real-time trial
+MM04,strict_before_today_dated_last45,2026279,牛 虎 蛇 猴 豬,0 1 2,['馬'] ['狗'] ['鼠'],False False False,0,猴 豬,retrospective unverified; not a real-time trial
+MM04,strict_before_today_dated_last45,2026280,虎 兔 龍 蛇 馬,1 1 1,"[] ['狗'] ['鼠', '牛']",True False False,1,兔 龍,retrospective unverified; not a real-time trial
+MM04,strict_before_today_dated_last45,2026281,鼠 蛇 羊 鷄 狗 豬,0 2 1,"['馬'] [] ['牛', '虎']",False True False,1,羊 鷄 豬,retrospective unverified; not a real-time trial
+MM04,strict_before_today_dated_last45,2026282,虎 龍 馬 鷄 豬,1 0 1,"[] ['蛇', '狗'] ['鼠', '牛']",True False False,1,龍 鷄 豬,retrospective unverified; not a real-time trial
+MM04,strict_before_today_dated_last45,2026283,牛 龍 馬 猴 狗 豬,1 1 1,"[] ['蛇'] ['鼠', '虎']",True False False,1,龍 猴 豬,retrospective unverified; not a real-time trial
+MM04,strict_before_today_dated_last45,2026284,牛 兔 龍 羊 猴 鷄,0 0 1,"['馬'] ['蛇', '狗'] ['鼠', '虎']",False False False,0,兔 龍 羊 猴 鷄,retrospective unverified; not a real-time trial
+MM04,strict_before_today_dated_last45,2026285,鼠 兔 龍 鷄 狗 豬,0 1 1,"['馬'] ['蛇'] ['牛', '虎']",False False False,0,兔 龍 鷄 豬,retrospective unverified; not a real-time trial
+MM05,scenario_last45,2026290,鼠 虎 龍 蛇 狗 豬,0 1 3,['馬'] ['牛'] [],False False True,1,龍 豬,retrospective unverified; not a real-time trial
+MM05,scenario_last45,2026291,虎 蛇 鷄 豬,0 0 2,"['馬'] ['鼠', '牛'] ['狗']",False False False,0,鷄 豬,retrospective unverified; not a real-time trial
+MM05,scenario_last45,2026292,牛 兔 龍 猴 鷄,0 1 0,"['馬'] ['鼠'] ['虎', '蛇', '狗']",False False False,0,兔 龍 猴 鷄,retrospective unverified; not a real-time trial
+MM05,scenario_last45,2026293,蛇 馬 羊 鷄 狗,1 0 2,"[] ['鼠', '牛'] ['虎']",True False False,1,羊 鷄,retrospective unverified; not a real-time trial
+MM05,scenario_last45,2026294,鼠 虎 龍 蛇 鷄,0 1 2,['馬'] ['牛'] ['狗'],False False False,0,龍 鷄,retrospective unverified; not a real-time trial
+MM05,scenario_last45,2026295,虎 兔 馬 猴 鷄 狗,1 0 2,"[] ['鼠', '牛'] ['蛇']",True False False,1,兔 猴 鷄,retrospective unverified; not a real-time trial
+MM05,scenario_last45,2026296,鼠 龍 蛇 狗,0 1 2,['馬'] ['牛'] ['虎'],False False False,0,龍,retrospective unverified; not a real-time trial
+MM05,scenario_last45,2026297,兔 龍 蛇 馬 狗,1 0 2,"[] ['鼠', '牛'] ['虎']",True False False,1,兔 龍,retrospective unverified; not a real-time trial
+MM05,scenario_last45,2026298,鼠 兔 馬 羊 鷄,1 1 0,"[] ['牛'] ['虎', '蛇', '狗']",True False False,1,兔 羊 鷄,retrospective unverified; not a real-time trial
+MM05,scenario_last45,2026299,鼠 牛 虎 兔 羊 豬,0 2 1,"['馬'] [] ['蛇', '狗']",False True False,1,兔 羊 豬,retrospective unverified; not a real-time trial
+MM05,scenario_last45,2026300,牛 虎 馬 猴,1 1 1,"[] ['鼠'] ['蛇', '狗']",True False False,1,猴,retrospective unverified; not a real-time trial
+MM05,scenario_last45,2026301,鼠 虎 龍 蛇 猴,0 1 2,['馬'] ['牛'] ['狗'],False False False,0,龍 猴,retrospective unverified; not a real-time trial
+MM05,scenario_last45,2026302,蛇 馬 羊 猴 鷄,1 0 1,"[] ['鼠', '牛'] ['虎', '狗']",True False False,1,羊 猴 鷄,retrospective unverified; not a real-time trial
+MM05,scenario_last45,2026303,兔 龍 蛇 馬 豬,1 0 1,"[] ['鼠', '牛'] ['虎', '狗']",True False False,1,兔 龍 豬,retrospective unverified; not a real-time trial
+MM05,scenario_last45,2026304,鼠 馬 羊 猴 鷄,1 1 0,"[] ['牛'] ['虎', '蛇', '狗']",True False False,1,羊 猴 鷄,retrospective unverified; not a real-time trial
+MM05,scenario_last45,2026305,鼠 牛 虎 兔 馬 豬,1 2 1,"[] [] ['蛇', '狗']",True True False,2,兔 豬,retrospective unverified; not a real-time trial
+MM05,scenario_last45,2026306,兔 龍 蛇 馬 狗 豬,1 0 2,"[] ['鼠', '牛'] ['虎']",True False False,1,兔 龍 豬,retrospective unverified; not a real-time trial
+MM05,scenario_last45,2026307,龍 蛇 馬 羊 狗,1 0 2,"[] ['鼠', '牛'] ['虎']",True False False,1,龍 羊,retrospective unverified; not a real-time trial
+MM05,scenario_last45,2026308,牛 兔 馬 豬,1 1 0,"[] ['鼠'] ['虎', '蛇', '狗']",True False False,1,兔 豬,retrospective unverified; not a real-time trial
+MM05,scenario_last45,2026309,牛 兔 龍 蛇 鷄,0 1 1,"['馬'] ['鼠'] ['虎', '狗']",False False False,0,兔 龍 鷄,retrospective unverified; not a real-time trial
+MM05,scenario_last45,2026310,兔 蛇 馬 猴 鷄 豬,1 0 1,"[] ['鼠', '牛'] ['虎', '狗']",True False False,1,兔 猴 鷄 豬,retrospective unverified; not a real-time trial
+MM05,scenario_last45,2026311,鼠 兔 蛇 馬 豬,1 1 1,"[] ['牛'] ['虎', '狗']",True False False,1,兔 豬,retrospective unverified; not a real-time trial
+MM05,scenario_last45,2026312,鼠 兔 龍 鷄 豬,0 1 0,"['馬'] ['牛'] ['虎', '蛇', '狗']",False False False,0,兔 龍 鷄 豬,retrospective unverified; not a real-time trial
+MM05,scenario_last45,2026313,鼠 龍 狗 豬,0 1 1,"['馬'] ['牛'] ['虎', '蛇']",False False False,0,龍 豬,retrospective unverified; not a real-time trial
+MM05,scenario_last45,2026314,蛇 馬 鷄 狗 豬,1 0 2,"[] ['鼠', '牛'] ['虎']",True False False,1,鷄 豬,retrospective unverified; not a real-time trial
+MM05,scenario_last45,2026315,牛 龍 馬 鷄 狗,1 1 1,"[] ['鼠'] ['虎', '蛇']",True False False,1,龍 鷄,retrospective unverified; not a real-time trial
+MM05,scenario_last45,2026316,兔 蛇 馬 鷄 狗,1 0 2,"[] ['鼠', '牛'] ['虎']",True False False,1,兔 鷄,retrospective unverified; not a real-time trial
+MM05,scenario_last45,2026317,鼠 牛 馬 羊 鷄,1 2 0,"[] [] ['虎', '蛇', '狗']",True True False,2,羊 鷄,retrospective unverified; not a real-time trial
+MM05,scenario_last45,2026318,蛇 馬 羊 鷄 狗,1 0 2,"[] ['鼠', '牛'] ['虎']",True False False,1,羊 鷄,retrospective unverified; not a real-time trial
+MM05,scenario_last45,2026319,牛 龍 馬 狗,1 1 1,"[] ['鼠'] ['虎', '蛇']",True False False,1,龍,retrospective unverified; not a real-time trial
+MM05,scenario_last45,2026320,虎 蛇 羊 鷄 豬,0 0 2,"['馬'] ['鼠', '牛'] ['狗']",False False False,0,羊 鷄 豬,retrospective unverified; not a real-time trial
+MM05,scenario_last45,2026321,龍 馬 猴 狗 豬,1 0 1,"[] ['鼠', '牛'] ['虎', '蛇']",True False False,1,龍 猴 豬,retrospective unverified; not a real-time trial
+MM05,scenario_last45,2026322,鼠 牛 虎 猴 豬,0 2 1,"['馬'] [] ['蛇', '狗']",False True False,1,猴 豬,retrospective unverified; not a real-time trial
+MM05,scenario_last45,2026323,虎 龍 蛇 狗 豬,0 0 3,"['馬'] ['鼠', '牛'] []",False False True,1,龍 豬,retrospective unverified; not a real-time trial
+MM05,scenario_last45,2026324,鼠 兔 蛇 羊 鷄 狗,0 1 2,['馬'] ['牛'] ['虎'],False False False,0,兔 羊 鷄,retrospective unverified; not a real-time trial
+MM05,scenario_last45,2026325,虎 龍 馬 鷄,1 0 1,"[] ['鼠', '牛'] ['蛇', '狗']",True False False,1,龍 鷄,retrospective unverified; not a real-time trial
+MM05,scenario_last45,2026326,虎 兔 羊 猴 鷄 狗,0 0 2,"['馬'] ['鼠', '牛'] ['蛇']",False False False,0,兔 羊 猴 鷄,retrospective unverified; not a real-time trial
+MM05,scenario_last45,2026327,鼠 虎 馬 羊 鷄 狗,1 1 2,[] ['牛'] ['蛇'],True False False,1,羊 鷄,retrospective unverified; not a real-time trial
+MM05,scenario_last45,2026328,鼠 虎 龍 羊 猴 狗,0 1 2,['馬'] ['牛'] ['蛇'],False False False,0,龍 羊 猴,retrospective unverified; not a real-time trial
+MM05,scenario_last45,2026329,鼠 牛 兔 鷄 狗,0 2 1,"['馬'] [] ['虎', '蛇']",False True False,1,兔 鷄,retrospective unverified; not a real-time trial
+MM05,scenario_last45,2026330,牛 馬 猴 鷄 豬,1 1 0,"[] ['鼠'] ['虎', '蛇', '狗']",True False False,1,猴 鷄 豬,retrospective unverified; not a real-time trial
+MM05,scenario_last45,2026331,牛 兔 龍 蛇 猴,0 1 1,"['馬'] ['鼠'] ['虎', '狗']",False False False,0,兔 龍 猴,retrospective unverified; not a real-time trial
+MM05,scenario_last45,2026332,鼠 牛 兔 猴 鷄 狗,0 2 1,"['馬'] [] ['虎', '蛇']",False True False,1,兔 猴 鷄,retrospective unverified; not a real-time trial
+MM05,scenario_last45,2026333,鼠 牛 龍 馬 狗 豬,1 2 1,"[] [] ['虎', '蛇']",True True False,2,龍 豬,retrospective unverified; not a real-time trial
+MM05,scenario_last45,2026334,虎 兔 蛇 狗 豬,0 0 3,"['馬'] ['鼠', '牛'] []",False False True,1,兔 豬,retrospective unverified; not a real-time trial
+MM05,strict_before_today_dated_last45,2026241,牛 虎 龍 狗,0 1 2,['馬'] ['鼠'] ['蛇'],False False False,0,龍,retrospective unverified; not a real-time trial
+MM05,strict_before_today_dated_last45,2026242,鼠 虎 馬 猴 鷄 豬,1 1 1,"[] ['牛'] ['蛇', '狗']",True False False,1,猴 鷄 豬,retrospective unverified; not a real-time trial
+MM05,strict_before_today_dated_last45,2026243,牛 虎 羊 鷄 狗,0 1 2,['馬'] ['鼠'] ['蛇'],False False False,0,羊 鷄,retrospective unverified; not a real-time trial
+MM05,strict_before_today_dated_last45,2026244,虎 兔 龍 蛇 狗,0 0 3,"['馬'] ['鼠', '牛'] []",False False True,1,兔 龍,retrospective unverified; not a real-time trial
+MM05,strict_before_today_dated_last45,2026245,蛇 馬 猴 鷄,1 0 1,"[] ['鼠', '牛'] ['虎', '狗']",True False False,1,猴 鷄,retrospective unverified; not a real-time trial
+MM05,strict_before_today_dated_last45,2026246,鼠 馬 羊 鷄 豬,1 1 0,"[] ['牛'] ['虎', '蛇', '狗']",True False False,1,羊 鷄 豬,retrospective unverified; not a real-time trial
+MM05,strict_before_today_dated_last45,2026247,鼠 虎 兔 龍 鷄 狗,0 1 2,['馬'] ['牛'] ['蛇'],False False False,0,兔 龍 鷄,retrospective unverified; not a real-time trial
+MM05,strict_before_today_dated_last45,2026248,鼠 龍 蛇 馬,1 1 1,"[] ['牛'] ['虎', '狗']",True False False,1,龍,retrospective unverified; not a real-time trial
+MM05,strict_before_today_dated_last45,2026249,虎 蛇 馬 羊 鷄,1 0 2,"[] ['鼠', '牛'] ['狗']",True False False,1,羊 鷄,retrospective unverified; not a real-time trial
+MM05,strict_before_today_dated_last45,2026250,牛 虎 龍 馬 猴 鷄,1 1 1,"[] ['鼠'] ['蛇', '狗']",True False False,1,龍 猴 鷄,retrospective unverified; not a real-time trial
+MM05,strict_before_today_dated_last45,2026251,牛 馬 猴 狗 豬,1 1 1,"[] ['鼠'] ['虎', '蛇']",True False False,1,猴 豬,retrospective unverified; not a real-time trial
+MM05,strict_before_today_dated_last45,2026252,鼠 牛 虎 馬 羊 狗,1 2 2,[] [] ['蛇'],True True False,2,羊,retrospective unverified; not a real-time trial
+MM05,strict_before_today_dated_last45,2026253,虎 兔 龍 馬 猴,1 0 1,"[] ['鼠', '牛'] ['蛇', '狗']",True False False,1,兔 龍 猴,retrospective unverified; not a real-time trial
+MM05,strict_before_today_dated_last45,2026254,牛 兔 蛇 猴 鷄 豬,0 1 1,"['馬'] ['鼠'] ['虎', '狗']",False False False,0,兔 猴 鷄 豬,retrospective unverified; not a real-time trial
+MM05,strict_before_today_dated_last45,2026255,牛 龍 羊 猴 鷄,0 1 0,"['馬'] ['鼠'] ['虎', '蛇', '狗']",False False False,0,龍 羊 猴 鷄,retrospective unverified; not a real-time trial
+MM05,strict_before_today_dated_last45,2026256,鼠 兔 龍 馬 狗,1 1 1,"[] ['牛'] ['虎', '蛇']",True False False,1,兔 龍,retrospective unverified; not a real-time trial
+MM05,strict_before_today_dated_last45,2026257,龍 猴 鷄 狗 豬,0 0 1,"['馬'] ['鼠', '牛'] ['虎', '蛇']",False False False,0,龍 猴 鷄 豬,retrospective unverified; not a real-time trial
+MM05,strict_before_today_dated_last45,2026258,鼠 虎 龍 猴 狗,0 1 2,['馬'] ['牛'] ['蛇'],False False False,0,龍 猴,retrospective unverified; not a real-time trial
+MM05,strict_before_today_dated_last45,2026259,鼠 牛 馬 羊 狗,1 2 1,"[] [] ['虎', '蛇']",True True False,2,羊,retrospective unverified; not a real-time trial
+MM05,strict_before_today_dated_last45,2026260,牛 蛇 馬 羊 豬,1 1 1,"[] ['鼠'] ['虎', '狗']",True False False,1,羊 豬,retrospective unverified; not a real-time trial
+MM05,strict_before_today_dated_last45,2026261,鼠 牛 虎 馬 猴 鷄,1 2 1,"[] [] ['蛇', '狗']",True True False,2,猴 鷄,retrospective unverified; not a real-time trial
+MM05,strict_before_today_dated_last45,2026262,鼠 蛇 羊 猴 鷄 狗,0 1 2,['馬'] ['牛'] ['虎'],False False False,0,羊 猴 鷄,retrospective unverified; not a real-time trial
+MM05,strict_before_today_dated_last45,2026263,兔 龍 蛇 馬 羊 豬,1 0 1,"[] ['鼠', '牛'] ['虎', '狗']",True False False,1,兔 龍 羊 豬,retrospective unverified; not a real-time trial
+MM05,strict_before_today_dated_last45,2026264,鼠 牛 羊 鷄 豬,0 2 0,"['馬'] [] ['虎', '蛇', '狗']",False True False,1,羊 鷄 豬,retrospective unverified; not a real-time trial
+MM05,strict_before_today_dated_last45,2026265,虎 兔 蛇 猴 鷄 豬,0 0 2,"['馬'] ['鼠', '牛'] ['狗']",False False False,0,兔 猴 鷄 豬,retrospective unverified; not a real-time trial
+MM05,strict_before_today_dated_last45,2026266,牛 虎 蛇 馬 狗,1 1 3,[] ['鼠'] [],True False True,2,,retrospective unverified; not a real-time trial
+MM05,strict_before_today_dated_last45,2026267,虎 兔 馬 鷄 狗 豬,1 0 2,"[] ['鼠', '牛'] ['蛇']",True False False,1,兔 鷄 豬,retrospective unverified; not a real-time trial
+MM05,strict_before_today_dated_last45,2026268,鼠 羊 猴 鷄 狗,0 1 1,"['馬'] ['牛'] ['虎', '蛇']",False False False,0,羊 猴 鷄,retrospective unverified; not a real-time trial
+MM05,strict_before_today_dated_last45,2026269,鼠 虎 兔 蛇 羊,0 1 2,['馬'] ['牛'] ['狗'],False False False,0,兔 羊,retrospective unverified; not a real-time trial
+MM05,strict_before_today_dated_last45,2026270,牛 虎 龍 羊 鷄 豬,0 1 1,"['馬'] ['鼠'] ['蛇', '狗']",False False False,0,龍 羊 鷄 豬,retrospective unverified; not a real-time trial
+MM05,strict_before_today_dated_last45,2026271,鼠 虎 蛇 馬 鷄 豬,1 1 2,[] ['牛'] ['狗'],True False False,1,鷄 豬,retrospective unverified; not a real-time trial
+MM05,strict_before_today_dated_last45,2026272,鼠 牛 兔 龍 羊 豬,0 2 0,"['馬'] [] ['虎', '蛇', '狗']",False True False,1,兔 龍 羊 豬,retrospective unverified; not a real-time trial
+MM05,strict_before_today_dated_last45,2026273,牛 虎 兔 龍 馬,1 1 1,"[] ['鼠'] ['蛇', '狗']",True False False,1,兔 龍,retrospective unverified; not a real-time trial
+MM05,strict_before_today_dated_last45,2026274,虎 兔 龍 羊 豬,0 0 1,"['馬'] ['鼠', '牛'] ['蛇', '狗']",False False False,0,兔 龍 羊 豬,retrospective unverified; not a real-time trial
+MM05,strict_before_today_dated_last45,2026275,鼠 牛 兔 蛇 馬 猴,1 2 1,"[] [] ['虎', '狗']",True True False,2,兔 猴,retrospective unverified; not a real-time trial
+MM05,strict_before_today_dated_last45,2026276,虎 兔 蛇 羊 猴 狗,0 0 3,"['馬'] ['鼠', '牛'] []",False False True,1,兔 羊 猴,retrospective unverified; not a real-time trial
+MM05,strict_before_today_dated_last45,2026277,鼠 虎 蛇 馬 猴 豬,1 1 2,[] ['牛'] ['狗'],True False False,1,猴 豬,retrospective unverified; not a real-time trial
+MM05,strict_before_today_dated_last45,2026278,牛 虎 兔 馬 羊 豬,1 1 1,"[] ['鼠'] ['蛇', '狗']",True False False,1,兔 羊 豬,retrospective unverified; not a real-time trial
+MM05,strict_before_today_dated_last45,2026279,牛 虎 蛇 猴 豬,0 1 2,['馬'] ['鼠'] ['狗'],False False False,0,猴 豬,retrospective unverified; not a real-time trial
+MM05,strict_before_today_dated_last45,2026280,虎 兔 龍 蛇 馬,1 0 2,"[] ['鼠', '牛'] ['狗']",True False False,1,兔 龍,retrospective unverified; not a real-time trial
+MM05,strict_before_today_dated_last45,2026281,鼠 蛇 羊 鷄 狗 豬,0 1 2,['馬'] ['牛'] ['虎'],False False False,0,羊 鷄 豬,retrospective unverified; not a real-time trial
+MM05,strict_before_today_dated_last45,2026282,虎 龍 馬 鷄 豬,1 0 1,"[] ['鼠', '牛'] ['蛇', '狗']",True False False,1,龍 鷄 豬,retrospective unverified; not a real-time trial
+MM05,strict_before_today_dated_last45,2026283,牛 龍 馬 猴 狗 豬,1 1 1,"[] ['鼠'] ['虎', '蛇']",True False False,1,龍 猴 豬,retrospective unverified; not a real-time trial
+MM05,strict_before_today_dated_last45,2026284,牛 兔 龍 羊 猴 鷄,0 1 0,"['馬'] ['鼠'] ['虎', '蛇', '狗']",False False False,0,兔 龍 羊 猴 鷄,retrospective unverified; not a real-time trial
+MM05,strict_before_today_dated_last45,2026285,鼠 兔 龍 鷄 狗 豬,0 1 1,"['馬'] ['牛'] ['虎', '蛇']",False False False,0,兔 龍 鷄 豬,retrospective unverified; not a real-time trial
+MM06,scenario_last45,2026290,鼠 虎 龍 蛇 狗 豬,0 2 3,['馬'] [] [],False True True,2,龍,retrospective unverified; not a real-time trial
+MM06,scenario_last45,2026291,虎 蛇 鷄 豬,0 1 2,['馬'] ['狗'] ['鼠'],False False False,0,鷄,retrospective unverified; not a real-time trial
+MM06,scenario_last45,2026292,牛 兔 龍 猴 鷄,0 0 0,"['馬'] ['蛇', '狗'] ['鼠', '虎', '豬']",False False False,0,牛 兔 龍 猴 鷄,retrospective unverified; not a real-time trial
+MM06,scenario_last45,2026293,蛇 馬 羊 鷄 狗,1 2 0,"[] [] ['鼠', '虎', '豬']",True True False,2,羊 鷄,retrospective unverified; not a real-time trial
+MM06,scenario_last45,2026294,鼠 虎 龍 蛇 鷄,0 1 2,['馬'] ['狗'] ['豬'],False False False,0,龍 鷄,retrospective unverified; not a real-time trial
+MM06,scenario_last45,2026295,虎 兔 馬 猴 鷄 狗,1 1 1,"[] ['蛇'] ['鼠', '豬']",True False False,1,兔 猴 鷄,retrospective unverified; not a real-time trial
+MM06,scenario_last45,2026296,鼠 龍 蛇 狗,0 2 1,"['馬'] [] ['虎', '豬']",False True False,1,龍,retrospective unverified; not a real-time trial
+MM06,scenario_last45,2026297,兔 龍 蛇 馬 狗,1 2 0,"[] [] ['鼠', '虎', '豬']",True True False,2,兔 龍,retrospective unverified; not a real-time trial
+MM06,scenario_last45,2026298,鼠 兔 馬 羊 鷄,1 0 1,"[] ['蛇', '狗'] ['虎', '豬']",True False False,1,兔 羊 鷄,retrospective unverified; not a real-time trial
+MM06,scenario_last45,2026299,鼠 牛 虎 兔 羊 豬,0 0 3,"['馬'] ['蛇', '狗'] []",False False True,1,牛 兔 羊,retrospective unverified; not a real-time trial
+MM06,scenario_last45,2026300,牛 虎 馬 猴,1 0 1,"[] ['蛇', '狗'] ['鼠', '豬']",True False False,1,牛 猴,retrospective unverified; not a real-time trial
+MM06,scenario_last45,2026301,鼠 虎 龍 蛇 猴,0 1 2,['馬'] ['狗'] ['豬'],False False False,0,龍 猴,retrospective unverified; not a real-time trial
+MM06,scenario_last45,2026302,蛇 馬 羊 猴 鷄,1 1 0,"[] ['狗'] ['鼠', '虎', '豬']",True False False,1,羊 猴 鷄,retrospective unverified; not a real-time trial
+MM06,scenario_last45,2026303,兔 龍 蛇 馬 豬,1 1 1,"[] ['狗'] ['鼠', '虎']",True False False,1,兔 龍,retrospective unverified; not a real-time trial
+MM06,scenario_last45,2026304,鼠 馬 羊 猴 鷄,1 0 1,"[] ['蛇', '狗'] ['虎', '豬']",True False False,1,羊 猴 鷄,retrospective unverified; not a real-time trial
+MM06,scenario_last45,2026305,鼠 牛 虎 兔 馬 豬,1 0 3,"[] ['蛇', '狗'] []",True False True,2,牛 兔,retrospective unverified; not a real-time trial
+MM06,scenario_last45,2026306,兔 龍 蛇 馬 狗 豬,1 2 1,"[] [] ['鼠', '虎']",True True False,2,兔 龍,retrospective unverified; not a real-time trial
+MM06,scenario_last45,2026307,龍 蛇 馬 羊 狗,1 2 0,"[] [] ['鼠', '虎', '豬']",True True False,2,龍 羊,retrospective unverified; not a real-time trial
+MM06,scenario_last45,2026308,牛 兔 馬 豬,1 0 1,"[] ['蛇', '狗'] ['鼠', '虎']",True False False,1,牛 兔,retrospective unverified; not a real-time trial
+MM06,scenario_last45,2026309,牛 兔 龍 蛇 鷄,0 1 0,"['馬'] ['狗'] ['鼠', '虎', '豬']",False False False,0,牛 兔 龍 鷄,retrospective unverified; not a real-time trial
+MM06,scenario_last45,2026310,兔 蛇 馬 猴 鷄 豬,1 1 1,"[] ['狗'] ['鼠', '虎']",True False False,1,兔 猴 鷄,retrospective unverified; not a real-time trial
+MM06,scenario_last45,2026311,鼠 兔 蛇 馬 豬,1 1 2,[] ['狗'] ['虎'],True False False,1,兔,retrospective unverified; not a real-time trial
+MM06,scenario_last45,2026312,鼠 兔 龍 鷄 豬,0 0 2,"['馬'] ['蛇', '狗'] ['虎']",False False False,0,兔 龍 鷄,retrospective unverified; not a real-time trial
+MM06,scenario_last45,2026313,鼠 龍 狗 豬,0 1 2,['馬'] ['蛇'] ['虎'],False False False,0,龍,retrospective unverified; not a real-time trial
+MM06,scenario_last45,2026314,蛇 馬 鷄 狗 豬,1 2 1,"[] [] ['鼠', '虎']",True True False,2,鷄,retrospective unverified; not a real-time trial
+MM06,scenario_last45,2026315,牛 龍 馬 鷄 狗,1 1 0,"[] ['蛇'] ['鼠', '虎', '豬']",True False False,1,牛 龍 鷄,retrospective unverified; not a real-time trial
+MM06,scenario_last45,2026316,兔 蛇 馬 鷄 狗,1 2 0,"[] [] ['鼠', '虎', '豬']",True True False,2,兔 鷄,retrospective unverified; not a real-time trial
+MM06,scenario_last45,2026317,鼠 牛 馬 羊 鷄,1 0 1,"[] ['蛇', '狗'] ['虎', '豬']",True False False,1,牛 羊 鷄,retrospective unverified; not a real-time trial
+MM06,scenario_last45,2026318,蛇 馬 羊 鷄 狗,1 2 0,"[] [] ['鼠', '虎', '豬']",True True False,2,羊 鷄,retrospective unverified; not a real-time trial
+MM06,scenario_last45,2026319,牛 龍 馬 狗,1 1 0,"[] ['蛇'] ['鼠', '虎', '豬']",True False False,1,牛 龍,retrospective unverified; not a real-time trial
+MM06,scenario_last45,2026320,虎 蛇 羊 鷄 豬,0 1 2,['馬'] ['狗'] ['鼠'],False False False,0,羊 鷄,retrospective unverified; not a real-time trial
+MM06,scenario_last45,2026321,龍 馬 猴 狗 豬,1 1 1,"[] ['蛇'] ['鼠', '虎']",True False False,1,龍 猴,retrospective unverified; not a real-time trial
+MM06,scenario_last45,2026322,鼠 牛 虎 猴 豬,0 0 3,"['馬'] ['蛇', '狗'] []",False False True,1,牛 猴,retrospective unverified; not a real-time trial
+MM06,scenario_last45,2026323,虎 龍 蛇 狗 豬,0 2 2,['馬'] [] ['鼠'],False True False,1,龍,retrospective unverified; not a real-time trial
+MM06,scenario_last45,2026324,鼠 兔 蛇 羊 鷄 狗,0 2 1,"['馬'] [] ['虎', '豬']",False True False,1,兔 羊 鷄,retrospective unverified; not a real-time trial
+MM06,scenario_last45,2026325,虎 龍 馬 鷄,1 0 1,"[] ['蛇', '狗'] ['鼠', '豬']",True False False,1,龍 鷄,retrospective unverified; not a real-time trial
+MM06,scenario_last45,2026326,虎 兔 羊 猴 鷄 狗,0 1 1,"['馬'] ['蛇'] ['鼠', '豬']",False False False,0,兔 羊 猴 鷄,retrospective unverified; not a real-time trial
+MM06,scenario_last45,2026327,鼠 虎 馬 羊 鷄 狗,1 1 2,[] ['蛇'] ['豬'],True False False,1,羊 鷄,retrospective unverified; not a real-time trial
+MM06,scenario_last45,2026328,鼠 虎 龍 羊 猴 狗,0 1 2,['馬'] ['蛇'] ['豬'],False False False,0,龍 羊 猴,retrospective unverified; not a real-time trial
+MM06,scenario_last45,2026329,鼠 牛 兔 鷄 狗,0 1 1,"['馬'] ['蛇'] ['虎', '豬']",False False False,0,牛 兔 鷄,retrospective unverified; not a real-time trial
+MM06,scenario_last45,2026330,牛 馬 猴 鷄 豬,1 0 1,"[] ['蛇', '狗'] ['鼠', '虎']",True False False,1,牛 猴 鷄,retrospective unverified; not a real-time trial
+MM06,scenario_last45,2026331,牛 兔 龍 蛇 猴,0 1 0,"['馬'] ['狗'] ['鼠', '虎', '豬']",False False False,0,牛 兔 龍 猴,retrospective unverified; not a real-time trial
+MM06,scenario_last45,2026332,鼠 牛 兔 猴 鷄 狗,0 1 1,"['馬'] ['蛇'] ['虎', '豬']",False False False,0,牛 兔 猴 鷄,retrospective unverified; not a real-time trial
+MM06,scenario_last45,2026333,鼠 牛 龍 馬 狗 豬,1 1 2,[] ['蛇'] ['虎'],True False False,1,牛 龍,retrospective unverified; not a real-time trial
+MM06,scenario_last45,2026334,虎 兔 蛇 狗 豬,0 2 2,['馬'] [] ['鼠'],False True False,1,兔,retrospective unverified; not a real-time trial
+MM06,strict_before_today_dated_last45,2026241,牛 虎 龍 狗,0 1 1,"['馬'] ['蛇'] ['鼠', '豬']",False False False,0,牛 龍,retrospective unverified; not a real-time trial
+MM06,strict_before_today_dated_last45,2026242,鼠 虎 馬 猴 鷄 豬,1 0 3,"[] ['蛇', '狗'] []",True False True,2,猴 鷄,retrospective unverified; not a real-time trial
+MM06,strict_before_today_dated_last45,2026243,牛 虎 羊 鷄 狗,0 1 1,"['馬'] ['蛇'] ['鼠', '豬']",False False False,0,牛 羊 鷄,retrospective unverified; not a real-time trial
+MM06,strict_before_today_dated_last45,2026244,虎 兔 龍 蛇 狗,0 2 1,"['馬'] [] ['鼠', '豬']",False True False,1,兔 龍,retrospective unverified; not a real-time trial
+MM06,strict_before_today_dated_last45,2026245,蛇 馬 猴 鷄,1 1 0,"[] ['狗'] ['鼠', '虎', '豬']",True False False,1,猴 鷄,retrospective unverified; not a real-time trial
+MM06,strict_before_today_dated_last45,2026246,鼠 馬 羊 鷄 豬,1 0 2,"[] ['蛇', '狗'] ['虎']",True False False,1,羊 鷄,retrospective unverified; not a real-time trial
+MM06,strict_before_today_dated_last45,2026247,鼠 虎 兔 龍 鷄 狗,0 1 2,['馬'] ['蛇'] ['豬'],False False False,0,兔 龍 鷄,retrospective unverified; not a real-time trial
+MM06,strict_before_today_dated_last45,2026248,鼠 龍 蛇 馬,1 1 1,"[] ['狗'] ['虎', '豬']",True False False,1,龍,retrospective unverified; not a real-time trial
+MM06,strict_before_today_dated_last45,2026249,虎 蛇 馬 羊 鷄,1 1 1,"[] ['狗'] ['鼠', '豬']",True False False,1,羊 鷄,retrospective unverified; not a real-time trial
+MM06,strict_before_today_dated_last45,2026250,牛 虎 龍 馬 猴 鷄,1 0 1,"[] ['蛇', '狗'] ['鼠', '豬']",True False False,1,牛 龍 猴 鷄,retrospective unverified; not a real-time trial
+MM06,strict_before_today_dated_last45,2026251,牛 馬 猴 狗 豬,1 1 1,"[] ['蛇'] ['鼠', '虎']",True False False,1,牛 猴,retrospective unverified; not a real-time trial
+MM06,strict_before_today_dated_last45,2026252,鼠 牛 虎 馬 羊 狗,1 1 2,[] ['蛇'] ['豬'],True False False,1,牛 羊,retrospective unverified; not a real-time trial
+MM06,strict_before_today_dated_last45,2026253,虎 兔 龍 馬 猴,1 0 1,"[] ['蛇', '狗'] ['鼠', '豬']",True False False,1,兔 龍 猴,retrospective unverified; not a real-time trial
+MM06,strict_before_today_dated_last45,2026254,牛 兔 蛇 猴 鷄 豬,0 1 1,"['馬'] ['狗'] ['鼠', '虎']",False False False,0,牛 兔 猴 鷄,retrospective unverified; not a real-time trial
+MM06,strict_before_today_dated_last45,2026255,牛 龍 羊 猴 鷄,0 0 0,"['馬'] ['蛇', '狗'] ['鼠', '虎', '豬']",False False False,0,牛 龍 羊 猴 鷄,retrospective unverified; not a real-time trial
+MM06,strict_before_today_dated_last45,2026256,鼠 兔 龍 馬 狗,1 1 1,"[] ['蛇'] ['虎', '豬']",True False False,1,兔 龍,retrospective unverified; not a real-time trial
+MM06,strict_before_today_dated_last45,2026257,龍 猴 鷄 狗 豬,0 1 1,"['馬'] ['蛇'] ['鼠', '虎']",False False False,0,龍 猴 鷄,retrospective unverified; not a real-time trial
+MM06,strict_before_today_dated_last45,2026258,鼠 虎 龍 猴 狗,0 1 2,['馬'] ['蛇'] ['豬'],False False False,0,龍 猴,retrospective unverified; not a real-time trial
+MM06,strict_before_today_dated_last45,2026259,鼠 牛 馬 羊 狗,1 1 1,"[] ['蛇'] ['虎', '豬']",True False False,1,牛 羊,retrospective unverified; not a real-time trial
+MM06,strict_before_today_dated_last45,2026260,牛 蛇 馬 羊 豬,1 1 1,"[] ['狗'] ['鼠', '虎']",True False False,1,牛 羊,retrospective unverified; not a real-time trial
+MM06,strict_before_today_dated_last45,2026261,鼠 牛 虎 馬 猴 鷄,1 0 2,"[] ['蛇', '狗'] ['豬']",True False False,1,牛 猴 鷄,retrospective unverified; not a real-time trial
+MM06,strict_before_today_dated_last45,2026262,鼠 蛇 羊 猴 鷄 狗,0 2 1,"['馬'] [] ['虎', '豬']",False True False,1,羊 猴 鷄,retrospective unverified; not a real-time trial
+MM06,strict_before_today_dated_last45,2026263,兔 龍 蛇 馬 羊 豬,1 1 1,"[] ['狗'] ['鼠', '虎']",True False False,1,兔 龍 羊,retrospective unverified; not a real-time trial
+MM06,strict_before_today_dated_last45,2026264,鼠 牛 羊 鷄 豬,0 0 2,"['馬'] ['蛇', '狗'] ['虎']",False False False,0,牛 羊 鷄,retrospective unverified; not a real-time trial
+MM06,strict_before_today_dated_last45,2026265,虎 兔 蛇 猴 鷄 豬,0 1 2,['馬'] ['狗'] ['鼠'],False False False,0,兔 猴 鷄,retrospective unverified; not a real-time trial
+MM06,strict_before_today_dated_last45,2026266,牛 虎 蛇 馬 狗,1 2 1,"[] [] ['鼠', '豬']",True True False,2,牛,retrospective unverified; not a real-time trial
+MM06,strict_before_today_dated_last45,2026267,虎 兔 馬 鷄 狗 豬,1 1 2,[] ['蛇'] ['鼠'],True False False,1,兔 鷄,retrospective unverified; not a real-time trial
+MM06,strict_before_today_dated_last45,2026268,鼠 羊 猴 鷄 狗,0 1 1,"['馬'] ['蛇'] ['虎', '豬']",False False False,0,羊 猴 鷄,retrospective unverified; not a real-time trial
+MM06,strict_before_today_dated_last45,2026269,鼠 虎 兔 蛇 羊,0 1 2,['馬'] ['狗'] ['豬'],False False False,0,兔 羊,retrospective unverified; not a real-time trial
+MM06,strict_before_today_dated_last45,2026270,牛 虎 龍 羊 鷄 豬,0 0 2,"['馬'] ['蛇', '狗'] ['鼠']",False False False,0,牛 龍 羊 鷄,retrospective unverified; not a real-time trial
+MM06,strict_before_today_dated_last45,2026271,鼠 虎 蛇 馬 鷄 豬,1 1 3,[] ['狗'] [],True False True,2,鷄,retrospective unverified; not a real-time trial
+MM06,strict_before_today_dated_last45,2026272,鼠 牛 兔 龍 羊 豬,0 0 2,"['馬'] ['蛇', '狗'] ['虎']",False False False,0,牛 兔 龍 羊,retrospective unverified; not a real-time trial
+MM06,strict_before_today_dated_last45,2026273,牛 虎 兔 龍 馬,1 0 1,"[] ['蛇', '狗'] ['鼠', '豬']",True False False,1,牛 兔 龍,retrospective unverified; not a real-time trial
+MM06,strict_before_today_dated_last45,2026274,虎 兔 龍 羊 豬,0 0 2,"['馬'] ['蛇', '狗'] ['鼠']",False False False,0,兔 龍 羊,retrospective unverified; not a real-time trial
+MM06,strict_before_today_dated_last45,2026275,鼠 牛 兔 蛇 馬 猴,1 1 1,"[] ['狗'] ['虎', '豬']",True False False,1,牛 兔 猴,retrospective unverified; not a real-time trial
+MM06,strict_before_today_dated_last45,2026276,虎 兔 蛇 羊 猴 狗,0 2 1,"['馬'] [] ['鼠', '豬']",False True False,1,兔 羊 猴,retrospective unverified; not a real-time trial
+MM06,strict_before_today_dated_last45,2026277,鼠 虎 蛇 馬 猴 豬,1 1 3,[] ['狗'] [],True False True,2,猴,retrospective unverified; not a real-time trial
+MM06,strict_before_today_dated_last45,2026278,牛 虎 兔 馬 羊 豬,1 0 2,"[] ['蛇', '狗'] ['鼠']",True False False,1,牛 兔 羊,retrospective unverified; not a real-time trial
+MM06,strict_before_today_dated_last45,2026279,牛 虎 蛇 猴 豬,0 1 2,['馬'] ['狗'] ['鼠'],False False False,0,牛 猴,retrospective unverified; not a real-time trial
+MM06,strict_before_today_dated_last45,2026280,虎 兔 龍 蛇 馬,1 1 1,"[] ['狗'] ['鼠', '豬']",True False False,1,兔 龍,retrospective unverified; not a real-time trial
+MM06,strict_before_today_dated_last45,2026281,鼠 蛇 羊 鷄 狗 豬,0 2 2,['馬'] [] ['虎'],False True False,1,羊 鷄,retrospective unverified; not a real-time trial
+MM06,strict_before_today_dated_last45,2026282,虎 龍 馬 鷄 豬,1 0 2,"[] ['蛇', '狗'] ['鼠']",True False False,1,龍 鷄,retrospective unverified; not a real-time trial
+MM06,strict_before_today_dated_last45,2026283,牛 龍 馬 猴 狗 豬,1 1 1,"[] ['蛇'] ['鼠', '虎']",True False False,1,牛 龍 猴,retrospective unverified; not a real-time trial
+MM06,strict_before_today_dated_last45,2026284,牛 兔 龍 羊 猴 鷄,0 0 0,"['馬'] ['蛇', '狗'] ['鼠', '虎', '豬']",False False False,0,牛 兔 龍 羊 猴 鷄,retrospective unverified; not a real-time trial
+MM06,strict_before_today_dated_last45,2026285,鼠 兔 龍 鷄 狗 豬,0 1 2,['馬'] ['蛇'] ['虎'],False False False,0,兔 龍 鷄,retrospective unverified; not a real-time trial
+MM07,scenario_last45,2026290,鼠 虎 龍 蛇 狗 豬,0 2 1,"['馬'] [] ['牛', '兔']",False True False,1,鼠 虎 豬,retrospective unverified; not a real-time trial
+MM07,scenario_last45,2026291,虎 蛇 鷄 豬,0 1 0,"['馬'] ['狗'] ['牛', '兔', '龍']",False False False,0,虎 鷄 豬,retrospective unverified; not a real-time trial
+MM07,scenario_last45,2026292,牛 兔 龍 猴 鷄,0 0 3,"['馬'] ['蛇', '狗'] []",False False True,1,猴 鷄,retrospective unverified; not a real-time trial
+MM07,scenario_last45,2026293,蛇 馬 羊 鷄 狗,1 2 0,"[] [] ['牛', '兔', '龍']",True True False,2,羊 鷄,retrospective unverified; not a real-time trial
+MM07,scenario_last45,2026294,鼠 虎 龍 蛇 鷄,0 1 1,"['馬'] ['狗'] ['牛', '兔']",False False False,0,鼠 虎 鷄,retrospective unverified; not a real-time trial
+MM07,scenario_last45,2026295,虎 兔 馬 猴 鷄 狗,1 1 1,"[] ['蛇'] ['牛', '龍']",True False False,1,虎 猴 鷄,retrospective unverified; not a real-time trial
+MM07,scenario_last45,2026296,鼠 龍 蛇 狗,0 2 1,"['馬'] [] ['牛', '兔']",False True False,1,鼠,retrospective unverified; not a real-time trial
+MM07,scenario_last45,2026297,兔 龍 蛇 馬 狗,1 2 2,[] [] ['牛'],True True False,2,,retrospective unverified; not a real-time trial
+MM07,scenario_last45,2026298,鼠 兔 馬 羊 鷄,1 0 1,"[] ['蛇', '狗'] ['牛', '龍']",True False False,1,鼠 羊 鷄,retrospective unverified; not a real-time trial
+MM07,scenario_last45,2026299,鼠 牛 虎 兔 羊 豬,0 0 2,"['馬'] ['蛇', '狗'] ['龍']",False False False,0,鼠 虎 羊 豬,retrospective unverified; not a real-time trial
+MM07,scenario_last45,2026300,牛 虎 馬 猴,1 0 1,"[] ['蛇', '狗'] ['兔', '龍']",True False False,1,虎 猴,retrospective unverified; not a real-time trial
+MM07,scenario_last45,2026301,鼠 虎 龍 蛇 猴,0 1 1,"['馬'] ['狗'] ['牛', '兔']",False False False,0,鼠 虎 猴,retrospective unverified; not a real-time trial
+MM07,scenario_last45,2026302,蛇 馬 羊 猴 鷄,1 1 0,"[] ['狗'] ['牛', '兔', '龍']",True False False,1,羊 猴 鷄,retrospective unverified; not a real-time trial
+MM07,scenario_last45,2026303,兔 龍 蛇 馬 豬,1 1 2,[] ['狗'] ['牛'],True False False,1,豬,retrospective unverified; not a real-time trial
+MM07,scenario_last45,2026304,鼠 馬 羊 猴 鷄,1 0 0,"[] ['蛇', '狗'] ['牛', '兔', '龍']",True False False,1,鼠 羊 猴 鷄,retrospective unverified; not a real-time trial
+MM07,scenario_last45,2026305,鼠 牛 虎 兔 馬 豬,1 0 2,"[] ['蛇', '狗'] ['龍']",True False False,1,鼠 虎 豬,retrospective unverified; not a real-time trial
+MM07,scenario_last45,2026306,兔 龍 蛇 馬 狗 豬,1 2 2,[] [] ['牛'],True True False,2,豬,retrospective unverified; not a real-time trial
+MM07,scenario_last45,2026307,龍 蛇 馬 羊 狗,1 2 1,"[] [] ['牛', '兔']",True True False,2,羊,retrospective unverified; not a real-time trial
+MM07,scenario_last45,2026308,牛 兔 馬 豬,1 0 2,"[] ['蛇', '狗'] ['龍']",True False False,1,豬,retrospective unverified; not a real-time trial
+MM07,scenario_last45,2026309,牛 兔 龍 蛇 鷄,0 1 3,['馬'] ['狗'] [],False False True,1,鷄,retrospective unverified; not a real-time trial
+MM07,scenario_last45,2026310,兔 蛇 馬 猴 鷄 豬,1 1 1,"[] ['狗'] ['牛', '龍']",True False False,1,猴 鷄 豬,retrospective unverified; not a real-time trial
+MM07,scenario_last45,2026311,鼠 兔 蛇 馬 豬,1 1 1,"[] ['狗'] ['牛', '龍']",True False False,1,鼠 豬,retrospective unverified; not a real-time trial
+MM07,scenario_last45,2026312,鼠 兔 龍 鷄 豬,0 0 2,"['馬'] ['蛇', '狗'] ['牛']",False False False,0,鼠 鷄 豬,retrospective unverified; not a real-time trial
+MM07,scenario_last45,2026313,鼠 龍 狗 豬,0 1 1,"['馬'] ['蛇'] ['牛', '兔']",False False False,0,鼠 豬,retrospective unverified; not a real-time trial
+MM07,scenario_last45,2026314,蛇 馬 鷄 狗 豬,1 2 0,"[] [] ['牛', '兔', '龍']",True True False,2,鷄 豬,retrospective unverified; not a real-time trial
+MM07,scenario_last45,2026315,牛 龍 馬 鷄 狗,1 1 2,[] ['蛇'] ['兔'],True False False,1,鷄,retrospective unverified; not a real-time trial
+MM07,scenario_last45,2026316,兔 蛇 馬 鷄 狗,1 2 1,"[] [] ['牛', '龍']",True True False,2,鷄,retrospective unverified; not a real-time trial
+MM07,scenario_last45,2026317,鼠 牛 馬 羊 鷄,1 0 1,"[] ['蛇', '狗'] ['兔', '龍']",True False False,1,鼠 羊 鷄,retrospective unverified; not a real-time trial
+MM07,scenario_last45,2026318,蛇 馬 羊 鷄 狗,1 2 0,"[] [] ['牛', '兔', '龍']",True True False,2,羊 鷄,retrospective unverified; not a real-time trial
+MM07,scenario_last45,2026319,牛 龍 馬 狗,1 1 2,[] ['蛇'] ['兔'],True False False,1,,retrospective unverified; not a real-time trial
+MM07,scenario_last45,2026320,虎 蛇 羊 鷄 豬,0 1 0,"['馬'] ['狗'] ['牛', '兔', '龍']",False False False,0,虎 羊 鷄 豬,retrospective unverified; not a real-time trial
+MM07,scenario_last45,2026321,龍 馬 猴 狗 豬,1 1 1,"[] ['蛇'] ['牛', '兔']",True False False,1,猴 豬,retrospective unverified; not a real-time trial
+MM07,scenario_last45,2026322,鼠 牛 虎 猴 豬,0 0 1,"['馬'] ['蛇', '狗'] ['兔', '龍']",False False False,0,鼠 虎 猴 豬,retrospective unverified; not a real-time trial
+MM07,scenario_last45,2026323,虎 龍 蛇 狗 豬,0 2 1,"['馬'] [] ['牛', '兔']",False True False,1,虎 豬,retrospective unverified; not a real-time trial
+MM07,scenario_last45,2026324,鼠 兔 蛇 羊 鷄 狗,0 2 1,"['馬'] [] ['牛', '龍']",False True False,1,鼠 羊 鷄,retrospective unverified; not a real-time trial
+MM07,scenario_last45,2026325,虎 龍 馬 鷄,1 0 1,"[] ['蛇', '狗'] ['牛', '兔']",True False False,1,虎 鷄,retrospective unverified; not a real-time trial
+MM07,scenario_last45,2026326,虎 兔 羊 猴 鷄 狗,0 1 1,"['馬'] ['蛇'] ['牛', '龍']",False False False,0,虎 羊 猴 鷄,retrospective unverified; not a real-time trial
+MM07,scenario_last45,2026327,鼠 虎 馬 羊 鷄 狗,1 1 0,"[] ['蛇'] ['牛', '兔', '龍']",True False False,1,鼠 虎 羊 鷄,retrospective unverified; not a real-time trial
+MM07,scenario_last45,2026328,鼠 虎 龍 羊 猴 狗,0 1 1,"['馬'] ['蛇'] ['牛', '兔']",False False False,0,鼠 虎 羊 猴,retrospective unverified; not a real-time trial
+MM07,scenario_last45,2026329,鼠 牛 兔 鷄 狗,0 1 2,['馬'] ['蛇'] ['龍'],False False False,0,鼠 鷄,retrospective unverified; not a real-time trial
+MM07,scenario_last45,2026330,牛 馬 猴 鷄 豬,1 0 1,"[] ['蛇', '狗'] ['兔', '龍']",True False False,1,猴 鷄 豬,retrospective unverified; not a real-time trial
+MM07,scenario_last45,2026331,牛 兔 龍 蛇 猴,0 1 3,['馬'] ['狗'] [],False False True,1,猴,retrospective unverified; not a real-time trial
+MM07,scenario_last45,2026332,鼠 牛 兔 猴 鷄 狗,0 1 2,['馬'] ['蛇'] ['龍'],False False False,0,鼠 猴 鷄,retrospective unverified; not a real-time trial
+MM07,scenario_last45,2026333,鼠 牛 龍 馬 狗 豬,1 1 2,[] ['蛇'] ['兔'],True False False,1,鼠 豬,retrospective unverified; not a real-time trial
+MM07,scenario_last45,2026334,虎 兔 蛇 狗 豬,0 2 1,"['馬'] [] ['牛', '龍']",False True False,1,虎 豬,retrospective unverified; not a real-time trial
+MM07,strict_before_today_dated_last45,2026241,牛 虎 龍 狗,0 1 2,['馬'] ['蛇'] ['兔'],False False False,0,虎,retrospective unverified; not a real-time trial
+MM07,strict_before_today_dated_last45,2026242,鼠 虎 馬 猴 鷄 豬,1 0 0,"[] ['蛇', '狗'] ['牛', '兔', '龍']",True False False,1,鼠 虎 猴 鷄 豬,retrospective unverified; not a real-time trial
+MM07,strict_before_today_dated_last45,2026243,牛 虎 羊 鷄 狗,0 1 1,"['馬'] ['蛇'] ['兔', '龍']",False False False,0,虎 羊 鷄,retrospective unverified; not a real-time trial
+MM07,strict_before_today_dated_last45,2026244,虎 兔 龍 蛇 狗,0 2 2,['馬'] [] ['牛'],False True False,1,虎,retrospective unverified; not a real-time trial
+MM07,strict_before_today_dated_last45,2026245,蛇 馬 猴 鷄,1 1 0,"[] ['狗'] ['牛', '兔', '龍']",True False False,1,猴 鷄,retrospective unverified; not a real-time trial
+MM07,strict_before_today_dated_last45,2026246,鼠 馬 羊 鷄 豬,1 0 0,"[] ['蛇', '狗'] ['牛', '兔', '龍']",True False False,1,鼠 羊 鷄 豬,retrospective unverified; not a real-time trial
+MM07,strict_before_today_dated_last45,2026247,鼠 虎 兔 龍 鷄 狗,0 1 2,['馬'] ['蛇'] ['牛'],False False False,0,鼠 虎 鷄,retrospective unverified; not a real-time trial
+MM07,strict_before_today_dated_last45,2026248,鼠 龍 蛇 馬,1 1 1,"[] ['狗'] ['牛', '兔']",True False False,1,鼠,retrospective unverified; not a real-time trial
+MM07,strict_before_today_dated_last45,2026249,虎 蛇 馬 羊 鷄,1 1 0,"[] ['狗'] ['牛', '兔', '龍']",True False False,1,虎 羊 鷄,retrospective unverified; not a real-time trial
+MM07,strict_before_today_dated_last45,2026250,牛 虎 龍 馬 猴 鷄,1 0 2,"[] ['蛇', '狗'] ['兔']",True False False,1,虎 猴 鷄,retrospective unverified; not a real-time trial
+MM07,strict_before_today_dated_last45,2026251,牛 馬 猴 狗 豬,1 1 1,"[] ['蛇'] ['兔', '龍']",True False False,1,猴 豬,retrospective unverified; not a real-time trial
+MM07,strict_before_today_dated_last45,2026252,鼠 牛 虎 馬 羊 狗,1 1 1,"[] ['蛇'] ['兔', '龍']",True False False,1,鼠 虎 羊,retrospective unverified; not a real-time trial
+MM07,strict_before_today_dated_last45,2026253,虎 兔 龍 馬 猴,1 0 2,"[] ['蛇', '狗'] ['牛']",True False False,1,虎 猴,retrospective unverified; not a real-time trial
+MM07,strict_before_today_dated_last45,2026254,牛 兔 蛇 猴 鷄 豬,0 1 2,['馬'] ['狗'] ['龍'],False False False,0,猴 鷄 豬,retrospective unverified; not a real-time trial
+MM07,strict_before_today_dated_last45,2026255,牛 龍 羊 猴 鷄,0 0 2,"['馬'] ['蛇', '狗'] ['兔']",False False False,0,羊 猴 鷄,retrospective unverified; not a real-time trial
+MM07,strict_before_today_dated_last45,2026256,鼠 兔 龍 馬 狗,1 1 2,[] ['蛇'] ['牛'],True False False,1,鼠,retrospective unverified; not a real-time trial
+MM07,strict_before_today_dated_last45,2026257,龍 猴 鷄 狗 豬,0 1 1,"['馬'] ['蛇'] ['牛', '兔']",False False False,0,猴 鷄 豬,retrospective unverified; not a real-time trial
+MM07,strict_before_today_dated_last45,2026258,鼠 虎 龍 猴 狗,0 1 1,"['馬'] ['蛇'] ['牛', '兔']",False False False,0,鼠 虎 猴,retrospective unverified; not a real-time trial
+MM07,strict_before_today_dated_last45,2026259,鼠 牛 馬 羊 狗,1 1 1,"[] ['蛇'] ['兔', '龍']",True False False,1,鼠 羊,retrospective unverified; not a real-time trial
+MM07,strict_before_today_dated_last45,2026260,牛 蛇 馬 羊 豬,1 1 1,"[] ['狗'] ['兔', '龍']",True False False,1,羊 豬,retrospective unverified; not a real-time trial
+MM07,strict_before_today_dated_last45,2026261,鼠 牛 虎 馬 猴 鷄,1 0 1,"[] ['蛇', '狗'] ['兔', '龍']",True False False,1,鼠 虎 猴 鷄,retrospective unverified; not a real-time trial
+MM07,strict_before_today_dated_last45,2026262,鼠 蛇 羊 猴 鷄 狗,0 2 0,"['馬'] [] ['牛', '兔', '龍']",False True False,1,鼠 羊 猴 鷄,retrospective unverified; not a real-time trial
+MM07,strict_before_today_dated_last45,2026263,兔 龍 蛇 馬 羊 豬,1 1 2,[] ['狗'] ['牛'],True False False,1,羊 豬,retrospective unverified; not a real-time trial
+MM07,strict_before_today_dated_last45,2026264,鼠 牛 羊 鷄 豬,0 0 1,"['馬'] ['蛇', '狗'] ['兔', '龍']",False False False,0,鼠 羊 鷄 豬,retrospective unverified; not a real-time trial
+MM07,strict_before_today_dated_last45,2026265,虎 兔 蛇 猴 鷄 豬,0 1 1,"['馬'] ['狗'] ['牛', '龍']",False False False,0,虎 猴 鷄 豬,retrospective unverified; not a real-time trial
+MM07,strict_before_today_dated_last45,2026266,牛 虎 蛇 馬 狗,1 2 1,"[] [] ['兔', '龍']",True True False,2,虎,retrospective unverified; not a real-time trial
+MM07,strict_before_today_dated_last45,2026267,虎 兔 馬 鷄 狗 豬,1 1 1,"[] ['蛇'] ['牛', '龍']",True False False,1,虎 鷄 豬,retrospective unverified; not a real-time trial
+MM07,strict_before_today_dated_last45,2026268,鼠 羊 猴 鷄 狗,0 1 0,"['馬'] ['蛇'] ['牛', '兔', '龍']",False False False,0,鼠 羊 猴 鷄,retrospective unverified; not a real-time trial
+MM07,strict_before_today_dated_last45,2026269,鼠 虎 兔 蛇 羊,0 1 1,"['馬'] ['狗'] ['牛', '龍']",False False False,0,鼠 虎 羊,retrospective unverified; not a real-time trial
+MM07,strict_before_today_dated_last45,2026270,牛 虎 龍 羊 鷄 豬,0 0 2,"['馬'] ['蛇', '狗'] ['兔']",False False False,0,虎 羊 鷄 豬,retrospective unverified; not a real-time trial
+MM07,strict_before_today_dated_last45,2026271,鼠 虎 蛇 馬 鷄 豬,1 1 0,"[] ['狗'] ['牛', '兔', '龍']",True False False,1,鼠 虎 鷄 豬,retrospective unverified; not a real-time trial
+MM07,strict_before_today_dated_last45,2026272,鼠 牛 兔 龍 羊 豬,0 0 3,"['馬'] ['蛇', '狗'] []",False False True,1,鼠 羊 豬,retrospective unverified; not a real-time trial
+MM07,strict_before_today_dated_last45,2026273,牛 虎 兔 龍 馬,1 0 3,"[] ['蛇', '狗'] []",True False True,2,虎,retrospective unverified; not a real-time trial
+MM07,strict_before_today_dated_last45,2026274,虎 兔 龍 羊 豬,0 0 2,"['馬'] ['蛇', '狗'] ['牛']",False False False,0,虎 羊 豬,retrospective unverified; not a real-time trial
+MM07,strict_before_today_dated_last45,2026275,鼠 牛 兔 蛇 馬 猴,1 1 2,[] ['狗'] ['龍'],True False False,1,鼠 猴,retrospective unverified; not a real-time trial
+MM07,strict_before_today_dated_last45,2026276,虎 兔 蛇 羊 猴 狗,0 2 1,"['馬'] [] ['牛', '龍']",False True False,1,虎 羊 猴,retrospective unverified; not a real-time trial
+MM07,strict_before_today_dated_last45,2026277,鼠 虎 蛇 馬 猴 豬,1 1 0,"[] ['狗'] ['牛', '兔', '龍']",True False False,1,鼠 虎 猴 豬,retrospective unverified; not a real-time trial
+MM07,strict_before_today_dated_last45,2026278,牛 虎 兔 馬 羊 豬,1 0 2,"[] ['蛇', '狗'] ['龍']",True False False,1,虎 羊 豬,retrospective unverified; not a real-time trial
+MM07,strict_before_today_dated_last45,2026279,牛 虎 蛇 猴 豬,0 1 1,"['馬'] ['狗'] ['兔', '龍']",False False False,0,虎 猴 豬,retrospective unverified; not a real-time trial
+MM07,strict_before_today_dated_last45,2026280,虎 兔 龍 蛇 馬,1 1 2,[] ['狗'] ['牛'],True False False,1,虎,retrospective unverified; not a real-time trial
+MM07,strict_before_today_dated_last45,2026281,鼠 蛇 羊 鷄 狗 豬,0 2 0,"['馬'] [] ['牛', '兔', '龍']",False True False,1,鼠 羊 鷄 豬,retrospective unverified; not a real-time trial
+MM07,strict_before_today_dated_last45,2026282,虎 龍 馬 鷄 豬,1 0 1,"[] ['蛇', '狗'] ['牛', '兔']",True False False,1,虎 鷄 豬,retrospective unverified; not a real-time trial
+MM07,strict_before_today_dated_last45,2026283,牛 龍 馬 猴 狗 豬,1 1 2,[] ['蛇'] ['兔'],True False False,1,猴 豬,retrospective unverified; not a real-time trial
+MM07,strict_before_today_dated_last45,2026284,牛 兔 龍 羊 猴 鷄,0 0 3,"['馬'] ['蛇', '狗'] []",False False True,1,羊 猴 鷄,retrospective unverified; not a real-time trial
+MM07,strict_before_today_dated_last45,2026285,鼠 兔 龍 鷄 狗 豬,0 1 2,['馬'] ['蛇'] ['牛'],False False False,0,鼠 鷄 豬,retrospective unverified; not a real-time trial
+MM08,scenario_last45,2026290,鼠 虎 龍 蛇 狗 豬,0 0 3,"['馬'] ['牛', '兔'] []",False False True,1,鼠 龍 豬,retrospective unverified; not a real-time trial
+MM08,scenario_last45,2026291,虎 蛇 鷄 豬,0 0 2,"['馬'] ['牛', '兔'] ['狗']",False False False,0,鷄 豬,retrospective unverified; not a real-time trial
+MM08,scenario_last45,2026292,牛 兔 龍 猴 鷄,0 2 0,"['馬'] [] ['虎', '蛇', '狗']",False True False,1,龍 猴 鷄,retrospective unverified; not a real-time trial
+MM08,scenario_last45,2026293,蛇 馬 羊 鷄 狗,1 0 2,"[] ['牛', '兔'] ['虎']",True False False,1,羊 鷄,retrospective unverified; not a real-time trial
+MM08,scenario_last45,2026294,鼠 虎 龍 蛇 鷄,0 0 2,"['馬'] ['牛', '兔'] ['狗']",False False False,0,鼠 龍 鷄,retrospective unverified; not a real-time trial
+MM08,scenario_last45,2026295,虎 兔 馬 猴 鷄 狗,1 1 2,[] ['牛'] ['蛇'],True False False,1,猴 鷄,retrospective unverified; not a real-time trial
+MM08,scenario_last45,2026296,鼠 龍 蛇 狗,0 0 2,"['馬'] ['牛', '兔'] ['虎']",False False False,0,鼠 龍,retrospective unverified; not a real-time trial
+MM08,scenario_last45,2026297,兔 龍 蛇 馬 狗,1 1 2,[] ['牛'] ['虎'],True False False,1,龍,retrospective unverified; not a real-time trial
+MM08,scenario_last45,2026298,鼠 兔 馬 羊 鷄,1 1 0,"[] ['牛'] ['虎', '蛇', '狗']",True False False,1,鼠 羊 鷄,retrospective unverified; not a real-time trial
+MM08,scenario_last45,2026299,鼠 牛 虎 兔 羊 豬,0 2 1,"['馬'] [] ['蛇', '狗']",False True False,1,鼠 羊 豬,retrospective unverified; not a real-time trial
+MM08,scenario_last45,2026300,牛 虎 馬 猴,1 1 1,"[] ['兔'] ['蛇', '狗']",True False False,1,猴,retrospective unverified; not a real-time trial
+MM08,scenario_last45,2026301,鼠 虎 龍 蛇 猴,0 0 2,"['馬'] ['牛', '兔'] ['狗']",False False False,0,鼠 龍 猴,retrospective unverified; not a real-time trial
+MM08,scenario_last45,2026302,蛇 馬 羊 猴 鷄,1 0 1,"[] ['牛', '兔'] ['虎', '狗']",True False False,1,羊 猴 鷄,retrospective unverified; not a real-time trial
+MM08,scenario_last45,2026303,兔 龍 蛇 馬 豬,1 1 1,"[] ['牛'] ['虎', '狗']",True False False,1,龍 豬,retrospective unverified; not a real-time trial
+MM08,scenario_last45,2026304,鼠 馬 羊 猴 鷄,1 0 0,"[] ['牛', '兔'] ['虎', '蛇', '狗']",True False False,1,鼠 羊 猴 鷄,retrospective unverified; not a real-time trial
+MM08,scenario_last45,2026305,鼠 牛 虎 兔 馬 豬,1 2 1,"[] [] ['蛇', '狗']",True True False,2,鼠 豬,retrospective unverified; not a real-time trial
+MM08,scenario_last45,2026306,兔 龍 蛇 馬 狗 豬,1 1 2,[] ['牛'] ['虎'],True False False,1,龍 豬,retrospective unverified; not a real-time trial
+MM08,scenario_last45,2026307,龍 蛇 馬 羊 狗,1 0 2,"[] ['牛', '兔'] ['虎']",True False False,1,龍 羊,retrospective unverified; not a real-time trial
+MM08,scenario_last45,2026308,牛 兔 馬 豬,1 2 0,"[] [] ['虎', '蛇', '狗']",True True False,2,豬,retrospective unverified; not a real-time trial
+MM08,scenario_last45,2026309,牛 兔 龍 蛇 鷄,0 2 1,"['馬'] [] ['虎', '狗']",False True False,1,龍 鷄,retrospective unverified; not a real-time trial
+MM08,scenario_last45,2026310,兔 蛇 馬 猴 鷄 豬,1 1 1,"[] ['牛'] ['虎', '狗']",True False False,1,猴 鷄 豬,retrospective unverified; not a real-time trial
+MM08,scenario_last45,2026311,鼠 兔 蛇 馬 豬,1 1 1,"[] ['牛'] ['虎', '狗']",True False False,1,鼠 豬,retrospective unverified; not a real-time trial
+MM08,scenario_last45,2026312,鼠 兔 龍 鷄 豬,0 1 0,"['馬'] ['牛'] ['虎', '蛇', '狗']",False False False,0,鼠 龍 鷄 豬,retrospective unverified; not a real-time trial
+MM08,scenario_last45,2026313,鼠 龍 狗 豬,0 0 1,"['馬'] ['牛', '兔'] ['虎', '蛇']",False False False,0,鼠 龍 豬,retrospective unverified; not a real-time trial
+MM08,scenario_last45,2026314,蛇 馬 鷄 狗 豬,1 0 2,"[] ['牛', '兔'] ['虎']",True False False,1,鷄 豬,retrospective unverified; not a real-time trial
+MM08,scenario_last45,2026315,牛 龍 馬 鷄 狗,1 1 1,"[] ['兔'] ['虎', '蛇']",True False False,1,龍 鷄,retrospective unverified; not a real-time trial
+MM08,scenario_last45,2026316,兔 蛇 馬 鷄 狗,1 1 2,[] ['牛'] ['虎'],True False False,1,鷄,retrospective unverified; not a real-time trial
+MM08,scenario_last45,2026317,鼠 牛 馬 羊 鷄,1 1 0,"[] ['兔'] ['虎', '蛇', '狗']",True False False,1,鼠 羊 鷄,retrospective unverified; not a real-time trial
+MM08,scenario_last45,2026318,蛇 馬 羊 鷄 狗,1 0 2,"[] ['牛', '兔'] ['虎']",True False False,1,羊 鷄,retrospective unverified; not a real-time trial
+MM08,scenario_last45,2026319,牛 龍 馬 狗,1 1 1,"[] ['兔'] ['虎', '蛇']",True False False,1,龍,retrospective unverified; not a real-time trial
+MM08,scenario_last45,2026320,虎 蛇 羊 鷄 豬,0 0 2,"['馬'] ['牛', '兔'] ['狗']",False False False,0,羊 鷄 豬,retrospective unverified; not a real-time trial
+MM08,scenario_last45,2026321,龍 馬 猴 狗 豬,1 0 1,"[] ['牛', '兔'] ['虎', '蛇']",True False False,1,龍 猴 豬,retrospective unverified; not a real-time trial
+MM08,scenario_last45,2026322,鼠 牛 虎 猴 豬,0 1 1,"['馬'] ['兔'] ['蛇', '狗']",False False False,0,鼠 猴 豬,retrospective unverified; not a real-time trial
+MM08,scenario_last45,2026323,虎 龍 蛇 狗 豬,0 0 3,"['馬'] ['牛', '兔'] []",False False True,1,龍 豬,retrospective unverified; not a real-time trial
+MM08,scenario_last45,2026324,鼠 兔 蛇 羊 鷄 狗,0 1 2,['馬'] ['牛'] ['虎'],False False False,0,鼠 羊 鷄,retrospective unverified; not a real-time trial
+MM08,scenario_last45,2026325,虎 龍 馬 鷄,1 0 1,"[] ['牛', '兔'] ['蛇', '狗']",True False False,1,龍 鷄,retrospective unverified; not a real-time trial
+MM08,scenario_last45,2026326,虎 兔 羊 猴 鷄 狗,0 1 2,['馬'] ['牛'] ['蛇'],False False False,0,羊 猴 鷄,retrospective unverified; not a real-time trial
+MM08,scenario_last45,2026327,鼠 虎 馬 羊 鷄 狗,1 0 2,"[] ['牛', '兔'] ['蛇']",True False False,1,鼠 羊 鷄,retrospective unverified; not a real-time trial
+MM08,scenario_last45,2026328,鼠 虎 龍 羊 猴 狗,0 0 2,"['馬'] ['牛', '兔'] ['蛇']",False False False,0,鼠 龍 羊 猴,retrospective unverified; not a real-time trial
+MM08,scenario_last45,2026329,鼠 牛 兔 鷄 狗,0 2 1,"['馬'] [] ['虎', '蛇']",False True False,1,鼠 鷄,retrospective unverified; not a real-time trial
+MM08,scenario_last45,2026330,牛 馬 猴 鷄 豬,1 1 0,"[] ['兔'] ['虎', '蛇', '狗']",True False False,1,猴 鷄 豬,retrospective unverified; not a real-time trial
+MM08,scenario_last45,2026331,牛 兔 龍 蛇 猴,0 2 1,"['馬'] [] ['虎', '狗']",False True False,1,龍 猴,retrospective unverified; not a real-time trial
+MM08,scenario_last45,2026332,鼠 牛 兔 猴 鷄 狗,0 2 1,"['馬'] [] ['虎', '蛇']",False True False,1,鼠 猴 鷄,retrospective unverified; not a real-time trial
+MM08,scenario_last45,2026333,鼠 牛 龍 馬 狗 豬,1 1 1,"[] ['兔'] ['虎', '蛇']",True False False,1,鼠 龍 豬,retrospective unverified; not a real-time trial
+MM08,scenario_last45,2026334,虎 兔 蛇 狗 豬,0 1 3,['馬'] ['牛'] [],False False True,1,豬,retrospective unverified; not a real-time trial
+MM08,strict_before_today_dated_last45,2026241,牛 虎 龍 狗,0 1 2,['馬'] ['兔'] ['蛇'],False False False,0,龍,retrospective unverified; not a real-time trial
+MM08,strict_before_today_dated_last45,2026242,鼠 虎 馬 猴 鷄 豬,1 0 1,"[] ['牛', '兔'] ['蛇', '狗']",True False False,1,鼠 猴 鷄 豬,retrospective unverified; not a real-time trial
+MM08,strict_before_today_dated_last45,2026243,牛 虎 羊 鷄 狗,0 1 2,['馬'] ['兔'] ['蛇'],False False False,0,羊 鷄,retrospective unverified; not a real-time trial
+MM08,strict_before_today_dated_last45,2026244,虎 兔 龍 蛇 狗,0 1 3,['馬'] ['牛'] [],False False True,1,龍,retrospective unverified; not a real-time trial
+MM08,strict_before_today_dated_last45,2026245,蛇 馬 猴 鷄,1 0 1,"[] ['牛', '兔'] ['虎', '狗']",True False False,1,猴 鷄,retrospective unverified; not a real-time trial
+MM08,strict_before_today_dated_last45,2026246,鼠 馬 羊 鷄 豬,1 0 0,"[] ['牛', '兔'] ['虎', '蛇', '狗']",True False False,1,鼠 羊 鷄 豬,retrospective unverified; not a real-time trial
+MM08,strict_before_today_dated_last45,2026247,鼠 虎 兔 龍 鷄 狗,0 1 2,['馬'] ['牛'] ['蛇'],False False False,0,鼠 龍 鷄,retrospective unverified; not a real-time trial
+MM08,strict_before_today_dated_last45,2026248,鼠 龍 蛇 馬,1 0 1,"[] ['牛', '兔'] ['虎', '狗']",True False False,1,鼠 龍,retrospective unverified; not a real-time trial
+MM08,strict_before_today_dated_last45,2026249,虎 蛇 馬 羊 鷄,1 0 2,"[] ['牛', '兔'] ['狗']",True False False,1,羊 鷄,retrospective unverified; not a real-time trial
+MM08,strict_before_today_dated_last45,2026250,牛 虎 龍 馬 猴 鷄,1 1 1,"[] ['兔'] ['蛇', '狗']",True False False,1,龍 猴 鷄,retrospective unverified; not a real-time trial
+MM08,strict_before_today_dated_last45,2026251,牛 馬 猴 狗 豬,1 1 1,"[] ['兔'] ['虎', '蛇']",True False False,1,猴 豬,retrospective unverified; not a real-time trial
+MM08,strict_before_today_dated_last45,2026252,鼠 牛 虎 馬 羊 狗,1 1 2,[] ['兔'] ['蛇'],True False False,1,鼠 羊,retrospective unverified; not a real-time trial
+MM08,strict_before_today_dated_last45,2026253,虎 兔 龍 馬 猴,1 1 1,"[] ['牛'] ['蛇', '狗']",True False False,1,龍 猴,retrospective unverified; not a real-time trial
+MM08,strict_before_today_dated_last45,2026254,牛 兔 蛇 猴 鷄 豬,0 2 1,"['馬'] [] ['虎', '狗']",False True False,1,猴 鷄 豬,retrospective unverified; not a real-time trial
+MM08,strict_before_today_dated_last45,2026255,牛 龍 羊 猴 鷄,0 1 0,"['馬'] ['兔'] ['虎', '蛇', '狗']",False False False,0,龍 羊 猴 鷄,retrospective unverified; not a real-time trial
+MM08,strict_before_today_dated_last45,2026256,鼠 兔 龍 馬 狗,1 1 1,"[] ['牛'] ['虎', '蛇']",True False False,1,鼠 龍,retrospective unverified; not a real-time trial
+MM08,strict_before_today_dated_last45,2026257,龍 猴 鷄 狗 豬,0 0 1,"['馬'] ['牛', '兔'] ['虎', '蛇']",False False False,0,龍 猴 鷄 豬,retrospective unverified; not a real-time trial
+MM08,strict_before_today_dated_last45,2026258,鼠 虎 龍 猴 狗,0 0 2,"['馬'] ['牛', '兔'] ['蛇']",False False False,0,鼠 龍 猴,retrospective unverified; not a real-time trial
+MM08,strict_before_today_dated_last45,2026259,鼠 牛 馬 羊 狗,1 1 1,"[] ['兔'] ['虎', '蛇']",True False False,1,鼠 羊,retrospective unverified; not a real-time trial
+MM08,strict_before_today_dated_last45,2026260,牛 蛇 馬 羊 豬,1 1 1,"[] ['兔'] ['虎', '狗']",True False False,1,羊 豬,retrospective unverified; not a real-time trial
+MM08,strict_before_today_dated_last45,2026261,鼠 牛 虎 馬 猴 鷄,1 1 1,"[] ['兔'] ['蛇', '狗']",True False False,1,鼠 猴 鷄,retrospective unverified; not a real-time trial
+MM08,strict_before_today_dated_last45,2026262,鼠 蛇 羊 猴 鷄 狗,0 0 2,"['馬'] ['牛', '兔'] ['虎']",False False False,0,鼠 羊 猴 鷄,retrospective unverified; not a real-time trial
+MM08,strict_before_today_dated_last45,2026263,兔 龍 蛇 馬 羊 豬,1 1 1,"[] ['牛'] ['虎', '狗']",True False False,1,龍 羊 豬,retrospective unverified; not a real-time trial
+MM08,strict_before_today_dated_last45,2026264,鼠 牛 羊 鷄 豬,0 1 0,"['馬'] ['兔'] ['虎', '蛇', '狗']",False False False,0,鼠 羊 鷄 豬,retrospective unverified; not a real-time trial
+MM08,strict_before_today_dated_last45,2026265,虎 兔 蛇 猴 鷄 豬,0 1 2,['馬'] ['牛'] ['狗'],False False False,0,猴 鷄 豬,retrospective unverified; not a real-time trial
+MM08,strict_before_today_dated_last45,2026266,牛 虎 蛇 馬 狗,1 1 3,[] ['兔'] [],True False True,2,,retrospective unverified; not a real-time trial
+MM08,strict_before_today_dated_last45,2026267,虎 兔 馬 鷄 狗 豬,1 1 2,[] ['牛'] ['蛇'],True False False,1,鷄 豬,retrospective unverified; not a real-time trial
+MM08,strict_before_today_dated_last45,2026268,鼠 羊 猴 鷄 狗,0 0 1,"['馬'] ['牛', '兔'] ['虎', '蛇']",False False False,0,鼠 羊 猴 鷄,retrospective unverified; not a real-time trial
+MM08,strict_before_today_dated_last45,2026269,鼠 虎 兔 蛇 羊,0 1 2,['馬'] ['牛'] ['狗'],False False False,0,鼠 羊,retrospective unverified; not a real-time trial
+MM08,strict_before_today_dated_last45,2026270,牛 虎 龍 羊 鷄 豬,0 1 1,"['馬'] ['兔'] ['蛇', '狗']",False False False,0,龍 羊 鷄 豬,retrospective unverified; not a real-time trial
+MM08,strict_before_today_dated_last45,2026271,鼠 虎 蛇 馬 鷄 豬,1 0 2,"[] ['牛', '兔'] ['狗']",True False False,1,鼠 鷄 豬,retrospective unverified; not a real-time trial
+MM08,strict_before_today_dated_last45,2026272,鼠 牛 兔 龍 羊 豬,0 2 0,"['馬'] [] ['虎', '蛇', '狗']",False True False,1,鼠 龍 羊 豬,retrospective unverified; not a real-time trial
+MM08,strict_before_today_dated_last45,2026273,牛 虎 兔 龍 馬,1 2 1,"[] [] ['蛇', '狗']",True True False,2,龍,retrospective unverified; not a real-time trial
+MM08,strict_before_today_dated_last45,2026274,虎 兔 龍 羊 豬,0 1 1,"['馬'] ['牛'] ['蛇', '狗']",False False False,0,龍 羊 豬,retrospective unverified; not a real-time trial
+MM08,strict_before_today_dated_last45,2026275,鼠 牛 兔 蛇 馬 猴,1 2 1,"[] [] ['虎', '狗']",True True False,2,鼠 猴,retrospective unverified; not a real-time trial
+MM08,strict_before_today_dated_last45,2026276,虎 兔 蛇 羊 猴 狗,0 1 3,['馬'] ['牛'] [],False False True,1,羊 猴,retrospective unverified; not a real-time trial
+MM08,strict_before_today_dated_last45,2026277,鼠 虎 蛇 馬 猴 豬,1 0 2,"[] ['牛', '兔'] ['狗']",True False False,1,鼠 猴 豬,retrospective unverified; not a real-time trial
+MM08,strict_before_today_dated_last45,2026278,牛 虎 兔 馬 羊 豬,1 2 1,"[] [] ['蛇', '狗']",True True False,2,羊 豬,retrospective unverified; not a real-time trial
+MM08,strict_before_today_dated_last45,2026279,牛 虎 蛇 猴 豬,0 1 2,['馬'] ['兔'] ['狗'],False False False,0,猴 豬,retrospective unverified; not a real-time trial
+MM08,strict_before_today_dated_last45,2026280,虎 兔 龍 蛇 馬,1 1 2,[] ['牛'] ['狗'],True False False,1,龍,retrospective unverified; not a real-time trial
+MM08,strict_before_today_dated_last45,2026281,鼠 蛇 羊 鷄 狗 豬,0 0 2,"['馬'] ['牛', '兔'] ['虎']",False False False,0,鼠 羊 鷄 豬,retrospective unverified; not a real-time trial
+MM08,strict_before_today_dated_last45,2026282,虎 龍 馬 鷄 豬,1 0 1,"[] ['牛', '兔'] ['蛇', '狗']",True False False,1,龍 鷄 豬,retrospective unverified; not a real-time trial
+MM08,strict_before_today_dated_last45,2026283,牛 龍 馬 猴 狗 豬,1 1 1,"[] ['兔'] ['虎', '蛇']",True False False,1,龍 猴 豬,retrospective unverified; not a real-time trial
+MM08,strict_before_today_dated_last45,2026284,牛 兔 龍 羊 猴 鷄,0 2 0,"['馬'] [] ['虎', '蛇', '狗']",False True False,1,龍 羊 猴 鷄,retrospective unverified; not a real-time trial
+MM08,strict_before_today_dated_last45,2026285,鼠 兔 龍 鷄 狗 豬,0 1 1,"['馬'] ['牛'] ['虎', '蛇']",False False False,0,鼠 龍 鷄 豬,retrospective unverified; not a real-time trial
+MM09,scenario_last45,2026290,鼠 虎 龍 蛇 狗 豬,1 2 0,"[] [] ['牛', '兔', '馬']",True True False,2,鼠 龍 豬,retrospective unverified; not a real-time trial
+MM09,scenario_last45,2026291,虎 蛇 鷄 豬,1 1 0,"[] ['狗'] ['牛', '兔', '馬']",True False False,1,鷄 豬,retrospective unverified; not a real-time trial
+MM09,scenario_last45,2026292,牛 兔 龍 猴 鷄,0 0 2,"['虎'] ['蛇', '狗'] ['馬']",False False False,0,龍 猴 鷄,retrospective unverified; not a real-time trial
+MM09,scenario_last45,2026293,蛇 馬 羊 鷄 狗,0 2 1,"['虎'] [] ['牛', '兔']",False True False,1,羊 鷄,retrospective unverified; not a real-time trial
+MM09,scenario_last45,2026294,鼠 虎 龍 蛇 鷄,1 1 0,"[] ['狗'] ['牛', '兔', '馬']",True False False,1,鼠 龍 鷄,retrospective unverified; not a real-time trial
+MM09,scenario_last45,2026295,虎 兔 馬 猴 鷄 狗,1 1 2,[] ['蛇'] ['牛'],True False False,1,猴 鷄,retrospective unverified; not a real-time trial
+MM09,scenario_last45,2026296,鼠 龍 蛇 狗,0 2 0,"['虎'] [] ['牛', '兔', '馬']",False True False,1,鼠 龍,retrospective unverified; not a real-time trial
+MM09,scenario_last45,2026297,兔 龍 蛇 馬 狗,0 2 2,['虎'] [] ['牛'],False True False,1,龍,retrospective unverified; not a real-time trial
+MM09,scenario_last45,2026298,鼠 兔 馬 羊 鷄,0 0 2,"['虎'] ['蛇', '狗'] ['牛']",False False False,0,鼠 羊 鷄,retrospective unverified; not a real-time trial
+MM09,scenario_last45,2026299,鼠 牛 虎 兔 羊 豬,1 0 2,"[] ['蛇', '狗'] ['馬']",True False False,1,鼠 羊 豬,retrospective unverified; not a real-time trial
+MM09,scenario_last45,2026300,牛 虎 馬 猴,1 0 2,"[] ['蛇', '狗'] ['兔']",True False False,1,猴,retrospective unverified; not a real-time trial
+MM09,scenario_last45,2026301,鼠 虎 龍 蛇 猴,1 1 0,"[] ['狗'] ['牛', '兔', '馬']",True False False,1,鼠 龍 猴,retrospective unverified; not a real-time trial
+MM09,scenario_last45,2026302,蛇 馬 羊 猴 鷄,0 1 1,"['虎'] ['狗'] ['牛', '兔']",False False False,0,羊 猴 鷄,retrospective unverified; not a real-time trial
+MM09,scenario_last45,2026303,兔 龍 蛇 馬 豬,0 1 2,['虎'] ['狗'] ['牛'],False False False,0,龍 豬,retrospective unverified; not a real-time trial
+MM09,scenario_last45,2026304,鼠 馬 羊 猴 鷄,0 0 1,"['虎'] ['蛇', '狗'] ['牛', '兔']",False False False,0,鼠 羊 猴 鷄,retrospective unverified; not a real-time trial
+MM09,scenario_last45,2026305,鼠 牛 虎 兔 馬 豬,1 0 3,"[] ['蛇', '狗'] []",True False True,2,鼠 豬,retrospective unverified; not a real-time trial
+MM09,scenario_last45,2026306,兔 龍 蛇 馬 狗 豬,0 2 2,['虎'] [] ['牛'],False True False,1,龍 豬,retrospective unverified; not a real-time trial
+MM09,scenario_last45,2026307,龍 蛇 馬 羊 狗,0 2 1,"['虎'] [] ['牛', '兔']",False True False,1,龍 羊,retrospective unverified; not a real-time trial
+MM09,scenario_last45,2026308,牛 兔 馬 豬,0 0 3,"['虎'] ['蛇', '狗'] []",False False True,1,豬,retrospective unverified; not a real-time trial
+MM09,scenario_last45,2026309,牛 兔 龍 蛇 鷄,0 1 2,['虎'] ['狗'] ['馬'],False False False,0,龍 鷄,retrospective unverified; not a real-time trial
+MM09,scenario_last45,2026310,兔 蛇 馬 猴 鷄 豬,0 1 2,['虎'] ['狗'] ['牛'],False False False,0,猴 鷄 豬,retrospective unverified; not a real-time trial
+MM09,scenario_last45,2026311,鼠 兔 蛇 馬 豬,0 1 2,['虎'] ['狗'] ['牛'],False False False,0,鼠 豬,retrospective unverified; not a real-time trial
+MM09,scenario_last45,2026312,鼠 兔 龍 鷄 豬,0 0 1,"['虎'] ['蛇', '狗'] ['牛', '馬']",False False False,0,鼠 龍 鷄 豬,retrospective unverified; not a real-time trial
+MM09,scenario_last45,2026313,鼠 龍 狗 豬,0 1 0,"['虎'] ['蛇'] ['牛', '兔', '馬']",False False False,0,鼠 龍 豬,retrospective unverified; not a real-time trial
+MM09,scenario_last45,2026314,蛇 馬 鷄 狗 豬,0 2 1,"['虎'] [] ['牛', '兔']",False True False,1,鷄 豬,retrospective unverified; not a real-time trial
+MM09,scenario_last45,2026315,牛 龍 馬 鷄 狗,0 1 2,['虎'] ['蛇'] ['兔'],False False False,0,龍 鷄,retrospective unverified; not a real-time trial
+MM09,scenario_last45,2026316,兔 蛇 馬 鷄 狗,0 2 2,['虎'] [] ['牛'],False True False,1,鷄,retrospective unverified; not a real-time trial
+MM09,scenario_last45,2026317,鼠 牛 馬 羊 鷄,0 0 2,"['虎'] ['蛇', '狗'] ['兔']",False False False,0,鼠 羊 鷄,retrospective unverified; not a real-time trial
+MM09,scenario_last45,2026318,蛇 馬 羊 鷄 狗,0 2 1,"['虎'] [] ['牛', '兔']",False True False,1,羊 鷄,retrospective unverified; not a real-time trial
+MM09,scenario_last45,2026319,牛 龍 馬 狗,0 1 2,['虎'] ['蛇'] ['兔'],False False False,0,龍,retrospective unverified; not a real-time trial
+MM09,scenario_last45,2026320,虎 蛇 羊 鷄 豬,1 1 0,"[] ['狗'] ['牛', '兔', '馬']",True False False,1,羊 鷄 豬,retrospective unverified; not a real-time trial
+MM09,scenario_last45,2026321,龍 馬 猴 狗 豬,0 1 1,"['虎'] ['蛇'] ['牛', '兔']",False False False,0,龍 猴 豬,retrospective unverified; not a real-time trial
+MM09,scenario_last45,2026322,鼠 牛 虎 猴 豬,1 0 1,"[] ['蛇', '狗'] ['兔', '馬']",True False False,1,鼠 猴 豬,retrospective unverified; not a real-time trial
+MM09,scenario_last45,2026323,虎 龍 蛇 狗 豬,1 2 0,"[] [] ['牛', '兔', '馬']",True True False,2,龍 豬,retrospective unverified; not a real-time trial
+MM09,scenario_last45,2026324,鼠 兔 蛇 羊 鷄 狗,0 2 1,"['虎'] [] ['牛', '馬']",False True False,1,鼠 羊 鷄,retrospective unverified; not a real-time trial
+MM09,scenario_last45,2026325,虎 龍 馬 鷄,1 0 1,"[] ['蛇', '狗'] ['牛', '兔']",True False False,1,龍 鷄,retrospective unverified; not a real-time trial
+MM09,scenario_last45,2026326,虎 兔 羊 猴 鷄 狗,1 1 1,"[] ['蛇'] ['牛', '馬']",True False False,1,羊 猴 鷄,retrospective unverified; not a real-time trial
+MM09,scenario_last45,2026327,鼠 虎 馬 羊 鷄 狗,1 1 1,"[] ['蛇'] ['牛', '兔']",True False False,1,鼠 羊 鷄,retrospective unverified; not a real-time trial
+MM09,scenario_last45,2026328,鼠 虎 龍 羊 猴 狗,1 1 0,"[] ['蛇'] ['牛', '兔', '馬']",True False False,1,鼠 龍 羊 猴,retrospective unverified; not a real-time trial
+MM09,scenario_last45,2026329,鼠 牛 兔 鷄 狗,0 1 2,['虎'] ['蛇'] ['馬'],False False False,0,鼠 鷄,retrospective unverified; not a real-time trial
+MM09,scenario_last45,2026330,牛 馬 猴 鷄 豬,0 0 2,"['虎'] ['蛇', '狗'] ['兔']",False False False,0,猴 鷄 豬,retrospective unverified; not a real-time trial
+MM09,scenario_last45,2026331,牛 兔 龍 蛇 猴,0 1 2,['虎'] ['狗'] ['馬'],False False False,0,龍 猴,retrospective unverified; not a real-time trial
+MM09,scenario_last45,2026332,鼠 牛 兔 猴 鷄 狗,0 1 2,['虎'] ['蛇'] ['馬'],False False False,0,鼠 猴 鷄,retrospective unverified; not a real-time trial
+MM09,scenario_last45,2026333,鼠 牛 龍 馬 狗 豬,0 1 2,['虎'] ['蛇'] ['兔'],False False False,0,鼠 龍 豬,retrospective unverified; not a real-time trial
+MM09,scenario_last45,2026334,虎 兔 蛇 狗 豬,1 2 1,"[] [] ['牛', '馬']",True True False,2,豬,retrospective unverified; not a real-time trial
+MM09,strict_before_today_dated_last45,2026241,牛 虎 龍 狗,1 1 1,"[] ['蛇'] ['兔', '馬']",True False False,1,龍,retrospective unverified; not a real-time trial
+MM09,strict_before_today_dated_last45,2026242,鼠 虎 馬 猴 鷄 豬,1 0 1,"[] ['蛇', '狗'] ['牛', '兔']",True False False,1,鼠 猴 鷄 豬,retrospective unverified; not a real-time trial
+MM09,strict_before_today_dated_last45,2026243,牛 虎 羊 鷄 狗,1 1 1,"[] ['蛇'] ['兔', '馬']",True False False,1,羊 鷄,retrospective unverified; not a real-time trial
+MM09,strict_before_today_dated_last45,2026244,虎 兔 龍 蛇 狗,1 2 1,"[] [] ['牛', '馬']",True True False,2,龍,retrospective unverified; not a real-time trial
+MM09,strict_before_today_dated_last45,2026245,蛇 馬 猴 鷄,0 1 1,"['虎'] ['狗'] ['牛', '兔']",False False False,0,猴 鷄,retrospective unverified; not a real-time trial
+MM09,strict_before_today_dated_last45,2026246,鼠 馬 羊 鷄 豬,0 0 1,"['虎'] ['蛇', '狗'] ['牛', '兔']",False False False,0,鼠 羊 鷄 豬,retrospective unverified; not a real-time trial
+MM09,strict_before_today_dated_last45,2026247,鼠 虎 兔 龍 鷄 狗,1 1 1,"[] ['蛇'] ['牛', '馬']",True False False,1,鼠 龍 鷄,retrospective unverified; not a real-time trial
+MM09,strict_before_today_dated_last45,2026248,鼠 龍 蛇 馬,0 1 1,"['虎'] ['狗'] ['牛', '兔']",False False False,0,鼠 龍,retrospective unverified; not a real-time trial
+MM09,strict_before_today_dated_last45,2026249,虎 蛇 馬 羊 鷄,1 1 1,"[] ['狗'] ['牛', '兔']",True False False,1,羊 鷄,retrospective unverified; not a real-time trial
+MM09,strict_before_today_dated_last45,2026250,牛 虎 龍 馬 猴 鷄,1 0 2,"[] ['蛇', '狗'] ['兔']",True False False,1,龍 猴 鷄,retrospective unverified; not a real-time trial
+MM09,strict_before_today_dated_last45,2026251,牛 馬 猴 狗 豬,0 1 2,['虎'] ['蛇'] ['兔'],False False False,0,猴 豬,retrospective unverified; not a real-time trial
+MM09,strict_before_today_dated_last45,2026252,鼠 牛 虎 馬 羊 狗,1 1 2,[] ['蛇'] ['兔'],True False False,1,鼠 羊,retrospective unverified; not a real-time trial
+MM09,strict_before_today_dated_last45,2026253,虎 兔 龍 馬 猴,1 0 2,"[] ['蛇', '狗'] ['牛']",True False False,1,龍 猴,retrospective unverified; not a real-time trial
+MM09,strict_before_today_dated_last45,2026254,牛 兔 蛇 猴 鷄 豬,0 1 2,['虎'] ['狗'] ['馬'],False False False,0,猴 鷄 豬,retrospective unverified; not a real-time trial
+MM09,strict_before_today_dated_last45,2026255,牛 龍 羊 猴 鷄,0 0 1,"['虎'] ['蛇', '狗'] ['兔', '馬']",False False False,0,龍 羊 猴 鷄,retrospective unverified; not a real-time trial
+MM09,strict_before_today_dated_last45,2026256,鼠 兔 龍 馬 狗,0 1 2,['虎'] ['蛇'] ['牛'],False False False,0,鼠 龍,retrospective unverified; not a real-time trial
+MM09,strict_before_today_dated_last45,2026257,龍 猴 鷄 狗 豬,0 1 0,"['虎'] ['蛇'] ['牛', '兔', '馬']",False False False,0,龍 猴 鷄 豬,retrospective unverified; not a real-time trial
+MM09,strict_before_today_dated_last45,2026258,鼠 虎 龍 猴 狗,1 1 0,"[] ['蛇'] ['牛', '兔', '馬']",True False False,1,鼠 龍 猴,retrospective unverified; not a real-time trial
+MM09,strict_before_today_dated_last45,2026259,鼠 牛 馬 羊 狗,0 1 2,['虎'] ['蛇'] ['兔'],False False False,0,鼠 羊,retrospective unverified; not a real-time trial
+MM09,strict_before_today_dated_last45,2026260,牛 蛇 馬 羊 豬,0 1 2,['虎'] ['狗'] ['兔'],False False False,0,羊 豬,retrospective unverified; not a real-time trial
+MM09,strict_before_today_dated_last45,2026261,鼠 牛 虎 馬 猴 鷄,1 0 2,"[] ['蛇', '狗'] ['兔']",True False False,1,鼠 猴 鷄,retrospective unverified; not a real-time trial
+MM09,strict_before_today_dated_last45,2026262,鼠 蛇 羊 猴 鷄 狗,0 2 0,"['虎'] [] ['牛', '兔', '馬']",False True False,1,鼠 羊 猴 鷄,retrospective unverified; not a real-time trial
+MM09,strict_before_today_dated_last45,2026263,兔 龍 蛇 馬 羊 豬,0 1 2,['虎'] ['狗'] ['牛'],False False False,0,龍 羊 豬,retrospective unverified; not a real-time trial
+MM09,strict_before_today_dated_last45,2026264,鼠 牛 羊 鷄 豬,0 0 1,"['虎'] ['蛇', '狗'] ['兔', '馬']",False False False,0,鼠 羊 鷄 豬,retrospective unverified; not a real-time trial
+MM09,strict_before_today_dated_last45,2026265,虎 兔 蛇 猴 鷄 豬,1 1 1,"[] ['狗'] ['牛', '馬']",True False False,1,猴 鷄 豬,retrospective unverified; not a real-time trial
+MM09,strict_before_today_dated_last45,2026266,牛 虎 蛇 馬 狗,1 2 2,[] [] ['兔'],True True False,2,,retrospective unverified; not a real-time trial
+MM09,strict_before_today_dated_last45,2026267,虎 兔 馬 鷄 狗 豬,1 1 2,[] ['蛇'] ['牛'],True False False,1,鷄 豬,retrospective unverified; not a real-time trial
+MM09,strict_before_today_dated_last45,2026268,鼠 羊 猴 鷄 狗,0 1 0,"['虎'] ['蛇'] ['牛', '兔', '馬']",False False False,0,鼠 羊 猴 鷄,retrospective unverified; not a real-time trial
+MM09,strict_before_today_dated_last45,2026269,鼠 虎 兔 蛇 羊,1 1 1,"[] ['狗'] ['牛', '馬']",True False False,1,鼠 羊,retrospective unverified; not a real-time trial
+MM09,strict_before_today_dated_last45,2026270,牛 虎 龍 羊 鷄 豬,1 0 1,"[] ['蛇', '狗'] ['兔', '馬']",True False False,1,龍 羊 鷄 豬,retrospective unverified; not a real-time trial
+MM09,strict_before_today_dated_last45,2026271,鼠 虎 蛇 馬 鷄 豬,1 1 1,"[] ['狗'] ['牛', '兔']",True False False,1,鼠 鷄 豬,retrospective unverified; not a real-time trial
+MM09,strict_before_today_dated_last45,2026272,鼠 牛 兔 龍 羊 豬,0 0 2,"['虎'] ['蛇', '狗'] ['馬']",False False False,0,鼠 龍 羊 豬,retrospective unverified; not a real-time trial
+MM09,strict_before_today_dated_last45,2026273,牛 虎 兔 龍 馬,1 0 3,"[] ['蛇', '狗'] []",True False True,2,龍,retrospective unverified; not a real-time trial
+MM09,strict_before_today_dated_last45,2026274,虎 兔 龍 羊 豬,1 0 1,"[] ['蛇', '狗'] ['牛', '馬']",True False False,1,龍 羊 豬,retrospective unverified; not a real-time trial
+MM09,strict_before_today_dated_last45,2026275,鼠 牛 兔 蛇 馬 猴,0 1 3,['虎'] ['狗'] [],False False True,1,鼠 猴,retrospective unverified; not a real-time trial
+MM09,strict_before_today_dated_last45,2026276,虎 兔 蛇 羊 猴 狗,1 2 1,"[] [] ['牛', '馬']",True True False,2,羊 猴,retrospective unverified; not a real-time trial
+MM09,strict_before_today_dated_last45,2026277,鼠 虎 蛇 馬 猴 豬,1 1 1,"[] ['狗'] ['牛', '兔']",True False False,1,鼠 猴 豬,retrospective unverified; not a real-time trial
+MM09,strict_before_today_dated_last45,2026278,牛 虎 兔 馬 羊 豬,1 0 3,"[] ['蛇', '狗'] []",True False True,2,羊 豬,retrospective unverified; not a real-time trial
+MM09,strict_before_today_dated_last45,2026279,牛 虎 蛇 猴 豬,1 1 1,"[] ['狗'] ['兔', '馬']",True False False,1,猴 豬,retrospective unverified; not a real-time trial
+MM09,strict_before_today_dated_last45,2026280,虎 兔 龍 蛇 馬,1 1 2,[] ['狗'] ['牛'],True False False,1,龍,retrospective unverified; not a real-time trial
+MM09,strict_before_today_dated_last45,2026281,鼠 蛇 羊 鷄 狗 豬,0 2 0,"['虎'] [] ['牛', '兔', '馬']",False True False,1,鼠 羊 鷄 豬,retrospective unverified; not a real-time trial
+MM09,strict_before_today_dated_last45,2026282,虎 龍 馬 鷄 豬,1 0 1,"[] ['蛇', '狗'] ['牛', '兔']",True False False,1,龍 鷄 豬,retrospective unverified; not a real-time trial
+MM09,strict_before_today_dated_last45,2026283,牛 龍 馬 猴 狗 豬,0 1 2,['虎'] ['蛇'] ['兔'],False False False,0,龍 猴 豬,retrospective unverified; not a real-time trial
+MM09,strict_before_today_dated_last45,2026284,牛 兔 龍 羊 猴 鷄,0 0 2,"['虎'] ['蛇', '狗'] ['馬']",False False False,0,龍 羊 猴 鷄,retrospective unverified; not a real-time trial
+MM09,strict_before_today_dated_last45,2026285,鼠 兔 龍 鷄 狗 豬,0 1 1,"['虎'] ['蛇'] ['牛', '馬']",False False False,0,鼠 龍 鷄 豬,retrospective unverified; not a real-time trial
