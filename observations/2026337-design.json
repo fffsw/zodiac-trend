@@ -1,0 +1,111 @@
+{
+  "status": "PUBLISHED_337_OVERLAP5",
+  "target": 2026337,
+  "input_period": 2026336,
+  "proposal_id": "JJ337-BALANCE-OVERLAP-01",
+  "single": "龍",
+  "pair": [
+    "蛇",
+    "鼠"
+  ],
+  "triple": [
+    "蛇",
+    "兔",
+    "豬"
+  ],
+  "slot_count": 6,
+  "unique_formal_sign_count": 5,
+  "reserves": [],
+  "overlap": {
+    "shared_zodiac": "蛇",
+    "between": [
+      "pair",
+      "triple"
+    ],
+    "single_is_separate": true
+  },
+  "selection_method": {
+    "profile_windows": [
+      35,
+      40,
+      45
+    ],
+    "expected_uniform_model": "P(a k-number zodiac appears in six draws)=1-C(49-k,6)/C(49,6); descriptive baseline only. Rank all 12 by sum of squared deviations of observed period appearance counts from ideal expectations over overlapping 35/40/45 windows. Ties use canonical zodiac order. Pick five lowest scores; assign lowest-score sign to single; second to shared pair/triple position; third to pair-only; fourth and fifth to triple-only.",
+    "score_order": [
+      {
+        "zodiac": "龍",
+        "score": 0.9132436459570896
+      },
+      {
+        "zodiac": "蛇",
+        "score": 1.7044422715683019
+      },
+      {
+        "zodiac": "鼠",
+        "score": 3.301508480105374
+      },
+      {
+        "zodiac": "兔",
+        "score": 3.301508480105374
+      },
+      {
+        "zodiac": "豬",
+        "score": 5.211776750225625
+      },
+      {
+        "zodiac": "牛",
+        "score": 13.27864605113747
+      },
+      {
+        "zodiac": "虎",
+        "score": 28.136713977660524
+      },
+      {
+        "zodiac": "馬",
+        "score": 44.83718072863382
+      },
+      {
+        "zodiac": "羊",
+        "score": 49.69624879991505
+      },
+      {
+        "zodiac": "猴",
+        "score": 66.32674965890804
+      },
+      {
+        "zodiac": "狗",
+        "score": 74.64166970648309
+      },
+      {
+        "zodiac": "鷄",
+        "score": 86.06336919108729
+      }
+    ],
+    "not_prediction": "Overlapping windows are not independent, history/source are unverified, score is not a probability or skill measure, and all 12 zodiac identities remain possible."
+  },
+  "ideal_model": {
+    "scope": "hypothetical independent uniform selection of 6 distinct numbers from 1..49; current project zodiac mapping. Not actual odds or predictive advantage.",
+    "denominator": 13983816,
+    "complete_columns_0_to_3": [
+      6298272,
+      6666608,
+      981560,
+      37376
+    ],
+    "complete_percent_0_to_3": [
+      45.03972306271764,
+      47.673739414191374,
+      7.019257118371695,
+      0.26728040471928405
+    ],
+    "individual_slot_completion_percent": {
+      "single": 41.753667239328664,
+      "pair": 15.661561908423277,
+      "triple": 5.098865717340676
+    },
+    "shared_missing_mechanism": "If the shared sign 蛇 is absent, both the 二肖 and 三肖 columns are necessarily incomplete."
+  },
+  "input_disclosure": "336 was user-provided; date, official source, mapping and predraw status are not authenticated.",
+  "publication_authorized": true,
+  "target_337_result_queried_or_used": false
+}

@@ -1,0 +1,67 @@
+{
+  "period": 2026336,
+  "input_scope": "user-provided; 336 latest per user; date/source/timing unverified",
+  "first_six_numbers": [
+    33,
+    25,
+    17,
+    42,
+    7,
+    46
+  ],
+  "first_six_zodiacs": [
+    "狗",
+    "馬",
+    "虎",
+    "牛",
+    "鼠",
+    "鷄"
+  ],
+  "seventh_separate": {
+    "number": 2,
+    "zodiac": "蛇"
+  },
+  "previous_published_plan": {
+    "single": "蛇",
+    "pair": [
+      "狗",
+      "鷄"
+    ],
+    "triple": [
+      "兔",
+      "虎",
+      "羊"
+    ],
+    "reserves": []
+  },
+  "settlement": {
+    "single": {
+      "hit": [],
+      "missing": [
+        "蛇"
+      ],
+      "complete": false
+    },
+    "pair": {
+      "hit": [
+        "狗",
+        "鷄"
+      ],
+      "missing": [],
+      "complete": true
+    },
+    "triple": {
+      "hit": [
+        "虎"
+      ],
+      "missing": [
+        "兔",
+        "羊"
+      ],
+      "complete": false
+    },
+    "complete_columns": 1
+  },
+  "seventh_not_counted_for_main_six": true,
+  "target_337_result_queried_or_used": false
+}
