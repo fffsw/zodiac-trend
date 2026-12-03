@@ -1,0 +1,110 @@
+{
+  "period": 2026337,
+  "first_six_numbers": [
+    48,
+    3,
+    26,
+    33,
+    25,
+    11
+  ],
+  "first_six_zodiacs": [
+    "羊",
+    "龍",
+    "蛇",
+    "狗",
+    "馬",
+    "猴"
+  ],
+  "seventh_separate": {
+    "number": 2,
+    "zodiac": "蛇"
+  },
+  "source": "User-provided; official source/date/predraw status unverified",
+  "published_337_plan": {
+    "single": "龍",
+    "pair": [
+      "蛇",
+      "鼠"
+    ],
+    "triple": [
+      "蛇",
+      "兔",
+      "豬"
+    ],
+    "reserves": []
+  },
+  "settlement": {
+    "single": {
+      "selected": [
+        "龍"
+      ],
+      "present_in_first_six": [
+        "龍"
+      ],
+      "missing": [],
+      "hit_count": 1,
+      "required_count": 1,
+      "complete": true
+    },
+    "pair": {
+      "selected": [
+        "蛇",
+        "鼠"
+      ],
+      "present_in_first_six": [
+        "蛇"
+      ],
+      "missing": [
+        "鼠"
+      ],
+      "hit_count": 1,
+      "required_count": 2,
+      "complete": false
+    },
+    "triple": {
+      "selected": [
+        "蛇",
+        "兔",
+        "豬"
+      ],
+      "present_in_first_six": [
+        "蛇"
+      ],
+      "missing": [
+        "兔",
+        "豬"
+      ],
+      "hit_count": 1,
+      "required_count": 3,
+      "complete": false
+    },
+    "complete_columns": 1,
+    "selected_actual_unique": [
+      "龍",
+      "蛇"
+    ],
+    "selected_absent_unique": [
+      "鼠",
+      "兔",
+      "豬"
+    ],
+    "actual_unselected": [
+      "馬",
+      "羊",
+      "猴",
+      "狗"
+    ],
+    "special_separate_not_counted": true
+  },
+  "first_six_actual_set": [
+    "龍",
+    "蛇",
+    "馬",
+    "羊",
+    "猴",
+    "狗"
+  ],
+  "not_a_verified_predraw_test": true,
+  "next_target_result_used": false
+}

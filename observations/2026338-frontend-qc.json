@@ -1,0 +1,25 @@
+{
+  "status": "PASS_338_GENERATION_FRONTEND_AND_HISTORICAL_SLOT_REGRESSION",
+  "target": 2026338,
+  "input_period": 2026337,
+  "page_sha256": "3c085e9a995fd1045f08a42e6a733eb6f8400d6ed04b96b1a294cbe0e91d0ec0",
+  "stage_root_and_www_copies_match": true,
+  "proposal": "single 兔; pair 龍/鼠; triple 龍/蛇/牛; no reserves",
+  "shared_pair_triple": "龍",
+  "unique_formal_signs": 5,
+  "manual_history_modes": {
+    "2026336": "disjoint6",
+    "2026337": "overlap5",
+    "2026338": "overlap5"
+  },
+  "checks": {
+    "generated_page_contains_338_header_and_correct_shared_note": true,
+    "337_is_marked_user_provided_and_unverified": true,
+    "first_six_and_seventh_are_separate": true,
+    "single_pair_triple_buttons_minimal_dom_test": "PASS_338_BUTTONS",
+    "historical_336_and_337_slot_regression": true
+  },
+  "test_method": "Static output verification plus Node.js execution and minimal DOM simulation; not a full real-browser/device test.",
+  "draw_date_or_official_source_authenticated": false,
+  "338_result_used": false
+}

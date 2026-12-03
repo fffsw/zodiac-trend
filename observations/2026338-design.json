@@ -1,0 +1,530 @@
+{
+  "status": "USER_CONFIRMED_338_OVERLAP5_NOT_OFFICIAL_OR_PREDRAW",
+  "target": 2026338,
+  "input_period": 2026337,
+  "proposal_id": "JJ338-DISJOINT-BLOCK-OVERLAP5-01",
+  "proposal": {
+    "single": "兔",
+    "pair": [
+      "龍",
+      "鼠"
+    ],
+    "triple": [
+      "龍",
+      "蛇",
+      "牛"
+    ],
+    "reserves": [],
+    "universe": [
+      "兔",
+      "龍",
+      "鼠",
+      "蛇",
+      "牛"
+    ],
+    "slot_count": 6,
+    "unique_formal_sign_count": 5,
+    "numbers_by_zodiac": {
+      "兔": [
+        "04",
+        "16",
+        "28",
+        "40"
+      ],
+      "龍": [
+        "03",
+        "15",
+        "27",
+        "39"
+      ],
+      "鼠": [
+        "07",
+        "19",
+        "31",
+        "43"
+      ],
+      "蛇": [
+        "02",
+        "14",
+        "26",
+        "38"
+      ],
+      "牛": [
+        "06",
+        "18",
+        "30",
+        "42"
+      ]
+    }
+  },
+  "overlap": {
+    "shared_zodiac": "龍",
+    "between": [
+      "pair",
+      "triple"
+    ],
+    "single_is_separate": true
+  },
+  "selection_method": {
+    "rule": "All 12 zodiac equally scored by squared deviations in period-presence counts from a hypothetical uniform 49-number draw model within three NON-OVERLAPPING 15-draw blocks over issues 293–337 (45 issue rows). This fixes the prior proposal’s triple-counting of overlapping 35/40/45 windows, but remains descriptive and not predictive. Lowest-score rank gets single; second is one pair/triple shared identity; third pair-only; ranks 4–5 triple-only; ties fixed canonical zodiac order.",
+    "blocks": [
+      [
+        2026293,
+        2026307,
+        15
+      ],
+      [
+        2026308,
+        2026322,
+        15
+      ],
+      [
+        2026323,
+        2026337,
+        15
+      ]
+    ],
+    "ranking": [
+      {
+        "zodiac": "兔",
+        "score": 0.6814858712762878,
+        "blocks": [
+          {
+            "start": 2026293,
+            "end": 2026307,
+            "n": 15,
+            "observed_periods": 7,
+            "expected_ideal_model": 6.263050085899299,
+            "difference": 0.736949914100701
+          },
+          {
+            "start": 2026308,
+            "end": 2026322,
+            "n": 15,
+            "observed_periods": 6,
+            "expected_ideal_model": 6.263050085899299,
+            "difference": -0.263050085899299
+          },
+          {
+            "start": 2026323,
+            "end": 2026337,
+            "n": 15,
+            "observed_periods": 6,
+            "expected_ideal_model": 6.263050085899299,
+            "difference": -0.263050085899299
+          }
+        ]
+      },
+      {
+        "zodiac": "龍",
+        "score": 0.6814858712762878,
+        "blocks": [
+          {
+            "start": 2026293,
+            "end": 2026307,
+            "n": 15,
+            "observed_periods": 7,
+            "expected_ideal_model": 6.263050085899299,
+            "difference": 0.736949914100701
+          },
+          {
+            "start": 2026308,
+            "end": 2026322,
+            "n": 15,
+            "observed_periods": 6,
+            "expected_ideal_model": 6.263050085899299,
+            "difference": -0.263050085899299
+          },
+          {
+            "start": 2026323,
+            "end": 2026337,
+            "n": 15,
+            "observed_periods": 6,
+            "expected_ideal_model": 6.263050085899299,
+            "difference": -0.263050085899299
+          }
+        ]
+      },
+      {
+        "zodiac": "鼠",
+        "score": 5.15538569947769,
+        "blocks": [
+          {
+            "start": 2026293,
+            "end": 2026307,
+            "n": 15,
+            "observed_periods": 7,
+            "expected_ideal_model": 6.263050085899299,
+            "difference": 0.736949914100701
+          },
+          {
+            "start": 2026308,
+            "end": 2026322,
+            "n": 15,
+            "observed_periods": 5,
+            "expected_ideal_model": 6.263050085899299,
+            "difference": -1.263050085899299
+          },
+          {
+            "start": 2026323,
+            "end": 2026337,
+            "n": 15,
+            "observed_periods": 8,
+            "expected_ideal_model": 6.263050085899299,
+            "difference": 1.736949914100701
+          }
+        ]
+      },
+      {
+        "zodiac": "蛇",
+        "score": 9.629285527679093,
+        "blocks": [
+          {
+            "start": 2026293,
+            "end": 2026307,
+            "n": 15,
+            "observed_periods": 9,
+            "expected_ideal_model": 6.263050085899299,
+            "difference": 2.736949914100701
+          },
+          {
+            "start": 2026308,
+            "end": 2026322,
+            "n": 15,
+            "observed_periods": 7,
+            "expected_ideal_model": 6.263050085899299,
+            "difference": 0.736949914100701
+          },
+          {
+            "start": 2026323,
+            "end": 2026337,
+            "n": 15,
+            "observed_periods": 5,
+            "expected_ideal_model": 6.263050085899299,
+            "difference": -1.263050085899299
+          }
+        ]
+      },
+      {
+        "zodiac": "牛",
+        "score": 10.785886558470681,
+        "blocks": [
+          {
+            "start": 2026293,
+            "end": 2026307,
+            "n": 15,
+            "observed_periods": 3,
+            "expected_ideal_model": 6.263050085899299,
+            "difference": -3.263050085899299
+          },
+          {
+            "start": 2026308,
+            "end": 2026322,
+            "n": 15,
+            "observed_periods": 6,
+            "expected_ideal_model": 6.263050085899299,
+            "difference": -0.263050085899299
+          },
+          {
+            "start": 2026323,
+            "end": 2026337,
+            "n": 15,
+            "observed_periods": 6,
+            "expected_ideal_model": 6.263050085899299,
+            "difference": -0.263050085899299
+          }
+        ]
+      },
+      {
+        "zodiac": "羊",
+        "score": 10.785886558470681,
+        "blocks": [
+          {
+            "start": 2026293,
+            "end": 2026307,
+            "n": 15,
+            "observed_periods": 6,
+            "expected_ideal_model": 6.263050085899299,
+            "difference": -0.263050085899299
+          },
+          {
+            "start": 2026308,
+            "end": 2026322,
+            "n": 15,
+            "observed_periods": 3,
+            "expected_ideal_model": 6.263050085899299,
+            "difference": -3.263050085899299
+          },
+          {
+            "start": 2026323,
+            "end": 2026337,
+            "n": 15,
+            "observed_periods": 6,
+            "expected_ideal_model": 6.263050085899299,
+            "difference": -0.263050085899299
+          }
+        ]
+      },
+      {
+        "zodiac": "猴",
+        "score": 12.311986730269279,
+        "blocks": [
+          {
+            "start": 2026293,
+            "end": 2026307,
+            "n": 15,
+            "observed_periods": 5,
+            "expected_ideal_model": 6.263050085899299,
+            "difference": -1.263050085899299
+          },
+          {
+            "start": 2026308,
+            "end": 2026322,
+            "n": 15,
+            "observed_periods": 3,
+            "expected_ideal_model": 6.263050085899299,
+            "difference": -3.263050085899299
+          },
+          {
+            "start": 2026323,
+            "end": 2026337,
+            "n": 15,
+            "observed_periods": 6,
+            "expected_ideal_model": 6.263050085899299,
+            "difference": -0.263050085899299
+          }
+        ]
+      },
+      {
+        "zodiac": "鷄",
+        "score": 15.050985012283299,
+        "blocks": [
+          {
+            "start": 2026293,
+            "end": 2026307,
+            "n": 15,
+            "observed_periods": 6,
+            "expected_ideal_model": 6.263050085899299,
+            "difference": -0.263050085899299
+          },
+          {
+            "start": 2026308,
+            "end": 2026322,
+            "n": 15,
+            "observed_periods": 9,
+            "expected_ideal_model": 6.263050085899299,
+            "difference": 2.736949914100701
+          },
+          {
+            "start": 2026323,
+            "end": 2026337,
+            "n": 15,
+            "observed_periods": 9,
+            "expected_ideal_model": 6.263050085899299,
+            "difference": 2.736949914100701
+          }
+        ]
+      },
+      {
+        "zodiac": "豬",
+        "score": 17.733686214873487,
+        "blocks": [
+          {
+            "start": 2026293,
+            "end": 2026307,
+            "n": 15,
+            "observed_periods": 4,
+            "expected_ideal_model": 6.263050085899299,
+            "difference": -2.263050085899299
+          },
+          {
+            "start": 2026308,
+            "end": 2026322,
+            "n": 15,
+            "observed_periods": 9,
+            "expected_ideal_model": 6.263050085899299,
+            "difference": 2.736949914100701
+          },
+          {
+            "start": 2026323,
+            "end": 2026337,
+            "n": 15,
+            "observed_periods": 4,
+            "expected_ideal_model": 6.263050085899299,
+            "difference": -2.263050085899299
+          }
+        ]
+      },
+      {
+        "zodiac": "虎",
+        "score": 21.259786386672083,
+        "blocks": [
+          {
+            "start": 2026293,
+            "end": 2026307,
+            "n": 15,
+            "observed_periods": 6,
+            "expected_ideal_model": 6.263050085899299,
+            "difference": -0.263050085899299
+          },
+          {
+            "start": 2026308,
+            "end": 2026322,
+            "n": 15,
+            "observed_periods": 2,
+            "expected_ideal_model": 6.263050085899299,
+            "difference": -4.263050085899299
+          },
+          {
+            "start": 2026323,
+            "end": 2026337,
+            "n": 15,
+            "observed_periods": 8,
+            "expected_ideal_model": 6.263050085899299,
+            "difference": 1.736949914100701
+          }
+        ]
+      },
+      {
+        "zodiac": "馬",
+        "score": 21.413771379447688,
+        "blocks": [
+          {
+            "start": 2026293,
+            "end": 2026307,
+            "n": 15,
+            "observed_periods": 11,
+            "expected_ideal_model": 7.427976741112727,
+            "difference": 3.572023258887273
+          },
+          {
+            "start": 2026308,
+            "end": 2026322,
+            "n": 15,
+            "observed_periods": 10,
+            "expected_ideal_model": 7.427976741112727,
+            "difference": 2.572023258887273
+          },
+          {
+            "start": 2026323,
+            "end": 2026337,
+            "n": 15,
+            "observed_periods": 6,
+            "expected_ideal_model": 7.427976741112727,
+            "difference": -1.4279767411127269
+          }
+        ]
+      },
+      {
+        "zodiac": "狗",
+        "score": 33.5248848404847,
+        "blocks": [
+          {
+            "start": 2026293,
+            "end": 2026307,
+            "n": 15,
+            "observed_periods": 6,
+            "expected_ideal_model": 6.263050085899299,
+            "difference": -0.263050085899299
+          },
+          {
+            "start": 2026308,
+            "end": 2026322,
+            "n": 15,
+            "observed_periods": 7,
+            "expected_ideal_model": 6.263050085899299,
+            "difference": 0.736949914100701
+          },
+          {
+            "start": 2026323,
+            "end": 2026337,
+            "n": 15,
+            "observed_periods": 12,
+            "expected_ideal_model": 6.263050085899299,
+            "difference": 5.736949914100701
+          }
+        ]
+      }
+    ],
+    "role_assignment": "Rank 1 to single; rank 2 shared by pair and triple; rank 3 pair-only; ranks 4 and 5 fill triple-only slots; no reserve.",
+    "descriptive_only": true,
+    "prediction_or_probability_claim": false
+  },
+  "review_337": {
+    "first_six_numbers": [
+      48,
+      3,
+      26,
+      33,
+      25,
+      11
+    ],
+    "first_six_zodiacs": [
+      "羊",
+      "龍",
+      "蛇",
+      "狗",
+      "馬",
+      "猴"
+    ],
+    "seventh_separate": {
+      "number": 2,
+      "zodiac": "蛇"
+    },
+    "published_plan": {
+      "single": "龍",
+      "pair": [
+        "蛇",
+        "鼠"
+      ],
+      "triple": [
+        "蛇",
+        "兔",
+        "豬"
+      ],
+      "reserves": []
+    },
+    "complete_columns": 1,
+    "pair_hit": [
+      "蛇"
+    ],
+    "pair_missing": [
+      "鼠"
+    ],
+    "triple_hit": [
+      "蛇"
+    ],
+    "triple_missing": [
+      "兔",
+      "豬"
+    ],
+    "special_counted_in_first_six": false
+  },
+  "input_disclosure": {
+    "source_kind": "user_provided",
+    "draw_date": null,
+    "official_source_authenticated": false,
+    "zodiac_mapping_authenticated": false,
+    "predraw_plan_status_authenticated": false,
+    "scope": "The first six are used for settlement; the seventh listed ball is recorded separately.",
+    "338_result_queried_or_used": false
+  },
+  "ideal_model": {
+    "assumption": "Six distinct numbers uniformly drawn without replacement from 1..49; current project zodiac map. Not verified real-world odds, profit or predictive edge.",
+    "denominator": 13983816,
+    "complete_column_counts_0_to_3": [
+      6298272,
+      6666608,
+      981560,
+      37376
+    ],
+    "complete_column_percent_0_to_3": [
+      45.03972306271764,
+      47.673739414191374,
+      7.019257118371695,
+      0.26728040471928405
+    ]
+  },
+  "publication_authorized": true,
+  "limitations": "Historical data have mixed provenance; scores are descriptive, not prediction skill or real-world probability. All zodiac identities remain possible; no hit or profit guarantee."
+}
