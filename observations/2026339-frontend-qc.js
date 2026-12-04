@@ -64,5 +64,6 @@ const report={
   restored_special_display:{number_markers:'green',zodiac_markers:'green',period_2026337:'02 / 蛇',period_2026338:'42 / 牛'},
   omission_seventh_ball_clears:q('OMN[42][ALL.length-1]===0&&OMZ[2][ALL.length-1]===0'),
   chart_discloses_seven_ball_counting:html.includes('七球均计入'),
+  bottom_extra_note_removed:!html.includes('class="entnote"'),
 };
 process.stdout.write(JSON.stringify(report,null,2)+'\n');

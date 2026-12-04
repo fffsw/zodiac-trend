@@ -162,6 +162,7 @@ def main():
     assert "class=\"zch sp\" title=\"特码生肖\"" in chart
     assert ".dn.sp{background:#16a34a}" in chart and ".zch.sp{background:#16a34a}" in chart
     assert "class=\"spc\"" in chart and "class=\"zsp\"" in chart
+    assert '<div class="entnote">' not in chart, "removed extra bottom note has reappeared"
     assert "339覆盖型·六肖含替补·无摇号" in chart
 
     # Historical proposal remains visibly distinct and has its own original materials.
