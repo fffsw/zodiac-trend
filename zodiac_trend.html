@@ -43,11 +43,13 @@ td.per span{display:block;font-size:9px;color:#9aa2b5;font-weight:400;line-heigh
 /* 号码格 */
 td.n{height:26px;width:30px;padding:0}
 .dn{display:flex;width:22px;height:22px;margin:0 auto;border-radius:50%;background:#e60012;color:#fff;font-size:11px;font-weight:700;align-items:center;justify-content:center;letter-spacing:-.6px}
+.dn.sp{background:#16a34a}
 .omv{font-size:11px;color:#a6adbd;letter-spacing:-.5px}
 /* 生肖格 */
 td.z{height:30px;width:64px;padding:0}
 .zc{display:flex;align-items:center;justify-content:center;gap:2px}
 .zch{display:flex;width:22px;height:22px;border-radius:50%;background:#e60012;color:#fff;font-size:12px;font-weight:700;align-items:center;justify-content:center;line-height:1}
+.zch.sp{background:#16a34a}
 .mult{font-size:10px;color:#e60012;font-weight:700;line-height:1}
 /* 指标区 sticky */
 td.sti{position:sticky;background:#fff;z-index:3;font-size:12px;color:#333}
@@ -61,6 +63,8 @@ th.perh{left:auto!important}
 td.per{position:static;left:auto}
 .i1,.i2,.i3,.i4{right:auto!important}
 th.sti.i1,th.sti.i2,th.sti.i3,th.sti.i4{top:0;height:64px!important;display:table-cell}
+.spc{display:inline-flex;width:22px;height:22px;border-radius:50%;background:#16a34a;color:#fff;font-size:11px;font-weight:700;align-items:center;justify-content:center}
+.zsp{font-weight:700}
 /* tfoot */
 tfoot td{background:#fafbfd;height:26px;color:#555;font-size:11px}
 tfoot td.per{background:#f4f6fa}
@@ -126,10 +130,11 @@ footer{color:#8a92a6;font-size:11px;margin-top:12px;border-top:1px solid #dde1ea
 </header>
 <div class="legend">
   <b>图例:</b>
-  <span class="dot" style="background:#e60012">05</span>=七球中开出号码
-  &nbsp;·&nbsp; <b>生肖视图</b>:每个同肖格显示该期所有对应号码(×n=同肖球数)，七球同权
-  &nbsp;·&nbsp; 灰色数字=连续多少期该号码/生肖身份未出，七球任一位置开出即清零
-  &nbsp;·&nbsp; 指标区=七球和值 / 奇偶 / 012路 / 独肖数；底部为预测区、当前遗漏、近30期球数（同肖多球分别计数）
+  <span class="dot" style="background:#e60012">05</span>=平码开出
+  <span class="dot" style="background:#16a34a">24</span>=特码
+  &nbsp;·&nbsp; <b>生肖视图</b>:红圈=平码开出生肖(×n=同肖个数),绿圈=特码生肖,悬停看号码
+  &nbsp;·&nbsp; 灰色数字=连续多少期未开出(遗漏,七球均计入),开出即清零
+  &nbsp;·&nbsp; 指标区=每期和值 / 奇偶 / 012路 / 特码 · 底部:预测区(点击标绿)· 当前遗漏 · 近30期次数绿柱
 </div>
 
 <div class="barwrap">
@@ -144,16 +149,16 @@ footer{color:#8a92a6;font-size:11px;margin-top:12px;border-top:1px solid #dde1ea
 </div>
 
 <div class="drawbox" id="drawBox">
-  <b>开奖录入 · 七球同权重算</b>
-  <input id="drawIn" type="text" placeholder="前六位（6球）:05 12 17 22 38 46" autocomplete="off">
-  <input id="drawSp" type="text" placeholder="第七位（1球）" autocomplete="off" class="sp-in">
+  <b>开奖录入 · 全量重算</b>
+  <input id="drawIn" type="text" placeholder="平码6个:05 12 17 22 38 46" autocomplete="off">
+  <input id="drawSp" type="text" placeholder="特码1个" autocomplete="off" class="sp-in">
   <button id="btnDraw" class="blue">录入并重算</button>
   <button id="btnUndoDraw">撤销追加</button>
   <span id="drawMsg" class="msg"></span>
-  <div class="drawnote">录入一期开奖结果：前六个位置与第七个位置合计7球（01–49不得重复），所有球同权计入走势图、遗漏、指标与近30期球数；同肖多球逐球计数。追加仅存本机浏览器(刷新不丢;换设备/浏览器不共享,清除浏览器数据即消失)。</div>
+  <div class="drawnote">开奖后录入:6平码+1特码(1–49互不相同)→ 追加为新一期,走势/遗漏/指标/绿柱/期号/娱乐预测全部按新数据重算 · 追加仅存本机浏览器(刷新不丢;换设备/浏览器不共享,清除浏览器数据即消失)。</div>
 </div>
 <div class="ent" id="entBox">
-  <b>人工方案展示 · 339七球同权·六肖覆盖型·无摇号</b>
+  <b>人工方案展示 · 339覆盖型·六肖含替补·无摇号</b>
   <button id="btnMaxZod" class="blue">单肖展示</button>
   <button id="btnT33">娱乐三中三</button>
   <button id="btnE22">娱乐二中二</button>
@@ -171,7 +176,7 @@ const MANUAL_SITE_DECISIONS_V50={"2026308":{"U":[5,6,2,3,4,7],"top":6,"A":5,"B":
 let COLS=100, SHOW_OM=true, VIEW='num';
 function commOne(r){const n=[...r[2],r[4]], zset=new Set([...r[3],r[5]]);
   const odd=n.filter(x=>x%2).length, c0=n.filter(x=>x%3===0).length, c1=n.filter(x=>x%3===1).length;
-  return {sum:n.reduce((a,b)=>a+b,0), odd, even:7-odd, r0:c0, r1:c1, r2:7-c0-c1, zodCount:zset.size, repeatExtras:7-zset.size};}
+  return {sum:n.reduce((a,b)=>a+b,0), odd, even:7-odd, r0:c0, r1:c1, r2:7-c0-c1, sp:r[4], sz:r[5], zodCount:zset.size, repeatExtras:7-zset.size};}
 // 本机追加先完整验证再原子载入；任何异常都保留本机原文、暂停追加/撤销且不使用部分记录。
 let EXTRAS=[], RETIRED_EXTRAS=[], RETIRED_UNKNOWN_DATES=[], RESTORE_ERROR='';
 function validExtraRow(row){
@@ -231,14 +236,14 @@ function buildOmit(kind){
 }
 let OMN=buildOmit('num'), OMZ=buildOmit('zod');
 const win=()=>({s:ALL.length-COLS,e:ALL.length});
-function indCols(){return VIEW==='num'?[['七球和值',54],['奇偶',66],['012路',78],['独肖数',54]]:[['七球和值',54],['奇偶',66],['独肖数',78],['重复球',54]];}
+function indCols(){return VIEW==='num'?[['和值',54],['奇偶',66],['012路',78],['特码',54]]:[['和值',54],['奇偶',66],['肖数',78],['特码',54]];}
 function render(){
   const {s,e}=win(), nCols= VIEW==='num'?49:12;
   const MOB=!!(window.matchMedia&&matchMedia('(max-width:760px)').matches);
   const widths = VIEW==='num'?[MOB?64:92].concat(Array(49).fill(MOB?24:30)).concat([54,66,78,54]) : [MOB?64:92].concat(Array(12).fill(MOB?52:64)).concat([54,66,78,54]);
   let cg='<colgroup>'+widths.map(w=>`<col style="width:${w}px">`).join('')+'</colgroup>';
   // thead
-  const bannerTxt = VIEW==='num' ? '七球号码走势 · 01–49' : '七球生肖走势 · 十二肖';
+  const bannerTxt = VIEW==='num' ? '平码开奖号码' : '平码生肖走势 · 12肖全';
   let h=cg+'<thead><tr class="r1"><th class="perh" rowspan="2">期数</th>'
     +`<th class="banner" colspan="${nCols}">${bannerTxt}</th><th class="indh" colspan="4">指标区</th></tr>`;
   h+='<tr class="r2">';
@@ -260,27 +265,28 @@ function render(){
     h+=`<tr><td class="per" title="${r[0]}期 ${r[1]}${userProvidedManual?' · 用户提供，未核验':''}">${r[0]}<span>${rowDateOrScope}</span></td>`;
     if(VIEW==='num'){
       for(let n=1;n<=49;n++){
-        const hit=r[2].includes(n)||r[4]===n;
+        const inP=r[2].includes(n), inS=r[4]===n;
         let inner;
-        if(hit) inner=`<div class="dn">${String(n).padStart(2,'0')}</div>`;
+        if(inP||inS) inner=`<div class="dn ${inS?'sp':''}">${String(n).padStart(2,'0')}</div>`;
         else inner= SHOW_OM?`<span class="omv">${OMN[n][t]>99?'99+':OMN[n][t]}</span>`:'';
         h+=`<td class="n" title="${r[0]}期 号码${String(n).padStart(2,'0')}">${inner}</td>`;
       }
-      h+=`<td class="sti i1">${c.sum}</td><td class="sti i2">${c.odd}:${c.even}</td><td class="sti i3">${c.r0}:${c.r1}:${c.r2}</td><td class="sti i4">${c.zodCount}</td>`;
+      h+=`<td class="sti i1">${c.sum}</td><td class="sti i2">${c.odd}:${c.even}</td><td class="sti i3">${c.r0}:${c.r1}:${c.r2}</td><td class="sti i4"><span class="spc">${String(c.sp).padStart(2,'0')}</span></td>`;
     }else{
       for(let z=0;z<12;z++){
         const nums=[]; r[3].forEach((zz,j)=>{if(zz===z)nums.push(r[2][j]);});
-        if(r[5]===z) nums.push(r[4]);
+        const hasSp=r[5]===z;
         let inner='';
-        if(nums.length){
+        if(nums.length||hasSp){
           inner='<div class="zc">';
-          inner+=`<div class="zch" title="七球号码:${nums.map(n=>String(n).padStart(2,'0')).join(' ')}">${ZN[z]}</div>`+(nums.length>1?`<b class="mult">×${nums.length}</b>`:'');
+          if(nums.length) inner+=`<div class="zch" title="平码:${nums.map(n=>String(n).padStart(2,'0')).join(' ')}">${ZN[z]}</div>`+(nums.length>1?`<b class="mult">×${nums.length}</b>`:'');
+          if(hasSp) inner+=`<div class="zch sp" title="特码生肖">${ZN[z]}</div>`;
           inner+='</div>';
         }
         else inner= SHOW_OM?`<span class="omv">${OMZ[z+1][t]>99?'99+':OMZ[z+1][t]}</span>`:'';
         h+=`<td class="z" title="${r[0]}期 ${ZN[z]}">${inner}</td>`;
       }
-      h+=`<td class="sti i1">${c.sum}</td><td class="sti i2">${c.odd}:${c.even}</td><td class="sti i3">${c.zodCount}</td><td class="sti i4">${c.repeatExtras}</td>`;
+      h+=`<td class="sti i1">${c.sum}</td><td class="sti i2">${c.odd}:${c.even}</td><td class="sti i3">${c.zodCount}</td><td class="sti i4"><span class="zsp" style="color:${ZC[c.sz]}">${ZN[c.sz]}</span></td>`;
     }
     h+='</tr>';
   }
@@ -314,7 +320,7 @@ function statBarRow(){
   ALL.slice(-30).forEach(r=>{ if(VIEW==='num'){for(const n of [...r[2],r[4]])cnt[n]++;}
     else{for(const z of [...r[3],r[5]])cnt[z+1]++;} });
   const mx=Math.max(...cnt.slice(1))||1;
-  let h=`<tr class="stat"><td class="per">近30期球数</td>`;
+  let h=`<tr class="stat"><td class="per">近30期次数</td>`;
   for(let i=1;i<=nCols;i++){ const v=cnt[i], bh=Math.max(2,Math.round(v/mx*26));
     h+=`<td><div class="barbox"><b>${v}</b><i style="height:${bh}px"></i></div></td>`; }
   h+='<td class="sti i1"></td><td class="sti i2"></td><td class="sti i3"></td><td class="sti i4"></td></tr>';
@@ -791,9 +797,9 @@ function onDraw(){
   const nr=parseNums(document.getElementById('drawIn').value), sr=parseNums(document.getElementById('drawSp').value);
   if(nr.bad.length||sr.bad.length){msg.textContent='含无效字符或超范围号码，请检查完整输入';return;}
   const ns=nr.ok,sp=sr.ok;
-  if(ns.length!==6||new Set(ns).size!==6){msg.textContent='前六个位置需恰好6球(1–49,互不相同)';return;}
-  if(sp.length!==1){msg.textContent='第七个位置需恰好1球(1–49)';return;}
-  if(ns.includes(sp[0])){msg.textContent='七球号码不能重复';return;}
+  if(ns.length!==6||new Set(ns).size!==6){msg.textContent='平码需恰好6个(1–49,互不相同)';return;}
+  if(sp.length!==1){msg.textContent='特码需恰好1个(1–49)';return;}
+  if(ns.includes(sp[0])){msg.textContent='特码不能与平码重复';return;}
   const np=ALL[ALL.length-1][0]+1;
   // A local entry time is not the draw date; no date has been supplied here.
   const row=[np,'--/--',ns.slice(),ns.map(n=>N2Z[n]),sp[0],N2Z[sp[0]]];
@@ -801,7 +807,7 @@ function onDraw(){
   try{writeExtraRows(EXTRAS.concat([row]));}catch(e){msg.textContent='本机存储不可用，未录入；请检查浏览器存储';return;}
   ALL.push(row); EXTRAS.push(row);
   document.getElementById('drawIn').value=''; document.getElementById('drawSp').value='';
-  msg.textContent=`已录入 ${np} 期(七球 ${[...ns,sp[0]].join(' ')}),全部数据已按同一口径重算`;
+  msg.textContent=`已录入 ${np} 期(平码 ${ns.join(' ')} + 特 ${String(sp[0]).padStart(2,'0')}),全部数据已重算`;
   recalcAll();
 }
 function onUndoDraw(){

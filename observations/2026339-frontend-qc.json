@@ -10,6 +10,8 @@
     "r0": 2,
     "r1": 4,
     "r2": 1,
+    "sp": 42,
+    "sz": 1,
     "zodCount": 6,
     "repeatExtras": 1
   },
@@ -30,9 +32,15 @@
     ]
   },
   "repeated_identity_display": {
-    "period_2026337": "02 26 ×2",
+    "period_2026337": "normal 26 + special 02",
     "period_2026338": "22 46 ×2"
   },
+  "restored_special_display": {
+    "number_markers": "green",
+    "zodiac_markers": "green",
+    "period_2026337": "02 / 蛇",
+    "period_2026338": "42 / 牛"
+  },
   "omission_seventh_ball_clears": true,
-  "site_header_mentions_all7": true
+  "chart_discloses_seven_ball_counting": true
 }

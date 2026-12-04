@@ -115,7 +115,7 @@ def main():
     }
     for key, value in expected.items():
         assert design["proposal"][key] == value, f"current JSON proposal mismatch: {key}"
-    assert design["analysis_basis"] == "all seven ball positions counted equally; no seventh-ball special category"
+    assert design["analysis_basis"] == "all seven ball positions counted equally; the special-number and special-zodiac labels are presentation-only and carry no separate statistical weight"
     assert design["result_2026339_queried_or_used"] is False
     assert meta["result_2026339_queried_or_used"] is False and meta["publication_authorized"] is True
     assert meta["analysis_basis"].startswith("all seven ball positions carry equal weight")
@@ -157,8 +157,12 @@ def main():
     assert "new Set([...r[3],r[5]])" in chart
     assert "r[2].includes(i)||r[4]===i" in chart
     assert "for(const z of [...r[3],r[5]])cnt[z+1]++" in chart
-    assert "特码" not in chart, "old special-category wording remains in current chart"
-    assert "339七球同权·六肖覆盖型·无摇号" in chart
+    assert "const inP=r[2].includes(n), inS=r[4]===n;" in chart
+    assert "class=\"dn ${inS?'sp':''}\"" in chart
+    assert "class=\"zch sp\" title=\"特码生肖\"" in chart
+    assert ".dn.sp{background:#16a34a}" in chart and ".zch.sp{background:#16a34a}" in chart
+    assert "class=\"spc\"" in chart and "class=\"zsp\"" in chart
+    assert "339覆盖型·六肖含替补·无摇号" in chart
 
     # Historical proposal remains visibly distinct and has its own original materials.
     archive = HERE / "archive" / "2026339-v1-sixball"
@@ -194,8 +198,11 @@ def main():
         runtime = json.loads(proc.stdout)
         assert runtime["status"] == "PASS_STATIC_RUNTIME_DOM_SHIM"
         assert runtime["ball_338_indicators"] == {
-            "sum":180,"odd":2,"even":5,"r0":2,"r1":4,"r2":1,"zodCount":6,"repeatExtras":1,
+            "sum":180,"odd":2,"even":5,"r0":2,"r1":4,"r2":1,
+            "sp":42,"sz":1,"zodCount":6,"repeatExtras":1,
         }
+        assert runtime["restored_special_display"]["number_markers"] == "green"
+        assert runtime["restored_special_display"]["zodiac_markers"] == "green"
         assert runtime["manual_339_slots"]["pair"] == [5,0]
         node_status = runtime["status"]
     qc = json.loads((HERE / "2026339-frontend-qc.json").read_text(encoding="utf-8"))
