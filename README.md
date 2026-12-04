@@ -1,50 +1,34 @@
-# 生肖开奖走势 — GitHub Pages 部署包
+# 生肖开奖走势与非官方观察档案
 
-本目录是可直接推送到 GitHub Pages 的完整静态站:
+这是 GitHub Pages 静态站点仓库。**正式网站**：[走势图](https://fffsw.github.io/zodiac-trend/) · [观察索引](https://fffsw.github.io/zodiac-trend/observations/) · [339全七球同权复盘](https://fffsw.github.io/zodiac-trend/observations/2026339-index.html)。本地文件预览或 Arena 临时预览均不代表正式网站已上线；只有推送后完成线上核验才可称正式发布。
 
-```
-deploy/
-├── index.html                      # 根路径跳转 → /zodiac_trend.html
-├── zodiac_trend.html               # 走势图本体(单文件,离线亦可)
-├── .nojekyll                       # 跳过 Jekyll 处理
-├── deploy.sh                       # 一键:检查仓库→推送→启用 Pages(分支直出)
-└── README.md
-```
+## 当前339发布口径
 
-## 方式 A:一条命令(有 token 的机器上,包括我的沙箱)
+- 统计以每期全部七球同权；同一生肖出现多球时球频数逐球累加。
+- 只有统计不同生肖数或相邻期交集时，才按生肖身份去重；不把第七位置列为特殊类别。
+- 当前人工展示：六肖鼠、虎、馬、蛇、鷄、狗；top狗；A蛇、B鼠、C鷄、D馬；二蛇鼠；三蛇鷄馬；虎为未展示替补。
+- 339开奖结果未查询或使用。337、338由用户提供，来源、日期、映射和赛前状态未独立核验；本地历史源亦非官方认证。分析不能证明预测能力，不保证命中或收益。
+- 原先的六球口径339方案完整保留在 [`observations/archive/2026339-v1-sixball/`](observations/archive/2026339-v1-sixball/README.md)，不是当前版。
 
-```bash
-GITHUB_TOKEN=ghp_xxxx REPO=你的用户名/zodiac-trend ./deploy.sh
-```
+## 发布文件
 
-稍等 30~60 秒访问 `https://你的用户名.github.io/zodiac-trend/`
+- `index.html`：站点根路径跳转。
+- `zodiac_trend.html`：七球同权走势图与当前人工方案展示。
+- `observations/2026339-index.html`：当前339页面。
+- `observations/2026339-analysis.md`：最终复盘与方法边界。
+- `observations/2026339-all7-draws.csv`：1069期七球输入表；来源类型逐行标记。
+- `observations/2026339-all7-reanalysis.py`：复算滚动生肖账本、身份交集和精确组合参照。
+- `observations/2026339-verify.py`：发布内容、生成附件、前端方案和SHA清单离线验证器。
+- `observations/2026339.sha256`：本次发布文件SHA-256清单（自身不纳入）。
 
-> Token 建议用 **Fine-grained**:仅授权这个仓库、权限只要 **Contents: Read and write** + **Pages: Read and write**;用完即撤销。
-
-## 方式 B:纯网页操作(不用脚本)
-
-1. GitHub → New repository(公开)→ 名如 `zodiac-trend`;
-2. 把本目录所有文件(含隐藏的 `.github/`、`.nojekyll`)上传到 `main`;
-3. 仓库 Settings → Pages → Source 选 **Deploy from a branch** → `main` `/(root)`;
-4. 保存后等 30~60 秒即可访问。
-
-## 方式 C:把 token 给我,我在沙箱里执行
-
-把 Fine-grained token 发我,我跑完立即从 git 配置移除凭据并提示你撤销。
-**风险自担:任何人拿到该 token 都能操作被授权的仓库,建议用完马上撤销。**
-
-## 后续更新图表
-
-改完数据重新生成后(仓库根目录已有 `zodiac_trend.html`),再次执行:
+在仓库根目录可复算与验证：
 
 ```bash
-GITHUB_TOKEN=... REPO=... ./deploy.sh
+python3 observations/2026339-all7-reanalysis.py
+python3 observations/2026339-all7-reanalysis.py --check
+python3 observations/2026339-verify.py
 ```
 
-或直接 git push,页面立即更新(分支直出,无构建)。
+## 发布纪律
 
-## 本地/局域网预览(非 Pages)
-
-```bash
-python3 -m http.server 8000 --bind 0.0.0.0 --directory .
-```
+正式上线以 `main` 上的提交及 GitHub Pages 线上核验为准。部署只通过已审阅的常规提交/快进推送完成；不要使用会删除 `.git` 或强制覆盖远端的旧辅助脚本。历史方案、来源披露和统计口径变更须一并更新页面、复算附件、验证器与SHA清单。

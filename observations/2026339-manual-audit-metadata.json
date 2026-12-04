@@ -1,23 +1,32 @@
 {
-  "status": "USER_CONFIRMED_339_NONOFFICIAL_RELEASE_CANDIDATE",
+  "status": "USER_AUTHORIZED_NONOFFICIAL_339_ALL7_RELEASE",
+  "target": 2026339,
+  "analysis_cutoff": 2026338,
+  "analysis_basis": "all seven ball positions carry equal weight; a zodiac repeated in a draw contributes once per ball to ball-frequency counts",
+  "identity_counting": "deduplicate zodiac identities only for within-draw distinct-zodiac counts and cross-period intersections",
   "local_history_rows": 1067,
+  "local_history_period_range": [
+    2024001,
+    2026336
+  ],
   "combined_rows": 1069,
-  "tail45_periods": [
-    2026294,
+  "site_visible_tail_rows": 250,
+  "site_visible_tail_period_range": [
+    2026089,
     2026338
   ],
-  "current_map_validated_from": 2026048,
   "user_rows": [
     {
       "period": 2026337,
-      "source": "user-provided; date/source/predraw unverified",
-      "first6": [
+      "source": "user-provided; date, official source, mapping and predraw status unverified",
+      "balls": [
         48,
         3,
         26,
         33,
         25,
-        11
+        11,
+        2
       ],
       "zodiacs": [
         "羊",
@@ -25,20 +34,21 @@
         "蛇",
         "狗",
         "馬",
-        "猴"
-      ],
-      "seventh": "蛇"
+        "猴",
+        "蛇"
+      ]
     },
     {
       "period": 2026338,
-      "source": "user-provided; date/source/predraw unverified",
-      "first6": [
+      "source": "user-provided; date, official source, mapping and predraw status unverified",
+      "balls": [
         2,
         22,
         19,
         9,
         46,
-        40
+        40,
+        42
       ],
       "zodiacs": [
         "蛇",
@@ -46,41 +56,45 @@
         "鼠",
         "狗",
         "鷄",
-        "兔"
-      ],
-      "seventh": "牛"
+        "兔",
+        "牛"
+      ]
     }
   ],
-  "338_prev7_unique": [
-    "龍",
-    "蛇",
-    "馬",
-    "羊",
-    "猴",
-    "狗"
-  ],
-  "339_repeat_identities": [
-    "鼠",
-    "牛",
-    "兔",
-    "蛇",
-    "鷄",
-    "狗"
-  ],
-  "339_new_identities": [
-    "虎",
-    "龍",
-    "馬",
-    "羊",
-    "猴",
-    "豬"
-  ],
-  "root_history_modified": false,
-  "site_modified": false,
-  "339_result_queried_or_used": false,
-  "formal_preregistration": false,
+  "historical_rows_before_2026048": "zodiac identities carried over from the local mixed-source file; not remapped using the 2026 number map",
+  "current_proposal": {
+    "universe": [
+      "鼠",
+      "虎",
+      "馬",
+      "蛇",
+      "鷄",
+      "狗"
+    ],
+    "top": "狗",
+    "A": "蛇",
+    "B": "鼠",
+    "C": "鷄",
+    "D": "馬",
+    "pair": [
+      "蛇",
+      "鼠"
+    ],
+    "triple": [
+      "蛇",
+      "鷄",
+      "馬"
+    ],
+    "undisplayed_reserve": "虎"
+  },
+  "old_six_ball_proposal": {
+    "preserved_at": "archive/2026339-v1-sixball/",
+    "not_current": true
+  },
+  "root_source_csv_modified": false,
+  "site_modified_for_all7_release": true,
+  "result_2026339_queried_or_used": false,
+  "formal_predraw_preregistration": false,
   "predraw_status_authenticated": false,
-  "site_record_period_updated": 2026338,
-  "site_manual_decision_key": 2026338,
-  "site_manual_decision_included": true
+  "publication_authorized": true
 }
