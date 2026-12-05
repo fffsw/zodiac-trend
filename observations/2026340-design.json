@@ -1,0 +1,87 @@
+{
+  "schema_version": "2026340-all7-manual-review-v1",
+  "target": 2026340,
+  "analysis_cutoff": 2026339,
+  "analysis_basis": "All seven balls count equally in ball-frequency and zodiac-identity metrics. The first six stored positions are analyzed as their own ordered line; position 7 is reported independently and is not treated as the physical left/right neighbor of position 6. Zodiac-ring adjacency is a separate identity-level relation.",
+  "result_2026340_queried_or_used": false,
+  "official_source_date_zodiac_mapping_and_predraw_status_independently_verified": false,
+  "publication_authorized": true,
+  "proposal": {
+    "universe_zodiacs": [
+      "蛇",
+      "馬",
+      "羊",
+      "猴",
+      "鷄",
+      "狗"
+    ],
+    "top_zodiac": "鷄",
+    "A_zodiac": "馬",
+    "B_zodiac": "蛇",
+    "C_zodiac": "羊",
+    "D_zodiac": "猴",
+    "pair_zodiacs": [
+      "馬",
+      "蛇"
+    ],
+    "triple_zodiacs": [
+      "馬",
+      "羊",
+      "猴"
+    ],
+    "shared_pair_triple_identity": "馬",
+    "unique_display_zodiacs": [
+      "鷄",
+      "馬",
+      "蛇",
+      "羊",
+      "猴"
+    ],
+    "undisplayed_reserve_zodiacs": [
+      "狗"
+    ],
+    "current_2026_map_code_count_universe": 25,
+    "current_2026_map_code_count_display": 21,
+    "number_codes_2026_map": {
+      "蛇": [
+        2,
+        14,
+        26,
+        38
+      ],
+      "馬": [
+        1,
+        13,
+        25,
+        37,
+        49
+      ],
+      "羊": [
+        12,
+        24,
+        36,
+        48
+      ],
+      "猴": [
+        11,
+        23,
+        35,
+        47
+      ],
+      "鷄": [
+        10,
+        22,
+        34,
+        46
+      ],
+      "狗": [
+        9,
+        21,
+        33,
+        45
+      ]
+    }
+  },
+  "candidate_preserved_from_prior_proposal_without_substantive_change": true,
+  "selection_is_not_accuracy_evidence": true
+}

@@ -1,0 +1,51 @@
+{
+  "status": "USER_AUTHORIZED_NONOFFICIAL_340_ALL7_RELEASE",
+  "target": 2026340,
+  "analysis_cutoff": 2026339,
+  "authorization_basis": "User instructed to complete the previously presented candidate all the way through launch; no intermediate routine confirmation requested.",
+  "analysis_basis": "All seven balls count equally in ball-frequency and zodiac-identity metrics. The first six stored positions are analyzed as their own ordered line; position 7 is reported independently and is not treated as the physical left/right neighbor of position 6. Zodiac-ring adjacency is a separate identity-level relation.",
+  "identity_counting": "Deduplicate zodiac identities for within-draw distinct-zodiac counts and cross-period intersections; count each ball for ball-frequency.",
+  "local_history_rows": 1067,
+  "local_history_period_range": [
+    2024001,
+    2026336
+  ],
+  "combined_rows": 1070,
+  "user_rows": [
+    2026337,
+    2026338,
+    2026339
+  ],
+  "user_339_record": {
+    "balls": [
+      16,
+      3,
+      30,
+      38,
+      24,
+      25,
+      14
+    ],
+    "zodiacs": [
+      "兔",
+      "龍",
+      "牛",
+      "蛇",
+      "羊",
+      "馬",
+      "蛇"
+    ],
+    "date": null,
+    "source": "user-provided; source, date, mapping and predraw status not independently verified"
+  },
+  "official_source_date_mapping_and_predraw_status_independently_verified": false,
+  "historical_zodiacs_before_2026048": "Preserved per-row from local mixed-source CSV; not remapped using 2026 map.",
+  "candidate_preserved_without_substantive_change": true,
+  "publication_authorized": true,
+  "formal_predraw_preregistration": false,
+  "predraw_status_authenticated": false,
+  "result_2026339_user_provided_and_used_in_340_review": true,
+  "result_2026340_queried_or_used": false,
+  "original_339_release_snapshot": "archive/2026339-v2-all7/",
+  "result_339_not_used_for_339_predraw_record": true
+}

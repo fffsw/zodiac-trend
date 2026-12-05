@@ -1,32 +1,32 @@
 # 生肖开奖走势与非官方观察档案
 
-这是 GitHub Pages 静态站点仓库。**正式网站**：[走势图](https://fffsw.github.io/zodiac-trend/) · [观察索引](https://fffsw.github.io/zodiac-trend/observations/) · [339全七球同权复盘](https://fffsw.github.io/zodiac-trend/observations/2026339-index.html)。本地文件预览或 Arena 临时预览均不代表正式网站已上线；只有推送后完成线上核验才可称正式发布。
+这是 GitHub Pages 静态站点仓库。**正式网站**：[走势图](https://fffsw.github.io/zodiac-trend/) · [观察索引](https://fffsw.github.io/zodiac-trend/observations/) · [340全七球复盘与人工展示](https://fffsw.github.io/zodiac-trend/observations/2026340-index.html)。本地文件预览或 Arena 临时预览均不代表正式网站已上线；只有推送后完成线上核验才可称正式发布。
 
-## 当前339发布口径
+## 当前340发布口径
 
-- 统计以每期全部七球同权；同一生肖出现多球时球频数逐球累加。
-- 只有统计不同生肖数或相邻期交集时，才按生肖身份去重；不把第七位置列为特殊类别。
-- 当前人工展示：六肖鼠、虎、馬、蛇、鷄、狗；top狗；A蛇、B鼠、C鷄、D馬；二蛇鼠；三蛇鷄馬；虎为未展示替补。
-- 339开奖结果未查询或使用。337、338由用户提供，来源、日期、映射和赛前状态未独立核验；本地历史源亦非官方认证。分析不能证明预测能力，不保证命中或收益。
-- 原先的六球口径339方案完整保留在 [`observations/archive/2026339-v1-sixball/`](observations/archive/2026339-v1-sixball/README.md)，不是当前版。
+- 计数以每期全部七球同权；重复生肖按球数累加，单期独肖数和跨期交集才按生肖身份去重。
+- 生肖环相邻与位置数组相邻分开统计。位置1–6只比较五条相邻边；第七位单独审计、不混作位置6的右邻，但照常纳入所有七球频数及身份集合。
+- 340候选：六肖蛇、馬、羊、猴、鷄、狗；top鷄；二馬＋蛇；三馬＋羊＋猴；二／三肖共用馬；狗为未展示替补。
+- 用户提供的339结果已用于340赛后复盘；来源、日期及生肖映射未独立核验。340结果未查询或使用。统计不证明预测能力，不保证命中或收益。
+- 339赛前七球版本保存在 [`observations/archive/2026339-v2-all7/`](observations/archive/2026339-v2-all7/README.md)，含原33项SHA校验对应的完整冻结快照。此前六球口径也保留在 [`observations/archive/2026339-v1-sixball/`](observations/archive/2026339-v1-sixball/README.md)。
 
 ## 发布文件
 
-- `index.html`：站点根路径跳转。
-- `zodiac_trend.html`：七球同权走势图与当前人工方案展示。
-- `observations/2026339-index.html`：当前339页面。
-- `observations/2026339-analysis.md`：最终复盘与方法边界。
-- `observations/2026339-all7-draws.csv`：1069期七球输入表；来源类型逐行标记。
-- `observations/2026339-all7-reanalysis.py`：复算滚动生肖账本、身份交集和精确组合参照。
-- `observations/2026339-verify.py`：发布内容、生成附件、前端方案和SHA清单离线验证器。
-- `observations/2026339.sha256`：本次发布文件SHA-256清单（自身不纳入）。
+- `zodiac_trend.html`：七球同权走势图与340人工方案；保留原走势图布局、图例、输入和指标展示。
+- `observations/2026340-index.html`：340复盘首页；`observations/2026340-analysis.md`：完整报告。
+- `observations/2026340-all7-draws.csv`：1070期输入底表，逐行保留来源标记。
+- `observations/2026340-all7-zodiac-profile.csv`：12生肖滚动球频与出镜期账本。
+- `observations/2026340-position-neighbor-audit.csv`、`observations/2026340-repeat-identity-neighbor-audit.csv`：环邻与位置邻位逐期/逐重肖审计。
+- `observations/2026340-saved-plan-review.csv`：保存方案逐项命中、漏项回看；`2026340-339-settlement.json`：339赛后结算。
+- `observations/2026340-all7-reanalysis.py`：从输入表复算附件与报告；`observations/2026340-verify.py`：发布内容、图表、归档快照和SHA验证器。
+- `observations/2026340.sha256`：本次发布SHA-256清单（不含清单自身）。
 
-在仓库根目录可复算与验证：
+在仓库根目录复算与验证：
 
 ```bash
-python3 observations/2026339-all7-reanalysis.py
-python3 observations/2026339-all7-reanalysis.py --check
-python3 observations/2026339-verify.py
+python3 observations/2026340-all7-reanalysis.py
+python3 observations/2026340-all7-reanalysis.py --check
+python3 observations/2026340-verify.py
 ```
 
 ## 发布纪律

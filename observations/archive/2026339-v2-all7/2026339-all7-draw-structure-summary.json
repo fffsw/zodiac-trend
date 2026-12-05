@@ -1,0 +1,819 @@
+{
+  "schema_version": "2026339-all7-review-v1",
+  "target_period": 2026339,
+  "analysis_cutoff_period": 2026338,
+  "seven_ball_equal_weight": true,
+  "position_7_special_category": false,
+  "result_2026339_queried_or_used": false,
+  "source_disclosure": {
+    "local_history_rows": 1067,
+    "local_history_periods": [
+      2024001,
+      2026336
+    ],
+    "user_provided_rows": [
+      2026337,
+      2026338
+    ],
+    "combined_rows": 1069,
+    "official_source_date_mapping_and_predraw_status_independently_verified": false,
+    "historical_zodiacs_before_2026048": "preserved per-row from local mixed-source CSV; not remapped with the 2026 map"
+  },
+  "rolling_ball_frequency": {
+    "10": {
+      "鼠": {
+        "balls": 7,
+        "periods": 6,
+        "expected_balls_uniform_49": 5.714286,
+        "expected_periods_uniform_49": 4.717193
+      },
+      "牛": {
+        "balls": 7,
+        "periods": 7,
+        "expected_balls_uniform_49": 5.714286,
+        "expected_periods_uniform_49": 4.717193
+      },
+      "虎": {
+        "balls": 4,
+        "periods": 3,
+        "expected_balls_uniform_49": 5.714286,
+        "expected_periods_uniform_49": 4.717193
+      },
+      "兔": {
+        "balls": 5,
+        "periods": 5,
+        "expected_balls_uniform_49": 5.714286,
+        "expected_periods_uniform_49": 4.717193
+      },
+      "龍": {
+        "balls": 4,
+        "periods": 3,
+        "expected_balls_uniform_49": 5.714286,
+        "expected_periods_uniform_49": 4.717193
+      },
+      "蛇": {
+        "balls": 7,
+        "periods": 6,
+        "expected_balls_uniform_49": 5.714286,
+        "expected_periods_uniform_49": 4.717193
+      },
+      "馬": {
+        "balls": 6,
+        "periods": 6,
+        "expected_balls_uniform_49": 7.142857,
+        "expected_periods_uniform_49": 5.538963
+      },
+      "羊": {
+        "balls": 3,
+        "periods": 3,
+        "expected_balls_uniform_49": 5.714286,
+        "expected_periods_uniform_49": 4.717193
+      },
+      "猴": {
+        "balls": 4,
+        "periods": 4,
+        "expected_balls_uniform_49": 5.714286,
+        "expected_periods_uniform_49": 4.717193
+      },
+      "鷄": {
+        "balls": 9,
+        "periods": 6,
+        "expected_balls_uniform_49": 5.714286,
+        "expected_periods_uniform_49": 4.717193
+      },
+      "狗": {
+        "balls": 9,
+        "periods": 8,
+        "expected_balls_uniform_49": 5.714286,
+        "expected_periods_uniform_49": 4.717193
+      },
+      "豬": {
+        "balls": 5,
+        "periods": 4,
+        "expected_balls_uniform_49": 5.714286,
+        "expected_periods_uniform_49": 4.717193
+      }
+    },
+    "20": {
+      "鼠": {
+        "balls": 14,
+        "periods": 10,
+        "expected_balls_uniform_49": 11.428571,
+        "expected_periods_uniform_49": 9.434386
+      },
+      "牛": {
+        "balls": 10,
+        "periods": 10,
+        "expected_balls_uniform_49": 11.428571,
+        "expected_periods_uniform_49": 9.434386
+      },
+      "虎": {
+        "balls": 14,
+        "periods": 12,
+        "expected_balls_uniform_49": 11.428571,
+        "expected_periods_uniform_49": 9.434386
+      },
+      "兔": {
+        "balls": 7,
+        "periods": 7,
+        "expected_balls_uniform_49": 11.428571,
+        "expected_periods_uniform_49": 9.434386
+      },
+      "龍": {
+        "balls": 11,
+        "periods": 8,
+        "expected_balls_uniform_49": 11.428571,
+        "expected_periods_uniform_49": 9.434386
+      },
+      "蛇": {
+        "balls": 10,
+        "periods": 9,
+        "expected_balls_uniform_49": 11.428571,
+        "expected_periods_uniform_49": 9.434386
+      },
+      "馬": {
+        "balls": 12,
+        "periods": 10,
+        "expected_balls_uniform_49": 14.285714,
+        "expected_periods_uniform_49": 11.077926
+      },
+      "羊": {
+        "balls": 8,
+        "periods": 8,
+        "expected_balls_uniform_49": 11.428571,
+        "expected_periods_uniform_49": 9.434386
+      },
+      "猴": {
+        "balls": 11,
+        "periods": 9,
+        "expected_balls_uniform_49": 11.428571,
+        "expected_periods_uniform_49": 9.434386
+      },
+      "鷄": {
+        "balls": 15,
+        "periods": 11,
+        "expected_balls_uniform_49": 11.428571,
+        "expected_periods_uniform_49": 9.434386
+      },
+      "狗": {
+        "balls": 18,
+        "periods": 15,
+        "expected_balls_uniform_49": 11.428571,
+        "expected_periods_uniform_49": 9.434386
+      },
+      "豬": {
+        "balls": 10,
+        "periods": 8,
+        "expected_balls_uniform_49": 11.428571,
+        "expected_periods_uniform_49": 9.434386
+      }
+    },
+    "35": {
+      "鼠": {
+        "balls": 24,
+        "periods": 17,
+        "expected_balls_uniform_49": 20.0,
+        "expected_periods_uniform_49": 16.510176
+      },
+      "牛": {
+        "balls": 16,
+        "periods": 16,
+        "expected_balls_uniform_49": 20.0,
+        "expected_periods_uniform_49": 16.510176
+      },
+      "虎": {
+        "balls": 15,
+        "periods": 13,
+        "expected_balls_uniform_49": 20.0,
+        "expected_periods_uniform_49": 16.510176
+      },
+      "兔": {
+        "balls": 18,
+        "periods": 15,
+        "expected_balls_uniform_49": 20.0,
+        "expected_periods_uniform_49": 16.510176
+      },
+      "龍": {
+        "balls": 20,
+        "periods": 15,
+        "expected_balls_uniform_49": 20.0,
+        "expected_periods_uniform_49": 16.510176
+      },
+      "蛇": {
+        "balls": 23,
+        "periods": 20,
+        "expected_balls_uniform_49": 20.0,
+        "expected_periods_uniform_49": 16.510176
+      },
+      "馬": {
+        "balls": 27,
+        "periods": 23,
+        "expected_balls_uniform_49": 25.0,
+        "expected_periods_uniform_49": 19.386371
+      },
+      "羊": {
+        "balls": 14,
+        "periods": 13,
+        "expected_balls_uniform_49": 20.0,
+        "expected_periods_uniform_49": 16.510176
+      },
+      "猴": {
+        "balls": 13,
+        "periods": 11,
+        "expected_balls_uniform_49": 20.0,
+        "expected_periods_uniform_49": 16.510176
+      },
+      "鷄": {
+        "balls": 29,
+        "periods": 22,
+        "expected_balls_uniform_49": 20.0,
+        "expected_periods_uniform_49": 16.510176
+      },
+      "狗": {
+        "balls": 28,
+        "periods": 23,
+        "expected_balls_uniform_49": 20.0,
+        "expected_periods_uniform_49": 16.510176
+      },
+      "豬": {
+        "balls": 18,
+        "periods": 16,
+        "expected_balls_uniform_49": 20.0,
+        "expected_periods_uniform_49": 16.510176
+      }
+    },
+    "40": {
+      "鼠": {
+        "balls": 26,
+        "periods": 19,
+        "expected_balls_uniform_49": 22.857143,
+        "expected_periods_uniform_49": 18.868772
+      },
+      "牛": {
+        "balls": 19,
+        "periods": 18,
+        "expected_balls_uniform_49": 22.857143,
+        "expected_periods_uniform_49": 18.868772
+      },
+      "虎": {
+        "balls": 21,
+        "periods": 17,
+        "expected_balls_uniform_49": 22.857143,
+        "expected_periods_uniform_49": 18.868772
+      },
+      "兔": {
+        "balls": 21,
+        "periods": 17,
+        "expected_balls_uniform_49": 22.857143,
+        "expected_periods_uniform_49": 18.868772
+      },
+      "龍": {
+        "balls": 22,
+        "periods": 17,
+        "expected_balls_uniform_49": 22.857143,
+        "expected_periods_uniform_49": 18.868772
+      },
+      "蛇": {
+        "balls": 28,
+        "periods": 24,
+        "expected_balls_uniform_49": 22.857143,
+        "expected_periods_uniform_49": 18.868772
+      },
+      "馬": {
+        "balls": 30,
+        "periods": 26,
+        "expected_balls_uniform_49": 28.571429,
+        "expected_periods_uniform_49": 22.155852
+      },
+      "羊": {
+        "balls": 16,
+        "periods": 15,
+        "expected_balls_uniform_49": 22.857143,
+        "expected_periods_uniform_49": 18.868772
+      },
+      "猴": {
+        "balls": 18,
+        "periods": 15,
+        "expected_balls_uniform_49": 22.857143,
+        "expected_periods_uniform_49": 18.868772
+      },
+      "鷄": {
+        "balls": 30,
+        "periods": 23,
+        "expected_balls_uniform_49": 22.857143,
+        "expected_periods_uniform_49": 18.868772
+      },
+      "狗": {
+        "balls": 29,
+        "periods": 24,
+        "expected_balls_uniform_49": 22.857143,
+        "expected_periods_uniform_49": 18.868772
+      },
+      "豬": {
+        "balls": 20,
+        "periods": 18,
+        "expected_balls_uniform_49": 22.857143,
+        "expected_periods_uniform_49": 18.868772
+      }
+    },
+    "45": {
+      "鼠": {
+        "balls": 31,
+        "periods": 22,
+        "expected_balls_uniform_49": 25.714286,
+        "expected_periods_uniform_49": 21.227369
+      },
+      "牛": {
+        "balls": 19,
+        "periods": 18,
+        "expected_balls_uniform_49": 25.714286,
+        "expected_periods_uniform_49": 21.227369
+      },
+      "虎": {
+        "balls": 23,
+        "periods": 19,
+        "expected_balls_uniform_49": 25.714286,
+        "expected_periods_uniform_49": 21.227369
+      },
+      "兔": {
+        "balls": 25,
+        "periods": 21,
+        "expected_balls_uniform_49": 25.714286,
+        "expected_periods_uniform_49": 21.227369
+      },
+      "龍": {
+        "balls": 25,
+        "periods": 20,
+        "expected_balls_uniform_49": 25.714286,
+        "expected_periods_uniform_49": 21.227369
+      },
+      "蛇": {
+        "balls": 32,
+        "periods": 27,
+        "expected_balls_uniform_49": 25.714286,
+        "expected_periods_uniform_49": 21.227369
+      },
+      "馬": {
+        "balls": 35,
+        "periods": 29,
+        "expected_balls_uniform_49": 32.142857,
+        "expected_periods_uniform_49": 24.925334
+      },
+      "羊": {
+        "balls": 17,
+        "periods": 16,
+        "expected_balls_uniform_49": 25.714286,
+        "expected_periods_uniform_49": 21.227369
+      },
+      "猴": {
+        "balls": 20,
+        "periods": 17,
+        "expected_balls_uniform_49": 25.714286,
+        "expected_periods_uniform_49": 21.227369
+      },
+      "鷄": {
+        "balls": 34,
+        "periods": 26,
+        "expected_balls_uniform_49": 25.714286,
+        "expected_periods_uniform_49": 21.227369
+      },
+      "狗": {
+        "balls": 33,
+        "periods": 27,
+        "expected_balls_uniform_49": 25.714286,
+        "expected_periods_uniform_49": 21.227369
+      },
+      "豬": {
+        "balls": 21,
+        "periods": 19,
+        "expected_balls_uniform_49": 25.714286,
+        "expected_periods_uniform_49": 21.227369
+      }
+    },
+    "60": {
+      "鼠": {
+        "balls": 37,
+        "periods": 27,
+        "expected_balls_uniform_49": 34.285714,
+        "expected_periods_uniform_49": 28.303158
+      },
+      "牛": {
+        "balls": 25,
+        "periods": 23,
+        "expected_balls_uniform_49": 34.285714,
+        "expected_periods_uniform_49": 28.303158
+      },
+      "虎": {
+        "balls": 36,
+        "periods": 29,
+        "expected_balls_uniform_49": 34.285714,
+        "expected_periods_uniform_49": 28.303158
+      },
+      "兔": {
+        "balls": 33,
+        "periods": 28,
+        "expected_balls_uniform_49": 34.285714,
+        "expected_periods_uniform_49": 28.303158
+      },
+      "龍": {
+        "balls": 33,
+        "periods": 27,
+        "expected_balls_uniform_49": 34.285714,
+        "expected_periods_uniform_49": 28.303158
+      },
+      "蛇": {
+        "balls": 43,
+        "periods": 36,
+        "expected_balls_uniform_49": 34.285714,
+        "expected_periods_uniform_49": 28.303158
+      },
+      "馬": {
+        "balls": 44,
+        "periods": 35,
+        "expected_balls_uniform_49": 42.857143,
+        "expected_periods_uniform_49": 33.233778
+      },
+      "羊": {
+        "balls": 24,
+        "periods": 23,
+        "expected_balls_uniform_49": 34.285714,
+        "expected_periods_uniform_49": 28.303158
+      },
+      "猴": {
+        "balls": 28,
+        "periods": 24,
+        "expected_balls_uniform_49": 34.285714,
+        "expected_periods_uniform_49": 28.303158
+      },
+      "鷄": {
+        "balls": 46,
+        "periods": 36,
+        "expected_balls_uniform_49": 34.285714,
+        "expected_periods_uniform_49": 28.303158
+      },
+      "狗": {
+        "balls": 39,
+        "periods": 33,
+        "expected_balls_uniform_49": 34.285714,
+        "expected_periods_uniform_49": 28.303158
+      },
+      "豬": {
+        "balls": 32,
+        "periods": 29,
+        "expected_balls_uniform_49": 34.285714,
+        "expected_periods_uniform_49": 28.303158
+      }
+    },
+    "100": {
+      "鼠": {
+        "balls": 59,
+        "periods": 47,
+        "expected_balls_uniform_49": 57.142857,
+        "expected_periods_uniform_49": 47.171931
+      },
+      "牛": {
+        "balls": 48,
+        "periods": 43,
+        "expected_balls_uniform_49": 57.142857,
+        "expected_periods_uniform_49": 47.171931
+      },
+      "虎": {
+        "balls": 64,
+        "periods": 53,
+        "expected_balls_uniform_49": 57.142857,
+        "expected_periods_uniform_49": 47.171931
+      },
+      "兔": {
+        "balls": 54,
+        "periods": 45,
+        "expected_balls_uniform_49": 57.142857,
+        "expected_periods_uniform_49": 47.171931
+      },
+      "龍": {
+        "balls": 52,
+        "periods": 43,
+        "expected_balls_uniform_49": 57.142857,
+        "expected_periods_uniform_49": 47.171931
+      },
+      "蛇": {
+        "balls": 68,
+        "periods": 55,
+        "expected_balls_uniform_49": 57.142857,
+        "expected_periods_uniform_49": 47.171931
+      },
+      "馬": {
+        "balls": 70,
+        "periods": 59,
+        "expected_balls_uniform_49": 71.428571,
+        "expected_periods_uniform_49": 55.38963
+      },
+      "羊": {
+        "balls": 45,
+        "periods": 41,
+        "expected_balls_uniform_49": 57.142857,
+        "expected_periods_uniform_49": 47.171931
+      },
+      "猴": {
+        "balls": 50,
+        "periods": 43,
+        "expected_balls_uniform_49": 57.142857,
+        "expected_periods_uniform_49": 47.171931
+      },
+      "鷄": {
+        "balls": 75,
+        "periods": 61,
+        "expected_balls_uniform_49": 57.142857,
+        "expected_periods_uniform_49": 47.171931
+      },
+      "狗": {
+        "balls": 62,
+        "periods": 52,
+        "expected_balls_uniform_49": 57.142857,
+        "expected_periods_uniform_49": 47.171931
+      },
+      "豬": {
+        "balls": 53,
+        "periods": 48,
+        "expected_balls_uniform_49": 57.142857,
+        "expected_periods_uniform_49": 47.171931
+      }
+    },
+    "250": {
+      "鼠": {
+        "balls": 153,
+        "periods": 119,
+        "expected_balls_uniform_49": 142.857143,
+        "expected_periods_uniform_49": 117.929827
+      },
+      "牛": {
+        "balls": 127,
+        "periods": 111,
+        "expected_balls_uniform_49": 142.857143,
+        "expected_periods_uniform_49": 117.929827
+      },
+      "虎": {
+        "balls": 155,
+        "periods": 127,
+        "expected_balls_uniform_49": 142.857143,
+        "expected_periods_uniform_49": 117.929827
+      },
+      "兔": {
+        "balls": 139,
+        "periods": 115,
+        "expected_balls_uniform_49": 142.857143,
+        "expected_periods_uniform_49": 117.929827
+      },
+      "龍": {
+        "balls": 133,
+        "periods": 109,
+        "expected_balls_uniform_49": 142.857143,
+        "expected_periods_uniform_49": 117.929827
+      },
+      "蛇": {
+        "balls": 156,
+        "periods": 127,
+        "expected_balls_uniform_49": 142.857143,
+        "expected_periods_uniform_49": 117.929827
+      },
+      "馬": {
+        "balls": 185,
+        "periods": 147,
+        "expected_balls_uniform_49": 178.571429,
+        "expected_periods_uniform_49": 138.474076
+      },
+      "羊": {
+        "balls": 128,
+        "periods": 107,
+        "expected_balls_uniform_49": 142.857143,
+        "expected_periods_uniform_49": 117.929827
+      },
+      "猴": {
+        "balls": 130,
+        "periods": 112,
+        "expected_balls_uniform_49": 142.857143,
+        "expected_periods_uniform_49": 117.929827
+      },
+      "鷄": {
+        "balls": 165,
+        "periods": 130,
+        "expected_balls_uniform_49": 142.857143,
+        "expected_periods_uniform_49": 117.929827
+      },
+      "狗": {
+        "balls": 136,
+        "periods": 117,
+        "expected_balls_uniform_49": 142.857143,
+        "expected_periods_uniform_49": 117.929827
+      },
+      "豬": {
+        "balls": 143,
+        "periods": 116,
+        "expected_balls_uniform_49": 142.857143,
+        "expected_periods_uniform_49": 117.929827
+      }
+    }
+  },
+  "recent250_draw_structure": {
+    "periods": [
+      2026089,
+      2026338
+    ],
+    "distinct_zodiac_count_observed": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 13,
+      "5": 73,
+      "6": 128,
+      "7": 36
+    },
+    "repeat_extra_balls_observed": {
+      "0": 36,
+      "1": 128,
+      "2": 73,
+      "3": 13,
+      "4": 0,
+      "5": 0,
+      "6": 0
+    },
+    "draws_with_any_repeated_zodiac": 214,
+    "draws_with_any_repeated_zodiac_rate": 0.856,
+    "distinct_zodiac_count_uniform_model_probability": {
+      "2": 9.732180633370316e-06,
+      "3": 0.002522683664176253,
+      "4": 0.058162584785221016,
+      "5": 0.3063485575371641,
+      "6": 0.4598670481681475,
+      "7": 0.17308939366465775
+    },
+    "any_repeated_zodiac_uniform_model_probability": 0.8269106063353422
+  },
+  "adjacent_period_identity_intersections": {
+    "identity_deduplicated_within_each_draw": true,
+    "recent_250_pairs": {
+      "period_range": [
+        2026088,
+        2026338
+      ],
+      "count": 250,
+      "histogram_0_to_7": {
+        "0": 3,
+        "1": 18,
+        "2": 70,
+        "3": 90,
+        "4": 60,
+        "5": 9,
+        "6": 0,
+        "7": 0
+      },
+      "three_or_four_count": 150,
+      "three_or_four_rate": 0.6
+    },
+    "local_mixed_source_pairs_through_2026336": {
+      "period_range": [
+        2024001,
+        2026336
+      ],
+      "count": 1066,
+      "histogram_0_to_7": {
+        "0": 14,
+        "1": 101,
+        "2": 302,
+        "3": 419,
+        "4": 191,
+        "5": 35,
+        "6": 4,
+        "7": 0
+      },
+      "three_or_four_count": 610,
+      "three_or_four_rate": 0.5722326454033771
+    },
+    "combined_pairs_through_2026338": {
+      "count": 1068,
+      "histogram_0_to_7": {
+        "0": 14,
+        "1": 101,
+        "2": 303,
+        "3": 420,
+        "4": 191,
+        "5": 35,
+        "6": 4,
+        "7": 0
+      },
+      "three_or_four_count": 611,
+      "three_or_four_rate": 0.5720973782771536
+    },
+    "independent_uniform_49_choose_7_pair_model_probability": {
+      "0": 0.010132139285544862,
+      "1": 0.09776859128506324,
+      "2": 0.29672117061917896,
+      "3": 0.3635990934969491,
+      "4": 0.1892568987149549,
+      "5": 0.03969544167089873,
+      "6": 0.002788399040904854,
+      "7": 3.826588650536293e-05
+    },
+    "independent_uniform_49_choose_7_three_or_four_rate": 0.552855992211904
+  },
+  "zodiac_ring_adjacency_recent250": {
+    "ring_order": [
+      "鼠",
+      "牛",
+      "虎",
+      "兔",
+      "龍",
+      "蛇",
+      "馬",
+      "羊",
+      "猴",
+      "鷄",
+      "狗",
+      "豬"
+    ],
+    "draws_with_at_least_one_adjacent_identity_pair": 243,
+    "draws_with_at_least_one_adjacent_identity_pair_rate": 0.972,
+    "mean_adjacent_ring_edges_per_draw": 2.536,
+    "edge_count_histogram": {
+      "0": 7,
+      "1": 44,
+      "2": 67,
+      "3": 82,
+      "4": 40,
+      "5": 10,
+      "6": 0,
+      "7": 0
+    },
+    "uniform_model_at_least_one_adjacent_pair_probability": 0.9714499263474158,
+    "uniform_model_mean_adjacent_ring_edges_per_draw": 2.536894883042937
+  },
+  "current_candidate": {
+    "status": "nonofficial_manual_observation_not_predraw_authenticated",
+    "universe_zodiacs": [
+      "鼠",
+      "虎",
+      "馬",
+      "蛇",
+      "鷄",
+      "狗"
+    ],
+    "universe_code_count_2026_map": 25,
+    "top_zodiac": "狗",
+    "A_zodiac": "蛇",
+    "B_zodiac": "鼠",
+    "C_zodiac": "鷄",
+    "D_zodiac": "馬",
+    "pair_zodiacs": [
+      "蛇",
+      "鼠"
+    ],
+    "triple_zodiacs": [
+      "蛇",
+      "鷄",
+      "馬"
+    ],
+    "unique_display_zodiacs": [
+      "狗",
+      "蛇",
+      "鼠",
+      "鷄",
+      "馬"
+    ],
+    "display_code_count_2026_map": 21,
+    "undisplayed_reserve_zodiacs": [
+      "虎"
+    ],
+    "shared_pair_triple_identity": "蛇",
+    "known_338_unique_identity_overlap": [
+      "鼠",
+      "蛇",
+      "鷄",
+      "狗"
+    ],
+    "uniform_49_choose_7_reference": {
+      "sample_space_size": 85900584,
+      "complete_column_ways": {
+        "single_top_dog": 40520964,
+        "pair_snake_mouse": 17623284,
+        "triple_snake_chicken_horse": 8242156,
+        "complete_columns_0_to_3": {
+          "0": 31305372,
+          "1": 43614900,
+          "2": 10169432,
+          "3": 810880
+        }
+      },
+      "complete_column_probabilities": {
+        "top_single": 0.47171930751949254,
+        "pair": 0.2051590708626614,
+        "triple": 0.09594994138805855,
+        "exactly_0_1_2_3_complete_columns": {
+          "0": 0.36443724294121216,
+          "1": 0.5077369439071566,
+          "2": 0.11838606359183775,
+          "3": 0.009439749559793447
+        }
+      }
+    },
+    "selection_is_not_accuracy_evidence": true
+  }
+}
