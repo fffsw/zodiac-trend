@@ -1,0 +1,100 @@
+{
+  "status": "USER_AUTHORIZED_NONOFFICIAL_339_ALL7_RELEASE",
+  "target": 2026339,
+  "analysis_cutoff": 2026338,
+  "analysis_basis": "all seven ball positions carry equal weight; a zodiac repeated in a draw contributes once per ball to ball-frequency counts",
+  "identity_counting": "deduplicate zodiac identities only for within-draw distinct-zodiac counts and cross-period intersections",
+  "local_history_rows": 1067,
+  "local_history_period_range": [
+    2024001,
+    2026336
+  ],
+  "combined_rows": 1069,
+  "site_visible_tail_rows": 250,
+  "site_visible_tail_period_range": [
+    2026089,
+    2026338
+  ],
+  "user_rows": [
+    {
+      "period": 2026337,
+      "source": "user-provided; date, official source, mapping and predraw status unverified",
+      "balls": [
+        48,
+        3,
+        26,
+        33,
+        25,
+        11,
+        2
+      ],
+      "zodiacs": [
+        "羊",
+        "龍",
+        "蛇",
+        "狗",
+        "馬",
+        "猴",
+        "蛇"
+      ]
+    },
+    {
+      "period": 2026338,
+      "source": "user-provided; date, official source, mapping and predraw status unverified",
+      "balls": [
+        2,
+        22,
+        19,
+        9,
+        46,
+        40,
+        42
+      ],
+      "zodiacs": [
+        "蛇",
+        "鷄",
+        "鼠",
+        "狗",
+        "鷄",
+        "兔",
+        "牛"
+      ]
+    }
+  ],
+  "historical_rows_before_2026048": "zodiac identities carried over from the local mixed-source file; not remapped using the 2026 number map",
+  "current_proposal": {
+    "universe": [
+      "鼠",
+      "虎",
+      "馬",
+      "蛇",
+      "鷄",
+      "狗"
+    ],
+    "top": "狗",
+    "A": "蛇",
+    "B": "鼠",
+    "C": "鷄",
+    "D": "馬",
+    "pair": [
+      "蛇",
+      "鼠"
+    ],
+    "triple": [
+      "蛇",
+      "鷄",
+      "馬"
+    ],
+    "undisplayed_reserve": "虎"
+  },
+  "old_six_ball_proposal": {
+    "preserved_at": "archive/2026339-v1-sixball/",
+    "not_current": true
+  },
+  "root_source_csv_modified": false,
+  "site_modified_for_all7_release": true,
+  "result_2026339_queried_or_used": false,
+  "formal_predraw_preregistration": false,
+  "predraw_status_authenticated": false,
+  "publication_authorized": true
+}

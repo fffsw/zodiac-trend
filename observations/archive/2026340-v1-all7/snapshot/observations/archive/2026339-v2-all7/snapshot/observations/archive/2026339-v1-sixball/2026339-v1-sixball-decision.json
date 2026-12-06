@@ -1,0 +1,37 @@
+{
+  "target": 2026339,
+  "input_period": 2026338,
+  "scope": "user_confirmed_nonofficial_observation_not_formal_preregistration_or_predraw_time_authenticated",
+  "strategy": "site_manual_universe_and_slots_no_shake_v5.0",
+  "analysis_extension": "v5.0-manual-multidimensional-339-confirmed",
+  "source_report": "observations/2026339-analysis.md",
+  "universe_zodiac": [
+    "鼠",
+    "兔",
+    "龍",
+    "蛇",
+    "鷄",
+    "狗"
+  ],
+  "top_zodiac": "狗",
+  "a_zodiac": "鼠",
+  "b_zodiac": "蛇",
+  "c_zodiac": "鷄",
+  "d_zodiac": "龍",
+  "top_overlap_mode": "coverage",
+  "reserves_zodiac": [
+    "兔"
+  ],
+  "user_authorization": "用户确认339唯一方案并授权进入发布流程；站点按项目后续期的非官方观察/人工展示路径上线。",
+  "input_338_scope": "用户提供前六02蛇、22鷄、19鼠、09狗、46鷄、40兔，第七42牛单列；来源、日期、生肖映射与赛前状态未独立认证。",
+  "selection_rationale": "本案独立重做v5.0人工多维比选，不沿用旧45期3×15偏差排序作为本案依据；以窗口波动、互不重叠年龄块、号码路线、实际开奖结构和机会成本作人工判断，不用总分、摇号或历史命中排名。",
+  "slot_rationale": {
+    "top": "狗单独承担top，不与A-D重叠；其近端记录强但长窗和号码集中反方均披露，不称最高置信。",
+    "A": "鼠为二、三肖共同位；若鼠缺失，两组合栏会同时不完整。",
+    "B": "蛇为二肖另一腿，与鼠构成二中二。",
+    "C": "鷄为三肖C；与鼠、龍组成三中三。",
+    "D": "龍为三肖D；结构与机会成本均按报告披露。"
+  },
+  "reserve_rationale": "兔仅留在六肖全集、不展示；开出时只记全集命中，不补任何栏目。",
+  "disclosure": "来源、日期、映射、官方性与赛前状态未独立核验；非正式预注册或可信时间证明。339开奖结果未查询或使用；不保证命中或收益。"
+}
