@@ -1,0 +1,80 @@
+{
+  "schema_version": "2026339-all7-manual-review-v1",
+  "target": 2026339,
+  "analysis_cutoff": 2026338,
+  "analysis_basis": "all seven ball positions counted equally; the special-number and special-zodiac labels are presentation-only and carry no separate statistical weight",
+  "result_2026339_queried_or_used": false,
+  "official_source_date_zodiac_mapping_and_predraw_status_independently_verified": false,
+  "publication_authorized": true,
+  "proposal": {
+    "universe_zodiacs": [
+      "鼠",
+      "虎",
+      "馬",
+      "蛇",
+      "鷄",
+      "狗"
+    ],
+    "top_zodiac": "狗",
+    "A_zodiac": "蛇",
+    "B_zodiac": "鼠",
+    "C_zodiac": "鷄",
+    "D_zodiac": "馬",
+    "pair_zodiacs": [
+      "蛇",
+      "鼠"
+    ],
+    "triple_zodiacs": [
+      "蛇",
+      "鷄",
+      "馬"
+    ],
+    "top_overlap_mode": "coverage",
+    "unique_display_zodiacs": [
+      "狗",
+      "蛇",
+      "鼠",
+      "鷄",
+      "馬"
+    ],
+    "undisplayed_reserve_zodiacs": [
+      "虎"
+    ],
+    "shared_pair_triple_identity": "蛇",
+    "current_2026_map_code_count_universe": 25,
+    "current_2026_map_code_count_display": 21
+  },
+  "input_data": {
+    "published_all7_rows": 1069,
+    "local_csv_rows": 1067,
+    "local_csv_periods": [
+      2024001,
+      2026336
+    ],
+    "user_provided_rows": [
+      2026337,
+      2026338
+    ],
+    "source_and_date_disclosure": "local source is mixed and not independently authenticated; 337 and 338 were user-provided; official source, date, zodiac mapping and predraw status are unverified",
+    "historical_rows_before_2026048": "preserve each row's supplied zodiac labels; do not remap with the 2026 mapping",
+    "site_250_row_tail_matches_all7_data_file": true
+  },
+  "model_reference": {
+    "name": "uniformly selected seven distinct numbers from 01-49; exact combinatorial reference only",
+    "sample_space_size_C49_7": 85900584,
+    "column_completion_probability": {
+      "top_dog": 0.47171930751949254,
+      "pair_snake_mouse": 0.2051590708626614,
+      "triple_snake_chicken_horse": 0.09594994138805855
+    },
+    "complete_columns_distribution_0_to_3": {
+      "0": 0.36443724294121216,
+      "1": 0.5077369439071566,
+      "2": 0.11838606359183775,
+      "3": 0.009439749559793447
+    },
+    "not_real_world_odds_or_evidence_of_predictive_skill": true
+  },
+  "supersedes_historical_plan": "archive/2026339-v1-sixball/2026339-design.json",
+  "archive_note": "The earlier six-ball proposal is preserved under observations/archive/2026339-v1-sixball/ and is not the current recommendation."
+}

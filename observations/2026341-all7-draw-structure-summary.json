@@ -1,5 +1,5 @@
 {
-  "schema_version": "2026341-all7-review-v1",
+  "schema_version": "2026341-all7-review-v2",
   "target_period": 2026341,
   "analysis_cutoff_period": 2026340,
   "seven_ball_equal_weight": true,
@@ -323,6 +323,2661 @@
         "periods": 496
       }
     }
+  },
+  "short_window_volatility": {
+    "method": "For each N in 5, 10, 20, 45, compare the latest N draws with the immediately preceding, non-overlapping N draws. Ball counts include all seven balls; appearance-period counts count each zodiac at most once per draw.",
+    "scopes": {
+      "combined_through_2026340": {
+        "cutoff_period": 2026340,
+        "draw_count": 1071,
+        "user_provided_draw_count": 4,
+        "windows": {
+          "5": {
+            "current_period_range": [
+              2026336,
+              2026340
+            ],
+            "comparison_period_range": [
+              2026331,
+              2026335
+            ],
+            "current_user_provided_draws": 4,
+            "comparison_user_provided_draws": 0,
+            "zodiacs": {
+              "鼠": {
+                "current_balls": 2,
+                "comparison_balls": 4,
+                "delta_balls": -2,
+                "current_appearance_periods": 2,
+                "comparison_appearance_periods": 3,
+                "delta_appearance_periods": -1
+              },
+              "牛": {
+                "current_balls": 4,
+                "comparison_balls": 3,
+                "delta_balls": 1,
+                "current_appearance_periods": 4,
+                "comparison_appearance_periods": 3,
+                "delta_appearance_periods": 1
+              },
+              "虎": {
+                "current_balls": 1,
+                "comparison_balls": 3,
+                "delta_balls": -2,
+                "current_appearance_periods": 1,
+                "comparison_appearance_periods": 2,
+                "delta_appearance_periods": -1
+              },
+              "兔": {
+                "current_balls": 2,
+                "comparison_balls": 3,
+                "delta_balls": -1,
+                "current_appearance_periods": 2,
+                "comparison_appearance_periods": 3,
+                "delta_appearance_periods": -1
+              },
+              "龍": {
+                "current_balls": 4,
+                "comparison_balls": 3,
+                "delta_balls": 1,
+                "current_appearance_periods": 3,
+                "comparison_appearance_periods": 2,
+                "delta_appearance_periods": 1
+              },
+              "蛇": {
+                "current_balls": 7,
+                "comparison_balls": 2,
+                "delta_balls": 5,
+                "current_appearance_periods": 5,
+                "comparison_appearance_periods": 2,
+                "delta_appearance_periods": 3
+              },
+              "馬": {
+                "current_balls": 4,
+                "comparison_balls": 3,
+                "delta_balls": 1,
+                "current_appearance_periods": 4,
+                "comparison_appearance_periods": 3,
+                "delta_appearance_periods": 1
+              },
+              "羊": {
+                "current_balls": 3,
+                "comparison_balls": 2,
+                "delta_balls": 1,
+                "current_appearance_periods": 3,
+                "comparison_appearance_periods": 2,
+                "delta_appearance_periods": 1
+              },
+              "猴": {
+                "current_balls": 1,
+                "comparison_balls": 2,
+                "delta_balls": -1,
+                "current_appearance_periods": 1,
+                "comparison_appearance_periods": 2,
+                "delta_appearance_periods": -1
+              },
+              "鷄": {
+                "current_balls": 3,
+                "comparison_balls": 4,
+                "delta_balls": -1,
+                "current_appearance_periods": 2,
+                "comparison_appearance_periods": 2,
+                "delta_appearance_periods": 0
+              },
+              "狗": {
+                "current_balls": 4,
+                "comparison_balls": 4,
+                "delta_balls": 0,
+                "current_appearance_periods": 4,
+                "comparison_appearance_periods": 4,
+                "delta_appearance_periods": 0
+              },
+              "豬": {
+                "current_balls": 0,
+                "comparison_balls": 2,
+                "delta_balls": -2,
+                "current_appearance_periods": 0,
+                "comparison_appearance_periods": 2,
+                "delta_appearance_periods": -2
+              }
+            }
+          },
+          "10": {
+            "current_period_range": [
+              2026331,
+              2026340
+            ],
+            "comparison_period_range": [
+              2026321,
+              2026330
+            ],
+            "current_user_provided_draws": 4,
+            "comparison_user_provided_draws": 0,
+            "zodiacs": {
+              "鼠": {
+                "current_balls": 6,
+                "comparison_balls": 8,
+                "delta_balls": -2,
+                "current_appearance_periods": 5,
+                "comparison_appearance_periods": 5,
+                "delta_appearance_periods": 0
+              },
+              "牛": {
+                "current_balls": 7,
+                "comparison_balls": 4,
+                "delta_balls": 3,
+                "current_appearance_periods": 7,
+                "comparison_appearance_periods": 4,
+                "delta_appearance_periods": 3
+              },
+              "虎": {
+                "current_balls": 4,
+                "comparison_balls": 8,
+                "delta_balls": -4,
+                "current_appearance_periods": 3,
+                "comparison_appearance_periods": 7,
+                "delta_appearance_periods": -4
+              },
+              "兔": {
+                "current_balls": 5,
+                "comparison_balls": 3,
+                "delta_balls": 2,
+                "current_appearance_periods": 5,
+                "comparison_appearance_periods": 3,
+                "delta_appearance_periods": 2
+              },
+              "龍": {
+                "current_balls": 7,
+                "comparison_balls": 5,
+                "delta_balls": 2,
+                "current_appearance_periods": 5,
+                "comparison_appearance_periods": 4,
+                "delta_appearance_periods": 1
+              },
+              "蛇": {
+                "current_balls": 9,
+                "comparison_balls": 3,
+                "delta_balls": 6,
+                "current_appearance_periods": 7,
+                "comparison_appearance_periods": 3,
+                "delta_appearance_periods": 4
+              },
+              "馬": {
+                "current_balls": 7,
+                "comparison_balls": 5,
+                "delta_balls": 2,
+                "current_appearance_periods": 7,
+                "comparison_appearance_periods": 4,
+                "delta_appearance_periods": 3
+              },
+              "羊": {
+                "current_balls": 5,
+                "comparison_balls": 4,
+                "delta_balls": 1,
+                "current_appearance_periods": 5,
+                "comparison_appearance_periods": 4,
+                "delta_appearance_periods": 1
+              },
+              "猴": {
+                "current_balls": 3,
+                "comparison_balls": 8,
+                "delta_balls": -5,
+                "current_appearance_periods": 3,
+                "comparison_appearance_periods": 6,
+                "delta_appearance_periods": -3
+              },
+              "鷄": {
+                "current_balls": 7,
+                "comparison_balls": 6,
+                "delta_balls": 1,
+                "current_appearance_periods": 4,
+                "comparison_appearance_periods": 6,
+                "delta_appearance_periods": -2
+              },
+              "狗": {
+                "current_balls": 8,
+                "comparison_balls": 10,
+                "delta_balls": -2,
+                "current_appearance_periods": 8,
+                "comparison_appearance_periods": 7,
+                "delta_appearance_periods": 1
+              },
+              "豬": {
+                "current_balls": 2,
+                "comparison_balls": 6,
+                "delta_balls": -4,
+                "current_appearance_periods": 2,
+                "comparison_appearance_periods": 5,
+                "delta_appearance_periods": -3
+              }
+            }
+          },
+          "20": {
+            "current_period_range": [
+              2026321,
+              2026340
+            ],
+            "comparison_period_range": [
+              2026301,
+              2026320
+            ],
+            "current_user_provided_draws": 4,
+            "comparison_user_provided_draws": 0,
+            "zodiacs": {
+              "鼠": {
+                "current_balls": 14,
+                "comparison_balls": 11,
+                "delta_balls": 3,
+                "current_appearance_periods": 10,
+                "comparison_appearance_periods": 8,
+                "delta_appearance_periods": 2
+              },
+              "牛": {
+                "current_balls": 11,
+                "comparison_balls": 7,
+                "delta_balls": 4,
+                "current_appearance_periods": 11,
+                "comparison_appearance_periods": 7,
+                "delta_appearance_periods": 4
+              },
+              "虎": {
+                "current_balls": 12,
+                "comparison_balls": 6,
+                "delta_balls": 6,
+                "current_appearance_periods": 10,
+                "comparison_appearance_periods": 5,
+                "delta_appearance_periods": 5
+              },
+              "兔": {
+                "current_balls": 8,
+                "comparison_balls": 13,
+                "delta_balls": -5,
+                "current_appearance_periods": 8,
+                "comparison_appearance_periods": 9,
+                "delta_appearance_periods": -1
+              },
+              "龍": {
+                "current_balls": 12,
+                "comparison_balls": 13,
+                "delta_balls": -1,
+                "current_appearance_periods": 9,
+                "comparison_appearance_periods": 10,
+                "delta_appearance_periods": -1
+              },
+              "蛇": {
+                "current_balls": 12,
+                "comparison_balls": 18,
+                "delta_balls": -6,
+                "current_appearance_periods": 10,
+                "comparison_appearance_periods": 15,
+                "delta_appearance_periods": -5
+              },
+              "馬": {
+                "current_balls": 12,
+                "comparison_balls": 19,
+                "delta_balls": -7,
+                "current_appearance_periods": 11,
+                "comparison_appearance_periods": 16,
+                "delta_appearance_periods": -5
+              },
+              "羊": {
+                "current_balls": 9,
+                "comparison_balls": 8,
+                "delta_balls": 1,
+                "current_appearance_periods": 9,
+                "comparison_appearance_periods": 7,
+                "delta_appearance_periods": 2
+              },
+              "猴": {
+                "current_balls": 11,
+                "comparison_balls": 5,
+                "delta_balls": 6,
+                "current_appearance_periods": 9,
+                "comparison_appearance_periods": 4,
+                "delta_appearance_periods": 5
+              },
+              "鷄": {
+                "current_balls": 13,
+                "comparison_balls": 17,
+                "delta_balls": -4,
+                "current_appearance_periods": 10,
+                "comparison_appearance_periods": 13,
+                "delta_appearance_periods": -3
+              },
+              "狗": {
+                "current_balls": 18,
+                "comparison_balls": 12,
+                "delta_balls": 6,
+                "current_appearance_periods": 15,
+                "comparison_appearance_periods": 10,
+                "delta_appearance_periods": 5
+              },
+              "豬": {
+                "current_balls": 8,
+                "comparison_balls": 11,
+                "delta_balls": -3,
+                "current_appearance_periods": 7,
+                "comparison_appearance_periods": 10,
+                "delta_appearance_periods": -3
+              }
+            }
+          },
+          "45": {
+            "current_period_range": [
+              2026296,
+              2026340
+            ],
+            "comparison_period_range": [
+              2026251,
+              2026295
+            ],
+            "current_user_provided_draws": 4,
+            "comparison_user_provided_draws": 0,
+            "zodiacs": {
+              "鼠": {
+                "current_balls": 30,
+                "comparison_balls": 23,
+                "delta_balls": 7,
+                "current_appearance_periods": 21,
+                "comparison_appearance_periods": 21,
+                "delta_appearance_periods": 0
+              },
+              "牛": {
+                "current_balls": 21,
+                "comparison_balls": 24,
+                "delta_balls": -3,
+                "current_appearance_periods": 20,
+                "comparison_appearance_periods": 20,
+                "delta_appearance_periods": 0
+              },
+              "虎": {
+                "current_balls": 21,
+                "comparison_balls": 32,
+                "delta_balls": -11,
+                "current_appearance_periods": 17,
+                "comparison_appearance_periods": 28,
+                "delta_appearance_periods": -11
+              },
+              "兔": {
+                "current_balls": 24,
+                "comparison_balls": 27,
+                "delta_balls": -3,
+                "current_appearance_periods": 20,
+                "comparison_appearance_periods": 23,
+                "delta_appearance_periods": -3
+              },
+              "龍": {
+                "current_balls": 27,
+                "comparison_balls": 21,
+                "delta_balls": 6,
+                "current_appearance_periods": 21,
+                "comparison_appearance_periods": 18,
+                "delta_appearance_periods": 3
+              },
+              "蛇": {
+                "current_balls": 34,
+                "comparison_balls": 27,
+                "delta_balls": 7,
+                "current_appearance_periods": 28,
+                "comparison_appearance_periods": 23,
+                "delta_appearance_periods": 5
+              },
+              "馬": {
+                "current_balls": 35,
+                "comparison_balls": 29,
+                "delta_balls": 6,
+                "current_appearance_periods": 30,
+                "comparison_appearance_periods": 23,
+                "delta_appearance_periods": 7
+              },
+              "羊": {
+                "current_balls": 19,
+                "comparison_balls": 24,
+                "delta_balls": -5,
+                "current_appearance_periods": 18,
+                "comparison_appearance_periods": 22,
+                "delta_appearance_periods": -4
+              },
+              "猴": {
+                "current_balls": 19,
+                "comparison_balls": 26,
+                "delta_balls": -7,
+                "current_appearance_periods": 16,
+                "comparison_appearance_periods": 22,
+                "delta_appearance_periods": -6
+              },
+              "鷄": {
+                "current_balls": 31,
+                "comparison_balls": 31,
+                "delta_balls": 0,
+                "current_appearance_periods": 24,
+                "comparison_appearance_periods": 27,
+                "delta_appearance_periods": -3
+              },
+              "狗": {
+                "current_balls": 33,
+                "comparison_balls": 22,
+                "delta_balls": 11,
+                "current_appearance_periods": 27,
+                "comparison_appearance_periods": 21,
+                "delta_appearance_periods": 6
+              },
+              "豬": {
+                "current_balls": 21,
+                "comparison_balls": 29,
+                "delta_balls": -8,
+                "current_appearance_periods": 19,
+                "comparison_appearance_periods": 26,
+                "delta_appearance_periods": -7
+              }
+            }
+          }
+        },
+        "last_45_split_into_nine_nonoverlapping_5_draw_blocks": [
+          {
+            "block_index_oldest_first": 1,
+            "period_range": [
+              2026296,
+              2026300
+            ],
+            "user_provided_draws": 0,
+            "zodiacs": {
+              "鼠": {
+                "balls": 5,
+                "appearance_periods": 3
+              },
+              "牛": {
+                "balls": 3,
+                "appearance_periods": 2
+              },
+              "虎": {
+                "balls": 3,
+                "appearance_periods": 2
+              },
+              "兔": {
+                "balls": 3,
+                "appearance_periods": 3
+              },
+              "龍": {
+                "balls": 2,
+                "appearance_periods": 2
+              },
+              "蛇": {
+                "balls": 4,
+                "appearance_periods": 3
+              },
+              "馬": {
+                "balls": 4,
+                "appearance_periods": 3
+              },
+              "羊": {
+                "balls": 2,
+                "appearance_periods": 2
+              },
+              "猴": {
+                "balls": 3,
+                "appearance_periods": 3
+              },
+              "鷄": {
+                "balls": 1,
+                "appearance_periods": 1
+              },
+              "狗": {
+                "balls": 3,
+                "appearance_periods": 2
+              },
+              "豬": {
+                "balls": 2,
+                "appearance_periods": 2
+              }
+            }
+          },
+          {
+            "block_index_oldest_first": 2,
+            "period_range": [
+              2026301,
+              2026305
+            ],
+            "user_provided_draws": 0,
+            "zodiacs": {
+              "鼠": {
+                "balls": 3,
+                "appearance_periods": 3
+              },
+              "牛": {
+                "balls": 1,
+                "appearance_periods": 1
+              },
+              "虎": {
+                "balls": 4,
+                "appearance_periods": 3
+              },
+              "兔": {
+                "balls": 3,
+                "appearance_periods": 2
+              },
+              "龍": {
+                "balls": 2,
+                "appearance_periods": 2
+              },
+              "蛇": {
+                "balls": 5,
+                "appearance_periods": 4
+              },
+              "馬": {
+                "balls": 4,
+                "appearance_periods": 4
+              },
+              "羊": {
+                "balls": 3,
+                "appearance_periods": 2
+              },
+              "猴": {
+                "balls": 4,
+                "appearance_periods": 3
+              },
+              "鷄": {
+                "balls": 2,
+                "appearance_periods": 2
+              },
+              "狗": {
+                "balls": 2,
+                "appearance_periods": 2
+              },
+              "豬": {
+                "balls": 2,
+                "appearance_periods": 2
+              }
+            }
+          },
+          {
+            "block_index_oldest_first": 3,
+            "period_range": [
+              2026306,
+              2026310
+            ],
+            "user_provided_draws": 0,
+            "zodiacs": {
+              "鼠": {
+                "balls": 0,
+                "appearance_periods": 0
+              },
+              "牛": {
+                "balls": 3,
+                "appearance_periods": 3
+              },
+              "虎": {
+                "balls": 0,
+                "appearance_periods": 0
+              },
+              "兔": {
+                "balls": 6,
+                "appearance_periods": 4
+              },
+              "龍": {
+                "balls": 4,
+                "appearance_periods": 3
+              },
+              "蛇": {
+                "balls": 4,
+                "appearance_periods": 4
+              },
+              "馬": {
+                "balls": 6,
+                "appearance_periods": 5
+              },
+              "羊": {
+                "balls": 1,
+                "appearance_periods": 1
+              },
+              "猴": {
+                "balls": 1,
+                "appearance_periods": 1
+              },
+              "鷄": {
+                "balls": 5,
+                "appearance_periods": 3
+              },
+              "狗": {
+                "balls": 2,
+                "appearance_periods": 2
+              },
+              "豬": {
+                "balls": 3,
+                "appearance_periods": 3
+              }
+            }
+          },
+          {
+            "block_index_oldest_first": 4,
+            "period_range": [
+              2026311,
+              2026315
+            ],
+            "user_provided_draws": 0,
+            "zodiacs": {
+              "鼠": {
+                "balls": 6,
+                "appearance_periods": 4
+              },
+              "牛": {
+                "balls": 1,
+                "appearance_periods": 1
+              },
+              "虎": {
+                "balls": 0,
+                "appearance_periods": 0
+              },
+              "兔": {
+                "balls": 3,
+                "appearance_periods": 2
+              },
+              "龍": {
+                "balls": 4,
+                "appearance_periods": 3
+              },
+              "蛇": {
+                "balls": 3,
+                "appearance_periods": 3
+              },
+              "馬": {
+                "balls": 4,
+                "appearance_periods": 3
+              },
+              "羊": {
+                "balls": 1,
+                "appearance_periods": 1
+              },
+              "猴": {
+                "balls": 0,
+                "appearance_periods": 0
+              },
+              "鷄": {
+                "balls": 4,
+                "appearance_periods": 4
+              },
+              "狗": {
+                "balls": 5,
+                "appearance_periods": 3
+              },
+              "豬": {
+                "balls": 4,
+                "appearance_periods": 4
+              }
+            }
+          },
+          {
+            "block_index_oldest_first": 5,
+            "period_range": [
+              2026316,
+              2026320
+            ],
+            "user_provided_draws": 0,
+            "zodiacs": {
+              "鼠": {
+                "balls": 2,
+                "appearance_periods": 1
+              },
+              "牛": {
+                "balls": 2,
+                "appearance_periods": 2
+              },
+              "虎": {
+                "balls": 2,
+                "appearance_periods": 2
+              },
+              "兔": {
+                "balls": 1,
+                "appearance_periods": 1
+              },
+              "龍": {
+                "balls": 3,
+                "appearance_periods": 2
+              },
+              "蛇": {
+                "balls": 6,
+                "appearance_periods": 4
+              },
+              "馬": {
+                "balls": 5,
+                "appearance_periods": 4
+              },
+              "羊": {
+                "balls": 3,
+                "appearance_periods": 3
+              },
+              "猴": {
+                "balls": 0,
+                "appearance_periods": 0
+              },
+              "鷄": {
+                "balls": 6,
+                "appearance_periods": 4
+              },
+              "狗": {
+                "balls": 3,
+                "appearance_periods": 3
+              },
+              "豬": {
+                "balls": 2,
+                "appearance_periods": 1
+              }
+            }
+          },
+          {
+            "block_index_oldest_first": 6,
+            "period_range": [
+              2026321,
+              2026325
+            ],
+            "user_provided_draws": 0,
+            "zodiacs": {
+              "鼠": {
+                "balls": 5,
+                "appearance_periods": 2
+              },
+              "牛": {
+                "balls": 1,
+                "appearance_periods": 1
+              },
+              "虎": {
+                "balls": 5,
+                "appearance_periods": 4
+              },
+              "兔": {
+                "balls": 1,
+                "appearance_periods": 1
+              },
+              "龍": {
+                "balls": 4,
+                "appearance_periods": 3
+              },
+              "蛇": {
+                "balls": 2,
+                "appearance_periods": 2
+              },
+              "馬": {
+                "balls": 3,
+                "appearance_periods": 2
+              },
+              "羊": {
+                "balls": 1,
+                "appearance_periods": 1
+              },
+              "猴": {
+                "balls": 4,
+                "appearance_periods": 3
+              },
+              "鷄": {
+                "balls": 2,
+                "appearance_periods": 2
+              },
+              "狗": {
+                "balls": 4,
+                "appearance_periods": 3
+              },
+              "豬": {
+                "balls": 3,
+                "appearance_periods": 3
+              }
+            }
+          },
+          {
+            "block_index_oldest_first": 7,
+            "period_range": [
+              2026326,
+              2026330
+            ],
+            "user_provided_draws": 0,
+            "zodiacs": {
+              "鼠": {
+                "balls": 3,
+                "appearance_periods": 3
+              },
+              "牛": {
+                "balls": 3,
+                "appearance_periods": 3
+              },
+              "虎": {
+                "balls": 3,
+                "appearance_periods": 3
+              },
+              "兔": {
+                "balls": 2,
+                "appearance_periods": 2
+              },
+              "龍": {
+                "balls": 1,
+                "appearance_periods": 1
+              },
+              "蛇": {
+                "balls": 1,
+                "appearance_periods": 1
+              },
+              "馬": {
+                "balls": 2,
+                "appearance_periods": 2
+              },
+              "羊": {
+                "balls": 3,
+                "appearance_periods": 3
+              },
+              "猴": {
+                "balls": 4,
+                "appearance_periods": 3
+              },
+              "鷄": {
+                "balls": 4,
+                "appearance_periods": 4
+              },
+              "狗": {
+                "balls": 6,
+                "appearance_periods": 4
+              },
+              "豬": {
+                "balls": 3,
+                "appearance_periods": 2
+              }
+            }
+          },
+          {
+            "block_index_oldest_first": 8,
+            "period_range": [
+              2026331,
+              2026335
+            ],
+            "user_provided_draws": 0,
+            "zodiacs": {
+              "鼠": {
+                "balls": 4,
+                "appearance_periods": 3
+              },
+              "牛": {
+                "balls": 3,
+                "appearance_periods": 3
+              },
+              "虎": {
+                "balls": 3,
+                "appearance_periods": 2
+              },
+              "兔": {
+                "balls": 3,
+                "appearance_periods": 3
+              },
+              "龍": {
+                "balls": 3,
+                "appearance_periods": 2
+              },
+              "蛇": {
+                "balls": 2,
+                "appearance_periods": 2
+              },
+              "馬": {
+                "balls": 3,
+                "appearance_periods": 3
+              },
+              "羊": {
+                "balls": 2,
+                "appearance_periods": 2
+              },
+              "猴": {
+                "balls": 2,
+                "appearance_periods": 2
+              },
+              "鷄": {
+                "balls": 4,
+                "appearance_periods": 2
+              },
+              "狗": {
+                "balls": 4,
+                "appearance_periods": 4
+              },
+              "豬": {
+                "balls": 2,
+                "appearance_periods": 2
+              }
+            }
+          },
+          {
+            "block_index_oldest_first": 9,
+            "period_range": [
+              2026336,
+              2026340
+            ],
+            "user_provided_draws": 4,
+            "zodiacs": {
+              "鼠": {
+                "balls": 2,
+                "appearance_periods": 2
+              },
+              "牛": {
+                "balls": 4,
+                "appearance_periods": 4
+              },
+              "虎": {
+                "balls": 1,
+                "appearance_periods": 1
+              },
+              "兔": {
+                "balls": 2,
+                "appearance_periods": 2
+              },
+              "龍": {
+                "balls": 4,
+                "appearance_periods": 3
+              },
+              "蛇": {
+                "balls": 7,
+                "appearance_periods": 5
+              },
+              "馬": {
+                "balls": 4,
+                "appearance_periods": 4
+              },
+              "羊": {
+                "balls": 3,
+                "appearance_periods": 3
+              },
+              "猴": {
+                "balls": 1,
+                "appearance_periods": 1
+              },
+              "鷄": {
+                "balls": 3,
+                "appearance_periods": 2
+              },
+              "狗": {
+                "balls": 4,
+                "appearance_periods": 4
+              },
+              "豬": {
+                "balls": 0,
+                "appearance_periods": 0
+              }
+            }
+          }
+        ],
+        "five_draw_block_volatility": {
+          "鼠": {
+            "ball_counts_oldest_to_newest": [
+              5,
+              3,
+              0,
+              6,
+              2,
+              5,
+              3,
+              4,
+              2
+            ],
+            "appearance_periods_oldest_to_newest": [
+              3,
+              3,
+              0,
+              4,
+              1,
+              2,
+              3,
+              3,
+              2
+            ],
+            "mean_balls_per_5_draw_block": 3.333,
+            "population_sd_balls_per_5_draw_block": 1.764,
+            "ball_count_range": 6,
+            "latest_block_balls": 2
+          },
+          "牛": {
+            "ball_counts_oldest_to_newest": [
+              3,
+              1,
+              3,
+              1,
+              2,
+              1,
+              3,
+              3,
+              4
+            ],
+            "appearance_periods_oldest_to_newest": [
+              2,
+              1,
+              3,
+              1,
+              2,
+              1,
+              3,
+              3,
+              4
+            ],
+            "mean_balls_per_5_draw_block": 2.333,
+            "population_sd_balls_per_5_draw_block": 1.054,
+            "ball_count_range": 3,
+            "latest_block_balls": 4
+          },
+          "虎": {
+            "ball_counts_oldest_to_newest": [
+              3,
+              4,
+              0,
+              0,
+              2,
+              5,
+              3,
+              3,
+              1
+            ],
+            "appearance_periods_oldest_to_newest": [
+              2,
+              3,
+              0,
+              0,
+              2,
+              4,
+              3,
+              2,
+              1
+            ],
+            "mean_balls_per_5_draw_block": 2.333,
+            "population_sd_balls_per_5_draw_block": 1.633,
+            "ball_count_range": 5,
+            "latest_block_balls": 1
+          },
+          "兔": {
+            "ball_counts_oldest_to_newest": [
+              3,
+              3,
+              6,
+              3,
+              1,
+              1,
+              2,
+              3,
+              2
+            ],
+            "appearance_periods_oldest_to_newest": [
+              3,
+              2,
+              4,
+              2,
+              1,
+              1,
+              2,
+              3,
+              2
+            ],
+            "mean_balls_per_5_draw_block": 2.667,
+            "population_sd_balls_per_5_draw_block": 1.414,
+            "ball_count_range": 5,
+            "latest_block_balls": 2
+          },
+          "龍": {
+            "ball_counts_oldest_to_newest": [
+              2,
+              2,
+              4,
+              4,
+              3,
+              4,
+              1,
+              3,
+              4
+            ],
+            "appearance_periods_oldest_to_newest": [
+              2,
+              2,
+              3,
+              3,
+              2,
+              3,
+              1,
+              2,
+              3
+            ],
+            "mean_balls_per_5_draw_block": 3.0,
+            "population_sd_balls_per_5_draw_block": 1.054,
+            "ball_count_range": 3,
+            "latest_block_balls": 4
+          },
+          "蛇": {
+            "ball_counts_oldest_to_newest": [
+              4,
+              5,
+              4,
+              3,
+              6,
+              2,
+              1,
+              2,
+              7
+            ],
+            "appearance_periods_oldest_to_newest": [
+              3,
+              4,
+              4,
+              3,
+              4,
+              2,
+              1,
+              2,
+              5
+            ],
+            "mean_balls_per_5_draw_block": 3.778,
+            "population_sd_balls_per_5_draw_block": 1.872,
+            "ball_count_range": 6,
+            "latest_block_balls": 7
+          },
+          "馬": {
+            "ball_counts_oldest_to_newest": [
+              4,
+              4,
+              6,
+              4,
+              5,
+              3,
+              2,
+              3,
+              4
+            ],
+            "appearance_periods_oldest_to_newest": [
+              3,
+              4,
+              5,
+              3,
+              4,
+              2,
+              2,
+              3,
+              4
+            ],
+            "mean_balls_per_5_draw_block": 3.889,
+            "population_sd_balls_per_5_draw_block": 1.1,
+            "ball_count_range": 4,
+            "latest_block_balls": 4
+          },
+          "羊": {
+            "ball_counts_oldest_to_newest": [
+              2,
+              3,
+              1,
+              1,
+              3,
+              1,
+              3,
+              2,
+              3
+            ],
+            "appearance_periods_oldest_to_newest": [
+              2,
+              2,
+              1,
+              1,
+              3,
+              1,
+              3,
+              2,
+              3
+            ],
+            "mean_balls_per_5_draw_block": 2.111,
+            "population_sd_balls_per_5_draw_block": 0.875,
+            "ball_count_range": 2,
+            "latest_block_balls": 3
+          },
+          "猴": {
+            "ball_counts_oldest_to_newest": [
+              3,
+              4,
+              1,
+              0,
+              0,
+              4,
+              4,
+              2,
+              1
+            ],
+            "appearance_periods_oldest_to_newest": [
+              3,
+              3,
+              1,
+              0,
+              0,
+              3,
+              3,
+              2,
+              1
+            ],
+            "mean_balls_per_5_draw_block": 2.111,
+            "population_sd_balls_per_5_draw_block": 1.595,
+            "ball_count_range": 4,
+            "latest_block_balls": 1
+          },
+          "鷄": {
+            "ball_counts_oldest_to_newest": [
+              1,
+              2,
+              5,
+              4,
+              6,
+              2,
+              4,
+              4,
+              3
+            ],
+            "appearance_periods_oldest_to_newest": [
+              1,
+              2,
+              3,
+              4,
+              4,
+              2,
+              4,
+              2,
+              2
+            ],
+            "mean_balls_per_5_draw_block": 3.444,
+            "population_sd_balls_per_5_draw_block": 1.499,
+            "ball_count_range": 5,
+            "latest_block_balls": 3
+          },
+          "狗": {
+            "ball_counts_oldest_to_newest": [
+              3,
+              2,
+              2,
+              5,
+              3,
+              4,
+              6,
+              4,
+              4
+            ],
+            "appearance_periods_oldest_to_newest": [
+              2,
+              2,
+              2,
+              3,
+              3,
+              3,
+              4,
+              4,
+              4
+            ],
+            "mean_balls_per_5_draw_block": 3.667,
+            "population_sd_balls_per_5_draw_block": 1.247,
+            "ball_count_range": 4,
+            "latest_block_balls": 4
+          },
+          "豬": {
+            "ball_counts_oldest_to_newest": [
+              2,
+              2,
+              3,
+              4,
+              2,
+              3,
+              3,
+              2,
+              0
+            ],
+            "appearance_periods_oldest_to_newest": [
+              2,
+              2,
+              3,
+              4,
+              1,
+              3,
+              2,
+              2,
+              0
+            ],
+            "mean_balls_per_5_draw_block": 2.333,
+            "population_sd_balls_per_5_draw_block": 1.054,
+            "ball_count_range": 4,
+            "latest_block_balls": 0
+          }
+        }
+      },
+      "local_only_through_2026336": {
+        "cutoff_period": 2026336,
+        "draw_count": 1067,
+        "user_provided_draw_count": 0,
+        "windows": {
+          "5": {
+            "current_period_range": [
+              2026332,
+              2026336
+            ],
+            "comparison_period_range": [
+              2026327,
+              2026331
+            ],
+            "current_user_provided_draws": 0,
+            "comparison_user_provided_draws": 0,
+            "zodiacs": {
+              "鼠": {
+                "current_balls": 5,
+                "comparison_balls": 3,
+                "delta_balls": 2,
+                "current_appearance_periods": 4,
+                "comparison_appearance_periods": 3,
+                "delta_appearance_periods": 1
+              },
+              "牛": {
+                "current_balls": 3,
+                "comparison_balls": 4,
+                "delta_balls": -1,
+                "current_appearance_periods": 3,
+                "comparison_appearance_periods": 4,
+                "delta_appearance_periods": -1
+              },
+              "虎": {
+                "current_balls": 4,
+                "comparison_balls": 2,
+                "delta_balls": 2,
+                "current_appearance_periods": 3,
+                "comparison_appearance_periods": 2,
+                "delta_appearance_periods": 1
+              },
+              "兔": {
+                "current_balls": 2,
+                "comparison_balls": 2,
+                "delta_balls": 0,
+                "current_appearance_periods": 2,
+                "comparison_appearance_periods": 2,
+                "delta_appearance_periods": 0
+              },
+              "龍": {
+                "current_balls": 1,
+                "comparison_balls": 3,
+                "delta_balls": -2,
+                "current_appearance_periods": 1,
+                "comparison_appearance_periods": 2,
+                "delta_appearance_periods": -1
+              },
+              "蛇": {
+                "current_balls": 2,
+                "comparison_balls": 2,
+                "delta_balls": 0,
+                "current_appearance_periods": 2,
+                "comparison_appearance_periods": 2,
+                "delta_appearance_periods": 0
+              },
+              "馬": {
+                "current_balls": 3,
+                "comparison_balls": 3,
+                "delta_balls": 0,
+                "current_appearance_periods": 3,
+                "comparison_appearance_periods": 3,
+                "delta_appearance_periods": 0
+              },
+              "羊": {
+                "current_balls": 2,
+                "comparison_balls": 2,
+                "delta_balls": 0,
+                "current_appearance_periods": 2,
+                "comparison_appearance_periods": 2,
+                "delta_appearance_periods": 0
+              },
+              "猴": {
+                "current_balls": 1,
+                "comparison_balls": 3,
+                "delta_balls": -2,
+                "current_appearance_periods": 1,
+                "comparison_appearance_periods": 3,
+                "delta_appearance_periods": -2
+              },
+              "鷄": {
+                "current_balls": 5,
+                "comparison_balls": 3,
+                "delta_balls": 2,
+                "current_appearance_periods": 3,
+                "comparison_appearance_periods": 3,
+                "delta_appearance_periods": 0
+              },
+              "狗": {
+                "current_balls": 5,
+                "comparison_balls": 5,
+                "delta_balls": 0,
+                "current_appearance_periods": 5,
+                "comparison_appearance_periods": 3,
+                "delta_appearance_periods": 2
+              },
+              "豬": {
+                "current_balls": 2,
+                "comparison_balls": 3,
+                "delta_balls": -1,
+                "current_appearance_periods": 2,
+                "comparison_appearance_periods": 2,
+                "delta_appearance_periods": 0
+              }
+            }
+          },
+          "10": {
+            "current_period_range": [
+              2026327,
+              2026336
+            ],
+            "comparison_period_range": [
+              2026317,
+              2026326
+            ],
+            "current_user_provided_draws": 0,
+            "comparison_user_provided_draws": 0,
+            "zodiacs": {
+              "鼠": {
+                "current_balls": 8,
+                "comparison_balls": 7,
+                "delta_balls": 1,
+                "current_appearance_periods": 7,
+                "comparison_appearance_periods": 3,
+                "delta_appearance_periods": 4
+              },
+              "牛": {
+                "current_balls": 7,
+                "comparison_balls": 3,
+                "delta_balls": 4,
+                "current_appearance_periods": 7,
+                "comparison_appearance_periods": 3,
+                "delta_appearance_periods": 4
+              },
+              "虎": {
+                "current_balls": 6,
+                "comparison_balls": 8,
+                "delta_balls": -2,
+                "current_appearance_periods": 5,
+                "comparison_appearance_periods": 7,
+                "delta_appearance_periods": -2
+              },
+              "兔": {
+                "current_balls": 4,
+                "comparison_balls": 2,
+                "delta_balls": 2,
+                "current_appearance_periods": 4,
+                "comparison_appearance_periods": 2,
+                "delta_appearance_periods": 2
+              },
+              "龍": {
+                "current_balls": 4,
+                "comparison_balls": 6,
+                "delta_balls": -2,
+                "current_appearance_periods": 3,
+                "comparison_appearance_periods": 4,
+                "delta_appearance_periods": -1
+              },
+              "蛇": {
+                "current_balls": 4,
+                "comparison_balls": 7,
+                "delta_balls": -3,
+                "current_appearance_periods": 4,
+                "comparison_appearance_periods": 5,
+                "delta_appearance_periods": -1
+              },
+              "馬": {
+                "current_balls": 6,
+                "comparison_balls": 7,
+                "delta_balls": -1,
+                "current_appearance_periods": 6,
+                "comparison_appearance_periods": 5,
+                "delta_appearance_periods": 1
+              },
+              "羊": {
+                "current_balls": 4,
+                "comparison_balls": 5,
+                "delta_balls": -1,
+                "current_appearance_periods": 4,
+                "comparison_appearance_periods": 5,
+                "delta_appearance_periods": -1
+              },
+              "猴": {
+                "current_balls": 4,
+                "comparison_balls": 6,
+                "delta_balls": -2,
+                "current_appearance_periods": 4,
+                "comparison_appearance_periods": 4,
+                "delta_appearance_periods": 0
+              },
+              "鷄": {
+                "current_balls": 8,
+                "comparison_balls": 7,
+                "delta_balls": 1,
+                "current_appearance_periods": 6,
+                "comparison_appearance_periods": 6,
+                "delta_appearance_periods": 0
+              },
+              "狗": {
+                "current_balls": 10,
+                "comparison_balls": 7,
+                "delta_balls": 3,
+                "current_appearance_periods": 8,
+                "comparison_appearance_periods": 6,
+                "delta_appearance_periods": 2
+              },
+              "豬": {
+                "current_balls": 5,
+                "comparison_balls": 5,
+                "delta_balls": 0,
+                "current_appearance_periods": 4,
+                "comparison_appearance_periods": 4,
+                "delta_appearance_periods": 0
+              }
+            }
+          },
+          "20": {
+            "current_period_range": [
+              2026317,
+              2026336
+            ],
+            "comparison_period_range": [
+              2026297,
+              2026316
+            ],
+            "current_user_provided_draws": 0,
+            "comparison_user_provided_draws": 0,
+            "zodiacs": {
+              "鼠": {
+                "current_balls": 15,
+                "comparison_balls": 12,
+                "delta_balls": 3,
+                "current_appearance_periods": 10,
+                "comparison_appearance_periods": 9,
+                "delta_appearance_periods": 1
+              },
+              "牛": {
+                "current_balls": 10,
+                "comparison_balls": 8,
+                "delta_balls": 2,
+                "current_appearance_periods": 10,
+                "comparison_appearance_periods": 7,
+                "delta_appearance_periods": 3
+              },
+              "虎": {
+                "current_balls": 14,
+                "comparison_balls": 7,
+                "delta_balls": 7,
+                "current_appearance_periods": 12,
+                "comparison_appearance_periods": 5,
+                "delta_appearance_periods": 7
+              },
+              "兔": {
+                "current_balls": 6,
+                "comparison_balls": 16,
+                "delta_balls": -10,
+                "current_appearance_periods": 6,
+                "comparison_appearance_periods": 12,
+                "delta_appearance_periods": -6
+              },
+              "龍": {
+                "current_balls": 10,
+                "comparison_balls": 12,
+                "delta_balls": -2,
+                "current_appearance_periods": 7,
+                "comparison_appearance_periods": 10,
+                "delta_appearance_periods": -3
+              },
+              "蛇": {
+                "current_balls": 11,
+                "comparison_balls": 15,
+                "delta_balls": -4,
+                "current_appearance_periods": 9,
+                "comparison_appearance_periods": 14,
+                "delta_appearance_periods": -5
+              },
+              "馬": {
+                "current_balls": 13,
+                "comparison_balls": 19,
+                "delta_balls": -6,
+                "current_appearance_periods": 11,
+                "comparison_appearance_periods": 16,
+                "delta_appearance_periods": -5
+              },
+              "羊": {
+                "current_balls": 9,
+                "comparison_balls": 7,
+                "delta_balls": 2,
+                "current_appearance_periods": 9,
+                "comparison_appearance_periods": 6,
+                "delta_appearance_periods": 3
+              },
+              "猴": {
+                "current_balls": 10,
+                "comparison_balls": 7,
+                "delta_balls": 3,
+                "current_appearance_periods": 8,
+                "comparison_appearance_periods": 6,
+                "delta_appearance_periods": 2
+              },
+              "鷄": {
+                "current_balls": 15,
+                "comparison_balls": 14,
+                "delta_balls": 1,
+                "current_appearance_periods": 12,
+                "comparison_appearance_periods": 11,
+                "delta_appearance_periods": 1
+              },
+              "狗": {
+                "current_balls": 17,
+                "comparison_balls": 12,
+                "delta_balls": 5,
+                "current_appearance_periods": 14,
+                "comparison_appearance_periods": 9,
+                "delta_appearance_periods": 5
+              },
+              "豬": {
+                "current_balls": 10,
+                "comparison_balls": 11,
+                "delta_balls": -1,
+                "current_appearance_periods": 8,
+                "comparison_appearance_periods": 11,
+                "delta_appearance_periods": -3
+              }
+            }
+          },
+          "45": {
+            "current_period_range": [
+              2026292,
+              2026336
+            ],
+            "comparison_period_range": [
+              2026247,
+              2026291
+            ],
+            "current_user_provided_draws": 0,
+            "comparison_user_provided_draws": 0,
+            "zodiacs": {
+              "鼠": {
+                "current_balls": 30,
+                "comparison_balls": 24,
+                "delta_balls": 6,
+                "current_appearance_periods": 21,
+                "comparison_appearance_periods": 22,
+                "delta_appearance_periods": -1
+              },
+              "牛": {
+                "current_balls": 19,
+                "comparison_balls": 24,
+                "delta_balls": -5,
+                "current_appearance_periods": 18,
+                "comparison_appearance_periods": 20,
+                "delta_appearance_periods": -2
+              },
+              "虎": {
+                "current_balls": 24,
+                "comparison_balls": 33,
+                "delta_balls": -9,
+                "current_appearance_periods": 20,
+                "comparison_appearance_periods": 28,
+                "delta_appearance_periods": -8
+              },
+              "兔": {
+                "current_balls": 26,
+                "comparison_balls": 25,
+                "delta_balls": 1,
+                "current_appearance_periods": 21,
+                "comparison_appearance_periods": 21,
+                "delta_appearance_periods": 0
+              },
+              "龍": {
+                "current_balls": 25,
+                "comparison_balls": 23,
+                "delta_balls": 2,
+                "current_appearance_periods": 20,
+                "comparison_appearance_periods": 19,
+                "delta_appearance_periods": 1
+              },
+              "蛇": {
+                "current_balls": 30,
+                "comparison_balls": 29,
+                "delta_balls": 1,
+                "current_appearance_periods": 26,
+                "comparison_appearance_periods": 24,
+                "delta_appearance_periods": 2
+              },
+              "馬": {
+                "current_balls": 36,
+                "comparison_balls": 28,
+                "delta_balls": 8,
+                "current_appearance_periods": 29,
+                "comparison_appearance_periods": 24,
+                "delta_appearance_periods": 5
+              },
+              "羊": {
+                "current_balls": 18,
+                "comparison_balls": 23,
+                "delta_balls": -5,
+                "current_appearance_periods": 17,
+                "comparison_appearance_periods": 21,
+                "delta_appearance_periods": -4
+              },
+              "猴": {
+                "current_balls": 20,
+                "comparison_balls": 26,
+                "delta_balls": -6,
+                "current_appearance_periods": 17,
+                "comparison_appearance_periods": 22,
+                "delta_appearance_periods": -5
+              },
+              "鷄": {
+                "current_balls": 34,
+                "comparison_balls": 29,
+                "delta_balls": 5,
+                "current_appearance_periods": 27,
+                "comparison_appearance_periods": 26,
+                "delta_appearance_periods": 1
+              },
+              "狗": {
+                "current_balls": 32,
+                "comparison_balls": 21,
+                "delta_balls": 11,
+                "current_appearance_periods": 26,
+                "comparison_appearance_periods": 20,
+                "delta_appearance_periods": 6
+              },
+              "豬": {
+                "current_balls": 21,
+                "comparison_balls": 30,
+                "delta_balls": -9,
+                "current_appearance_periods": 19,
+                "comparison_appearance_periods": 27,
+                "delta_appearance_periods": -8
+              }
+            }
+          }
+        },
+        "last_45_split_into_nine_nonoverlapping_5_draw_blocks": [
+          {
+            "block_index_oldest_first": 1,
+            "period_range": [
+              2026292,
+              2026296
+            ],
+            "user_provided_draws": 0,
+            "zodiacs": {
+              "鼠": {
+                "balls": 3,
+                "appearance_periods": 2
+              },
+              "牛": {
+                "balls": 1,
+                "appearance_periods": 1
+              },
+              "虎": {
+                "balls": 3,
+                "appearance_periods": 3
+              },
+              "兔": {
+                "balls": 4,
+                "appearance_periods": 3
+              },
+              "龍": {
+                "balls": 3,
+                "appearance_periods": 3
+              },
+              "蛇": {
+                "balls": 4,
+                "appearance_periods": 3
+              },
+              "馬": {
+                "balls": 4,
+                "appearance_periods": 2
+              },
+              "羊": {
+                "balls": 2,
+                "appearance_periods": 2
+              },
+              "猴": {
+                "balls": 3,
+                "appearance_periods": 3
+              },
+              "鷄": {
+                "balls": 5,
+                "appearance_periods": 4
+              },
+              "狗": {
+                "balls": 3,
+                "appearance_periods": 3
+              },
+              "豬": {
+                "balls": 0,
+                "appearance_periods": 0
+              }
+            }
+          },
+          {
+            "block_index_oldest_first": 2,
+            "period_range": [
+              2026297,
+              2026301
+            ],
+            "user_provided_draws": 0,
+            "zodiacs": {
+              "鼠": {
+                "balls": 4,
+                "appearance_periods": 3
+              },
+              "牛": {
+                "balls": 3,
+                "appearance_periods": 2
+              },
+              "虎": {
+                "balls": 5,
+                "appearance_periods": 3
+              },
+              "兔": {
+                "balls": 3,
+                "appearance_periods": 3
+              },
+              "龍": {
+                "balls": 2,
+                "appearance_periods": 2
+              },
+              "蛇": {
+                "balls": 3,
+                "appearance_periods": 3
+              },
+              "馬": {
+                "balls": 4,
+                "appearance_periods": 3
+              },
+              "羊": {
+                "balls": 2,
+                "appearance_periods": 2
+              },
+              "猴": {
+                "balls": 4,
+                "appearance_periods": 3
+              },
+              "鷄": {
+                "balls": 1,
+                "appearance_periods": 1
+              },
+              "狗": {
+                "balls": 2,
+                "appearance_periods": 1
+              },
+              "豬": {
+                "balls": 2,
+                "appearance_periods": 2
+              }
+            }
+          },
+          {
+            "block_index_oldest_first": 3,
+            "period_range": [
+              2026302,
+              2026306
+            ],
+            "user_provided_draws": 0,
+            "zodiacs": {
+              "鼠": {
+                "balls": 2,
+                "appearance_periods": 2
+              },
+              "牛": {
+                "balls": 1,
+                "appearance_periods": 1
+              },
+              "虎": {
+                "balls": 2,
+                "appearance_periods": 2
+              },
+              "兔": {
+                "balls": 4,
+                "appearance_periods": 3
+              },
+              "龍": {
+                "balls": 3,
+                "appearance_periods": 2
+              },
+              "蛇": {
+                "balls": 5,
+                "appearance_periods": 4
+              },
+              "馬": {
+                "balls": 5,
+                "appearance_periods": 5
+              },
+              "羊": {
+                "balls": 3,
+                "appearance_periods": 2
+              },
+              "猴": {
+                "balls": 2,
+                "appearance_periods": 2
+              },
+              "鷄": {
+                "balls": 2,
+                "appearance_periods": 2
+              },
+              "狗": {
+                "balls": 3,
+                "appearance_periods": 3
+              },
+              "豬": {
+                "balls": 3,
+                "appearance_periods": 3
+              }
+            }
+          },
+          {
+            "block_index_oldest_first": 4,
+            "period_range": [
+              2026307,
+              2026311
+            ],
+            "user_provided_draws": 0,
+            "zodiacs": {
+              "鼠": {
+                "balls": 1,
+                "appearance_periods": 1
+              },
+              "牛": {
+                "balls": 3,
+                "appearance_periods": 3
+              },
+              "虎": {
+                "balls": 0,
+                "appearance_periods": 0
+              },
+              "兔": {
+                "balls": 7,
+                "appearance_periods": 4
+              },
+              "龍": {
+                "balls": 2,
+                "appearance_periods": 2
+              },
+              "蛇": {
+                "balls": 4,
+                "appearance_periods": 4
+              },
+              "馬": {
+                "balls": 6,
+                "appearance_periods": 5
+              },
+              "羊": {
+                "balls": 1,
+                "appearance_periods": 1
+              },
+              "猴": {
+                "balls": 1,
+                "appearance_periods": 1
+              },
+              "鷄": {
+                "balls": 6,
+                "appearance_periods": 4
+              },
+              "狗": {
+                "balls": 1,
+                "appearance_periods": 1
+              },
+              "豬": {
+                "balls": 3,
+                "appearance_periods": 3
+              }
+            }
+          },
+          {
+            "block_index_oldest_first": 5,
+            "period_range": [
+              2026312,
+              2026316
+            ],
+            "user_provided_draws": 0,
+            "zodiacs": {
+              "鼠": {
+                "balls": 5,
+                "appearance_periods": 3
+              },
+              "牛": {
+                "balls": 1,
+                "appearance_periods": 1
+              },
+              "虎": {
+                "balls": 0,
+                "appearance_periods": 0
+              },
+              "兔": {
+                "balls": 2,
+                "appearance_periods": 2
+              },
+              "龍": {
+                "balls": 5,
+                "appearance_periods": 4
+              },
+              "蛇": {
+                "balls": 3,
+                "appearance_periods": 3
+              },
+              "馬": {
+                "balls": 4,
+                "appearance_periods": 3
+              },
+              "羊": {
+                "balls": 1,
+                "appearance_periods": 1
+              },
+              "猴": {
+                "balls": 0,
+                "appearance_periods": 0
+              },
+              "鷄": {
+                "balls": 5,
+                "appearance_periods": 4
+              },
+              "狗": {
+                "balls": 6,
+                "appearance_periods": 4
+              },
+              "豬": {
+                "balls": 3,
+                "appearance_periods": 3
+              }
+            }
+          },
+          {
+            "block_index_oldest_first": 6,
+            "period_range": [
+              2026317,
+              2026321
+            ],
+            "user_provided_draws": 0,
+            "zodiacs": {
+              "鼠": {
+                "balls": 2,
+                "appearance_periods": 1
+              },
+              "牛": {
+                "balls": 2,
+                "appearance_periods": 2
+              },
+              "虎": {
+                "balls": 3,
+                "appearance_periods": 3
+              },
+              "兔": {
+                "balls": 0,
+                "appearance_periods": 0
+              },
+              "龍": {
+                "balls": 3,
+                "appearance_periods": 2
+              },
+              "蛇": {
+                "balls": 5,
+                "appearance_periods": 3
+              },
+              "馬": {
+                "balls": 5,
+                "appearance_periods": 4
+              },
+              "羊": {
+                "balls": 3,
+                "appearance_periods": 3
+              },
+              "猴": {
+                "balls": 2,
+                "appearance_periods": 1
+              },
+              "鷄": {
+                "balls": 4,
+                "appearance_periods": 3
+              },
+              "狗": {
+                "balls": 3,
+                "appearance_periods": 3
+              },
+              "豬": {
+                "balls": 3,
+                "appearance_periods": 2
+              }
+            }
+          },
+          {
+            "block_index_oldest_first": 7,
+            "period_range": [
+              2026322,
+              2026326
+            ],
+            "user_provided_draws": 0,
+            "zodiacs": {
+              "鼠": {
+                "balls": 5,
+                "appearance_periods": 2
+              },
+              "牛": {
+                "balls": 1,
+                "appearance_periods": 1
+              },
+              "虎": {
+                "balls": 5,
+                "appearance_periods": 4
+              },
+              "兔": {
+                "balls": 2,
+                "appearance_periods": 2
+              },
+              "龍": {
+                "balls": 3,
+                "appearance_periods": 2
+              },
+              "蛇": {
+                "balls": 2,
+                "appearance_periods": 2
+              },
+              "馬": {
+                "balls": 2,
+                "appearance_periods": 1
+              },
+              "羊": {
+                "balls": 2,
+                "appearance_periods": 2
+              },
+              "猴": {
+                "balls": 4,
+                "appearance_periods": 3
+              },
+              "鷄": {
+                "balls": 3,
+                "appearance_periods": 3
+              },
+              "狗": {
+                "balls": 4,
+                "appearance_periods": 3
+              },
+              "豬": {
+                "balls": 2,
+                "appearance_periods": 2
+              }
+            }
+          },
+          {
+            "block_index_oldest_first": 8,
+            "period_range": [
+              2026327,
+              2026331
+            ],
+            "user_provided_draws": 0,
+            "zodiacs": {
+              "鼠": {
+                "balls": 3,
+                "appearance_periods": 3
+              },
+              "牛": {
+                "balls": 4,
+                "appearance_periods": 4
+              },
+              "虎": {
+                "balls": 2,
+                "appearance_periods": 2
+              },
+              "兔": {
+                "balls": 2,
+                "appearance_periods": 2
+              },
+              "龍": {
+                "balls": 3,
+                "appearance_periods": 2
+              },
+              "蛇": {
+                "balls": 2,
+                "appearance_periods": 2
+              },
+              "馬": {
+                "balls": 3,
+                "appearance_periods": 3
+              },
+              "羊": {
+                "balls": 2,
+                "appearance_periods": 2
+              },
+              "猴": {
+                "balls": 3,
+                "appearance_periods": 3
+              },
+              "鷄": {
+                "balls": 3,
+                "appearance_periods": 3
+              },
+              "狗": {
+                "balls": 5,
+                "appearance_periods": 3
+              },
+              "豬": {
+                "balls": 3,
+                "appearance_periods": 2
+              }
+            }
+          },
+          {
+            "block_index_oldest_first": 9,
+            "period_range": [
+              2026332,
+              2026336
+            ],
+            "user_provided_draws": 0,
+            "zodiacs": {
+              "鼠": {
+                "balls": 5,
+                "appearance_periods": 4
+              },
+              "牛": {
+                "balls": 3,
+                "appearance_periods": 3
+              },
+              "虎": {
+                "balls": 4,
+                "appearance_periods": 3
+              },
+              "兔": {
+                "balls": 2,
+                "appearance_periods": 2
+              },
+              "龍": {
+                "balls": 1,
+                "appearance_periods": 1
+              },
+              "蛇": {
+                "balls": 2,
+                "appearance_periods": 2
+              },
+              "馬": {
+                "balls": 3,
+                "appearance_periods": 3
+              },
+              "羊": {
+                "balls": 2,
+                "appearance_periods": 2
+              },
+              "猴": {
+                "balls": 1,
+                "appearance_periods": 1
+              },
+              "鷄": {
+                "balls": 5,
+                "appearance_periods": 3
+              },
+              "狗": {
+                "balls": 5,
+                "appearance_periods": 5
+              },
+              "豬": {
+                "balls": 2,
+                "appearance_periods": 2
+              }
+            }
+          }
+        ],
+        "five_draw_block_volatility": {
+          "鼠": {
+            "ball_counts_oldest_to_newest": [
+              3,
+              4,
+              2,
+              1,
+              5,
+              2,
+              5,
+              3,
+              5
+            ],
+            "appearance_periods_oldest_to_newest": [
+              2,
+              3,
+              2,
+              1,
+              3,
+              1,
+              2,
+              3,
+              4
+            ],
+            "mean_balls_per_5_draw_block": 3.333,
+            "population_sd_balls_per_5_draw_block": 1.414,
+            "ball_count_range": 4,
+            "latest_block_balls": 5
+          },
+          "牛": {
+            "ball_counts_oldest_to_newest": [
+              1,
+              3,
+              1,
+              3,
+              1,
+              2,
+              1,
+              4,
+              3
+            ],
+            "appearance_periods_oldest_to_newest": [
+              1,
+              2,
+              1,
+              3,
+              1,
+              2,
+              1,
+              4,
+              3
+            ],
+            "mean_balls_per_5_draw_block": 2.111,
+            "population_sd_balls_per_5_draw_block": 1.1,
+            "ball_count_range": 3,
+            "latest_block_balls": 3
+          },
+          "虎": {
+            "ball_counts_oldest_to_newest": [
+              3,
+              5,
+              2,
+              0,
+              0,
+              3,
+              5,
+              2,
+              4
+            ],
+            "appearance_periods_oldest_to_newest": [
+              3,
+              3,
+              2,
+              0,
+              0,
+              3,
+              4,
+              2,
+              3
+            ],
+            "mean_balls_per_5_draw_block": 2.667,
+            "population_sd_balls_per_5_draw_block": 1.764,
+            "ball_count_range": 5,
+            "latest_block_balls": 4
+          },
+          "兔": {
+            "ball_counts_oldest_to_newest": [
+              4,
+              3,
+              4,
+              7,
+              2,
+              0,
+              2,
+              2,
+              2
+            ],
+            "appearance_periods_oldest_to_newest": [
+              3,
+              3,
+              3,
+              4,
+              2,
+              0,
+              2,
+              2,
+              2
+            ],
+            "mean_balls_per_5_draw_block": 2.889,
+            "population_sd_balls_per_5_draw_block": 1.853,
+            "ball_count_range": 7,
+            "latest_block_balls": 2
+          },
+          "龍": {
+            "ball_counts_oldest_to_newest": [
+              3,
+              2,
+              3,
+              2,
+              5,
+              3,
+              3,
+              3,
+              1
+            ],
+            "appearance_periods_oldest_to_newest": [
+              3,
+              2,
+              2,
+              2,
+              4,
+              2,
+              2,
+              2,
+              1
+            ],
+            "mean_balls_per_5_draw_block": 2.778,
+            "population_sd_balls_per_5_draw_block": 1.03,
+            "ball_count_range": 4,
+            "latest_block_balls": 1
+          },
+          "蛇": {
+            "ball_counts_oldest_to_newest": [
+              4,
+              3,
+              5,
+              4,
+              3,
+              5,
+              2,
+              2,
+              2
+            ],
+            "appearance_periods_oldest_to_newest": [
+              3,
+              3,
+              4,
+              4,
+              3,
+              3,
+              2,
+              2,
+              2
+            ],
+            "mean_balls_per_5_draw_block": 3.333,
+            "population_sd_balls_per_5_draw_block": 1.155,
+            "ball_count_range": 3,
+            "latest_block_balls": 2
+          },
+          "馬": {
+            "ball_counts_oldest_to_newest": [
+              4,
+              4,
+              5,
+              6,
+              4,
+              5,
+              2,
+              3,
+              3
+            ],
+            "appearance_periods_oldest_to_newest": [
+              2,
+              3,
+              5,
+              5,
+              3,
+              4,
+              1,
+              3,
+              3
+            ],
+            "mean_balls_per_5_draw_block": 4.0,
+            "population_sd_balls_per_5_draw_block": 1.155,
+            "ball_count_range": 4,
+            "latest_block_balls": 3
+          },
+          "羊": {
+            "ball_counts_oldest_to_newest": [
+              2,
+              2,
+              3,
+              1,
+              1,
+              3,
+              2,
+              2,
+              2
+            ],
+            "appearance_periods_oldest_to_newest": [
+              2,
+              2,
+              2,
+              1,
+              1,
+              3,
+              2,
+              2,
+              2
+            ],
+            "mean_balls_per_5_draw_block": 2.0,
+            "population_sd_balls_per_5_draw_block": 0.667,
+            "ball_count_range": 2,
+            "latest_block_balls": 2
+          },
+          "猴": {
+            "ball_counts_oldest_to_newest": [
+              3,
+              4,
+              2,
+              1,
+              0,
+              2,
+              4,
+              3,
+              1
+            ],
+            "appearance_periods_oldest_to_newest": [
+              3,
+              3,
+              2,
+              1,
+              0,
+              1,
+              3,
+              3,
+              1
+            ],
+            "mean_balls_per_5_draw_block": 2.222,
+            "population_sd_balls_per_5_draw_block": 1.315,
+            "ball_count_range": 4,
+            "latest_block_balls": 1
+          },
+          "鷄": {
+            "ball_counts_oldest_to_newest": [
+              5,
+              1,
+              2,
+              6,
+              5,
+              4,
+              3,
+              3,
+              5
+            ],
+            "appearance_periods_oldest_to_newest": [
+              4,
+              1,
+              2,
+              4,
+              4,
+              3,
+              3,
+              3,
+              3
+            ],
+            "mean_balls_per_5_draw_block": 3.778,
+            "population_sd_balls_per_5_draw_block": 1.548,
+            "ball_count_range": 5,
+            "latest_block_balls": 5
+          },
+          "狗": {
+            "ball_counts_oldest_to_newest": [
+              3,
+              2,
+              3,
+              1,
+              6,
+              3,
+              4,
+              5,
+              5
+            ],
+            "appearance_periods_oldest_to_newest": [
+              3,
+              1,
+              3,
+              1,
+              4,
+              3,
+              3,
+              3,
+              5
+            ],
+            "mean_balls_per_5_draw_block": 3.556,
+            "population_sd_balls_per_5_draw_block": 1.499,
+            "ball_count_range": 5,
+            "latest_block_balls": 5
+          },
+          "豬": {
+            "ball_counts_oldest_to_newest": [
+              0,
+              2,
+              3,
+              3,
+              3,
+              3,
+              2,
+              3,
+              2
+            ],
+            "appearance_periods_oldest_to_newest": [
+              0,
+              2,
+              3,
+              3,
+              3,
+              2,
+              2,
+              2,
+              2
+            ],
+            "mean_balls_per_5_draw_block": 2.333,
+            "population_sd_balls_per_5_draw_block": 0.943,
+            "ball_count_range": 3,
+            "latest_block_balls": 2
+          }
+        }
+      }
+    },
+    "last_four_user_provided_draws_2026337_to_2026340": {
+      "source_status": "User-provided; source, date, mapping, and predraw status not independently verified.",
+      "ball_counts": {
+        "鼠": 1,
+        "牛": 3,
+        "虎": 0,
+        "兔": 2,
+        "龍": 4,
+        "蛇": 6,
+        "馬": 3,
+        "羊": 3,
+        "猴": 1,
+        "鷄": 2,
+        "狗": 3,
+        "豬": 0
+      },
+      "appearance_period_counts": {
+        "鼠": 1,
+        "牛": 3,
+        "虎": 0,
+        "兔": 2,
+        "龍": 3,
+        "蛇": 4,
+        "馬": 3,
+        "羊": 3,
+        "猴": 1,
+        "鷄": 1,
+        "狗": 3,
+        "豬": 0
+      }
+    },
+    "interpretation_limit": "Descriptive historical volatility only. The 5/10/20/45 windows overlap across scales and are not independent evidence; no next-draw probability or guarantee is inferred."
   },
   "recent250_draw_structure": {
     "periods": [
@@ -1199,59 +3854,64 @@
   "current_candidate": {
     "status": "user_authorized_nonofficial_candidate_for_341",
     "universe_zodiacs": [
-      "龍",
+      "鼠",
+      "牛",
+      "虎",
+      "兔",
       "蛇",
-      "馬",
-      "羊",
-      "鷄",
-      "狗"
+      "猴"
     ],
-    "top_zodiac": "狗",
-    "A_zodiac": "馬",
-    "B_zodiac": "羊",
-    "C_zodiac": "蛇",
-    "D_zodiac": "龍",
+    "top_zodiac": "鼠",
+    "A_zodiac": "牛",
+    "B_zodiac": "虎",
+    "C_zodiac": "猴",
+    "D_zodiac": "兔",
     "pair_zodiacs": [
-      "馬",
-      "羊"
+      "牛",
+      "虎"
     ],
     "triple_zodiacs": [
-      "馬",
-      "蛇",
-      "龍"
+      "牛",
+      "猴",
+      "兔"
     ],
-    "shared_pair_triple_identity": "馬",
+    "shared_pair_triple_identity": "牛",
     "unique_display_zodiacs": [
-      "狗",
-      "馬",
-      "羊",
-      "蛇",
-      "龍"
+      "鼠",
+      "牛",
+      "虎",
+      "猴",
+      "兔"
     ],
     "undisplayed_reserve_zodiacs": [
-      "鷄"
+      "蛇"
     ],
-    "current_2026_map_code_count_universe": 25,
-    "current_2026_map_code_count_display": 21,
+    "current_2026_map_code_count_universe": 24,
+    "current_2026_map_code_count_display": 20,
     "number_codes_2026_map": {
-      "狗": [
-        9,
-        21,
-        33,
-        45
+      "鼠": [
+        7,
+        19,
+        31,
+        43
       ],
-      "馬": [
-        1,
-        13,
-        25,
-        37,
-        49
+      "牛": [
+        6,
+        18,
+        30,
+        42
       ],
-      "羊": [
-        12,
-        24,
-        36,
-        48
+      "虎": [
+        5,
+        17,
+        29,
+        41
+      ],
+      "兔": [
+        4,
+        16,
+        28,
+        40
       ],
       "蛇": [
         2,
@@ -1259,70 +3919,82 @@
         26,
         38
       ],
-      "龍": [
-        3,
-        15,
-        27,
-        39
-      ],
-      "鷄": [
-        10,
-        22,
-        34,
-        46
+      "猴": [
+        11,
+        23,
+        35,
+        47
       ]
     },
     "display_codes_sorted": [
-      1,
-      2,
-      3,
-      9,
-      12,
-      13,
-      14,
-      15,
-      21,
-      24,
-      25,
-      26,
-      27,
-      33,
-      36,
-      37,
-      38,
-      39,
-      45,
-      48,
-      49
+      4,
+      5,
+      6,
+      7,
+      11,
+      16,
+      17,
+      18,
+      19,
+      23,
+      28,
+      29,
+      30,
+      31,
+      35,
+      40,
+      41,
+      42,
+      43,
+      47
     ],
+    "previous_v1_displayed_zodiacs": [
+      "狗",
+      "馬",
+      "羊",
+      "蛇",
+      "龍"
+    ],
+    "previous_v1_display_overlap_with_340_result": [
+      "狗",
+      "馬",
+      "羊",
+      "蛇",
+      "龍"
+    ],
+    "previous_v1_display_overlap_count_with_340_result": 5,
+    "display_overlap_with_340_result": [
+      "牛"
+    ],
+    "display_overlap_count_with_340_result": 1,
     "result_2026341_queried_or_used": false,
     "selection_is_not_accuracy_evidence": true,
-    "shared_identity_risk": "Horse (馬) is present in both combination groups; absence of 馬 makes both groups incomplete.",
-    "candidate_ring_edge_count": 4,
+    "shared_identity_risk": "Ox (牛) is present in both combination groups; absence of 牛 makes both groups incomplete.",
+    "candidate_ring_edge_count": 3,
     "candidate_ring_longest_run": 4,
     "candidate_ring_consecutive_triples": 2,
     "uniform_49_choose_7_reference": {
       "sample_space_size": 85900584,
       "complete_column_ways": {
         "top": 40520964,
-        "pair": 20843956,
-        "triple": 8242156,
+        "pair": 17623284,
+        "triple": 6912072,
         "exactly_0_1_2_3_complete_columns": {
-          "0": 29414784,
-          "1": 44175404,
-          "2": 11499516,
-          "3": 810880
+          "0": 31817520,
+          "1": 43776432,
+          "2": 9640008,
+          "3": 666624
         }
       },
       "complete_column_probabilities": {
         "top": 0.47171930751949254,
-        "pair": 0.24265208720816148,
-        "triple": 0.09594994138805855,
+        "pair": 0.2051590708626614,
+        "triple": 0.08046594886945123,
         "exactly_0_1_2_3_complete_columns": {
-          "0": 0.3424282191143194,
-          "1": 0.514261975215442,
-          "2": 0.13387005611044506,
-          "3": 0.009439749559793447
+          "0": 0.37039934443286204,
+          "1": 0.5096173967804456,
+          "2": 0.11222284588891736,
+          "3": 0.007760412897774944
         }
       },
       "assumption": "Uniformly choose 7 distinct numbers from 1–49; this is a mathematical reference only, not an authenticated real-world draw model or prediction claim."

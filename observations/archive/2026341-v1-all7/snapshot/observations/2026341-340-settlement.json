@@ -1,0 +1,182 @@
+{
+  "schema_version": "2026341-review-settlement-340-v1",
+  "target_period_reviewed": 2026340,
+  "result_source": "user_provided_unverified",
+  "date": null,
+  "official_source_date_zodiac_mapping_and_predraw_status_independently_verified": false,
+  "balls_in_recorded_order": [
+    24,
+    45,
+    1,
+    26,
+    3,
+    30,
+    27
+  ],
+  "zodiacs_in_recorded_order": [
+    "羊",
+    "狗",
+    "馬",
+    "蛇",
+    "龍",
+    "牛",
+    "龍"
+  ],
+  "ball_count": 7,
+  "distinct_zodiac_count": 6,
+  "ball_counts_by_zodiac": {
+    "鼠": 0,
+    "牛": 1,
+    "虎": 0,
+    "兔": 0,
+    "龍": 2,
+    "蛇": 1,
+    "馬": 1,
+    "羊": 1,
+    "猴": 0,
+    "鷄": 0,
+    "狗": 1,
+    "豬": 0
+  },
+  "prior_published_plan": {
+    "universe_zodiacs": [
+      "蛇",
+      "馬",
+      "羊",
+      "猴",
+      "鷄",
+      "狗"
+    ],
+    "top_zodiac": "鷄",
+    "pair_zodiacs": [
+      "馬",
+      "蛇"
+    ],
+    "triple_zodiacs": [
+      "馬",
+      "羊",
+      "猴"
+    ],
+    "undisplayed_reserve_zodiacs": [
+      "狗"
+    ],
+    "displayed_zodiacs": [
+      "鷄",
+      "馬",
+      "蛇",
+      "羊",
+      "猴"
+    ],
+    "result_340_used_for_340_pre-draw_plan": false,
+    "predraw_status_authenticated": false
+  },
+  "actual_unique_zodiacs": [
+    "牛",
+    "龍",
+    "蛇",
+    "馬",
+    "羊",
+    "狗"
+  ],
+  "prior_339_to_340_identity_intersection": [
+    "牛",
+    "龍",
+    "蛇",
+    "馬",
+    "羊"
+  ],
+  "forecast_settlement": {
+    "top_hit": false,
+    "pair_hit": [
+      "馬",
+      "蛇"
+    ],
+    "pair_missed": [],
+    "triple_hit": [
+      "馬",
+      "羊"
+    ],
+    "triple_missed": [
+      "猴"
+    ],
+    "universe_hit": [
+      "蛇",
+      "馬",
+      "羊",
+      "狗"
+    ],
+    "universe_missed": [
+      "猴",
+      "鷄"
+    ],
+    "display_hit": [
+      "馬",
+      "蛇",
+      "羊"
+    ],
+    "display_missed": [
+      "鷄",
+      "猴"
+    ],
+    "reserve_hit": [
+      "狗"
+    ]
+  },
+  "structure": {
+    "ring_order": [
+      "鼠",
+      "牛",
+      "虎",
+      "兔",
+      "龍",
+      "蛇",
+      "馬",
+      "羊",
+      "猴",
+      "鷄",
+      "狗",
+      "豬"
+    ],
+    "all7_unique_zodiacs": [
+      "牛",
+      "龍",
+      "蛇",
+      "馬",
+      "羊",
+      "狗"
+    ],
+    "ring_adjacent_edges": 3,
+    "ring_longest_run": 4,
+    "ring_consecutive_triples": 2,
+    "main6_positions_1_to_6": [
+      "羊",
+      "狗",
+      "馬",
+      "蛇",
+      "龍",
+      "牛"
+    ],
+    "main6_adjacent_same_zodiac_edges": 0,
+    "main6_adjacent_ring_neighbor_edges": 2,
+    "position7_independent_zodiac": "龍",
+    "position7_matches_main6_positions": [
+      5
+    ],
+    "repeated_zodiac_identities": [
+      "龍"
+    ],
+    "repeated_zodiac_ring_neighbors": {
+      "龍": {
+        "ring_neighbors": [
+          "兔",
+          "蛇"
+        ],
+        "present_in_draw": [
+          "蛇"
+        ]
+      }
+    }
+  },
+  "result_340_was_not_used_for_340_predraw_plan": true,
+  "result_340_user_provided_and_used_only_afterward_for_341_review": true
+}

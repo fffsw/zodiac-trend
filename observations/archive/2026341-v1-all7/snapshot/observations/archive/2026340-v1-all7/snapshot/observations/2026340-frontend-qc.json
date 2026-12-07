@@ -1,0 +1,64 @@
+{
+  "status": "PASS_STATIC_RUNTIME_DOM_SHIM",
+  "note": "Executes production inline JS under a minimal DOM shim; not a visual or cross-browser test.",
+  "chart_periods": 250,
+  "range": [
+    2026090,
+    2026339
+  ],
+  "target": 2026340,
+  "ball_339_indicators": {
+    "sum": 150,
+    "odd": 2,
+    "even": 5,
+    "r0": 3,
+    "r1": 2,
+    "r2": 2,
+    "sp": 14,
+    "sz": 5,
+    "zodCount": 6,
+    "repeatExtras": 1
+  },
+  "manual_340_slots": {
+    "top": 9,
+    "A": 6,
+    "B": 5,
+    "C": 7,
+    "D": 8,
+    "pair": [
+      6,
+      5
+    ],
+    "triple": [
+      6,
+      7,
+      8
+    ]
+  },
+  "repeated_identity_display": {
+    "period_2026337": "normal 26 + special 02",
+    "period_2026338": "22 46 ×2",
+    "period_2026339": "normal 38 + special 14, both Snake"
+  },
+  "restored_special_display": {
+    "number_markers": "green",
+    "zodiac_markers": "green",
+    "period_2026337": "02 / 蛇",
+    "period_2026338": "42 / 牛",
+    "period_2026339": "14 / 蛇"
+  },
+  "position7_omission_clears": true,
+  "chart_discloses_seven_ball_counting": true,
+  "bottom_extra_note_removed": true,
+  "existing_controls_preserved": [
+    "grid",
+    "drawIn",
+    "drawSp",
+    "btnDraw",
+    "btnUndoDraw",
+    "btnMaxZod",
+    "btnT33",
+    "btnE22",
+    "h1sub"
+  ]
+}

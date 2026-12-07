@@ -28,8 +28,8 @@ if(last.sum!==156||last.odd!==4||last.even!==3||last.r0!==5||last.r1!==1||last.r
    last.zodCount!==6||last.repeatExtras!==1||last.sp!==27||last.sz!==4)
   throw new Error('340 seven-ball indicators mismatch: '+JSON.stringify(last));
 const picks=q('entPicks()');
-if(picks.top!==10||JSON.stringify(picks.t2)!=='[6,7]'||JSON.stringify(picks.t3)!=='[6,5,4]'||
-   JSON.stringify(picks.cands)!=='[10,6,7,5,4]')
+if(picks.top!==0||JSON.stringify(picks.t2)!=='[1,2]'||JSON.stringify(picks.t3)!=='[1,8,3]'||
+   JSON.stringify(picks.cands)!=='[0,1,2,8,3]')
   throw new Error('341 manual map mismatch: '+JSON.stringify(picks));
 q("setView('num')");
 const numberGrid=element('grid').innerHTML;
@@ -65,7 +65,7 @@ const report={
   note:'Executes production inline JS under a minimal DOM shim; not a visual or cross-browser test.',
   chart_periods:q('ALL.length'),range:[q('ALL[0][0]'),q('ALL[ALL.length-1][0]')],target:q('ALL[ALL.length-1][0]+1'),
   ball_340_indicators:last,
-  manual_341_slots:{top:picks.top,A:6,B:7,C:5,D:4,pair:picks.t2,triple:picks.t3,display:picks.cands},
+  manual_341_slots:{top:picks.top,A:1,B:2,C:8,D:3,pair:picks.t2,triple:picks.t3,display:picks.cands},
   source_label:'2026340手工未核验',
   restored_special_display:{number_marker:'green',zodiac_marker:'green',period_2026340:'27 / 龍'},
   position7_omission_clears:true,

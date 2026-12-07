@@ -1,0 +1,146 @@
+{
+  "schema_version": "2026341-all7-manual-review-v1",
+  "target": 2026341,
+  "analysis_cutoff": 2026340,
+  "analysis_basis": "All seven balls contribute equally to ball frequency and zodiac identity sets. Positions 1–6 form the ordered line for sequence-neighbor checks; position 7 is independent for sequence adjacency. Zodiac-ring adjacency is separate.",
+  "source_2026340": "User-provided, date/source/mapping/predraw status not independently verified.",
+  "result_2026341_queried_or_used": false,
+  "official_source_date_zodiac_mapping_and_predraw_status_independently_verified": false,
+  "publication_authorized": true,
+  "authorization_quote": "你复盘确定好就上线，不用问我。",
+  "proposal": {
+    "status": "user_authorized_nonofficial_candidate_for_341",
+    "universe_zodiacs": [
+      "龍",
+      "蛇",
+      "馬",
+      "羊",
+      "鷄",
+      "狗"
+    ],
+    "top_zodiac": "狗",
+    "A_zodiac": "馬",
+    "B_zodiac": "羊",
+    "C_zodiac": "蛇",
+    "D_zodiac": "龍",
+    "pair_zodiacs": [
+      "馬",
+      "羊"
+    ],
+    "triple_zodiacs": [
+      "馬",
+      "蛇",
+      "龍"
+    ],
+    "shared_pair_triple_identity": "馬",
+    "unique_display_zodiacs": [
+      "狗",
+      "馬",
+      "羊",
+      "蛇",
+      "龍"
+    ],
+    "undisplayed_reserve_zodiacs": [
+      "鷄"
+    ],
+    "current_2026_map_code_count_universe": 25,
+    "current_2026_map_code_count_display": 21,
+    "number_codes_2026_map": {
+      "狗": [
+        9,
+        21,
+        33,
+        45
+      ],
+      "馬": [
+        1,
+        13,
+        25,
+        37,
+        49
+      ],
+      "羊": [
+        12,
+        24,
+        36,
+        48
+      ],
+      "蛇": [
+        2,
+        14,
+        26,
+        38
+      ],
+      "龍": [
+        3,
+        15,
+        27,
+        39
+      ],
+      "鷄": [
+        10,
+        22,
+        34,
+        46
+      ]
+    },
+    "display_codes_sorted": [
+      1,
+      2,
+      3,
+      9,
+      12,
+      13,
+      14,
+      15,
+      21,
+      24,
+      25,
+      26,
+      27,
+      33,
+      36,
+      37,
+      38,
+      39,
+      45,
+      48,
+      49
+    ],
+    "result_2026341_queried_or_used": false,
+    "selection_is_not_accuracy_evidence": true,
+    "shared_identity_risk": "Horse (馬) is present in both combination groups; absence of 馬 makes both groups incomplete."
+  },
+  "candidate_rationale": [
+    "二肖馬–羊为生肖环邻对；三肖龍–蛇–馬沿生肖环连续。",
+    "Top狗单列；二、三肖按用户要求共享馬，明确承认共享位缺席会同时影响两栏。",
+    "以近窗频数作描述背景，不把单期或历史频数当作预测优势；雞为未展示替补。"
+  ],
+  "selection_is_not_accuracy_evidence": true,
+  "model_reference": {
+    "sample_space_size": 85900584,
+    "complete_column_ways": {
+      "top": 40520964,
+      "pair": 20843956,
+      "triple": 8242156,
+      "exactly_0_1_2_3_complete_columns": {
+        "0": 29414784,
+        "1": 44175404,
+        "2": 11499516,
+        "3": 810880
+      }
+    },
+    "complete_column_probabilities": {
+      "top": 0.47171930751949254,
+      "pair": 0.24265208720816148,
+      "triple": 0.09594994138805855,
+      "exactly_0_1_2_3_complete_columns": {
+        "0": 0.3424282191143194,
+        "1": 0.514261975215442,
+        "2": 0.13387005611044506,
+        "3": 0.009439749559793447
+      }
+    },
+    "assumption": "Uniformly choose 7 distinct numbers from 1–49; this is a mathematical reference only, not an authenticated real-world draw model or prediction claim."
+  }
+}

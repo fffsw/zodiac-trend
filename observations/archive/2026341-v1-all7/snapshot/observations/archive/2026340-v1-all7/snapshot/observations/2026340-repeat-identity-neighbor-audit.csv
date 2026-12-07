@@ -1,0 +1,1375 @@
+﻿period,source,repeated_zodiac,ball_count_all7,positions_all7,ring_left_neighbor_zodiac,ring_left_neighbor_present_in_draw,ring_right_neighbor_zodiac,ring_right_neighbor_present_in_draw,ring_neighbor_sides_present_count,main6_occurrence_positions,main6_left_position_neighbors,main6_right_position_neighbors,main6_position_neighbor_side_checks,main6_position_sides_same_zodiac,main6_position_sides_matching_ring_neighbor,position7_occurrence_count,position7_is_sequence_neighbor
+2024001,local_csv_mixed_source_unverified,猴,2,1 6,羊,false,鷄,false,0,1 6,6:馬,1:兔,2,0,0,0,false
+2024002,local_csv_mixed_source_unverified,猴,2,2 5,羊,false,鷄,true,1,2 5,2:狗 5:牛,2:鷄 5:龍,4,0,1,0,false
+2024003,local_csv_mixed_source_unverified,狗,2,1 3,鷄,true,豬,true,2,1 3,3:鼠,1:鼠 3:豬,3,0,1,0,false
+2024004,local_csv_mixed_source_unverified,鼠,2,3 7,豬,false,牛,true,1,3,3:龍,3:兔,2,0,0,1,false
+2024004,local_csv_mixed_source_unverified,龍,3,2 5 6,兔,true,蛇,false,1,2 5 6,2:牛 5:兔 6:龍,2:鼠 5:龍,5,2,1,0,false
+2024005,local_csv_mixed_source_unverified,猴,2,2 6,羊,false,鷄,true,1,2 6,2:兔 6:虎,2:鼠,3,0,0,0,false
+2024006,local_csv_mixed_source_unverified,兔,2,1 4,虎,false,龍,false,0,1 4,4:鷄,1:蛇 4:豬,3,0,0,0,false
+2024006,local_csv_mixed_source_unverified,蛇,2,2 7,龍,false,馬,false,0,2,2:兔,2:鷄,2,0,0,1,false
+2024008,local_csv_mixed_source_unverified,豬,2,2 6,狗,false,鼠,false,0,2 6,2:牛 6:兔,2:羊,3,0,0,0,false
+2024010,local_csv_mixed_source_unverified,虎,2,4 6,牛,false,兔,true,1,4 6,4:兔 6:狗,4:狗,3,0,1,0,false
+2024011,local_csv_mixed_source_unverified,羊,2,1 3,馬,false,猴,true,1,1 3,3:虎,1:虎 3:龍,3,0,0,0,false
+2024012,local_csv_mixed_source_unverified,龍,2,3 4,兔,false,蛇,false,0,3 4,3:羊 4:龍,3:龍 4:牛,4,2,0,0,false
+2024012,local_csv_mixed_source_unverified,豬,2,1 6,狗,false,鼠,false,0,1 6,6:牛,1:羊,2,0,0,0,false
+2024013,local_csv_mixed_source_unverified,虎,2,1 3,牛,false,兔,false,0,1 3,3:馬,1:馬 3:猴,3,0,0,0,false
+2024014,local_csv_mixed_source_unverified,虎,2,3 5,牛,false,兔,true,1,3 5,3:猴 5:豬,3:豬 5:兔,4,0,1,0,false
+2024014,local_csv_mixed_source_unverified,猴,2,2 7,羊,false,鷄,true,1,2,2:鷄,2:虎,2,0,1,1,false
+2024015,local_csv_mixed_source_unverified,猴,2,3 5,羊,true,鷄,false,1,3 5,3:豬 5:狗,3:狗 5:羊,4,0,1,0,false
+2024016,local_csv_mixed_source_unverified,豬,2,1 7,狗,false,鼠,false,0,1,,1:猴,1,0,0,1,false
+2024017,local_csv_mixed_source_unverified,牛,2,3 4,鼠,false,虎,false,0,3 4,3:鷄 4:牛,3:牛 4:狗,4,2,0,0,false
+2024018,local_csv_mixed_source_unverified,牛,2,1 5,鼠,true,虎,false,1,1 5,5:猴,1:鼠 5:蛇,3,0,1,0,false
+2024018,local_csv_mixed_source_unverified,蛇,2,6 7,龍,false,馬,false,0,6,6:牛,,1,0,0,1,false
+2024019,local_csv_mixed_source_unverified,馬,2,1 4,蛇,true,羊,true,2,1 4,4:鷄,1:蛇 4:羊,3,0,2,0,false
+2024020,local_csv_mixed_source_unverified,鼠,2,1 4,豬,true,牛,true,2,1 4,4:龍,1:狗 4:蛇,3,0,0,0,false
+2024021,local_csv_mixed_source_unverified,龍,2,1 5,兔,false,蛇,true,1,1 5,5:虎,1:牛 5:羊,3,0,0,0,false
+2024023,local_csv_mixed_source_unverified,龍,2,5 6,兔,false,蛇,true,1,5 6,5:羊 6:龍,5:龍,3,2,0,0,false
+2024024,local_csv_mixed_source_unverified,兔,2,1 7,虎,false,龍,false,0,1,,1:豬,1,0,0,1,false
+2024025,local_csv_mixed_source_unverified,馬,2,4 6,蛇,true,羊,true,2,4 6,4:羊 6:虎,4:虎,3,0,1,0,false
+2024026,local_csv_mixed_source_unverified,狗,3,1 4 7,鷄,false,豬,false,0,1 4,4:龍,1:牛 4:馬,3,0,0,1,false
+2024027,local_csv_mixed_source_unverified,蛇,2,2 6,龍,false,馬,false,0,2 6,2:狗 6:狗,2:鷄,3,0,0,0,false
+2024027,local_csv_mixed_source_unverified,鷄,2,3 4,猴,false,狗,true,1,3 4,3:蛇 4:鷄,3:鷄 4:狗,4,2,1,0,false
+2024027,local_csv_mixed_source_unverified,狗,2,1 5,鷄,true,豬,false,1,1 5,5:鷄,1:蛇 5:蛇,3,0,1,0,false
+2024028,local_csv_mixed_source_unverified,猴,2,2 6,羊,true,鷄,false,1,2 6,2:兔 6:狗,2:豬,3,0,0,0,false
+2024030,local_csv_mixed_source_unverified,牛,2,2 7,鼠,false,虎,false,0,2,2:羊,2:馬,2,0,0,1,false
+2024031,local_csv_mixed_source_unverified,龍,2,1 4,兔,false,蛇,false,0,1 4,4:鷄,1:鼠 4:虎,3,0,0,0,false
+2024031,local_csv_mixed_source_unverified,鷄,2,3 7,猴,false,狗,false,0,3,3:鼠,3:龍,2,0,0,1,false
+2024032,local_csv_mixed_source_unverified,牛,2,3 5,鼠,true,虎,false,1,3 5,3:馬 5:馬,3:馬 5:蛇,4,0,0,0,false
+2024032,local_csv_mixed_source_unverified,蛇,2,1 6,龍,false,馬,true,1,1 6,6:牛,1:馬,2,0,1,0,false
+2024032,local_csv_mixed_source_unverified,馬,2,2 4,蛇,true,羊,false,1,2 4,2:蛇 4:牛,2:牛 4:牛,4,0,1,0,false
+2024035,local_csv_mixed_source_unverified,龍,2,1 2,兔,false,蛇,false,0,1 2,2:龍,1:龍 2:虎,3,2,0,0,false
+2024035,local_csv_mixed_source_unverified,猴,2,5 7,羊,false,鷄,false,0,5,5:牛,5:狗,2,0,0,1,false
+2024036,local_csv_mixed_source_unverified,虎,2,3 4,牛,false,兔,true,1,3 4,3:豬 4:虎,3:虎 4:兔,4,2,1,0,false
+2024036,local_csv_mixed_source_unverified,豬,2,2 7,狗,false,鼠,true,1,2,2:鼠,2:虎,2,0,1,1,false
+2024037,local_csv_mixed_source_unverified,狗,2,1 2,鷄,false,豬,false,0,1 2,2:狗,1:狗 2:猴,3,2,0,0,false
+2024038,local_csv_mixed_source_unverified,牛,2,3 5,鼠,false,虎,true,1,3 5,3:馬 5:虎,3:虎 5:虎,4,0,3,0,false
+2024038,local_csv_mixed_source_unverified,虎,2,4 6,牛,true,兔,false,1,4 6,4:牛 6:牛,4:牛,3,0,3,0,false
+2024039,local_csv_mixed_source_unverified,豬,2,1 2,狗,false,鼠,false,0,1 2,2:豬,1:豬 2:虎,3,2,0,0,false
+2024043,local_csv_mixed_source_unverified,龍,2,2 5,兔,false,蛇,false,0,2 5,2:牛 5:虎,2:鼠 5:狗,4,0,0,0,false
+2024044,local_csv_mixed_source_unverified,兔,2,6 7,虎,false,龍,false,0,6,6:豬,,1,0,0,1,false
+2024045,local_csv_mixed_source_unverified,牛,2,4 7,鼠,true,虎,false,1,4,4:羊,4:龍,2,0,0,1,false
+2024045,local_csv_mixed_source_unverified,龍,2,5 6,兔,false,蛇,false,0,5 6,5:牛 6:龍,5:龍,3,2,0,0,false
+2024046,local_csv_mixed_source_unverified,龍,2,3 5,兔,true,蛇,true,2,3 5,3:蛇 5:狗,3:狗 5:牛,4,0,1,0,false
+2024046,local_csv_mixed_source_unverified,狗,2,1 4,鷄,false,豬,false,0,1 4,4:龍,1:蛇 4:龍,3,0,0,0,false
+2024047,local_csv_mixed_source_unverified,猴,2,6 7,羊,true,鷄,false,1,6,6:龍,,1,0,0,1,false
+2024048,local_csv_mixed_source_unverified,龍,2,1 3,兔,false,蛇,false,0,1 3,3:猴,1:猴 3:羊,3,0,0,0,false
+2024048,local_csv_mixed_source_unverified,豬,2,5 7,狗,false,鼠,true,1,5,5:羊,5:鼠,2,0,1,1,false
+2024049,local_csv_mixed_source_unverified,牛,2,2 5,鼠,true,虎,false,1,2 5,2:狗 5:鼠,2:鷄 5:蛇,4,0,1,0,false
+2024050,local_csv_mixed_source_unverified,虎,2,1 7,牛,false,兔,false,0,1,,1:馬,1,0,0,1,false
+2024051,local_csv_mixed_source_unverified,蛇,2,2 7,龍,false,馬,true,1,2,2:鷄,2:狗,2,0,0,1,false
+2024052,local_csv_mixed_source_unverified,蛇,2,3 5,龍,false,馬,true,1,3 5,3:馬 5:鼠,3:鼠 5:兔,4,0,1,0,false
+2024054,local_csv_mixed_source_unverified,鼠,2,4 6,豬,true,牛,false,1,4 6,4:馬 6:虎,4:虎,3,0,0,0,false
+2024055,local_csv_mixed_source_unverified,牛,2,1 5,鼠,false,虎,false,0,1 5,5:馬,1:蛇 5:豬,3,0,0,0,false
+2024056,local_csv_mixed_source_unverified,鼠,2,3 4,豬,true,牛,false,1,3 4,3:豬 4:鼠,3:鼠 4:蛇,4,2,1,0,false
+2024057,local_csv_mixed_source_unverified,馬,2,1 5,蛇,false,羊,true,1,1 5,5:鷄,1:狗 5:兔,3,0,0,0,false
+2024057,local_csv_mixed_source_unverified,狗,2,2 3,鷄,true,豬,false,1,2 3,2:馬 3:狗,2:狗 3:鷄,4,2,1,0,false
+2024058,local_csv_mixed_source_unverified,牛,2,3 4,鼠,false,虎,false,0,3 4,3:龍 4:牛,3:牛 4:龍,4,2,0,0,false
+2024058,local_csv_mixed_source_unverified,龍,3,1 2 5,兔,false,蛇,false,0,1 2 5,2:龍 5:牛,1:龍 2:牛 5:狗,5,2,0,0,false
+2024059,local_csv_mixed_source_unverified,龍,2,2 5,兔,false,蛇,false,0,2 5,2:虎 5:狗,2:猴 5:羊,4,0,0,0,false
+2024060,local_csv_mixed_source_unverified,狗,2,1 3,鷄,true,豬,false,1,1 3,3:猴,1:猴 3:牛,3,0,0,0,false
+2024061,local_csv_mixed_source_unverified,龍,2,3 4,兔,true,蛇,false,1,3 4,3:鷄 4:龍,3:龍 4:鼠,4,2,0,0,false
+2024061,local_csv_mixed_source_unverified,鷄,2,1 2,猴,true,狗,false,1,1 2,2:鷄,1:鷄 2:龍,3,2,0,0,false
+2024062,local_csv_mixed_source_unverified,虎,2,3 5,牛,false,兔,false,0,3 5,3:龍 5:龍,3:龍 5:猴,4,0,0,0,false
+2024062,local_csv_mixed_source_unverified,龍,3,2 4 7,兔,false,蛇,false,0,2 4,2:狗 4:虎,2:虎 4:虎,4,0,0,1,false
+2024063,local_csv_mixed_source_unverified,蛇,2,3 4,龍,true,馬,false,1,3 4,3:龍 4:蛇,3:蛇 4:豬,4,2,1,0,false
+2024063,local_csv_mixed_source_unverified,狗,2,1 7,鷄,true,豬,true,2,1,,1:龍,1,0,0,1,false
+2024064,local_csv_mixed_source_unverified,龍,2,1 3,兔,true,蛇,true,2,1 3,3:鼠,1:鼠 3:蛇,3,0,1,0,false
+2024065,local_csv_mixed_source_unverified,牛,2,4 7,鼠,false,虎,false,0,4,4:猴,4:兔,2,0,0,1,false
+2024065,local_csv_mixed_source_unverified,兔,2,2 5,虎,false,龍,false,0,2 5,2:豬 5:牛,2:猴 5:狗,4,0,0,0,false
+2024066,local_csv_mixed_source_unverified,牛,2,3 6,鼠,true,虎,false,1,3 6,3:馬 6:龍,3:鼠,3,0,1,0,false
+2024067,local_csv_mixed_source_unverified,豬,2,1 4,狗,true,鼠,false,1,1 4,4:馬,1:鷄 4:狗,3,0,1,0,false
+2024068,local_csv_mixed_source_unverified,鷄,2,5 7,猴,true,狗,false,1,5,5:豬,5:虎,2,0,0,1,false
+2024069,local_csv_mixed_source_unverified,狗,2,5 6,鷄,true,豬,false,1,5 6,5:虎 6:狗,5:狗,3,2,0,0,false
+2024070,local_csv_mixed_source_unverified,猴,2,3 4,羊,true,鷄,false,1,3 4,3:蛇 4:猴,3:猴 4:羊,4,2,1,0,false
+2024072,local_csv_mixed_source_unverified,龍,2,2 6,兔,false,蛇,false,0,2 6,2:虎 6:猴,2:羊,3,0,0,0,false
+2024073,local_csv_mixed_source_unverified,狗,2,3 4,鷄,false,豬,false,0,3 4,3:鼠 4:狗,3:狗 4:兔,4,2,0,0,false
+2024074,local_csv_mixed_source_unverified,狗,2,1 4,鷄,false,豬,false,0,1 4,4:兔,1:猴 4:龍,3,0,0,0,false
+2024075,local_csv_mixed_source_unverified,兔,2,2 6,虎,true,龍,false,1,2 6,2:羊 6:鷄,2:虎,3,0,1,0,false
+2024076,local_csv_mixed_source_unverified,虎,2,3 6,牛,false,兔,false,0,3 6,3:鷄 6:蛇,3:豬,3,0,0,0,false
+2024077,local_csv_mixed_source_unverified,猴,2,1 2,羊,false,鷄,true,1,1 2,2:猴,1:猴 2:狗,3,2,0,0,false
+2024080,local_csv_mixed_source_unverified,虎,2,1 6,牛,true,兔,true,2,1 6,6:羊,1:牛,2,0,1,0,false
+2024084,local_csv_mixed_source_unverified,龍,2,1 4,兔,false,蛇,false,0,1 4,4:虎,1:猴 4:馬,3,0,0,0,false
+2024085,local_csv_mixed_source_unverified,龍,2,1 4,兔,true,蛇,true,2,1 4,4:馬,1:鼠 4:兔,3,0,1,0,false
+2024085,local_csv_mixed_source_unverified,馬,2,3 7,蛇,true,羊,false,1,3,3:鼠,3:龍,2,0,0,1,false
+2024088,local_csv_mixed_source_unverified,豬,2,5 6,狗,true,鼠,false,1,5 6,5:狗 6:豬,5:豬,3,2,1,0,false
+2024089,local_csv_mixed_source_unverified,蛇,3,1 2 6,龍,true,馬,false,1,1 2 6,2:蛇 6:牛,1:蛇 2:猴,4,2,0,0,false
+2024090,local_csv_mixed_source_unverified,龍,2,2 3,兔,false,蛇,false,0,2 3,2:馬 3:龍,2:龍 3:鼠,4,2,0,0,false
+2024090,local_csv_mixed_source_unverified,馬,2,1 5,蛇,false,羊,false,0,1 5,5:鼠,1:龍 5:豬,3,0,0,0,false
+2024092,local_csv_mixed_source_unverified,鷄,2,4 6,猴,true,狗,true,2,4 6,4:猴 6:狗,4:狗,3,0,3,0,false
+2024096,local_csv_mixed_source_unverified,鼠,2,1 7,豬,true,牛,true,2,1,,1:虎,1,0,0,1,false
+2024096,local_csv_mixed_source_unverified,狗,2,4 6,鷄,false,豬,true,1,4 6,4:牛 6:豬,4:豬,3,0,2,0,false
+2024097,local_csv_mixed_source_unverified,龍,2,1 3,兔,false,蛇,false,0,1 3,3:虎,1:虎 3:馬,3,0,0,0,false
+2024097,local_csv_mixed_source_unverified,羊,2,5 7,馬,true,猴,false,1,5,5:馬,5:豬,2,0,1,1,false
+2024098,local_csv_mixed_source_unverified,狗,2,3 6,鷄,false,豬,true,1,3 6,3:虎 6:豬,3:猴,3,0,1,0,false
+2024099,local_csv_mixed_source_unverified,兔,2,1 4,虎,false,龍,false,0,1 4,4:馬,1:豬 4:馬,3,0,0,0,false
+2024099,local_csv_mixed_source_unverified,馬,2,3 5,蛇,false,羊,false,0,3 5,3:豬 5:兔,3:兔 5:鷄,4,0,0,0,false
+2024100,local_csv_mixed_source_unverified,鼠,2,1 7,豬,true,牛,false,1,1,,1:兔,1,0,0,1,false
+2024101,local_csv_mixed_source_unverified,猴,2,3 7,羊,false,鷄,false,0,3,3:狗,3:豬,2,0,0,1,false
+2024102,local_csv_mixed_source_unverified,狗,2,5 7,鷄,true,豬,true,2,5,5:鷄,5:羊,2,0,1,1,false
+2024103,local_csv_mixed_source_unverified,猴,2,3 4,羊,false,鷄,true,1,3 4,3:狗 4:猴,3:猴 4:鷄,4,2,1,0,false
+2024104,local_csv_mixed_source_unverified,虎,2,2 4,牛,false,兔,false,0,2 4,2:鼠 4:豬,2:豬 4:鷄,4,0,0,0,false
+2024105,local_csv_mixed_source_unverified,狗,2,1 2,鷄,false,豬,true,1,1 2,2:狗,1:狗 2:兔,3,2,0,0,false
+2024106,local_csv_mixed_source_unverified,龍,3,1 3 5,兔,false,蛇,true,1,1 3 5,3:羊 5:馬,1:羊 3:馬 5:蛇,5,0,1,0,false
+2024107,local_csv_mixed_source_unverified,牛,2,3 5,鼠,false,虎,false,0,3 5,3:猴 5:蛇,3:蛇 5:猴,4,0,0,0,false
+2024107,local_csv_mixed_source_unverified,猴,2,2 6,羊,true,鷄,false,1,2 6,2:兔 6:牛,2:牛,3,0,0,0,false
+2024108,local_csv_mixed_source_unverified,鼠,3,1 4 6,豬,false,牛,false,0,1 4 6,4:猴 6:馬,1:馬 4:馬,4,0,0,0,false
+2024108,local_csv_mixed_source_unverified,馬,2,2 5,蛇,false,羊,true,1,2 5,2:鼠 5:鼠,2:猴 5:鼠,4,0,0,0,false
+2024110,local_csv_mixed_source_unverified,蛇,2,5 7,龍,false,馬,true,1,5,5:馬,5:豬,2,0,1,1,false
+2024110,local_csv_mixed_source_unverified,羊,2,2 3,馬,true,猴,true,2,2 3,2:猴 3:羊,2:羊 3:馬,4,2,2,0,false
+2024111,local_csv_mixed_source_unverified,牛,2,3 4,鼠,false,虎,false,0,3 4,3:龍 4:牛,3:牛 4:龍,4,2,0,0,false
+2024111,local_csv_mixed_source_unverified,龍,2,2 5,兔,false,蛇,false,0,2 5,2:豬 5:牛,2:牛 5:羊,4,0,0,0,false
+2024112,local_csv_mixed_source_unverified,蛇,2,3 6,龍,false,馬,true,1,3 6,3:鷄 6:猴,3:鼠,3,0,0,0,false
+2024113,local_csv_mixed_source_unverified,龍,2,2 4,兔,false,蛇,true,1,2 4,2:虎 4:蛇,2:蛇 4:鼠,4,0,2,0,false
+2024113,local_csv_mixed_source_unverified,蛇,2,3 7,龍,true,馬,false,1,3,3:龍,3:龍,2,0,2,1,false
+2024114,local_csv_mixed_source_unverified,狗,3,2 3 4,鷄,false,豬,true,1,2 3 4,2:羊 3:狗 4:狗,2:狗 3:狗 4:虎,6,4,0,0,false
+2024115,local_csv_mixed_source_unverified,羊,2,2 3,馬,true,猴,true,2,2 3,2:馬 3:羊,2:羊 3:鷄,4,2,1,0,false
+2024115,local_csv_mixed_source_unverified,鷄,2,4 5,猴,true,狗,false,1,4 5,4:羊 5:鷄,4:鷄 5:猴,4,2,1,0,false
+2024116,local_csv_mixed_source_unverified,鷄,2,5 6,猴,false,狗,false,0,5 6,5:蛇 6:鷄,5:鷄,3,2,0,0,false
+2024117,local_csv_mixed_source_unverified,猴,2,2 6,羊,false,鷄,false,0,2 6,2:狗 6:狗,2:兔,3,0,0,0,false
+2024117,local_csv_mixed_source_unverified,狗,2,1 5,鷄,false,豬,false,0,1 5,5:鼠,1:猴 5:猴,3,0,0,0,false
+2024119,local_csv_mixed_source_unverified,牛,2,2 6,鼠,false,虎,true,1,2 6,2:猴 6:虎,2:鷄,3,0,1,0,false
+2024119,local_csv_mixed_source_unverified,鷄,2,3 7,猴,true,狗,false,1,3,3:牛,3:兔,2,0,0,1,false
+2024120,local_csv_mixed_source_unverified,鼠,2,3 7,豬,false,牛,false,0,3,3:羊,3:鷄,2,0,0,1,false
+2024120,local_csv_mixed_source_unverified,羊,2,2 6,馬,false,猴,true,1,2 6,2:猴 6:龍,2:鼠,3,0,1,0,false
+2024123,local_csv_mixed_source_unverified,猴,2,1 7,羊,true,鷄,false,1,1,,1:狗,1,0,0,1,false
+2024123,local_csv_mixed_source_unverified,狗,3,2 3 6,鷄,false,豬,false,0,2 3 6,2:猴 3:狗 6:羊,2:狗 3:馬,5,2,0,0,false
+2024124,local_csv_mixed_source_unverified,蛇,2,1 2,龍,false,馬,false,0,1 2,2:蛇,1:蛇 2:羊,3,2,0,0,false
+2024124,local_csv_mixed_source_unverified,羊,3,3 6 7,馬,false,猴,false,0,3 6,3:蛇 6:鷄,3:兔,3,0,0,1,false
+2024126,local_csv_mixed_source_unverified,猴,2,3 4,羊,false,鷄,true,1,3 4,3:鷄 4:猴,3:猴 4:馬,4,2,1,0,false
+2024126,local_csv_mixed_source_unverified,鷄,2,1 2,猴,true,狗,true,2,1 2,2:鷄,1:鷄 2:猴,3,2,1,0,false
+2024128,local_csv_mixed_source_unverified,兔,2,5 7,虎,false,龍,true,1,5,5:猴,5:龍,2,0,1,1,false
+2024128,local_csv_mixed_source_unverified,蛇,2,2 3,龍,true,馬,false,1,2 3,2:鼠 3:蛇,2:蛇 3:猴,4,2,0,0,false
+2024129,local_csv_mixed_source_unverified,猴,2,4 6,羊,false,鷄,true,1,4 6,4:牛 6:馬,4:馬,3,0,0,0,false
+2024130,local_csv_mixed_source_unverified,龍,2,1 2,兔,false,蛇,false,0,1 2,2:龍,1:龍 2:鷄,3,2,0,0,false
+2024131,local_csv_mixed_source_unverified,狗,2,2 6,鷄,false,豬,false,0,2 6,2:馬 6:鼠,2:蛇,3,0,0,0,false
+2024132,local_csv_mixed_source_unverified,龍,2,1 7,兔,false,蛇,false,0,1,,1:羊,1,0,0,1,false
+2024132,local_csv_mixed_source_unverified,豬,2,3 4,狗,false,鼠,false,0,3 4,3:羊 4:豬,3:豬 4:虎,4,2,0,0,false
+2024134,local_csv_mixed_source_unverified,狗,2,6 7,鷄,false,豬,false,0,6,6:兔,,1,0,0,1,false
+2024135,local_csv_mixed_source_unverified,羊,2,4 7,馬,true,猴,false,1,4,4:鷄,4:馬,2,0,1,1,false
+2024138,local_csv_mixed_source_unverified,兔,2,4 7,虎,false,龍,false,0,4,4:豬,4:狗,2,0,0,1,false
+2024138,local_csv_mixed_source_unverified,豬,2,1 3,狗,true,鼠,true,2,1 3,3:鷄,1:鷄 3:兔,3,0,0,0,false
+2024139,local_csv_mixed_source_unverified,兔,2,1 7,虎,false,龍,true,1,1,,1:狗,1,0,0,1,false
+2024139,local_csv_mixed_source_unverified,羊,2,3 6,馬,false,猴,false,0,3 6,3:狗 6:龍,3:蛇,3,0,0,0,false
+2024140,local_csv_mixed_source_unverified,馬,2,5 7,蛇,true,羊,false,1,5,5:蛇,5:狗,2,0,1,1,false
+2024141,local_csv_mixed_source_unverified,狗,2,3 7,鷄,false,豬,true,1,3,3:鼠,3:豬,2,0,1,1,false
+2024142,local_csv_mixed_source_unverified,馬,2,3 4,蛇,false,羊,true,1,3 4,3:兔 4:馬,3:馬 4:狗,4,2,0,0,false
+2024144,local_csv_mixed_source_unverified,鼠,2,4 6,豬,false,牛,true,1,4 6,4:兔 6:牛,4:牛,3,0,2,0,false
+2024144,local_csv_mixed_source_unverified,牛,2,5 7,鼠,true,虎,false,1,5,5:鼠,5:鼠,2,0,2,1,false
+2024145,local_csv_mixed_source_unverified,兔,2,6 7,虎,true,龍,false,1,6,6:馬,,1,0,0,1,false
+2024145,local_csv_mixed_source_unverified,馬,2,4 5,蛇,false,羊,false,0,4 5,4:虎 5:馬,4:馬 5:兔,4,2,0,0,false
+2024146,local_csv_mixed_source_unverified,牛,2,4 6,鼠,false,虎,true,1,4 6,4:鷄 6:兔,4:兔,3,0,0,0,false
+2024146,local_csv_mixed_source_unverified,虎,2,1 2,牛,true,兔,true,2,1 2,2:虎,1:虎 2:鷄,3,2,0,0,false
+2024147,local_csv_mixed_source_unverified,兔,2,5 7,虎,false,龍,false,0,5,5:鼠,5:馬,2,0,0,1,false
+2024147,local_csv_mixed_source_unverified,猴,2,1 2,羊,false,鷄,false,0,1 2,2:猴,1:猴 2:豬,3,2,0,0,false
+2024148,local_csv_mixed_source_unverified,虎,2,2 7,牛,false,兔,false,0,2,2:羊,2:猴,2,0,0,1,false
+2024148,local_csv_mixed_source_unverified,猴,2,3 6,羊,true,鷄,false,1,3 6,3:虎 6:龍,3:馬,3,0,0,0,false
+2024149,local_csv_mixed_source_unverified,羊,2,4 7,馬,false,猴,true,1,4,4:猴,4:龍,2,0,1,1,false
+2024150,local_csv_mixed_source_unverified,牛,2,2 5,鼠,false,虎,true,1,2 5,2:蛇 5:虎,2:猴 5:虎,4,0,2,0,false
+2024150,local_csv_mixed_source_unverified,虎,2,4 6,牛,true,兔,false,1,4 6,4:猴 6:牛,4:牛,3,0,2,0,false
+2024150,local_csv_mixed_source_unverified,猴,2,3 7,羊,false,鷄,false,0,3,3:牛,3:虎,2,0,0,1,false
+2024151,local_csv_mixed_source_unverified,鼠,2,2 4,豬,false,牛,false,0,2 4,2:蛇 4:猴,2:猴 4:鷄,4,0,0,0,false
+2024151,local_csv_mixed_source_unverified,蛇,2,1 7,龍,false,馬,false,0,1,,1:鼠,1,0,0,1,false
+2024152,local_csv_mixed_source_unverified,牛,2,1 6,鼠,false,虎,true,1,1 6,6:虎,1:馬,2,0,1,0,false
+2024152,local_csv_mixed_source_unverified,豬,2,3 4,狗,false,鼠,false,0,3 4,3:馬 4:豬,3:豬 4:虎,4,2,0,0,false
+2024153,local_csv_mixed_source_unverified,牛,2,2 6,鼠,false,虎,true,1,2 6,2:羊 6:豬,2:鷄,3,0,0,0,false
+2024153,local_csv_mixed_source_unverified,鷄,2,3 7,猴,false,狗,false,0,3,3:牛,3:虎,2,0,0,1,false
+2024154,local_csv_mixed_source_unverified,兔,2,1 6,虎,false,龍,false,0,1 6,6:蛇,1:鷄,2,0,0,0,false
+2024154,local_csv_mixed_source_unverified,羊,2,3 7,馬,false,猴,false,0,3,3:鷄,3:牛,2,0,0,1,false
+2024155,local_csv_mixed_source_unverified,馬,2,3 4,蛇,false,羊,false,0,3 4,3:鼠 4:馬,3:馬 4:狗,4,2,0,0,false
+2024155,local_csv_mixed_source_unverified,鷄,2,6 7,猴,false,狗,true,1,6,6:狗,,1,0,1,1,false
+2024156,local_csv_mixed_source_unverified,兔,2,1 5,虎,false,龍,true,1,1 5,5:蛇,1:鷄 5:龍,3,0,1,0,false
+2024156,local_csv_mixed_source_unverified,豬,2,3 7,狗,false,鼠,false,0,3,3:鷄,3:蛇,2,0,0,1,false
+2024157,local_csv_mixed_source_unverified,鼠,2,4 5,豬,false,牛,false,0,4 5,4:馬 5:鼠,4:鼠 5:蛇,4,2,0,0,false
+2024157,local_csv_mixed_source_unverified,馬,2,1 3,蛇,true,羊,false,1,1 3,3:龍,1:龍 3:鼠,3,0,0,0,false
+2024158,local_csv_mixed_source_unverified,豬,2,3 5,狗,false,鼠,true,1,3 5,3:蛇 5:虎,3:虎 5:鼠,4,0,1,0,false
+2024159,local_csv_mixed_source_unverified,龍,2,4 6,兔,false,蛇,false,0,4 6,4:鷄 6:豬,4:豬,3,0,0,0,false
+2024159,local_csv_mixed_source_unverified,狗,2,2 7,鷄,true,豬,true,2,2,2:鼠,2:鷄,2,0,1,1,false
+2024160,local_csv_mixed_source_unverified,虎,3,2 6 7,牛,false,兔,false,0,2 6,2:蛇 6:鷄,2:蛇,3,0,0,1,false
+2024160,local_csv_mixed_source_unverified,蛇,2,1 3,龍,true,馬,false,1,1 3,3:虎,1:虎 3:龍,3,0,1,0,false
+2024161,local_csv_mixed_source_unverified,馬,4,2 5 6 7,蛇,false,羊,false,0,2 5 6,2:鷄 5:鼠 6:馬,2:狗 5:馬,5,2,0,1,false
+2024162,local_csv_mixed_source_unverified,龍,3,2 6 7,兔,false,蛇,false,0,2 6,2:馬 6:鼠,2:豬,3,0,0,1,false
+2024163,local_csv_mixed_source_unverified,龍,2,3 6,兔,false,蛇,false,0,3 6,3:狗 6:虎,3:豬,3,0,0,0,false
+2024164,local_csv_mixed_source_unverified,鷄,3,1 4 7,猴,false,狗,true,1,1 4,4:豬,1:狗 4:狗,3,0,2,1,false
+2024164,local_csv_mixed_source_unverified,狗,2,2 5,鷄,true,豬,true,2,2 5,2:鷄 5:鷄,2:豬 5:蛇,4,0,3,0,false
+2024165,local_csv_mixed_source_unverified,鼠,3,2 5 6,豬,false,牛,true,1,2 5 6,2:牛 5:龍 6:鼠,2:兔 5:鼠,5,2,1,0,false
+2024166,local_csv_mixed_source_unverified,狗,2,1 6,鷄,true,豬,false,1,1 6,6:鼠,1:蛇,2,0,0,0,false
+2024167,local_csv_mixed_source_unverified,兔,2,2 7,虎,false,龍,true,1,2,2:鷄,2:鼠,2,0,0,1,false
+2024168,local_csv_mixed_source_unverified,兔,2,3 7,虎,false,龍,false,0,3,3:鷄,3:羊,2,0,0,1,false
+2024168,local_csv_mixed_source_unverified,羊,2,4 6,馬,true,猴,false,1,4 6,4:兔 6:鷄,4:鷄,3,0,0,0,false
+2024168,local_csv_mixed_source_unverified,鷄,2,2 5,猴,false,狗,false,0,2 5,2:馬 5:羊,2:兔 5:羊,4,0,0,0,false
+2024169,local_csv_mixed_source_unverified,牛,2,5 6,鼠,false,虎,true,1,5 6,5:猴 6:牛,5:牛,3,2,0,0,false
+2024169,local_csv_mixed_source_unverified,虎,2,2 3,牛,true,兔,false,1,2 3,2:羊 3:虎,2:虎 3:猴,4,2,0,0,false
+2024169,local_csv_mixed_source_unverified,猴,2,4 7,羊,true,鷄,false,1,4,4:虎,4:牛,2,0,0,1,false
+2024170,local_csv_mixed_source_unverified,羊,2,3 7,馬,false,猴,false,0,3,3:狗,3:牛,2,0,0,1,false
+2024171,local_csv_mixed_source_unverified,狗,2,1 4,鷄,true,豬,true,2,1 4,4:豬,1:猴 4:龍,3,0,1,0,false
+2024172,local_csv_mixed_source_unverified,鼠,2,5 6,豬,true,牛,false,1,5 6,5:豬 6:鼠,5:鼠,3,2,1,0,false
+2024172,local_csv_mixed_source_unverified,鷄,2,2 7,猴,false,狗,true,1,2,2:羊,2:狗,2,0,1,1,false
+2024173,local_csv_mixed_source_unverified,鼠,2,4 5,豬,false,牛,false,0,4 5,4:馬 5:鼠,4:鼠 5:猴,4,2,0,0,false
+2024173,local_csv_mixed_source_unverified,馬,2,1 3,蛇,false,羊,true,1,1 3,3:羊,1:羊 3:鼠,3,0,2,0,false
+2024174,local_csv_mixed_source_unverified,蛇,2,1 7,龍,false,馬,true,1,1,,1:狗,1,0,0,1,false
+2024174,local_csv_mixed_source_unverified,狗,2,2 6,鷄,false,豬,false,0,2 6,2:蛇 6:馬,2:兔,3,0,0,0,false
+2024175,local_csv_mixed_source_unverified,牛,3,2 6 7,鼠,false,虎,false,0,2 6,2:豬 6:豬,2:龍,3,0,0,1,false
+2024175,local_csv_mixed_source_unverified,豬,2,1 5,狗,false,鼠,false,0,1 5,5:兔,1:牛 5:牛,3,0,0,0,false
+2024176,local_csv_mixed_source_unverified,虎,2,3 7,牛,true,兔,false,1,3,3:蛇,3:豬,2,0,0,1,false
+2024176,local_csv_mixed_source_unverified,蛇,2,2 5,龍,true,馬,false,1,2 5,2:牛 5:豬,2:虎 5:龍,4,0,1,0,false
+2024177,local_csv_mixed_source_unverified,鼠,2,3 5,豬,false,牛,false,0,3 5,3:蛇 5:蛇,3:蛇 5:蛇,4,0,0,0,false
+2024177,local_csv_mixed_source_unverified,蛇,3,2 4 6,龍,true,馬,true,2,2 4 6,2:龍 4:鼠 6:鼠,2:鼠 4:鼠,5,0,1,0,false
+2024178,local_csv_mixed_source_unverified,鷄,2,2 7,猴,true,狗,false,1,2,2:猴,2:蛇,2,0,1,1,false
+2024179,local_csv_mixed_source_unverified,牛,2,2 5,鼠,false,虎,false,0,2 5,2:馬 5:蛇,2:龍 5:馬,4,0,0,0,false
+2024179,local_csv_mixed_source_unverified,龍,2,3 7,兔,false,蛇,true,1,3,3:牛,3:蛇,2,0,1,1,false
+2024179,local_csv_mixed_source_unverified,馬,2,1 6,蛇,true,羊,false,1,1 6,6:牛,1:牛,2,0,0,0,false
+2024180,local_csv_mixed_source_unverified,龍,2,3 4,兔,true,蛇,false,1,3 4,3:牛 4:龍,3:龍 4:虎,4,2,0,0,false
+2024180,local_csv_mixed_source_unverified,馬,2,1 6,蛇,false,羊,false,0,1 6,6:虎,1:牛,2,0,0,0,false
+2024181,local_csv_mixed_source_unverified,龍,2,1 5,兔,false,蛇,false,0,1 5,5:馬,1:猴 5:馬,3,0,0,0,false
+2024181,local_csv_mixed_source_unverified,馬,2,4 6,蛇,false,羊,true,1,4 6,4:羊 6:龍,4:龍,3,0,1,0,false
+2024182,local_csv_mixed_source_unverified,虎,2,3 7,牛,false,兔,false,0,3,3:鷄,3:豬,2,0,0,1,false
+2024183,local_csv_mixed_source_unverified,兔,2,4 5,虎,true,龍,true,2,4 5,4:虎 5:兔,4:兔 5:馬,4,2,1,0,false
+2024183,local_csv_mixed_source_unverified,龍,2,2 7,兔,true,蛇,false,1,2,2:猴,2:虎,2,0,0,1,false
+2024184,local_csv_mixed_source_unverified,豬,2,1 7,狗,false,鼠,true,1,1,,1:羊,1,0,0,1,false
+2024185,local_csv_mixed_source_unverified,兔,2,1 5,虎,false,龍,true,1,1 5,5:蛇,1:鷄 5:龍,3,0,1,0,false
+2024185,local_csv_mixed_source_unverified,豬,2,3 7,狗,false,鼠,false,0,3,3:鷄,3:蛇,2,0,0,1,false
+2024186,local_csv_mixed_source_unverified,鼠,2,5 7,豬,true,牛,false,1,5,5:馬,5:狗,2,0,0,1,false
+2024187,local_csv_mixed_source_unverified,虎,2,2 7,牛,false,兔,true,1,2,2:羊,2:兔,2,0,1,1,false
+2024188,local_csv_mixed_source_unverified,鷄,2,1 5,猴,true,狗,true,2,1 5,5:鼠,1:狗 5:牛,3,0,1,0,false
+2024189,local_csv_mixed_source_unverified,虎,2,2 5,牛,false,兔,true,1,2 5,2:豬 5:兔,2:鷄 5:鷄,4,0,1,0,false
+2024189,local_csv_mixed_source_unverified,鷄,2,3 6,猴,false,狗,true,1,3 6,3:虎 6:虎,3:兔,3,0,0,0,false
+2024190,local_csv_mixed_source_unverified,虎,2,2 4,牛,true,兔,true,2,2 4,2:兔 4:蛇,2:蛇 4:牛,4,0,2,0,false
+2024191,local_csv_mixed_source_unverified,兔,2,2 5,虎,true,龍,false,1,2 5,2:馬 5:狗,2:蛇 5:羊,4,0,0,0,false
+2024192,local_csv_mixed_source_unverified,虎,2,3 5,牛,false,兔,true,1,3 5,3:鷄 5:猴,3:猴 5:羊,4,0,0,0,false
+2024193,local_csv_mixed_source_unverified,龍,2,4 6,兔,true,蛇,false,1,4 6,4:虎 6:兔,4:兔,3,0,2,0,false
+2024194,local_csv_mixed_source_unverified,鷄,2,1 6,猴,false,狗,false,0,1 6,6:豬,1:羊,2,0,0,0,false
+2024195,local_csv_mixed_source_unverified,鼠,2,3 4,豬,false,牛,true,1,3 4,3:牛 4:鼠,3:鼠 4:虎,4,2,1,0,false
+2024196,local_csv_mixed_source_unverified,蛇,2,1 3,龍,false,馬,false,0,1 3,3:狗,1:狗 3:鷄,3,0,0,0,false
+2024196,local_csv_mixed_source_unverified,豬,2,5 6,狗,true,鼠,false,1,5 6,5:鷄 6:豬,5:豬,3,2,0,0,false
+2024197,local_csv_mixed_source_unverified,虎,2,2 4,牛,false,兔,false,0,2 4,2:猴 4:鼠,2:鼠 4:羊,4,0,0,0,false
+2024197,local_csv_mixed_source_unverified,羊,2,5 7,馬,false,猴,true,1,5,5:虎,5:狗,2,0,0,1,false
+2024198,local_csv_mixed_source_unverified,鷄,2,1 3,猴,false,狗,true,1,1 3,3:狗,1:狗 3:羊,3,0,2,0,false
+2024198,local_csv_mixed_source_unverified,狗,2,2 6,鷄,true,豬,false,1,2 6,2:鷄 6:馬,2:鷄,3,0,2,0,false
+2024199,local_csv_mixed_source_unverified,鷄,2,1 6,猴,true,狗,false,1,1 6,6:猴,1:牛,2,0,1,0,false
+2024200,local_csv_mixed_source_unverified,龍,2,2 5,兔,false,蛇,false,0,2 5,2:羊 5:牛,2:羊 5:虎,4,0,0,0,false
+2024200,local_csv_mixed_source_unverified,羊,2,1 3,馬,false,猴,false,0,1 3,3:龍,1:龍 3:牛,3,0,0,0,false
+2024201,local_csv_mixed_source_unverified,龍,2,3 7,兔,false,蛇,true,1,3,3:鷄,3:蛇,2,0,1,1,false
+2024201,local_csv_mixed_source_unverified,鷄,2,2 5,猴,false,狗,true,1,2 5,2:狗 5:蛇,2:龍 5:牛,4,0,1,0,false
+2024202,local_csv_mixed_source_unverified,馬,2,3 4,蛇,false,羊,false,0,3 4,3:牛 4:馬,3:馬 4:狗,4,2,0,0,false
+2024202,local_csv_mixed_source_unverified,狗,2,5 7,鷄,false,豬,false,0,5,5:馬,5:鼠,2,0,0,1,false
+2024203,local_csv_mixed_source_unverified,蛇,2,3 6,龍,false,馬,true,1,3 6,3:狗 6:猴,3:鷄,3,0,0,0,false
+2024203,local_csv_mixed_source_unverified,猴,2,5 7,羊,false,鷄,true,1,5,5:鷄,5:蛇,2,0,1,1,false
+2024204,local_csv_mixed_source_unverified,虎,2,1 3,牛,true,兔,false,1,1 3,3:豬,1:豬 3:羊,3,0,0,0,false
+2024205,local_csv_mixed_source_unverified,牛,2,4 7,鼠,false,虎,false,0,4,4:豬,4:狗,2,0,0,1,false
+2024205,local_csv_mixed_source_unverified,豬,2,3 6,狗,true,鼠,false,1,3 6,3:龍 6:狗,3:牛,3,0,1,0,false
+2024206,local_csv_mixed_source_unverified,兔,2,1 7,虎,false,龍,false,0,1,,1:馬,1,0,0,1,false
+2024206,local_csv_mixed_source_unverified,狗,2,3 4,鷄,false,豬,false,0,3 4,3:馬 4:狗,3:狗 4:蛇,4,2,0,0,false
+2024207,local_csv_mixed_source_unverified,馬,2,3 6,蛇,true,羊,false,1,3 6,3:蛇 6:鼠,3:龍,3,0,1,0,false
+2024208,local_csv_mixed_source_unverified,牛,2,2 7,鼠,true,虎,true,2,2,2:豬,2:虎,2,0,1,1,false
+2024209,local_csv_mixed_source_unverified,鼠,2,3 4,豬,false,牛,false,0,3 4,3:羊 4:鼠,3:鼠 4:虎,4,2,0,0,false
+2024209,local_csv_mixed_source_unverified,猴,2,1 7,羊,true,鷄,false,1,1,,1:羊,1,0,1,1,false
+2024210,local_csv_mixed_source_unverified,兔,2,5 6,虎,false,龍,true,1,5 6,5:狗 6:兔,5:兔,3,2,0,0,false
+2024210,local_csv_mixed_source_unverified,狗,2,4 7,鷄,false,豬,false,0,4,4:蛇,4:兔,2,0,0,1,false
+2024211,local_csv_mixed_source_unverified,猴,2,2 3,羊,false,鷄,true,1,2 3,2:鷄 3:猴,2:猴 3:虎,4,2,1,0,false
+2024211,local_csv_mixed_source_unverified,鷄,2,1 7,猴,true,狗,true,2,1,,1:猴,1,0,1,1,false
+2024212,local_csv_mixed_source_unverified,龍,2,2 7,兔,false,蛇,false,0,2,2:鷄,2:鷄,2,0,0,1,false
+2024212,local_csv_mixed_source_unverified,鷄,2,1 3,猴,false,狗,false,0,1 3,3:龍,1:龍 3:牛,3,0,0,0,false
+2024213,local_csv_mixed_source_unverified,鼠,2,1 3,豬,false,牛,true,1,1 3,3:羊,1:羊 3:狗,3,0,0,0,false
+2024213,local_csv_mixed_source_unverified,牛,2,5 6,鼠,true,虎,false,1,5 6,5:狗 6:牛,5:牛,3,2,0,0,false
+2024214,local_csv_mixed_source_unverified,蛇,2,2 6,龍,false,馬,false,0,2 6,2:鷄 6:鷄,2:豬,3,0,0,0,false
+2024214,local_csv_mixed_source_unverified,鷄,2,1 5,猴,false,狗,false,0,1 5,5:虎,1:蛇 5:蛇,3,0,0,0,false
+2024214,local_csv_mixed_source_unverified,豬,2,3 7,狗,false,鼠,false,0,3,3:蛇,3:虎,2,0,0,1,false
+2024215,local_csv_mixed_source_unverified,兔,2,3 6,虎,false,龍,true,1,3 6,3:猴 6:猴,3:鷄,3,0,0,0,false
+2024215,local_csv_mixed_source_unverified,猴,2,2 5,羊,false,鷄,true,1,2 5,2:龍 5:鷄,2:兔 5:兔,4,0,1,0,false
+2024215,local_csv_mixed_source_unverified,鷄,2,4 7,猴,true,狗,false,1,4,4:兔,4:猴,2,0,1,1,false
+2024216,local_csv_mixed_source_unverified,豬,2,1 4,狗,true,鼠,false,1,1 4,4:猴,1:狗 4:牛,3,0,1,0,false
+2024217,local_csv_mixed_source_unverified,龍,2,2 3,兔,false,蛇,false,0,2 3,2:羊 3:龍,2:龍 3:豬,4,2,0,0,false
+2024217,local_csv_mixed_source_unverified,豬,2,4 6,狗,false,鼠,false,0,4 6,4:龍 6:馬,4:馬,3,0,0,0,false
+2024218,local_csv_mixed_source_unverified,虎,2,2 5,牛,false,兔,false,0,2 5,2:蛇 5:龍,2:狗 5:鷄,4,0,0,0,false
+2024218,local_csv_mixed_source_unverified,龍,2,4 7,兔,false,蛇,true,1,4,4:狗,4:虎,2,0,0,1,false
+2024220,local_csv_mixed_source_unverified,牛,2,2 4,鼠,true,虎,false,1,2 4,2:龍 4:蛇,2:蛇 4:鼠,4,0,1,0,false
+2024220,local_csv_mixed_source_unverified,猴,2,6 7,羊,false,鷄,false,0,6,6:鼠,,1,0,0,1,false
+2024221,local_csv_mixed_source_unverified,豬,2,1 5,狗,true,鼠,false,1,1 5,5:狗,1:兔 5:牛,3,0,1,0,false
+2024223,local_csv_mixed_source_unverified,猴,2,1 4,羊,false,鷄,false,0,1 4,4:蛇,1:馬 4:虎,3,0,0,0,false
+2024223,local_csv_mixed_source_unverified,豬,2,6 7,狗,false,鼠,false,0,6,6:虎,,1,0,0,1,false
+2024224,local_csv_mixed_source_unverified,羊,2,3 7,馬,false,猴,false,0,3,3:鼠,3:狗,2,0,0,1,false
+2024224,local_csv_mixed_source_unverified,狗,2,1 4,鷄,false,豬,true,1,1 4,4:羊,1:鼠 4:豬,3,0,1,0,false
+2024225,local_csv_mixed_source_unverified,牛,2,4 6,鼠,true,虎,true,2,4 6,4:虎 6:狗,4:狗,3,0,1,0,false
+2024225,local_csv_mixed_source_unverified,蛇,2,1 2,龍,false,馬,false,0,1 2,2:蛇,1:蛇 2:虎,3,2,0,0,false
+2024227,local_csv_mixed_source_unverified,鼠,2,2 3,豬,false,牛,true,1,2 3,2:龍 3:鼠,2:鼠 3:羊,4,2,0,0,false
+2024229,local_csv_mixed_source_unverified,牛,2,2 4,鼠,true,虎,false,1,2 4,2:兔 4:龍,2:龍 4:羊,4,0,0,0,false
+2024229,local_csv_mixed_source_unverified,龍,2,3 6,兔,true,蛇,false,1,3 6,3:牛 6:羊,3:牛,3,0,0,0,false
+2024230,local_csv_mixed_source_unverified,龍,2,6 7,兔,false,蛇,true,1,6,6:狗,,1,0,0,1,false
+2024230,local_csv_mixed_source_unverified,猴,2,1 4,羊,false,鷄,false,0,1 4,4:鼠,1:蛇 4:狗,3,0,0,0,false
+2024231,local_csv_mixed_source_unverified,鼠,2,4 7,豬,false,牛,false,0,4,4:猴,4:龍,2,0,0,1,false
+2024231,local_csv_mixed_source_unverified,兔,2,1 6,虎,true,龍,true,2,1 6,6:龍,1:虎,2,0,2,0,false
+2024232,local_csv_mixed_source_unverified,虎,2,1 4,牛,false,兔,true,1,1 4,4:蛇,1:蛇 4:龍,3,0,0,0,false
+2024232,local_csv_mixed_source_unverified,蛇,2,2 3,龍,true,馬,false,1,2 3,2:虎 3:蛇,2:蛇 3:虎,4,2,0,0,false
+2024234,local_csv_mixed_source_unverified,猴,2,2 4,羊,false,鷄,false,0,2 4,2:豬 4:狗,2:狗 4:牛,4,0,0,0,false
+2024234,local_csv_mixed_source_unverified,狗,3,3 6 7,鷄,false,豬,true,1,3 6,3:猴 6:牛,3:猴,3,0,0,1,false
+2024235,local_csv_mixed_source_unverified,鼠,2,3 5,豬,true,牛,false,1,3 5,3:兔 5:龍,3:龍 5:豬,4,0,1,0,false
+2024235,local_csv_mixed_source_unverified,龍,2,1 4,兔,true,蛇,true,2,1 4,4:鼠,1:兔 4:鼠,3,0,1,0,false
+2024236,local_csv_mixed_source_unverified,虎,2,1 7,牛,false,兔,false,0,1,,1:豬,1,0,0,1,false
+2024237,local_csv_mixed_source_unverified,狗,2,1 2,鷄,true,豬,true,2,1 2,2:狗,1:狗 2:鷄,3,2,1,0,false
+2024238,local_csv_mixed_source_unverified,鼠,2,3 4,豬,true,牛,false,1,3 4,3:豬 4:鼠,3:鼠 4:兔,4,2,1,0,false
+2024238,local_csv_mixed_source_unverified,豬,2,2 7,狗,false,鼠,true,1,2,2:鷄,2:鼠,2,0,1,1,false
+2024239,local_csv_mixed_source_unverified,狗,2,3 7,鷄,false,豬,true,1,3,3:猴,3:兔,2,0,0,1,false
+2024243,local_csv_mixed_source_unverified,龍,2,1 7,兔,true,蛇,false,1,1,,1:狗,1,0,0,1,false
+2024243,local_csv_mixed_source_unverified,狗,2,2 4,鷄,false,豬,false,0,2 4,2:龍 4:猴,2:猴 4:馬,4,0,0,0,false
+2024244,local_csv_mixed_source_unverified,虎,2,5 7,牛,false,兔,true,1,5,5:馬,5:馬,2,0,0,1,false
+2024244,local_csv_mixed_source_unverified,馬,2,4 6,蛇,false,羊,false,0,4 6,4:龍 6:虎,4:虎,3,0,0,0,false
+2024245,local_csv_mixed_source_unverified,龍,2,1 5,兔,false,蛇,false,0,1 5,5:鷄,1:豬 5:馬,3,0,0,0,false
+2024246,local_csv_mixed_source_unverified,虎,2,6 7,牛,false,兔,true,1,6,6:兔,,1,0,1,1,false
+2024246,local_csv_mixed_source_unverified,兔,2,1 5,虎,true,龍,true,2,1 5,5:鼠,1:羊 5:虎,3,0,1,0,false
+2024247,local_csv_mixed_source_unverified,羊,2,4 6,馬,false,猴,true,1,4 6,4:猴 6:鼠,4:鼠,3,0,1,0,false
+2024247,local_csv_mixed_source_unverified,猴,2,1 3,羊,true,鷄,false,1,1 3,3:龍,1:龍 3:羊,3,0,1,0,false
+2024248,local_csv_mixed_source_unverified,鼠,2,1 4,豬,false,牛,false,0,1 4,4:兔,1:羊 4:狗,3,0,0,0,false
+2024249,local_csv_mixed_source_unverified,龍,2,1 5,兔,true,蛇,false,1,1 5,5:豬,1:鷄 5:兔,3,0,1,0,false
+2024249,local_csv_mixed_source_unverified,鷄,2,2 7,猴,false,狗,false,0,2,2:龍,2:虎,2,0,0,1,false
+2024251,local_csv_mixed_source_unverified,豬,2,2 6,狗,true,鼠,true,2,2 6,2:狗 6:蛇,2:鼠,3,0,2,0,false
+2024252,local_csv_mixed_source_unverified,鷄,3,1 4 6,猴,false,狗,false,0,1 4 6,4:龍 6:馬,1:牛 4:馬,4,0,0,0,false
+2024253,local_csv_mixed_source_unverified,馬,2,3 7,蛇,false,羊,false,0,3,3:狗,3:虎,2,0,0,1,false
+2024254,local_csv_mixed_source_unverified,龍,2,2 3,兔,false,蛇,false,0,2 3,2:鷄 3:龍,2:龍 3:牛,4,2,0,0,false
+2024255,local_csv_mixed_source_unverified,羊,2,2 3,馬,true,猴,true,2,2 3,2:蛇 3:羊,2:羊 3:馬,4,2,1,0,false
+2024257,local_csv_mixed_source_unverified,虎,2,2 5,牛,false,兔,false,0,2 5,2:羊 5:馬,2:鷄 5:馬,4,0,0,0,false
+2024257,local_csv_mixed_source_unverified,馬,2,4 6,蛇,false,羊,true,1,4 6,4:鷄 6:虎,4:虎,3,0,0,0,false
+2024257,local_csv_mixed_source_unverified,鷄,2,3 7,猴,false,狗,false,0,3,3:虎,3:馬,2,0,0,1,false
+2024258,local_csv_mixed_source_unverified,馬,2,1 6,蛇,false,羊,false,0,1 6,6:龍,1:豬,2,0,0,0,false
+2024259,local_csv_mixed_source_unverified,猴,2,2 4,羊,false,鷄,true,1,2 4,2:豬 4:兔,2:兔 4:鷄,4,0,1,0,false
+2024260,local_csv_mixed_source_unverified,狗,2,1 3,鷄,false,豬,false,0,1 3,3:馬,1:馬 3:龍,3,0,0,0,false
+2024261,local_csv_mixed_source_unverified,鷄,2,3 4,猴,false,狗,true,1,3 4,3:蛇 4:鷄,3:鷄 4:狗,4,2,1,0,false
+2024261,local_csv_mixed_source_unverified,狗,2,5 6,鷄,true,豬,false,1,5 6,5:鷄 6:狗,5:狗,3,2,1,0,false
+2024263,local_csv_mixed_source_unverified,鷄,3,1 3 6,猴,false,狗,false,0,1 3 6,3:羊 6:馬,1:羊 3:鼠,4,0,0,0,false
+2024264,local_csv_mixed_source_unverified,猴,2,3 6,羊,false,鷄,true,1,3 6,3:鷄 6:狗,3:狗,3,0,1,0,false
+2024264,local_csv_mixed_source_unverified,鷄,2,1 2,猴,true,狗,true,2,1 2,2:鷄,1:鷄 2:猴,3,2,1,0,false
+2024264,local_csv_mixed_source_unverified,狗,2,4 5,鷄,true,豬,true,2,4 5,4:猴 5:狗,4:狗 5:猴,4,2,0,0,false
+2024265,local_csv_mixed_source_unverified,牛,2,6 7,鼠,true,虎,false,1,6,6:馬,,1,0,0,1,false
+2024265,local_csv_mixed_source_unverified,兔,2,3 4,虎,false,龍,false,0,3 4,3:狗 4:兔,3:兔 4:馬,4,2,0,0,false
+2024266,local_csv_mixed_source_unverified,虎,2,3 7,牛,true,兔,false,1,3,3:龍,3:鼠,2,0,0,1,false
+2024266,local_csv_mixed_source_unverified,狗,2,1 6,鷄,false,豬,false,0,1 6,6:牛,1:龍,2,0,0,0,false
+2024267,local_csv_mixed_source_unverified,羊,2,3 6,馬,false,猴,true,1,3 6,3:兔 6:龍,3:牛,3,0,0,0,false
+2024268,local_csv_mixed_source_unverified,羊,2,1 7,馬,true,猴,true,2,1,,1:兔,1,0,0,1,false
+2024269,local_csv_mixed_source_unverified,兔,2,2 5,虎,false,龍,false,0,2 5,2:蛇 5:馬,2:蛇 5:猴,4,0,0,0,false
+2024269,local_csv_mixed_source_unverified,蛇,2,1 3,龍,false,馬,true,1,1 3,3:兔,1:兔 3:馬,3,0,1,0,false
+2024269,local_csv_mixed_source_unverified,馬,2,4 7,蛇,true,羊,false,1,4,4:蛇,4:兔,2,0,1,1,false
+2024270,local_csv_mixed_source_unverified,龍,2,4 6,兔,false,蛇,true,1,4 6,4:羊 6:蛇,4:蛇,3,0,2,0,false
+2024270,local_csv_mixed_source_unverified,蛇,2,1 5,龍,true,馬,false,1,1 5,5:龍,1:牛 5:龍,3,0,2,0,false
+2024271,local_csv_mixed_source_unverified,鼠,2,2 6,豬,false,牛,true,1,2 6,2:龍 6:蛇,2:羊,3,0,0,0,false
+2024271,local_csv_mixed_source_unverified,牛,2,4 7,鼠,true,虎,false,1,4,4:羊,4:蛇,2,0,0,1,false
+2024272,local_csv_mixed_source_unverified,蛇,2,3 5,龍,false,馬,false,0,3 5,3:羊 5:羊,3:羊 5:豬,4,0,0,0,false
+2024272,local_csv_mixed_source_unverified,羊,2,2 4,馬,false,猴,false,0,2 4,2:鼠 4:蛇,2:蛇 4:蛇,4,0,0,0,false
+2024272,local_csv_mixed_source_unverified,豬,2,6 7,狗,false,鼠,true,1,6,6:蛇,,1,0,0,1,false
+2024273,local_csv_mixed_source_unverified,鼠,2,5 7,豬,true,牛,false,1,5,5:豬,5:蛇,2,0,1,1,false
+2024273,local_csv_mixed_source_unverified,蛇,2,3 6,龍,false,馬,true,1,3 6,3:馬 6:鼠,3:豬,3,0,1,0,false
+2024273,local_csv_mixed_source_unverified,豬,2,1 4,狗,false,鼠,true,1,1 4,4:蛇,1:馬 4:鼠,3,0,1,0,false
+2024274,local_csv_mixed_source_unverified,鼠,2,1 5,豬,false,牛,true,1,1 5,5:馬,1:牛 5:馬,3,0,1,0,false
+2024274,local_csv_mixed_source_unverified,牛,2,2 3,鼠,true,虎,false,1,2 3,2:鼠 3:牛,2:牛 3:馬,4,2,1,0,false
+2024274,local_csv_mixed_source_unverified,馬,2,4 6,蛇,false,羊,false,0,4 6,4:牛 6:鼠,4:鼠,3,0,0,0,false
+2024275,local_csv_mixed_source_unverified,鼠,2,2 7,豬,true,牛,true,2,2,2:牛,2:猴,2,0,1,1,false
+2024275,local_csv_mixed_source_unverified,龍,2,4 5,兔,false,蛇,false,0,4 5,4:猴 5:龍,4:龍 5:豬,4,2,0,0,false
+2024276,local_csv_mixed_source_unverified,鼠,2,3 7,豬,false,牛,true,1,3,3:龍,3:虎,2,0,0,1,false
+2024276,local_csv_mixed_source_unverified,龍,2,1 2,兔,false,蛇,false,0,1 2,2:龍,1:龍 2:鼠,3,2,0,0,false
+2024277,local_csv_mixed_source_unverified,兔,2,2 7,虎,true,龍,false,1,2,2:馬,2:猴,2,0,0,1,false
+2024277,local_csv_mixed_source_unverified,馬,2,1 5,蛇,false,羊,false,0,1 5,5:猴,1:兔 5:虎,3,0,0,0,false
+2024277,local_csv_mixed_source_unverified,猴,2,3 4,羊,false,鷄,false,0,3 4,3:兔 4:猴,3:猴 4:馬,4,2,0,0,false
+2024278,local_csv_mixed_source_unverified,兔,2,2 4,虎,false,龍,false,0,2 4,2:牛 4:羊,2:羊 4:馬,4,0,0,0,false
+2024278,local_csv_mixed_source_unverified,狗,2,6 7,鷄,false,豬,false,0,6,6:馬,,1,0,0,1,false
+2024279,local_csv_mixed_source_unverified,鼠,2,1 6,豬,false,牛,true,1,1 6,6:龍,1:牛,2,0,1,0,false
+2024279,local_csv_mixed_source_unverified,牛,2,2 7,鼠,true,虎,false,1,2,2:鼠,2:兔,2,0,1,1,false
+2024280,local_csv_mixed_source_unverified,牛,2,3 4,鼠,true,虎,false,1,3 4,3:兔 4:牛,3:牛 4:兔,4,2,0,0,false
+2024280,local_csv_mixed_source_unverified,兔,2,2 5,虎,false,龍,true,1,2 5,2:鼠 5:牛,2:牛 5:龍,4,0,1,0,false
+2024281,local_csv_mixed_source_unverified,虎,2,1 6,牛,false,兔,true,1,1 6,6:兔,1:馬,2,0,1,0,false
+2024281,local_csv_mixed_source_unverified,馬,2,2 4,蛇,false,羊,false,0,2 4,2:虎 4:龍,2:龍 4:兔,4,0,0,0,false
+2024283,local_csv_mixed_source_unverified,虎,2,4 6,牛,false,兔,true,1,4 6,4:鼠 6:狗,4:狗,3,0,0,0,false
+2024284,local_csv_mixed_source_unverified,鼠,2,1 6,豬,false,牛,true,1,1 6,6:龍,1:牛,2,0,1,0,false
+2024284,local_csv_mixed_source_unverified,虎,2,3 7,牛,true,兔,false,1,3,3:牛,3:馬,2,0,1,1,false
+2024285,local_csv_mixed_source_unverified,牛,2,2 4,鼠,false,虎,false,0,2 4,2:狗 4:羊,2:羊 4:兔,4,0,0,0,false
+2024285,local_csv_mixed_source_unverified,狗,2,1 6,鷄,false,豬,false,0,1 6,6:兔,1:牛,2,0,0,0,false
+2024286,local_csv_mixed_source_unverified,猴,2,4 7,羊,true,鷄,false,1,4,4:兔,4:羊,2,0,1,1,false
+2024287,local_csv_mixed_source_unverified,蛇,2,5 6,龍,true,馬,false,1,5 6,5:猴 6:蛇,5:蛇,3,2,0,0,false
+2024288,local_csv_mixed_source_unverified,虎,2,3 4,牛,false,兔,true,1,3 4,3:馬 4:虎,3:虎 4:豬,4,2,0,0,false
+2024288,local_csv_mixed_source_unverified,豬,2,1 5,狗,false,鼠,false,0,1 5,5:虎,1:馬 5:猴,3,0,0,0,false
+2024289,local_csv_mixed_source_unverified,虎,2,1 4,牛,true,兔,false,1,1 4,4:豬,1:龍 4:蛇,3,0,0,0,false
+2024290,local_csv_mixed_source_unverified,馬,2,2 7,蛇,false,羊,false,0,2,2:兔,2:狗,2,0,0,1,false
+2024291,local_csv_mixed_source_unverified,兔,2,5 7,虎,false,龍,true,1,5,5:狗,5:鷄,2,0,0,1,false
+2024292,local_csv_mixed_source_unverified,狗,2,1 4,鷄,true,豬,true,2,1 4,4:豬,1:兔 4:馬,3,0,1,0,false
+2024293,local_csv_mixed_source_unverified,羊,2,1 5,馬,false,猴,false,0,1 5,5:豬,1:蛇 5:鼠,3,0,0,0,false
+2024293,local_csv_mixed_source_unverified,豬,2,4 7,狗,false,鼠,true,1,4,4:龍,4:羊,2,0,0,1,false
+2024294,local_csv_mixed_source_unverified,虎,2,4 6,牛,false,兔,true,1,4 6,4:馬 6:兔,4:兔,3,0,2,0,false
+2024294,local_csv_mixed_source_unverified,蛇,2,1 7,龍,true,馬,true,2,1,,1:龍,1,0,1,1,false
+2024295,local_csv_mixed_source_unverified,兔,2,2 6,虎,false,龍,true,1,2 6,2:蛇 6:猴,2:龍,3,0,1,0,false
+2024295,local_csv_mixed_source_unverified,蛇,2,1 7,龍,true,馬,false,1,1,,1:兔,1,0,0,1,false
+2024296,local_csv_mixed_source_unverified,鼠,2,1 2,豬,false,牛,true,1,1 2,2:鼠,1:鼠 2:馬,3,2,0,0,false
+2024296,local_csv_mixed_source_unverified,牛,2,5 6,鼠,true,虎,false,1,5 6,5:羊 6:牛,5:牛,3,2,0,0,false
+2024297,local_csv_mixed_source_unverified,虎,2,4 6,牛,false,兔,true,1,4 6,4:豬 6:蛇,4:蛇,3,0,0,0,false
+2024298,local_csv_mixed_source_unverified,鼠,2,2 4,豬,true,牛,false,1,2 4,2:狗 4:虎,2:虎 4:豬,4,0,1,0,false
+2024298,local_csv_mixed_source_unverified,鷄,2,6 7,猴,false,狗,true,1,6,6:豬,,1,0,0,1,false
+2024299,local_csv_mixed_source_unverified,狗,2,4 6,鷄,false,豬,false,0,4 6,4:龍 6:鼠,4:鼠,3,0,0,0,false
+2024300,local_csv_mixed_source_unverified,羊,2,2 7,馬,false,猴,true,1,2,2:豬,2:猴,2,0,1,1,false
+2024300,local_csv_mixed_source_unverified,狗,2,4 5,鷄,false,豬,true,1,4 5,4:猴 5:狗,4:狗 5:龍,4,2,0,0,false
+2024302,local_csv_mixed_source_unverified,蛇,2,3 7,龍,true,馬,false,1,3,3:龍,3:牛,2,0,1,1,false
+2024302,local_csv_mixed_source_unverified,鷄,2,5 6,猴,false,狗,false,0,5 6,5:牛 6:鷄,5:鷄,3,2,0,0,false
+2024304,local_csv_mixed_source_unverified,兔,2,2 5,虎,true,龍,true,2,2 5,2:虎 5:蛇,2:猴 5:龍,4,0,2,0,false
+2024305,local_csv_mixed_source_unverified,鷄,2,5 7,猴,true,狗,false,1,5,5:鼠,5:虎,2,0,0,1,false
+2024306,local_csv_mixed_source_unverified,猴,2,1 4,羊,false,鷄,true,1,1 4,4:狗,1:鼠 4:兔,3,0,0,0,false
+2024307,local_csv_mixed_source_unverified,虎,2,2 7,牛,false,兔,false,0,2,2:鷄,2:龍,2,0,0,1,false
+2024307,local_csv_mixed_source_unverified,蛇,2,5 6,龍,true,馬,false,1,5 6,5:羊 6:蛇,5:蛇,3,2,0,0,false
+2024308,local_csv_mixed_source_unverified,羊,2,2 7,馬,false,猴,true,1,2,2:鷄,2:鼠,2,0,0,1,false
+2024308,local_csv_mixed_source_unverified,鷄,2,1 4,猴,true,狗,true,2,1 4,4:鼠,1:羊 4:猴,3,0,1,0,false
+2024309,local_csv_mixed_source_unverified,龍,2,4 5,兔,false,蛇,false,0,4 5,4:鼠 5:龍,4:龍 5:虎,4,2,0,0,false
+2024310,local_csv_mixed_source_unverified,狗,2,1 3,鷄,false,豬,false,0,1 3,3:兔,1:兔 3:鼠,3,0,0,0,false
+2024311,local_csv_mixed_source_unverified,鼠,2,3 4,豬,false,牛,false,0,3 4,3:兔 4:鼠,3:鼠 4:蛇,4,2,0,0,false
+2024311,local_csv_mixed_source_unverified,龍,2,1 6,兔,true,蛇,true,2,1 6,6:蛇,1:兔,2,0,2,0,false
+2024314,local_csv_mixed_source_unverified,鼠,2,1 5,豬,true,牛,true,2,1 5,5:蛇,1:豬 5:虎,3,0,1,0,false
+2024314,local_csv_mixed_source_unverified,豬,2,2 7,狗,false,鼠,true,1,2,2:鼠,2:牛,2,0,1,1,false
+2024315,local_csv_mixed_source_unverified,馬,2,6 7,蛇,false,羊,false,0,6,6:狗,,1,0,0,1,false
+2024315,local_csv_mixed_source_unverified,豬,2,1 4,狗,true,鼠,false,1,1 4,4:猴,1:牛 4:狗,3,0,1,0,false
+2024316,local_csv_mixed_source_unverified,鼠,2,3 7,豬,false,牛,false,0,3,3:虎,3:蛇,2,0,0,1,false
+2024316,local_csv_mixed_source_unverified,虎,2,2 5,牛,false,兔,false,0,2 5,2:鷄 5:蛇,2:鼠 5:羊,4,0,0,0,false
+2024317,local_csv_mixed_source_unverified,龍,2,2 7,兔,false,蛇,false,0,2,2:狗,2:豬,2,0,0,1,false
+2024317,local_csv_mixed_source_unverified,狗,2,1 4,鷄,true,豬,true,2,1 4,4:豬,1:龍 4:鷄,3,0,2,0,false
+2024318,local_csv_mixed_source_unverified,虎,2,1 4,牛,false,兔,true,1,1 4,4:龍,1:羊 4:猴,3,0,0,0,false
+2024319,local_csv_mixed_source_unverified,牛,2,1 5,鼠,true,虎,false,1,1 5,5:猴,1:狗 5:豬,3,0,0,0,false
+2024319,local_csv_mixed_source_unverified,豬,2,3 6,狗,true,鼠,true,2,3 6,3:狗 6:牛,3:猴,3,0,1,0,false
+2024320,local_csv_mixed_source_unverified,牛,2,1 4,鼠,false,虎,false,0,1 4,4:羊,1:鷄 4:豬,3,0,0,0,false
+2024321,local_csv_mixed_source_unverified,蛇,2,4 7,龍,true,馬,true,2,4,4:羊,4:羊,2,0,0,1,false
+2024321,local_csv_mixed_source_unverified,羊,2,3 5,馬,true,猴,false,1,3 5,3:龍 5:蛇,3:蛇 5:豬,4,0,0,0,false
+2024322,local_csv_mixed_source_unverified,鼠,2,1 6,豬,false,牛,false,0,1 6,6:猴,1:羊,2,0,0,0,false
+2024322,local_csv_mixed_source_unverified,猴,2,4 5,羊,true,鷄,false,1,4 5,4:蛇 5:猴,4:猴 5:鼠,4,2,0,0,false
+2024323,local_csv_mixed_source_unverified,虎,2,5 7,牛,true,兔,false,1,5,5:鼠,5:豬,2,0,0,1,false
+2024324,local_csv_mixed_source_unverified,兔,2,3 4,虎,false,龍,true,1,3 4,3:牛 4:兔,3:兔 4:龍,4,2,1,0,false
+2024324,local_csv_mixed_source_unverified,龍,2,5 7,兔,true,蛇,true,2,5,5:兔,5:鷄,2,0,1,1,false
+2024327,local_csv_mixed_source_unverified,虎,2,5 6,牛,false,兔,true,1,5 6,5:龍 6:虎,5:虎,3,2,0,0,false
+2024328,local_csv_mixed_source_unverified,鷄,2,3 7,猴,false,狗,true,1,3,3:鼠,3:虎,2,0,0,1,false
+2024329,local_csv_mixed_source_unverified,兔,2,1 7,虎,true,龍,true,2,1,,1:牛,1,0,0,1,false
+2024329,local_csv_mixed_source_unverified,龍,2,4 5,兔,true,蛇,false,1,4 5,4:虎 5:龍,4:龍 5:鼠,4,2,0,0,false
+2024330,local_csv_mixed_source_unverified,蛇,2,1 4,龍,false,馬,true,1,1 4,4:豬,1:狗 4:鼠,3,0,0,0,false
+2024331,local_csv_mixed_source_unverified,鼠,2,2 5,豬,true,牛,true,2,2 5,2:牛 5:鷄,2:虎 5:狗,4,0,1,0,false
+2024332,local_csv_mixed_source_unverified,馬,2,2 6,蛇,false,羊,false,0,2 6,2:鼠 6:牛,2:鷄,3,0,0,0,false
+2024332,local_csv_mixed_source_unverified,鷄,2,3 7,猴,false,狗,false,0,3,3:馬,3:龍,2,0,0,1,false
+2024333,local_csv_mixed_source_unverified,龍,2,1 2,兔,false,蛇,false,0,1 2,2:龍,1:龍 2:鼠,3,2,0,0,false
+2024334,local_csv_mixed_source_unverified,羊,2,1 7,馬,true,猴,false,1,1,,1:兔,1,0,0,1,false
+2024335,local_csv_mixed_source_unverified,羊,2,4 7,馬,false,猴,false,0,4,4:龍,4:牛,2,0,0,1,false
+2024336,local_csv_mixed_source_unverified,虎,2,2 6,牛,true,兔,false,1,2 6,2:鷄 6:牛,2:猴,3,0,1,0,false
+2024337,local_csv_mixed_source_unverified,蛇,2,5 7,龍,false,馬,true,1,5,5:猴,5:馬,2,0,1,1,false
+2024338,local_csv_mixed_source_unverified,牛,2,5 7,鼠,false,虎,true,1,5,5:猴,5:羊,2,0,0,1,false
+2024338,local_csv_mixed_source_unverified,虎,2,1 2,牛,true,兔,false,1,1 2,2:虎,1:虎 2:龍,3,2,0,0,false
+2024339,local_csv_mixed_source_unverified,鼠,2,2 5,豬,true,牛,true,2,2 5,2:龍 5:豬,2:牛 5:虎,4,0,2,0,false
+2024340,local_csv_mixed_source_unverified,猴,2,4 5,羊,false,鷄,true,1,4 5,4:豬 5:猴,4:猴 5:豬,4,2,0,0,false
+2024340,local_csv_mixed_source_unverified,豬,2,3 6,狗,false,鼠,false,0,3 6,3:兔 6:猴,3:猴,3,0,0,0,false
+2024341,local_csv_mixed_source_unverified,狗,2,4 6,鷄,false,豬,true,1,4 6,4:豬 6:羊,4:羊,3,0,1,0,false
+2024341,local_csv_mixed_source_unverified,豬,2,3 7,狗,true,鼠,false,1,3,3:兔,3:狗,2,0,1,1,false
+2024342,local_csv_mixed_source_unverified,馬,2,3 6,蛇,true,羊,false,1,3 6,3:猴 6:蛇,3:牛,3,0,1,0,false
+2024343,local_csv_mixed_source_unverified,馬,2,2 6,蛇,false,羊,false,0,2 6,2:鷄 6:兔,2:鷄,3,0,0,0,false
+2024343,local_csv_mixed_source_unverified,鷄,2,1 3,猴,true,狗,false,1,1 3,3:馬,1:馬 3:虎,3,0,0,0,false
+2024344,local_csv_mixed_source_unverified,龍,2,2 6,兔,true,蛇,false,1,2 6,2:虎 6:豬,2:馬,3,0,0,0,false
+2024345,local_csv_mixed_source_unverified,羊,2,5 7,馬,false,猴,true,1,5,5:兔,5:豬,2,0,0,1,false
+2024346,local_csv_mixed_source_unverified,豬,2,3 5,狗,true,鼠,true,2,3 5,3:馬 5:狗,3:狗 5:龍,4,0,2,0,false
+2024347,local_csv_mixed_source_unverified,牛,2,2 7,鼠,false,虎,true,1,2,2:龍,2:虎,2,0,1,1,false
+2024348,local_csv_mixed_source_unverified,鼠,2,2 7,豬,true,牛,false,1,2,2:龍,2:猴,2,0,0,1,false
+2024349,local_csv_mixed_source_unverified,羊,2,2 3,馬,true,猴,false,1,2 3,2:馬 3:羊,2:羊 3:蛇,4,2,1,0,false
+2024351,local_csv_mixed_source_unverified,鼠,2,4 6,豬,false,牛,false,0,4 6,4:兔 6:羊,4:羊,3,0,0,0,false
+2024353,local_csv_mixed_source_unverified,蛇,2,4 6,龍,false,馬,true,1,4 6,4:虎 6:猴,4:猴,3,0,0,0,false
+2024354,local_csv_mixed_source_unverified,鷄,2,3 5,猴,false,狗,false,0,3 5,3:羊 5:兔,3:兔 5:蛇,4,0,0,0,false
+2024355,local_csv_mixed_source_unverified,龍,2,3 7,兔,true,蛇,true,2,3,3:牛,3:蛇,2,0,1,1,false
+2024356,local_csv_mixed_source_unverified,狗,2,1 4,鷄,true,豬,false,1,1 4,4:馬,1:鷄 4:龍,3,0,1,0,false
+2024357,local_csv_mixed_source_unverified,狗,2,2 3,鷄,true,豬,false,1,2 3,2:龍 3:狗,2:狗 3:鷄,4,2,1,0,false
+2024359,local_csv_mixed_source_unverified,羊,2,4 6,馬,false,猴,false,0,4 6,4:豬 6:牛,4:牛,3,0,0,0,false
+2024360,local_csv_mixed_source_unverified,兔,2,6 7,虎,false,龍,true,1,6,6:蛇,,1,0,0,1,false
+2024360,local_csv_mixed_source_unverified,蛇,2,4 5,龍,true,馬,true,2,4 5,4:狗 5:蛇,4:蛇 5:兔,4,2,0,0,false
+2024361,local_csv_mixed_source_unverified,牛,2,1 5,鼠,false,虎,true,1,1 5,5:狗,1:羊 5:羊,3,0,0,0,false
+2024361,local_csv_mixed_source_unverified,羊,2,2 6,馬,false,猴,false,0,2 6,2:牛 6:牛,2:虎,3,0,0,0,false
+2024362,local_csv_mixed_source_unverified,羊,2,1 6,馬,false,猴,false,0,1 6,6:牛,1:蛇,2,0,0,0,false
+2024363,local_csv_mixed_source_unverified,牛,2,6 7,鼠,true,虎,false,1,6,6:鼠,,1,0,1,1,false
+2024364,local_csv_mixed_source_unverified,龍,2,2 7,兔,false,蛇,false,0,2,2:馬,2:馬,2,0,0,1,false
+2024364,local_csv_mixed_source_unverified,馬,2,1 3,蛇,false,羊,false,0,1 3,3:龍,1:龍 3:牛,3,0,0,0,false
+2024365,local_csv_mixed_source_unverified,鼠,2,1 5,豬,true,牛,true,2,1 5,5:牛,1:蛇 5:龍,3,0,1,0,false
+2024365,local_csv_mixed_source_unverified,豬,2,3 7,狗,false,鼠,true,1,3,3:蛇,3:牛,2,0,0,1,false
+2024366,local_csv_mixed_source_unverified,猴,2,4 5,羊,false,鷄,false,0,4 5,4:龍 5:猴,4:猴 5:蛇,4,2,0,0,false
+2025001,local_csv_mixed_source_unverified,豬,2,2 3,狗,false,鼠,true,1,2 3,2:龍 3:豬,2:豬 3:兔,4,2,0,0,false
+2025002,local_csv_mixed_source_unverified,牛,2,2 6,鼠,true,虎,false,1,2 6,2:龍 6:鼠,2:羊,3,0,1,0,false
+2025002,local_csv_mixed_source_unverified,龍,2,1 7,兔,false,蛇,false,0,1,,1:牛,1,0,0,1,false
+2025003,local_csv_mixed_source_unverified,牛,2,1 3,鼠,false,虎,false,0,1 3,3:龍,1:龍 3:馬,3,0,0,0,false
+2025003,local_csv_mixed_source_unverified,豬,2,5 6,狗,false,鼠,false,0,5 6,5:馬 6:豬,5:豬,3,2,0,0,false
+2025004,local_csv_mixed_source_unverified,牛,2,2 6,鼠,true,虎,false,1,2 6,2:猴 6:龍,2:鼠,3,0,1,0,false
+2025004,local_csv_mixed_source_unverified,猴,2,1 7,羊,false,鷄,false,0,1,,1:牛,1,0,0,1,false
+2025005,local_csv_mixed_source_unverified,鷄,2,5 7,猴,true,狗,false,1,5,5:虎,5:牛,2,0,0,1,false
+2025006,local_csv_mixed_source_unverified,牛,2,4 7,鼠,false,虎,true,1,4,4:蛇,4:龍,2,0,0,1,false
+2025006,local_csv_mixed_source_unverified,龍,2,2 5,兔,false,蛇,true,1,2 5,2:虎 5:牛,2:蛇 5:豬,4,0,1,0,false
+2025007,local_csv_mixed_source_unverified,虎,2,5 7,牛,false,兔,false,0,5,5:猴,5:狗,2,0,0,1,false
+2025007,local_csv_mixed_source_unverified,蛇,2,2 3,龍,false,馬,false,0,2 3,2:鷄 3:蛇,2:蛇 3:猴,4,2,0,0,false
+2025008,local_csv_mixed_source_unverified,蛇,2,2 3,龍,true,馬,true,2,2 3,2:龍 3:蛇,2:蛇 3:馬,4,2,2,0,false
+2025008,local_csv_mixed_source_unverified,鷄,2,5 6,猴,false,狗,false,0,5 6,5:馬 6:鷄,5:鷄,3,2,0,0,false
+2025009,local_csv_mixed_source_unverified,龍,2,4 6,兔,false,蛇,false,0,4 6,4:狗 6:羊,4:羊,3,0,0,0,false
+2025010,local_csv_mixed_source_unverified,龍,2,1 7,兔,false,蛇,false,0,1,,1:豬,1,0,0,1,false
+2025010,local_csv_mixed_source_unverified,馬,2,4 6,蛇,false,羊,false,0,4 6,4:鼠 6:猴,4:猴,3,0,0,0,false
+2025011,local_csv_mixed_source_unverified,豬,2,4 7,狗,true,鼠,false,1,4,4:虎,4:龍,2,0,0,1,false
+2025012,local_csv_mixed_source_unverified,虎,2,4 7,牛,true,兔,false,1,4,4:羊,4:龍,2,0,0,1,false
+2025013,local_csv_mixed_source_unverified,馬,2,4 6,蛇,true,羊,false,1,4 6,4:蛇 6:龍,4:龍,3,0,1,0,false
+2025013,local_csv_mixed_source_unverified,狗,2,2 7,鷄,false,豬,true,1,2,2:豬,2:蛇,2,0,1,1,false
+2025014,local_csv_mixed_source_unverified,虎,2,4 7,牛,false,兔,false,0,4,4:豬,4:鼠,2,0,0,1,false
+2025014,local_csv_mixed_source_unverified,豬,2,3 6,狗,false,鼠,true,1,3 6,3:鷄 6:鼠,3:虎,3,0,1,0,false
+2025015,local_csv_mixed_source_unverified,龍,2,1 2,兔,true,蛇,true,2,1 2,2:龍,1:龍 2:兔,3,2,1,0,false
+2025015,local_csv_mixed_source_unverified,蛇,2,6 7,龍,true,馬,false,1,6,6:狗,,1,0,0,1,false
+2025016,local_csv_mixed_source_unverified,虎,2,3 6,牛,true,兔,false,1,3 6,3:羊 6:狗,3:豬,3,0,0,0,false
+2025017,local_csv_mixed_source_unverified,豬,2,1 6,狗,false,鼠,true,1,1 6,6:羊,1:鼠,2,0,1,0,false
+2025018,local_csv_mixed_source_unverified,蛇,2,1 3,龍,true,馬,false,1,1 3,3:龍,1:龍 3:猴,3,0,2,0,false
+2025018,local_csv_mixed_source_unverified,猴,2,4 5,羊,true,鷄,true,2,4 5,4:蛇 5:猴,4:猴 5:鷄,4,2,1,0,false
+2025019,local_csv_mixed_source_unverified,虎,2,1 5,牛,false,兔,true,1,1 5,5:龍,1:馬 5:兔,3,0,1,0,false
+2025019,local_csv_mixed_source_unverified,龍,2,3 4,兔,true,蛇,false,1,3 4,3:馬 4:龍,3:龍 4:虎,4,2,0,0,false
+2025020,local_csv_mixed_source_unverified,龍,2,4 5,兔,true,蛇,false,1,4 5,4:馬 5:龍,4:龍 5:兔,4,2,1,0,false
+2025021,local_csv_mixed_source_unverified,狗,2,2 4,鷄,true,豬,true,2,2 4,2:虎 4:蛇,2:蛇 4:鷄,4,0,1,0,false
+2025022,local_csv_mixed_source_unverified,牛,2,5 7,鼠,false,虎,true,1,5,5:兔,5:豬,2,0,0,1,false
+2025022,local_csv_mixed_source_unverified,兔,2,3 4,虎,true,龍,false,1,3 4,3:馬 4:兔,3:兔 4:牛,4,2,0,0,false
+2025023,local_csv_mixed_source_unverified,猴,2,6 7,羊,false,鷄,false,0,6,6:牛,,1,0,0,1,false
+2025023,local_csv_mixed_source_unverified,豬,2,3 4,狗,true,鼠,false,1,3 4,3:狗 4:豬,3:豬 4:牛,4,2,1,0,false
+2025024,local_csv_mixed_source_unverified,牛,2,4 5,鼠,true,虎,true,2,4 5,4:豬 5:牛,4:牛 5:兔,4,2,0,0,false
+2025025,local_csv_mixed_source_unverified,鼠,2,1 5,豬,true,牛,true,2,1 5,5:鷄,1:豬 5:鷄,3,0,1,0,false
+2025025,local_csv_mixed_source_unverified,鷄,2,4 6,猴,false,狗,false,0,4 6,4:牛 6:鼠,4:鼠,3,0,0,0,false
+2025025,local_csv_mixed_source_unverified,豬,2,2 7,狗,false,鼠,true,1,2,2:鼠,2:牛,2,0,1,1,false
+2025026,local_csv_mixed_source_unverified,龍,2,2 7,兔,true,蛇,true,2,2,2:蛇,2:狗,2,0,1,1,false
+2025027,local_csv_mixed_source_unverified,牛,2,3 6,鼠,false,虎,false,0,3 6,3:豬 6:猴,3:鷄,3,0,0,0,false
+2025028,local_csv_mixed_source_unverified,鼠,2,3 5,豬,false,牛,true,1,3 5,3:兔 5:猴,3:猴 5:牛,4,0,1,0,false
+2025028,local_csv_mixed_source_unverified,牛,2,6 7,鼠,true,虎,false,1,6,6:鼠,,1,0,1,1,false
+2025029,local_csv_mixed_source_unverified,猴,2,2 6,羊,true,鷄,false,1,2 6,2:龍 6:豬,2:兔,3,0,0,0,false
+2025030,local_csv_mixed_source_unverified,兔,2,1 2,虎,false,龍,false,0,1 2,2:兔,1:兔 2:羊,3,2,0,0,false
+2025032,local_csv_mixed_source_unverified,兔,2,2 7,虎,false,龍,true,1,2,2:猴,2:蛇,2,0,0,1,false
+2025033,local_csv_mixed_source_unverified,猴,2,2 5,羊,false,鷄,false,0,2 5,2:牛 5:虎,2:豬 5:兔,4,0,0,0,false
+2025034,local_csv_mixed_source_unverified,虎,3,2 4 5,牛,false,兔,false,0,2 4 5,2:蛇 4:鷄 5:虎,2:鷄 4:虎 5:蛇,6,2,0,0,false
+2025034,local_csv_mixed_source_unverified,蛇,2,1 6,龍,false,馬,false,0,1 6,6:虎,1:虎,2,0,0,0,false
+2025035,local_csv_mixed_source_unverified,鼠,2,5 6,豬,false,牛,false,0,5 6,5:蛇 6:鼠,5:鼠,3,2,0,0,false
+2025036,local_csv_mixed_source_unverified,豬,2,2 3,狗,false,鼠,false,0,2 3,2:龍 3:豬,2:豬 3:羊,4,2,0,0,false
+2025037,local_csv_mixed_source_unverified,蛇,2,5 7,龍,false,馬,false,0,5,5:狗,5:虎,2,0,0,1,false
+2025037,local_csv_mixed_source_unverified,狗,2,2 4,鷄,false,豬,false,0,2 4,2:羊 4:猴,2:猴 4:蛇,4,0,0,0,false
+2025038,local_csv_mixed_source_unverified,兔,2,4 6,虎,false,龍,false,0,4 6,4:羊 6:馬,4:馬,3,0,0,0,false
+2025038,local_csv_mixed_source_unverified,羊,2,1 3,馬,true,猴,false,1,1 3,3:蛇,1:蛇 3:兔,3,0,0,0,false
+2025039,local_csv_mixed_source_unverified,牛,2,1 4,鼠,false,虎,true,1,1 4,4:猴,1:馬 4:猴,3,0,0,0,false
+2025039,local_csv_mixed_source_unverified,猴,2,3 5,羊,false,鷄,false,0,3 5,3:馬 5:牛,3:牛 5:豬,4,0,0,0,false
+2025040,local_csv_mixed_source_unverified,狗,3,2 5 7,鷄,false,豬,false,0,2 5,2:蛇 5:鼠,2:羊 5:虎,4,0,0,1,false
+2025041,local_csv_mixed_source_unverified,虎,2,6 7,牛,false,兔,false,0,6,6:龍,,1,0,0,1,false
+2025042,local_csv_mixed_source_unverified,猴,2,4 5,羊,true,鷄,false,1,4 5,4:兔 5:猴,4:猴 5:羊,4,2,1,0,false
+2025043,local_csv_mixed_source_unverified,虎,2,1 4,牛,false,兔,true,1,1 4,4:龍,1:兔 4:豬,3,0,1,0,false
+2025044,local_csv_mixed_source_unverified,猴,2,3 4,羊,false,鷄,false,0,3 4,3:虎 4:猴,3:猴 4:龍,4,2,0,0,false
+2025044,local_csv_mixed_source_unverified,豬,2,6 7,狗,false,鼠,false,0,6,6:龍,,1,0,0,1,false
+2025045,local_csv_mixed_source_unverified,虎,2,1 2,牛,false,兔,true,1,1 2,2:虎,1:虎 2:兔,3,2,1,0,false
+2025046,local_csv_mixed_source_unverified,馬,2,3 7,蛇,true,羊,false,1,3,3:蛇,3:猴,2,0,1,1,false
+2025048,local_csv_mixed_source_unverified,羊,2,2 3,馬,false,猴,true,1,2 3,2:豬 3:羊,2:羊 3:鷄,4,2,0,0,false
+2025049,local_csv_mixed_source_unverified,牛,2,2 4,鼠,true,虎,false,1,2 4,2:蛇 4:蛇,2:蛇 4:豬,4,0,0,0,false
+2025049,local_csv_mixed_source_unverified,蛇,2,1 3,龍,false,馬,false,0,1 3,3:牛,1:牛 3:牛,3,0,0,0,false
+2025049,local_csv_mixed_source_unverified,豬,2,5 7,狗,false,鼠,true,1,5,5:牛,5:鼠,2,0,1,1,false
+2025050,local_csv_mixed_source_unverified,牛,2,1 7,鼠,false,虎,false,0,1,,1:鷄,1,0,0,1,false
+2025050,local_csv_mixed_source_unverified,鷄,2,2 6,猴,true,狗,false,1,2 6,2:牛 6:兔,2:猴,3,0,1,0,false
+2025051,local_csv_mixed_source_unverified,蛇,2,5 7,龍,false,馬,false,0,5,5:豬,5:鼠,2,0,0,1,false
+2025051,local_csv_mixed_source_unverified,豬,2,3 4,狗,false,鼠,true,1,3 4,3:猴 4:豬,3:豬 4:蛇,4,2,0,0,false
+2025052,local_csv_mixed_source_unverified,猴,2,5 7,羊,false,鷄,false,0,5,5:蛇,5:豬,2,0,0,1,false
+2025052,local_csv_mixed_source_unverified,豬,2,1 6,狗,false,鼠,true,1,1 6,6:猴,1:鼠,2,0,1,0,false
+2025053,local_csv_mixed_source_unverified,牛,2,3 6,鼠,false,虎,false,0,3 6,3:馬 6:蛇,3:豬,3,0,0,0,false
+2025054,local_csv_mixed_source_unverified,羊,2,1 4,馬,false,猴,false,0,1 4,4:鼠,1:虎 4:豬,3,0,0,0,false
+2025055,local_csv_mixed_source_unverified,羊,2,1 5,馬,true,猴,false,1,1 5,5:豬,1:馬 5:蛇,3,0,1,0,false
+2025056,local_csv_mixed_source_unverified,鼠,2,4 7,豬,true,牛,true,2,4,4:鷄,4:豬,2,0,1,1,false
+2025056,local_csv_mixed_source_unverified,豬,2,5 6,狗,true,鼠,true,2,5 6,5:鼠 6:豬,5:豬,3,2,1,0,false
+2025057,local_csv_mixed_source_unverified,蛇,2,3 4,龍,false,馬,false,0,3 4,3:羊 4:蛇,3:蛇 4:虎,4,2,0,0,false
+2025057,local_csv_mixed_source_unverified,猴,2,1 6,羊,true,鷄,false,1,1 6,6:虎,1:羊,2,0,1,0,false
+2025058,local_csv_mixed_source_unverified,猴,2,1 4,羊,true,鷄,true,2,1 4,4:鷄,1:羊 4:蛇,3,0,2,0,false
+2025058,local_csv_mixed_source_unverified,豬,2,6 7,狗,false,鼠,false,0,6,6:蛇,,1,0,0,1,false
+2025059,local_csv_mixed_source_unverified,虎,3,1 2 6,牛,true,兔,false,1,1 2 6,2:虎 6:馬,1:虎 2:牛,4,2,1,0,false
+2025059,local_csv_mixed_source_unverified,馬,2,5 7,蛇,false,羊,false,0,5,5:龍,5:虎,2,0,0,1,false
+2025060,local_csv_mixed_source_unverified,羊,2,5 7,馬,false,猴,true,1,5,5:蛇,5:狗,2,0,0,1,false
+2025060,local_csv_mixed_source_unverified,狗,2,2 6,鷄,false,豬,false,0,2 6,2:猴 6:羊,2:牛,3,0,0,0,false
+2025061,local_csv_mixed_source_unverified,鼠,2,1 4,豬,false,牛,false,0,1 4,4:兔,1:虎 4:羊,3,0,0,0,false
+2025061,local_csv_mixed_source_unverified,羊,2,5 6,馬,false,猴,true,1,5 6,5:鼠 6:羊,5:羊,3,2,0,0,false
+2025062,local_csv_mixed_source_unverified,龍,2,4 5,兔,true,蛇,true,2,4 5,4:猴 5:龍,4:龍 5:馬,4,2,0,0,false
+2025064,local_csv_mixed_source_unverified,虎,2,2 6,牛,false,兔,true,1,2 6,2:馬 6:羊,2:兔,3,0,1,0,false
+2025066,local_csv_mixed_source_unverified,蛇,2,1 5,龍,true,馬,true,2,1 5,5:猴,1:鷄 5:龍,3,0,1,0,false
+2025067,local_csv_mixed_source_unverified,兔,2,1 3,虎,false,龍,false,0,1 3,3:羊,1:羊 3:馬,3,0,0,0,false
+2025067,local_csv_mixed_source_unverified,羊,2,2 6,馬,true,猴,false,1,2 6,2:兔 6:鷄,2:兔,3,0,0,0,false
+2025068,local_csv_mixed_source_unverified,鼠,2,1 5,豬,false,牛,false,0,1 5,5:虎,1:鷄 5:龍,3,0,0,0,false
+2025069,local_csv_mixed_source_unverified,鼠,2,2 5,豬,false,牛,true,1,2 5,2:狗 5:虎,2:牛 5:兔,4,0,1,0,false
+2025069,local_csv_mixed_source_unverified,牛,2,3 7,鼠,true,虎,true,2,3,3:鼠,3:虎,2,0,2,1,false
+2025070,local_csv_mixed_source_unverified,豬,2,5 7,狗,false,鼠,true,1,5,5:蛇,5:鼠,2,0,1,1,false
+2025071,local_csv_mixed_source_unverified,狗,2,1 3,鷄,true,豬,false,1,1 3,3:鷄,1:鷄 3:馬,3,0,2,0,false
+2025073,local_csv_mixed_source_unverified,猴,2,2 6,羊,true,鷄,true,2,2 6,2:豬 6:鷄,2:馬,3,0,1,0,false
+2025074,local_csv_mixed_source_unverified,羊,3,4 6 7,馬,false,猴,true,1,4 6,4:蛇 6:牛,4:牛,3,0,0,1,false
+2025076,local_csv_mixed_source_unverified,虎,2,1 5,牛,false,兔,true,1,1 5,5:猴,1:龍 5:羊,3,0,0,0,false
+2025076,local_csv_mixed_source_unverified,龍,2,2 3,兔,true,蛇,false,1,2 3,2:虎 3:龍,2:龍 3:猴,4,2,0,0,false
+2025077,local_csv_mixed_source_unverified,牛,2,1 4,鼠,false,虎,false,0,1 4,4:兔,1:羊 4:羊,3,0,0,0,false
+2025077,local_csv_mixed_source_unverified,兔,2,3 6,虎,false,龍,false,0,3 6,3:羊 6:羊,3:牛,3,0,0,0,false
+2025077,local_csv_mixed_source_unverified,羊,2,2 5,馬,false,猴,true,1,2 5,2:牛 5:牛,2:兔 5:兔,4,0,0,0,false
+2025078,local_csv_mixed_source_unverified,兔,2,1 4,虎,true,龍,true,2,1 4,4:鼠,1:龍 4:狗,3,0,1,0,false
+2025079,local_csv_mixed_source_unverified,狗,3,2 4 6,鷄,true,豬,false,1,2 4 6,2:虎 4:鷄 6:牛,2:鷄 4:牛,5,0,2,0,false
+2025080,local_csv_mixed_source_unverified,龍,2,2 4,兔,true,蛇,false,1,2 4,2:兔 4:牛,2:牛 4:狗,4,0,1,0,false
+2025082,local_csv_mixed_source_unverified,猴,2,1 7,羊,true,鷄,true,2,1,,1:羊,1,0,1,1,false
+2025082,local_csv_mixed_source_unverified,鷄,2,4 6,猴,true,狗,false,1,4 6,4:虎 6:馬,4:馬,3,0,0,0,false
+2025083,local_csv_mixed_source_unverified,虎,2,2 7,牛,false,兔,false,0,2,2:鷄,2:鼠,2,0,0,1,false
+2025083,local_csv_mixed_source_unverified,羊,2,4 6,馬,false,猴,true,1,4 6,4:鼠 6:猴,4:猴,3,0,2,0,false
+2025085,local_csv_mixed_source_unverified,狗,2,1 5,鷄,false,豬,true,1,1 5,5:龍,1:豬 5:豬,3,0,2,0,false
+2025085,local_csv_mixed_source_unverified,豬,2,2 6,狗,true,鼠,true,2,2 6,2:狗 6:狗,2:鼠,3,0,3,0,false
+2025086,local_csv_mixed_source_unverified,鼠,2,5 7,豬,true,牛,true,2,5,5:龍,5:龍,2,0,0,1,false
+2025086,local_csv_mixed_source_unverified,龍,2,4 6,兔,false,蛇,false,0,4 6,4:豬 6:鼠,4:鼠,3,0,0,0,false
+2025086,local_csv_mixed_source_unverified,豬,2,1 3,狗,false,鼠,true,1,1 3,3:牛,1:牛 3:龍,3,0,0,0,false
+2025087,local_csv_mixed_source_unverified,虎,2,2 4,牛,true,兔,true,2,2 4,2:鼠 4:龍,2:龍 4:牛,4,0,1,0,false
+2025087,local_csv_mixed_source_unverified,兔,2,6 7,虎,true,龍,true,2,6,6:牛,,1,0,0,1,false
+2025088,local_csv_mixed_source_unverified,兔,2,3 7,虎,false,龍,true,1,3,3:羊,3:猴,2,0,0,1,false
+2025088,local_csv_mixed_source_unverified,鷄,2,5 6,猴,true,狗,false,1,5 6,5:猴 6:鷄,5:鷄,3,2,1,0,false
+2025089,local_csv_mixed_source_unverified,兔,2,5 6,虎,false,龍,true,1,5 6,5:蛇 6:兔,5:兔,3,2,0,0,false
+2025089,local_csv_mixed_source_unverified,蛇,2,3 4,龍,true,馬,false,1,3 4,3:豬 4:蛇,3:蛇 4:兔,4,2,0,0,false
+2025090,local_csv_mixed_source_unverified,羊,2,3 7,馬,true,猴,false,1,3,3:豬,3:龍,2,0,0,1,false
+2025091,local_csv_mixed_source_unverified,羊,2,1 2,馬,true,猴,false,1,1 2,2:羊,1:羊 2:狗,3,2,0,0,false
+2025091,local_csv_mixed_source_unverified,狗,2,3 5,鷄,false,豬,true,1,3 5,3:羊 5:豬,3:豬 5:馬,4,0,2,0,false
+2025092,local_csv_mixed_source_unverified,兔,2,4 7,虎,true,龍,false,1,4,4:馬,4:虎,2,0,1,1,false
+2025092,local_csv_mixed_source_unverified,馬,2,2 3,蛇,false,羊,true,1,2 3,2:羊 3:馬,2:馬 3:兔,4,2,1,0,false
+2025093,local_csv_mixed_source_unverified,虎,2,1 3,牛,false,兔,true,1,1 3,3:羊,1:羊 3:鷄,3,0,0,0,false
+2025093,local_csv_mixed_source_unverified,猴,2,6 7,羊,true,鷄,true,2,6,6:兔,,1,0,0,1,false
+2025094,local_csv_mixed_source_unverified,兔,2,5 6,虎,false,龍,false,0,5 6,5:蛇 6:兔,5:兔,3,2,0,0,false
+2025094,local_csv_mixed_source_unverified,豬,2,2 3,狗,false,鼠,false,0,2 3,2:羊 3:豬,2:豬 3:蛇,4,2,0,0,false
+2025095,local_csv_mixed_source_unverified,虎,3,1 4 6,牛,false,兔,false,0,1 4 6,4:蛇 6:馬,1:豬 4:馬,4,0,0,0,false
+2025096,local_csv_mixed_source_unverified,猴,3,2 6 7,羊,false,鷄,false,0,2 6,2:鼠 6:虎,2:蛇,3,0,0,1,false
+2025098,local_csv_mixed_source_unverified,兔,2,2 7,虎,false,龍,false,0,2,2:鼠,2:豬,2,0,0,1,false
+2025098,local_csv_mixed_source_unverified,狗,2,4 6,鷄,true,豬,true,2,4 6,4:豬 6:鷄,4:鷄,3,0,3,0,false
+2025099,local_csv_mixed_source_unverified,猴,2,2 6,羊,false,鷄,false,0,2 6,2:蛇 6:鼠,2:豬,3,0,0,0,false
+2025101,local_csv_mixed_source_unverified,鼠,2,5 6,豬,false,牛,false,0,5 6,5:蛇 6:鼠,5:鼠,3,2,0,0,false
+2025101,local_csv_mixed_source_unverified,蛇,3,2 4 7,龍,false,馬,true,1,2 4,2:狗 4:馬,2:馬 4:鼠,4,0,2,1,false
+2025103,local_csv_mixed_source_unverified,鼠,2,4 5,豬,false,牛,false,0,4 5,4:兔 5:鼠,4:鼠 5:蛇,4,2,0,0,false
+2025103,local_csv_mixed_source_unverified,虎,2,1 2,牛,false,兔,true,1,1 2,2:虎,1:虎 2:兔,3,2,1,0,false
+2025104,local_csv_mixed_source_unverified,鷄,3,1 3 6,猴,false,狗,true,1,1 3 6,3:狗 6:狗,1:狗 3:羊,4,0,3,0,false
+2025104,local_csv_mixed_source_unverified,狗,2,2 5,鷄,true,豬,false,1,2 5,2:鷄 5:羊,2:鷄 5:鷄,4,0,3,0,false
+2025105,local_csv_mixed_source_unverified,馬,2,1 3,蛇,true,羊,false,1,1 3,3:虎,1:虎 3:蛇,3,0,1,0,false
+2025106,local_csv_mixed_source_unverified,鼠,2,6 7,豬,false,牛,false,0,6,6:猴,,1,0,0,1,false
+2025106,local_csv_mixed_source_unverified,羊,2,3 4,馬,false,猴,true,1,3 4,3:狗 4:羊,3:羊 4:猴,4,2,1,0,false
+2025107,local_csv_mixed_source_unverified,鼠,2,5 6,豬,false,牛,false,0,5 6,5:馬 6:鼠,5:鼠,3,2,0,0,false
+2025108,local_csv_mixed_source_unverified,兔,2,3 7,虎,true,龍,false,1,3,3:狗,3:蛇,2,0,0,1,false
+2025108,local_csv_mixed_source_unverified,蛇,2,4 6,龍,false,馬,false,0,4 6,4:兔 6:狗,4:狗,3,0,0,0,false
+2025108,local_csv_mixed_source_unverified,狗,2,2 5,鷄,false,豬,false,0,2 5,2:虎 5:蛇,2:兔 5:蛇,4,0,0,0,false
+2025111,local_csv_mixed_source_unverified,牛,2,2 4,鼠,false,虎,true,1,2 4,2:龍 4:蛇,2:蛇 4:虎,4,0,1,0,false
+2025113,local_csv_mixed_source_unverified,龍,3,1 2 4,兔,true,蛇,false,1,1 2 4,2:龍 4:豬,1:龍 2:豬 4:兔,5,2,1,0,false
+2025114,local_csv_mixed_source_unverified,牛,2,2 3,鼠,true,虎,false,1,2 3,2:鼠 3:牛,2:牛 3:猴,4,2,1,0,false
+2025115,local_csv_mixed_source_unverified,猴,2,4 5,羊,false,鷄,true,1,4 5,4:鷄 5:猴,4:猴 5:虎,4,2,1,0,false
+2025116,local_csv_mixed_source_unverified,羊,2,3 7,馬,true,猴,true,2,3,3:豬,3:虎,2,0,0,1,false
+2025116,local_csv_mixed_source_unverified,豬,2,1 2,狗,false,鼠,false,0,1 2,2:豬,1:豬 2:羊,3,2,0,0,false
+2025117,local_csv_mixed_source_unverified,猴,2,2 5,羊,true,鷄,true,2,2 5,2:鷄 5:鼠,2:虎 5:鷄,4,0,2,0,false
+2025117,local_csv_mixed_source_unverified,鷄,2,1 6,猴,true,狗,false,1,1 6,6:猴,1:猴,2,0,2,0,false
+2025118,local_csv_mixed_source_unverified,兔,2,2 4,虎,false,龍,false,0,2 4,2:豬 4:鼠,2:鼠 4:猴,4,0,0,0,false
+2025119,local_csv_mixed_source_unverified,鷄,2,1 4,猴,true,狗,false,1,1 4,4:猴,1:蛇 4:豬,3,0,1,0,false
+2025120,local_csv_mixed_source_unverified,豬,2,5 6,狗,false,鼠,true,1,5 6,5:羊 6:豬,5:豬,3,2,0,0,false
+2025121,local_csv_mixed_source_unverified,豬,2,2 3,狗,false,鼠,false,0,2 3,2:蛇 3:豬,2:豬 3:猴,4,2,0,0,false
+2025122,local_csv_mixed_source_unverified,猴,2,2 6,羊,true,鷄,true,2,2 6,2:豬 6:羊,2:兔,3,0,1,0,false
+2025123,local_csv_mixed_source_unverified,蛇,2,1 3,龍,false,馬,true,1,1 3,3:鼠,1:鼠 3:虎,3,0,0,0,false
+2025123,local_csv_mixed_source_unverified,鷄,2,5 7,猴,false,狗,false,0,5,5:虎,5:馬,2,0,0,1,false
+2025125,local_csv_mixed_source_unverified,蛇,3,2 5 7,龍,false,馬,false,0,2 5,2:鼠 5:虎,2:豬 5:狗,4,0,0,1,false
+2025127,local_csv_mixed_source_unverified,狗,2,3 4,鷄,true,豬,false,1,3 4,3:羊 4:狗,3:狗 4:虎,4,2,0,0,false
+2025128,local_csv_mixed_source_unverified,龍,2,5 6,兔,false,蛇,true,1,5 6,5:鷄 6:龍,5:龍,3,2,0,0,false
+2025130,local_csv_mixed_source_unverified,狗,2,1 6,鷄,true,豬,false,1,1 6,6:虎,1:鼠,2,0,0,0,false
+2025131,local_csv_mixed_source_unverified,狗,2,2 4,鷄,false,豬,false,0,2 4,2:蛇 4:虎,2:虎 4:馬,4,0,0,0,false
+2025132,local_csv_mixed_source_unverified,龍,2,3 7,兔,true,蛇,false,1,3,3:猴,3:鼠,2,0,0,1,false
+2025133,local_csv_mixed_source_unverified,鷄,2,1 5,猴,true,狗,false,1,1 5,5:蛇,1:兔 5:龍,3,0,0,0,false
+2025134,local_csv_mixed_source_unverified,龍,2,1 7,兔,true,蛇,false,1,1,,1:兔,1,0,1,1,false
+2025135,local_csv_mixed_source_unverified,蛇,2,3 7,龍,false,馬,false,0,3,3:狗,3:兔,2,0,0,1,false
+2025135,local_csv_mixed_source_unverified,狗,2,1 2,鷄,true,豬,false,1,1 2,2:狗,1:狗 2:蛇,3,2,0,0,false
+2025136,local_csv_mixed_source_unverified,鷄,3,4 6 7,猴,false,狗,false,0,4 6,4:蛇 6:龍,4:龍,3,0,0,1,false
+2025137,local_csv_mixed_source_unverified,馬,2,5 7,蛇,true,羊,true,2,5,5:蛇,5:鷄,2,0,1,1,false
+2025138,local_csv_mixed_source_unverified,牛,2,5 7,鼠,false,虎,false,0,5,5:羊,5:兔,2,0,0,1,false
+2025138,local_csv_mixed_source_unverified,兔,3,2 3 6,虎,false,龍,false,0,2 3 6,2:狗 3:兔 6:牛,2:兔 3:羊,5,2,0,0,false
+2025139,local_csv_mixed_source_unverified,龍,2,1 7,兔,true,蛇,false,1,1,,1:兔,1,0,1,1,false
+2025139,local_csv_mixed_source_unverified,鷄,2,5 6,猴,false,狗,false,0,5 6,5:鼠 6:鷄,5:鷄,3,2,0,0,false
+2025141,local_csv_mixed_source_unverified,兔,2,5 6,虎,false,龍,false,0,5 6,5:猴 6:兔,5:兔,3,2,0,0,false
+2025141,local_csv_mixed_source_unverified,猴,2,2 4,羊,false,鷄,false,0,2 4,2:鼠 4:豬,2:豬 4:兔,4,0,0,0,false
+2025142,local_csv_mixed_source_unverified,牛,2,1 4,鼠,true,虎,false,1,1 4,4:狗,1:鼠 4:羊,3,0,1,0,false
+2025142,local_csv_mixed_source_unverified,狗,2,3 7,鷄,true,豬,false,1,3,3:鼠,3:牛,2,0,0,1,false
+2025143,local_csv_mixed_source_unverified,兔,2,1 6,虎,false,龍,true,1,1 6,6:馬,1:豬,2,0,0,0,false
+2025144,local_csv_mixed_source_unverified,蛇,2,4 7,龍,false,馬,true,1,4,4:豬,4:猴,2,0,0,1,false
+2025144,local_csv_mixed_source_unverified,豬,2,2 3,狗,false,鼠,false,0,2 3,2:馬 3:豬,2:豬 3:蛇,4,2,0,0,false
+2025145,local_csv_mixed_source_unverified,牛,2,3 7,鼠,true,虎,true,2,3,3:蛇,3:虎,2,0,1,1,false
+2025145,local_csv_mixed_source_unverified,蛇,2,2 6,龍,false,馬,false,0,2 6,2:鼠 6:猴,2:牛,3,0,0,0,false
+2025146,local_csv_mixed_source_unverified,羊,2,5 6,馬,true,猴,false,1,5 6,5:兔 6:羊,5:羊,3,2,0,0,false
+2025147,local_csv_mixed_source_unverified,龍,3,2 3 4,兔,false,蛇,false,0,2 3 4,2:羊 3:龍 4:龍,2:龍 3:龍 4:豬,6,4,0,0,false
+2025147,local_csv_mixed_source_unverified,羊,2,1 6,馬,false,猴,false,0,1 6,6:豬,1:龍,2,0,0,0,false
+2025148,local_csv_mixed_source_unverified,龍,2,2 7,兔,false,蛇,false,0,2,2:馬,2:牛,2,0,0,1,false
+2025149,local_csv_mixed_source_unverified,牛,2,5 7,鼠,false,虎,false,0,5,5:兔,5:豬,2,0,0,1,false
+2025149,local_csv_mixed_source_unverified,豬,2,2 6,狗,true,鼠,false,1,2 6,2:狗 6:牛,2:蛇,3,0,1,0,false
+2025150,local_csv_mixed_source_unverified,馬,2,1 6,蛇,false,羊,false,0,1 6,6:鷄,1:豬,2,0,0,0,false
+2025150,local_csv_mixed_source_unverified,豬,2,2 4,狗,false,鼠,true,1,2 4,2:馬 4:鼠,2:鼠 4:鷄,4,0,2,0,false
+2025151,local_csv_mixed_source_unverified,龍,2,3 7,兔,true,蛇,true,2,3,3:蛇,3:蛇,2,0,2,1,false
+2025151,local_csv_mixed_source_unverified,蛇,2,2 4,龍,true,馬,false,1,2 4,2:牛 4:龍,2:龍 4:羊,4,0,2,0,false
+2025152,local_csv_mixed_source_unverified,牛,2,3 4,鼠,false,虎,false,0,3 4,3:猴 4:牛,3:牛 4:羊,4,2,0,0,false
+2025152,local_csv_mixed_source_unverified,猴,2,2 7,羊,true,鷄,true,2,2,2:鷄,2:牛,2,0,1,1,false
+2025153,local_csv_mixed_source_unverified,鷄,2,5 6,猴,false,狗,true,1,5 6,5:狗 6:鷄,5:鷄,3,2,1,0,false
+2025154,local_csv_mixed_source_unverified,鼠,2,2 6,豬,false,牛,false,0,2 6,2:蛇 6:羊,2:鷄,3,0,0,0,false
+2025154,local_csv_mixed_source_unverified,蛇,2,1 4,龍,true,馬,false,1,1 4,4:鷄,1:鼠 4:羊,3,0,0,0,false
+2025155,local_csv_mixed_source_unverified,鷄,2,3 7,猴,true,狗,true,2,3,3:猴,3:馬,2,0,1,1,false
+2025157,local_csv_mixed_source_unverified,牛,2,2 5,鼠,false,虎,true,1,2 5,2:蛇 5:馬,2:虎 5:兔,4,0,1,0,false
+2025158,local_csv_mixed_source_unverified,牛,2,4 7,鼠,true,虎,true,2,4,4:虎,4:鼠,2,0,2,1,false
+2025159,local_csv_mixed_source_unverified,猴,2,2 4,羊,true,鷄,true,2,2 4,2:鷄 4:羊,2:羊 4:馬,4,0,3,0,false
+2025160,local_csv_mixed_source_unverified,鼠,2,2 5,豬,false,牛,false,0,2 5,2:羊 5:猴,2:狗 5:虎,4,0,0,0,false
+2025160,local_csv_mixed_source_unverified,羊,2,1 7,馬,false,猴,true,1,1,,1:鼠,1,0,0,1,false
+2025161,local_csv_mixed_source_unverified,牛,2,2 4,鼠,true,虎,true,2,2 4,2:蛇 4:狗,2:狗 4:龍,4,0,0,0,false
+2025162,local_csv_mixed_source_unverified,龍,2,1 2,兔,true,蛇,true,2,1 2,2:龍,1:龍 2:猴,3,2,0,0,false
+2025162,local_csv_mixed_source_unverified,馬,2,4 6,蛇,true,羊,false,1,4 6,4:猴 6:兔,4:兔,3,0,0,0,false
+2025164,local_csv_mixed_source_unverified,龍,3,2 3 5,兔,true,蛇,true,2,2 3 5,2:猴 3:龍 5:兔,2:龍 3:兔 5:狗,6,2,2,0,false
+2025165,local_csv_mixed_source_unverified,蛇,2,2 6,龍,false,馬,false,0,2 6,2:羊 6:鼠,2:牛,3,0,0,0,false
+2025165,local_csv_mixed_source_unverified,羊,2,1 7,馬,false,猴,false,0,1,,1:蛇,1,0,0,1,false
+2025166,local_csv_mixed_source_unverified,鼠,3,1 3 5,豬,false,牛,true,1,1 3 5,3:龍 5:龍,1:龍 3:龍 5:虎,5,0,0,0,false
+2025166,local_csv_mixed_source_unverified,龍,2,2 4,兔,false,蛇,false,0,2 4,2:鼠 4:鼠,2:鼠 4:鼠,4,0,0,0,false
+2025167,local_csv_mixed_source_unverified,鼠,2,3 4,豬,false,牛,false,0,3 4,3:兔 4:鼠,3:鼠 4:馬,4,2,0,0,false
+2025167,local_csv_mixed_source_unverified,兔,2,2 6,虎,false,龍,false,0,2 6,2:羊 6:馬,2:鼠,3,0,0,0,false
+2025168,local_csv_mixed_source_unverified,虎,2,3 7,牛,false,兔,true,1,3,3:豬,3:兔,2,0,1,1,false
+2025168,local_csv_mixed_source_unverified,豬,2,1 2,狗,false,鼠,false,0,1 2,2:豬,1:豬 2:虎,3,2,0,0,false
+2025169,local_csv_mixed_source_unverified,龍,2,2 4,兔,false,蛇,false,0,2 4,2:羊 4:狗,2:狗 4:牛,4,0,0,0,false
+2025169,local_csv_mixed_source_unverified,豬,2,6 7,狗,true,鼠,false,1,6,6:牛,,1,0,0,1,false
+2025170,local_csv_mixed_source_unverified,狗,2,2 4,鷄,true,豬,true,2,2 4,2:猴 4:馬,2:馬 4:豬,4,0,1,0,false
+2025170,local_csv_mixed_source_unverified,豬,2,5 6,狗,true,鼠,false,1,5 6,5:狗 6:豬,5:豬,3,2,1,0,false
+2025171,local_csv_mixed_source_unverified,兔,2,1 5,虎,true,龍,false,1,1 5,5:馬,1:虎 5:豬,3,0,1,0,false
+2025171,local_csv_mixed_source_unverified,羊,2,3 7,馬,true,猴,false,1,3,3:虎,3:馬,2,0,1,1,false
+2025172,local_csv_mixed_source_unverified,虎,2,3 6,牛,false,兔,true,1,3 6,3:兔 6:龍,3:兔,3,0,2,0,false
+2025172,local_csv_mixed_source_unverified,兔,3,1 2 4,虎,true,龍,true,2,1 2 4,2:兔 4:虎,1:兔 2:虎 4:龍,5,2,3,0,false
+2025173,local_csv_mixed_source_unverified,鼠,2,3 5,豬,false,牛,true,1,3 5,3:狗 5:牛,3:牛 5:虎,4,0,2,0,false
+2025174,local_csv_mixed_source_unverified,馬,3,2 4 6,蛇,false,羊,true,1,2 4 6,2:羊 4:猴 6:狗,2:猴 4:狗,5,0,1,0,false
+2025175,local_csv_mixed_source_unverified,狗,2,3 5,鷄,false,豬,false,0,3 5,3:兔 5:馬,3:馬 5:牛,4,0,0,0,false
+2025176,local_csv_mixed_source_unverified,牛,2,2 6,鼠,false,虎,true,1,2 6,2:馬 6:猴,2:馬,3,0,0,0,false
+2025176,local_csv_mixed_source_unverified,馬,3,1 3 7,蛇,false,羊,false,0,1 3,3:牛,1:牛 3:虎,3,0,0,1,false
+2025178,local_csv_mixed_source_unverified,鼠,3,1 2 5,豬,true,牛,false,1,1 2 5,2:鼠 5:狗,1:鼠 2:蛇 5:豬,5,2,1,0,false
+2025179,local_csv_mixed_source_unverified,鼠,2,1 4,豬,false,牛,true,1,1 4,4:牛,1:狗 4:牛,3,0,2,0,false
+2025179,local_csv_mixed_source_unverified,牛,2,3 5,鼠,true,虎,false,1,3 5,3:狗 5:鼠,3:鼠 5:蛇,4,0,2,0,false
+2025180,local_csv_mixed_source_unverified,牛,2,6 7,鼠,false,虎,true,1,6,6:蛇,,1,0,0,1,false
+2025180,local_csv_mixed_source_unverified,蛇,2,2 5,龍,true,馬,false,1,2 5,2:龍 5:豬,2:虎 5:牛,4,0,1,0,false
+2025182,local_csv_mixed_source_unverified,鼠,2,5 7,豬,false,牛,false,0,5,5:兔,5:猴,2,0,0,1,false
+2025182,local_csv_mixed_source_unverified,蛇,2,1 2,龍,false,馬,false,0,1 2,2:蛇,1:蛇 2:鷄,3,2,0,0,false
+2025183,local_csv_mixed_source_unverified,鷄,2,6 7,猴,false,狗,false,0,6,6:虎,,1,0,0,1,false
+2025184,local_csv_mixed_source_unverified,鼠,2,4 5,豬,false,牛,false,0,4 5,4:狗 5:鼠,4:鼠 5:羊,4,2,0,0,false
+2025184,local_csv_mixed_source_unverified,狗,3,1 2 3,鷄,false,豬,false,0,1 2 3,2:狗 3:狗,1:狗 2:狗 3:鼠,5,4,0,0,false
+2025185,local_csv_mixed_source_unverified,牛,2,3 7,鼠,false,虎,true,1,3,3:虎,3:鷄,2,0,1,1,false
+2025186,local_csv_mixed_source_unverified,狗,2,4 7,鷄,true,豬,false,1,4,4:猴,4:牛,2,0,0,1,false
+2025187,local_csv_mixed_source_unverified,龍,2,4 5,兔,false,蛇,false,0,4 5,4:鼠 5:龍,4:龍 5:虎,4,2,0,0,false
+2025187,local_csv_mixed_source_unverified,豬,2,1 2,狗,false,鼠,true,1,1 2,2:豬,1:豬 2:鼠,3,2,1,0,false
+2025188,local_csv_mixed_source_unverified,兔,2,1 7,虎,false,龍,false,0,1,,1:豬,1,0,0,1,false
+2025188,local_csv_mixed_source_unverified,蛇,2,3 4,龍,false,馬,false,0,3 4,3:豬 4:蛇,3:蛇 4:狗,4,2,0,0,false
+2025189,local_csv_mixed_source_unverified,牛,2,6 7,鼠,false,虎,false,0,6,6:馬,,1,0,0,1,false
+2025189,local_csv_mixed_source_unverified,兔,2,3 4,虎,false,龍,false,0,3 4,3:馬 4:兔,3:兔 4:馬,4,2,0,0,false
+2025189,local_csv_mixed_source_unverified,馬,2,2 5,蛇,false,羊,true,1,2 5,2:羊 5:兔,2:兔 5:牛,4,0,1,0,false
+2025190,local_csv_mixed_source_unverified,蛇,2,5 6,龍,false,馬,true,1,5 6,5:馬 6:蛇,5:蛇,3,2,1,0,false
+2025190,local_csv_mixed_source_unverified,馬,2,2 4,蛇,true,羊,false,1,2 4,2:狗 4:兔,2:兔 4:蛇,4,0,1,0,false
+2025191,local_csv_mixed_source_unverified,牛,2,2 7,鼠,true,虎,true,2,2,2:鷄,2:虎,2,0,1,1,false
+2025192,local_csv_mixed_source_unverified,猴,2,3 4,羊,false,鷄,true,1,3 4,3:豬 4:猴,3:猴 4:狗,4,2,0,0,false
+2025192,local_csv_mixed_source_unverified,豬,2,1 2,狗,true,鼠,false,1,1 2,2:豬,1:豬 2:猴,3,2,0,0,false
+2025193,local_csv_mixed_source_unverified,鼠,2,5 6,豬,false,牛,true,1,5 6,5:龍 6:鼠,5:鼠,3,2,0,0,false
+2025193,local_csv_mixed_source_unverified,虎,2,2 3,牛,true,兔,false,1,2 3,2:牛 3:虎,2:虎 3:龍,4,2,1,0,false
+2025194,local_csv_mixed_source_unverified,豬,2,4 6,狗,false,鼠,true,1,4 6,4:猴 6:兔,4:兔,3,0,0,0,false
+2025195,local_csv_mixed_source_unverified,鼠,2,3 5,豬,false,牛,false,0,3 5,3:馬 5:狗,3:狗 5:兔,4,0,0,0,false
+2025196,local_csv_mixed_source_unverified,鷄,3,2 4 5,猴,false,狗,false,0,2 4 5,2:豬 4:兔 5:鷄,2:兔 4:鷄 5:馬,6,2,0,0,false
+2025197,local_csv_mixed_source_unverified,馬,2,5 6,蛇,true,羊,false,1,5 6,5:豬 6:馬,5:馬,3,2,0,0,false
+2025197,local_csv_mixed_source_unverified,猴,2,3 7,羊,false,鷄,false,0,3,3:蛇,3:豬,2,0,0,1,false
+2025198,local_csv_mixed_source_unverified,兔,3,2 5 6,虎,false,龍,false,0,2 5 6,2:鷄 5:鷄 6:兔,2:豬 5:兔,5,2,0,0,false
+2025198,local_csv_mixed_source_unverified,鷄,2,1 4,猴,false,狗,false,0,1 4,4:豬,1:兔 4:兔,3,0,0,0,false
+2025198,local_csv_mixed_source_unverified,豬,2,3 7,狗,false,鼠,false,0,3,3:兔,3:鷄,2,0,0,1,false
+2025199,local_csv_mixed_source_unverified,蛇,2,1 5,龍,false,馬,false,0,1 5,5:鷄,1:狗 5:羊,3,0,0,0,false
+2025200,local_csv_mixed_source_unverified,羊,2,5 7,馬,false,猴,true,1,5,5:牛,5:兔,2,0,0,1,false
+2025201,local_csv_mixed_source_unverified,蛇,3,3 4 5,龍,false,馬,false,0,3 4 5,3:鼠 4:蛇 5:蛇,3:蛇 4:蛇 5:猴,6,4,0,0,false
+2025202,local_csv_mixed_source_unverified,牛,2,1 6,鼠,false,虎,false,0,1 6,6:狗,1:鷄,2,0,0,0,false
+2025202,local_csv_mixed_source_unverified,鷄,2,2 3,猴,false,狗,true,1,2 3,2:牛 3:鷄,2:鷄 3:馬,4,2,0,0,false
+2025202,local_csv_mixed_source_unverified,狗,2,5 7,鷄,true,豬,false,1,5,5:馬,5:牛,2,0,0,1,false
+2025203,local_csv_mixed_source_unverified,兔,2,1 3,虎,false,龍,false,0,1 3,3:羊,1:羊 3:猴,3,0,0,0,false
+2025204,local_csv_mixed_source_unverified,鼠,2,5 7,豬,true,牛,true,2,5,5:牛,5:馬,2,0,1,1,false
+2025205,local_csv_mixed_source_unverified,鼠,2,4 6,豬,false,牛,false,0,4 6,4:馬 6:蛇,4:蛇,3,0,0,0,false
+2025205,local_csv_mixed_source_unverified,蛇,2,5 7,龍,false,馬,true,1,5,5:鼠,5:鼠,2,0,0,1,false
+2025206,local_csv_mixed_source_unverified,羊,2,1 2,馬,false,猴,true,1,1 2,2:羊,1:羊 2:兔,3,2,0,0,false
+2025207,local_csv_mixed_source_unverified,蛇,2,4 5,龍,false,馬,true,1,4 5,4:鼠 5:蛇,4:蛇 5:鷄,4,2,0,0,false
+2025207,local_csv_mixed_source_unverified,鷄,2,1 6,猴,false,狗,false,0,1 6,6:蛇,1:兔,2,0,0,0,false
+2025208,local_csv_mixed_source_unverified,牛,2,2 6,鼠,false,虎,false,0,2 6,2:豬 6:狗,2:馬,3,0,0,0,false
+2025208,local_csv_mixed_source_unverified,馬,2,3 4,蛇,false,羊,false,0,3 4,3:牛 4:馬,3:馬 4:狗,4,2,0,0,false
+2025209,local_csv_mixed_source_unverified,龍,2,4 6,兔,false,蛇,true,1,4 6,4:狗 6:馬,4:馬,3,0,0,0,false
+2025209,local_csv_mixed_source_unverified,狗,2,2 3,鷄,false,豬,true,1,2 3,2:豬 3:狗,2:狗 3:龍,4,2,1,0,false
+2025210,local_csv_mixed_source_unverified,羊,3,1 3 4,馬,true,猴,false,1,1 3 4,3:虎 4:羊,1:虎 3:羊 4:馬,5,2,1,0,false
+2025211,local_csv_mixed_source_unverified,兔,2,1 4,虎,false,龍,true,1,1 4,4:龍,1:蛇 4:馬,3,0,1,0,false
+2025211,local_csv_mixed_source_unverified,龍,2,3 7,兔,true,蛇,true,2,3,3:蛇,3:兔,2,0,2,1,false
+2025211,local_csv_mixed_source_unverified,馬,2,5 6,蛇,true,羊,false,1,5 6,5:兔 6:馬,5:馬,3,2,0,0,false
+2025212,local_csv_mixed_source_unverified,馬,2,2 5,蛇,true,羊,true,2,2 5,2:牛 5:羊,2:蛇 5:狗,4,0,2,0,false
+2025213,local_csv_mixed_source_unverified,羊,2,5 7,馬,true,猴,true,2,5,5:龍,5:馬,2,0,1,1,false
+2025215,local_csv_mixed_source_unverified,鷄,2,1 7,猴,false,狗,false,0,1,,1:羊,1,0,0,1,false
+2025216,local_csv_mixed_source_unverified,馬,2,1 4,蛇,false,羊,true,1,1 4,4:狗,1:豬 4:牛,3,0,0,0,false
+2025217,local_csv_mixed_source_unverified,兔,2,2 3,虎,false,龍,false,0,2 3,2:鼠 3:兔,2:兔 3:蛇,4,2,0,0,false
+2025218,local_csv_mixed_source_unverified,龍,2,5 6,兔,false,蛇,false,0,5 6,5:猴 6:龍,5:龍,3,2,0,0,false
+2025218,local_csv_mixed_source_unverified,猴,2,1 4,羊,true,鷄,false,1,1 4,4:馬,1:狗 4:龍,3,0,0,0,false
+2025219,local_csv_mixed_source_unverified,虎,2,1 5,牛,true,兔,false,1,1 5,5:猴,1:蛇 5:牛,3,0,1,0,false
+2025220,local_csv_mixed_source_unverified,羊,2,1 4,馬,false,猴,true,1,1 4,4:龍,1:虎 4:猴,3,0,1,0,false
+2025221,local_csv_mixed_source_unverified,兔,2,2 3,虎,false,龍,false,0,2 3,2:猴 3:兔,2:兔 3:羊,4,2,0,0,false
+2025222,local_csv_mixed_source_unverified,蛇,2,4 5,龍,false,馬,false,0,4 5,4:鷄 5:蛇,4:蛇 5:牛,4,2,0,0,false
+2025223,local_csv_mixed_source_unverified,猴,2,1 5,羊,false,鷄,false,0,1 5,5:豬,1:牛 5:馬,3,0,0,0,false
+2025224,local_csv_mixed_source_unverified,蛇,3,3 5 6,龍,false,馬,false,0,3 5 6,3:鷄 5:豬 6:蛇,3:豬 5:蛇,5,2,0,0,false
+2025224,local_csv_mixed_source_unverified,豬,2,1 4,狗,false,鼠,false,0,1 4,4:蛇,1:鷄 4:蛇,3,0,0,0,false
+2025225,local_csv_mixed_source_unverified,鷄,2,1 5,猴,false,狗,true,1,1 5,5:狗,1:馬 5:羊,3,0,1,0,false
+2025225,local_csv_mixed_source_unverified,狗,2,4 7,鷄,true,豬,false,1,4,4:蛇,4:鷄,2,0,1,1,false
+2025226,local_csv_mixed_source_unverified,龍,2,3 4,兔,true,蛇,true,2,3 4,3:兔 4:龍,3:龍 4:鼠,4,2,1,0,false
+2025226,local_csv_mixed_source_unverified,豬,2,6 7,狗,false,鼠,true,1,6,6:鼠,,1,0,1,1,false
+2025227,local_csv_mixed_source_unverified,虎,2,5 7,牛,false,兔,true,1,5,5:豬,5:豬,2,0,0,1,false
+2025227,local_csv_mixed_source_unverified,豬,3,1 4 6,狗,false,鼠,false,0,1 4 6,4:兔 6:虎,1:羊 4:虎,4,0,0,0,false
+2025228,local_csv_mixed_source_unverified,虎,2,3 6,牛,false,兔,true,1,3 6,3:狗 6:龍,3:猴,3,0,0,0,false
+2025229,local_csv_mixed_source_unverified,鼠,2,4 6,豬,false,牛,true,1,4 6,4:馬 6:虎,4:虎,3,0,0,0,false
+2025229,local_csv_mixed_source_unverified,馬,2,2 3,蛇,false,羊,false,0,2 3,2:牛 3:馬,2:馬 3:鼠,4,2,0,0,false
+2025230,local_csv_mixed_source_unverified,兔,2,1 7,虎,false,龍,false,0,1,,1:猴,1,0,0,1,false
+2025230,local_csv_mixed_source_unverified,猴,2,2 4,羊,false,鷄,false,0,2 4,2:兔 4:蛇,2:蛇 4:馬,4,0,0,0,false
+2025231,local_csv_mixed_source_unverified,羊,2,2 5,馬,false,猴,false,0,2 5,2:虎 5:狗,2:牛 5:豬,4,0,0,0,false
+2025232,local_csv_mixed_source_unverified,鼠,2,5 7,豬,true,牛,false,1,5,5:狗,5:羊,2,0,0,1,false
+2025233,local_csv_mixed_source_unverified,鼠,2,4 6,豬,true,牛,true,2,4 6,4:兔 6:鷄,4:鷄,3,0,0,0,false
+2025234,local_csv_mixed_source_unverified,羊,2,4 5,馬,false,猴,false,0,4 5,4:豬 5:羊,4:羊 5:虎,4,2,0,0,false
+2025235,local_csv_mixed_source_unverified,馬,2,3 4,蛇,true,羊,false,1,3 4,3:豬 4:馬,3:馬 4:蛇,4,2,1,0,false
+2025236,local_csv_mixed_source_unverified,鼠,2,2 4,豬,false,牛,false,0,2 4,2:猴 4:鷄,2:鷄 4:蛇,4,0,0,0,false
+2025236,local_csv_mixed_source_unverified,鷄,2,3 6,猴,true,狗,false,1,3 6,3:鼠 6:蛇,3:鼠,3,0,0,0,false
+2025237,local_csv_mixed_source_unverified,蛇,3,1 2 5,龍,true,馬,false,1,1 2 5,2:蛇 5:兔,1:蛇 2:猴 5:牛,5,2,0,0,false
+2025238,local_csv_mixed_source_unverified,猴,3,1 3 7,羊,false,鷄,true,1,1 3,3:豬,1:豬 3:兔,3,0,0,1,false
+2025239,local_csv_mixed_source_unverified,牛,2,4 5,鼠,false,虎,true,1,4 5,4:蛇 5:牛,4:牛 5:馬,4,2,0,0,false
+2025239,local_csv_mixed_source_unverified,蛇,2,2 3,龍,false,馬,true,1,2 3,2:馬 3:蛇,2:蛇 3:牛,4,2,1,0,false
+2025239,local_csv_mixed_source_unverified,馬,2,1 6,蛇,true,羊,false,1,1 6,6:牛,1:蛇,2,0,1,0,false
+2025240,local_csv_mixed_source_unverified,虎,2,1 7,牛,false,兔,false,0,1,,1:鼠,1,0,0,1,false
+2025242,local_csv_mixed_source_unverified,猴,2,1 7,羊,false,鷄,true,1,1,,1:鷄,1,0,1,1,false
+2025242,local_csv_mixed_source_unverified,鷄,2,2 4,猴,true,狗,false,1,2 4,2:猴 4:龍,2:龍 4:牛,4,0,1,0,false
+2025243,local_csv_mixed_source_unverified,兔,2,1 5,虎,true,龍,false,1,1 5,5:虎,1:羊 5:鼠,3,0,1,0,false
+2025243,local_csv_mixed_source_unverified,羊,2,2 3,馬,false,猴,false,0,2 3,2:兔 3:羊,2:羊 3:虎,4,2,0,0,false
+2025244,local_csv_mixed_source_unverified,虎,2,1 2,牛,false,兔,false,0,1 2,2:虎,1:虎 2:蛇,3,2,0,0,false
+2025244,local_csv_mixed_source_unverified,馬,2,6 7,蛇,true,羊,false,1,6,6:猴,,1,0,0,1,false
+2025245,local_csv_mixed_source_unverified,龍,2,5 6,兔,false,蛇,true,1,5 6,5:牛 6:龍,5:龍,3,2,0,0,false
+2025246,local_csv_mixed_source_unverified,鼠,2,2 7,豬,false,牛,false,0,2,2:龍,2:虎,2,0,0,1,false
+2025246,local_csv_mixed_source_unverified,龍,2,1 4,兔,false,蛇,true,1,1 4,4:虎,1:鼠 4:蛇,3,0,1,0,false
+2025247,local_csv_mixed_source_unverified,兔,2,5 6,虎,false,龍,true,1,5 6,5:狗 6:兔,5:兔,3,2,0,0,false
+2025247,local_csv_mixed_source_unverified,蛇,2,3 7,龍,true,馬,false,1,3,3:猴,3:狗,2,0,0,1,false
+2025248,local_csv_mixed_source_unverified,兔,2,1 6,虎,false,龍,false,0,1 6,6:狗,1:鼠,2,0,0,0,false
+2025248,local_csv_mixed_source_unverified,馬,2,3 7,蛇,false,羊,false,0,3,3:鼠,3:猴,2,0,0,1,false
+2025249,local_csv_mixed_source_unverified,蛇,2,1 6,龍,true,馬,true,2,1 6,6:虎,1:豬,2,0,0,0,false
+2025250,local_csv_mixed_source_unverified,羊,3,1 4 6,馬,true,猴,true,2,1 4 6,4:猴 6:鷄,1:兔 4:鷄,4,0,1,0,false
+2025251,local_csv_mixed_source_unverified,鼠,2,1 2,豬,false,牛,true,1,1 2,2:鼠,1:鼠 2:馬,3,2,0,0,false
+2025251,local_csv_mixed_source_unverified,馬,2,3 4,蛇,false,羊,true,1,3 4,3:鼠 4:馬,3:馬 4:牛,4,2,0,0,false
+2025252,local_csv_mixed_source_unverified,蛇,2,1 3,龍,false,馬,false,0,1 3,3:豬,1:豬 3:猴,3,0,0,0,false
+2025252,local_csv_mixed_source_unverified,羊,2,5 7,馬,false,猴,true,1,5,5:猴,5:虎,2,0,1,1,false
+2025253,local_csv_mixed_source_unverified,鼠,2,1 5,豬,true,牛,false,1,1 5,5:狗,1:兔 5:蛇,3,0,0,0,false
+2025254,local_csv_mixed_source_unverified,牛,2,3 7,鼠,false,虎,false,0,3,3:馬,3:狗,2,0,0,1,false
+2025254,local_csv_mixed_source_unverified,狗,2,4 5,鷄,false,豬,true,1,4 5,4:牛 5:狗,4:狗 5:豬,4,2,1,0,false
+2025255,local_csv_mixed_source_unverified,兔,2,1 6,虎,false,龍,false,0,1 6,6:馬,1:鷄,2,0,0,0,false
+2025256,local_csv_mixed_source_unverified,馬,2,2 7,蛇,false,羊,true,1,2,2:鼠,2:羊,2,0,1,1,false
+2025256,local_csv_mixed_source_unverified,鷄,2,4 5,猴,false,狗,false,0,4 5,4:羊 5:鷄,4:鷄 5:牛,4,2,0,0,false
+2025257,local_csv_mixed_source_unverified,虎,2,3 7,牛,false,兔,false,0,3,3:鷄,3:蛇,2,0,0,1,false
+2025257,local_csv_mixed_source_unverified,羊,2,1 6,馬,false,猴,false,0,1 6,6:鼠,1:鷄,2,0,0,0,false
+2025258,local_csv_mixed_source_unverified,龍,2,2 7,兔,false,蛇,true,1,2,2:蛇,2:羊,2,0,1,1,false
+2025258,local_csv_mixed_source_unverified,蛇,2,1 4,龍,true,馬,false,1,1 4,4:羊,1:龍 4:羊,3,0,1,0,false
+2025258,local_csv_mixed_source_unverified,羊,2,3 5,馬,false,猴,false,0,3 5,3:龍 5:蛇,3:蛇 5:牛,4,0,0,0,false
+2025259,local_csv_mixed_source_unverified,鼠,2,3 6,豬,false,牛,false,0,3 6,3:龍 6:鷄,3:鷄,3,0,0,0,false
+2025259,local_csv_mixed_source_unverified,鷄,2,4 5,猴,false,狗,true,1,4 5,4:鼠 5:鷄,4:鷄 5:鼠,4,2,0,0,false
+2025260,local_csv_mixed_source_unverified,虎,2,3 6,牛,false,兔,true,1,3 6,3:羊 6:馬,3:馬,3,0,0,0,false
+2025260,local_csv_mixed_source_unverified,馬,2,4 5,蛇,false,羊,true,1,4 5,4:虎 5:馬,4:馬 5:虎,4,2,0,0,false
+2025261,local_csv_mixed_source_unverified,猴,2,2 4,羊,false,鷄,true,1,2 4,2:蛇 4:鷄,2:鷄 4:虎,4,0,2,0,false
+2025261,local_csv_mixed_source_unverified,鷄,2,3 7,猴,true,狗,false,1,3,3:猴,3:猴,2,0,2,1,false
+2025262,local_csv_mixed_source_unverified,虎,2,1 3,牛,false,兔,true,1,1 3,3:兔,1:兔 3:鷄,3,0,2,0,false
+2025263,local_csv_mixed_source_unverified,兔,2,1 3,虎,false,龍,true,1,1 3,3:馬,1:馬 3:狗,3,0,0,0,false
+2025264,local_csv_mixed_source_unverified,羊,2,1 6,馬,false,猴,false,0,1 6,6:豬,1:鷄,2,0,0,0,false
+2025264,local_csv_mixed_source_unverified,豬,2,5 7,狗,true,鼠,true,2,5,5:狗,5:羊,2,0,1,1,false
+2025265,local_csv_mixed_source_unverified,猴,2,2 7,羊,true,鷄,false,1,2,2:狗,2:馬,2,0,0,1,false
+2025266,local_csv_mixed_source_unverified,蛇,2,1 3,龍,true,馬,false,1,1 3,3:鼠,1:鼠 3:豬,3,0,0,0,false
+2025267,local_csv_mixed_source_unverified,牛,2,3 7,鼠,false,虎,true,1,3,3:鷄,3:蛇,2,0,0,1,false
+2025268,local_csv_mixed_source_unverified,兔,2,1 2,虎,false,龍,false,0,1 2,2:兔,1:兔 2:蛇,3,2,0,0,false
+2025269,local_csv_mixed_source_unverified,龍,2,2 4,兔,false,蛇,false,0,2 4,2:牛 4:鷄,2:鷄 4:猴,4,0,0,0,false
+2025269,local_csv_mixed_source_unverified,鷄,2,3 6,猴,true,狗,false,1,3 6,3:龍 6:猴,3:龍,3,0,1,0,false
+2025270,local_csv_mixed_source_unverified,羊,2,2 7,馬,false,猴,true,1,2,2:牛,2:豬,2,0,0,1,false
+2025270,local_csv_mixed_source_unverified,猴,2,4 6,羊,true,鷄,false,1,4 6,4:豬 6:兔,4:兔,3,0,0,0,false
+2025271,local_csv_mixed_source_unverified,兔,2,2 4,虎,false,龍,false,0,2 4,2:馬 4:狗,2:狗 4:狗,4,0,0,0,false
+2025271,local_csv_mixed_source_unverified,狗,2,3 5,鷄,true,豬,false,1,3 5,3:兔 5:兔,3:兔 5:鷄,4,0,1,0,false
+2025272,local_csv_mixed_source_unverified,牛,2,3 4,鼠,false,虎,true,1,3 4,3:虎 4:牛,3:牛 4:猴,4,2,1,0,false
+2025273,local_csv_mixed_source_unverified,猴,2,4 5,羊,false,鷄,false,0,4 5,4:豬 5:猴,4:猴 5:蛇,4,2,0,0,false
+2025273,local_csv_mixed_source_unverified,豬,2,2 3,狗,false,鼠,false,0,2 3,2:龍 3:豬,2:豬 3:猴,4,2,0,0,false
+2025274,local_csv_mixed_source_unverified,狗,2,2 7,鷄,false,豬,true,1,2,2:牛,2:豬,2,0,1,1,false
+2025275,local_csv_mixed_source_unverified,鷄,2,4 7,猴,true,狗,false,1,4,4:蛇,4:虎,2,0,0,1,false
+2025276,local_csv_mixed_source_unverified,蛇,2,4 6,龍,false,馬,false,0,4 6,4:猴 6:鷄,4:鷄,3,0,0,0,false
+2025276,local_csv_mixed_source_unverified,猴,2,2 3,羊,false,鷄,true,1,2 3,2:虎 3:猴,2:猴 3:蛇,4,2,0,0,false
+2025276,local_csv_mixed_source_unverified,鷄,2,5 7,猴,true,狗,false,1,5,5:蛇,5:蛇,2,0,0,1,false
+2025278,local_csv_mixed_source_unverified,虎,2,1 7,牛,false,兔,true,1,1,,1:鼠,1,0,0,1,false
+2025278,local_csv_mixed_source_unverified,鷄,2,3 5,猴,true,狗,false,1,3 5,3:鼠 5:猴,3:猴 5:兔,4,0,2,0,false
+2025279,local_csv_mixed_source_unverified,鼠,2,4 6,豬,false,牛,false,0,4 6,4:龍 6:兔,4:兔,3,0,0,0,false
+2025279,local_csv_mixed_source_unverified,兔,2,5 7,虎,false,龍,true,1,5,5:鼠,5:鼠,2,0,0,1,false
+2025279,local_csv_mixed_source_unverified,蛇,2,1 2,龍,true,馬,false,1,1 2,2:蛇,1:蛇 2:龍,3,2,1,0,false
+2025280,local_csv_mixed_source_unverified,狗,2,3 4,鷄,false,豬,false,0,3 4,3:蛇 4:狗,3:狗 4:羊,4,2,0,0,false
+2025281,local_csv_mixed_source_unverified,蛇,2,1 4,龍,false,馬,true,1,1 4,4:猴,1:豬 4:羊,3,0,0,0,false
+2025281,local_csv_mixed_source_unverified,羊,2,5 7,馬,true,猴,true,2,5,5:蛇,5:馬,2,0,1,1,false
+2025283,local_csv_mixed_source_unverified,鷄,2,1 7,猴,false,狗,true,1,1,,1:馬,1,0,0,1,false
+2025284,local_csv_mixed_source_unverified,蛇,2,4 5,龍,true,馬,true,2,4 5,4:馬 5:蛇,4:蛇 5:龍,4,2,2,0,false
+2025285,local_csv_mixed_source_unverified,蛇,2,2 3,龍,false,馬,true,1,2 3,2:猴 3:蛇,2:蛇 3:兔,4,2,0,0,false
+2025286,local_csv_mixed_source_unverified,兔,3,2 5 7,虎,true,龍,false,1,2 5,2:蛇 5:虎,2:馬 5:鼠,4,0,1,1,false
+2025287,local_csv_mixed_source_unverified,猴,2,4 7,羊,false,鷄,false,0,4,4:蛇,4:虎,2,0,0,1,false
+2025288,local_csv_mixed_source_unverified,龍,2,5 7,兔,false,蛇,true,1,5,5:蛇,5:羊,2,0,1,1,false
+2025288,local_csv_mixed_source_unverified,狗,2,1 2,鷄,false,豬,false,0,1 2,2:狗,1:狗 2:牛,3,2,0,0,false
+2025289,local_csv_mixed_source_unverified,羊,2,1 3,馬,true,猴,true,2,1 3,3:虎,1:虎 3:猴,3,0,1,0,false
+2025290,local_csv_mixed_source_unverified,牛,2,4 6,鼠,true,虎,true,2,4 6,4:蛇 6:龍,4:龍,3,0,0,0,false
+2025291,local_csv_mixed_source_unverified,鼠,2,3 5,豬,true,牛,false,1,3 5,3:馬 5:猴,3:猴 5:蛇,4,0,0,0,false
+2025292,local_csv_mixed_source_unverified,虎,3,2 3 4,牛,false,兔,false,0,2 3 4,2:豬 3:虎 4:虎,2:虎 3:虎 4:蛇,6,4,0,0,false
+2025293,local_csv_mixed_source_unverified,羊,2,2 7,馬,false,猴,true,1,2,2:鼠,2:狗,2,0,0,1,false
+2025294,local_csv_mixed_source_unverified,龍,2,4 6,兔,false,蛇,false,0,4 6,4:羊 6:猴,4:猴,3,0,0,0,false
+2025294,local_csv_mixed_source_unverified,羊,2,1 3,馬,false,猴,true,1,1 3,3:狗,1:狗 3:龍,3,0,0,0,false
+2025295,local_csv_mixed_source_unverified,鼠,2,1 5,豬,false,牛,true,1,1 5,5:鷄,1:虎 5:龍,3,0,0,0,false
+2025295,local_csv_mixed_source_unverified,鷄,2,3 4,猴,false,狗,false,0,3 4,3:虎 4:鷄,3:鷄 4:鼠,4,2,0,0,false
+2025296,local_csv_mixed_source_unverified,牛,3,2 4 6,鼠,false,虎,false,0,2 4 6,2:豬 4:羊 6:蛇,2:羊 4:蛇,5,0,0,0,false
+2025297,local_csv_mixed_source_unverified,豬,2,1 6,狗,true,鼠,false,1,1 6,6:蛇,1:馬,2,0,0,0,false
+2025298,local_csv_mixed_source_unverified,蛇,2,3 4,龍,false,馬,false,0,3 4,3:狗 4:蛇,3:蛇 4:兔,4,2,0,0,false
+2025298,local_csv_mixed_source_unverified,羊,2,6 7,馬,false,猴,true,1,6,6:兔,,1,0,0,1,false
+2025299,local_csv_mixed_source_unverified,蛇,2,4 7,龍,false,馬,false,0,4,4:羊,4:豬,2,0,0,1,false
+2025299,local_csv_mixed_source_unverified,豬,2,5 6,狗,false,鼠,false,0,5 6,5:蛇 6:豬,5:豬,3,2,0,0,false
+2025300,local_csv_mixed_source_unverified,牛,2,1 5,鼠,false,虎,true,1,1 5,5:龍,1:狗 5:馬,3,0,0,0,false
+2025301,local_csv_mixed_source_unverified,牛,2,5 7,鼠,false,虎,false,0,5,5:龍,5:鷄,2,0,0,1,false
+2025301,local_csv_mixed_source_unverified,鷄,2,3 6,猴,true,狗,false,1,3 6,3:猴 6:牛,3:龍,3,0,1,0,false
+2025302,local_csv_mixed_source_unverified,鼠,2,3 6,豬,true,牛,true,2,3 6,3:兔 6:牛,3:鷄,3,0,1,0,false
+2025303,local_csv_mixed_source_unverified,兔,2,4 7,虎,false,龍,true,1,4,4:豬,4:羊,2,0,0,1,false
+2025304,local_csv_mixed_source_unverified,馬,2,1 7,蛇,false,羊,true,1,1,,1:羊,1,0,1,1,false
+2025304,local_csv_mixed_source_unverified,豬,2,3 6,狗,false,鼠,false,0,3 6,3:羊 6:兔,3:猴,3,0,0,0,false
+2025305,local_csv_mixed_source_unverified,鷄,2,1 4,猴,false,狗,false,0,1 4,4:牛,1:馬 4:羊,3,0,0,0,false
+2025306,local_csv_mixed_source_unverified,猴,2,1 2,羊,false,鷄,true,1,1 2,2:猴,1:猴 2:豬,3,2,0,0,false
+2025307,local_csv_mixed_source_unverified,狗,2,2 7,鷄,true,豬,false,1,2,2:鷄,2:虎,2,0,1,1,false
+2025309,local_csv_mixed_source_unverified,虎,2,3 6,牛,false,兔,false,0,3 6,3:豬 6:狗,3:蛇,3,0,0,0,false
+2025309,local_csv_mixed_source_unverified,蛇,2,1 4,龍,false,馬,false,0,1 4,4:虎,1:豬 4:狗,3,0,0,0,false
+2025310,local_csv_mixed_source_unverified,虎,2,2 7,牛,true,兔,false,1,2,2:蛇,2:鷄,2,0,0,1,false
+2025312,local_csv_mixed_source_unverified,羊,2,3 4,馬,false,猴,true,1,3 4,3:鼠 4:羊,3:羊 4:兔,4,2,0,0,false
+2025313,local_csv_mixed_source_unverified,兔,2,1 4,虎,false,龍,true,1,1 4,4:猴,1:牛 4:蛇,3,0,0,0,false
+2025313,local_csv_mixed_source_unverified,猴,2,3 6,羊,false,鷄,false,0,3 6,3:牛 6:蛇,3:兔,3,0,0,0,false
+2025314,local_csv_mixed_source_unverified,龍,2,5 6,兔,false,蛇,true,1,5 6,5:豬 6:龍,5:龍,3,2,0,0,false
+2025315,local_csv_mixed_source_unverified,狗,2,3 5,鷄,false,豬,true,1,3 5,3:豬 5:兔,3:兔 5:蛇,4,0,1,0,false
+2025315,local_csv_mixed_source_unverified,豬,2,1 2,狗,true,鼠,false,1,1 2,2:豬,1:豬 2:狗,3,2,1,0,false
+2025316,local_csv_mixed_source_unverified,牛,2,2 5,鼠,true,虎,true,2,2 5,2:狗 5:鼠,2:虎 5:蛇,4,0,2,0,false
+2025317,local_csv_mixed_source_unverified,鼠,2,4 7,豬,false,牛,true,1,4,4:兔,4:蛇,2,0,0,1,false
+2025318,local_csv_mixed_source_unverified,鼠,2,4 7,豬,true,牛,false,1,4,4:狗,4:猴,2,0,0,1,false
+2025318,local_csv_mixed_source_unverified,猴,2,2 5,羊,false,鷄,false,0,2 5,2:龍 5:鼠,2:狗 5:豬,4,0,0,0,false
+2025319,local_csv_mixed_source_unverified,牛,2,1 6,鼠,false,虎,true,1,1 6,6:鷄,1:猴,2,0,0,0,false
+2025319,local_csv_mixed_source_unverified,鷄,2,5 7,猴,true,狗,false,1,5,5:豬,5:牛,2,0,0,1,false
+2025320,local_csv_mixed_source_unverified,虎,2,2 7,牛,false,兔,false,0,2,2:鷄,2:狗,2,0,0,1,false
+2025321,local_csv_mixed_source_unverified,猴,2,3 6,羊,true,鷄,false,1,3 6,3:狗 6:馬,3:蛇,3,0,0,0,false
+2025322,local_csv_mixed_source_unverified,牛,2,4 6,鼠,true,虎,false,1,4 6,4:猴 6:鷄,4:鷄,3,0,0,0,false
+2025322,local_csv_mixed_source_unverified,猴,2,1 3,羊,true,鷄,true,2,1 3,3:鼠,1:鼠 3:牛,3,0,0,0,false
+2025323,local_csv_mixed_source_unverified,馬,2,1 4,蛇,false,羊,false,0,1 4,4:牛,1:虎 4:猴,3,0,0,0,false
+2025325,local_csv_mixed_source_unverified,牛,2,4 5,鼠,false,虎,true,1,4 5,4:鷄 5:牛,4:牛 5:蛇,4,2,0,0,false
+2025326,local_csv_mixed_source_unverified,羊,2,1 4,馬,false,猴,true,1,1 4,4:猴,1:虎 4:鷄,3,0,1,0,false
+2025326,local_csv_mixed_source_unverified,豬,2,6 7,狗,false,鼠,false,0,6,6:鷄,,1,0,0,1,false
+2025327,local_csv_mixed_source_unverified,蛇,2,1 7,龍,false,馬,false,0,1,,1:狗,1,0,0,1,false
+2025327,local_csv_mixed_source_unverified,鷄,2,3 4,猴,true,狗,true,2,3 4,3:狗 4:鷄,3:鷄 4:豬,4,2,1,0,false
+2025328,local_csv_mixed_source_unverified,兔,2,6 7,虎,true,龍,false,1,6,6:猴,,1,0,0,1,false
+2025328,local_csv_mixed_source_unverified,猴,2,2 5,羊,false,鷄,false,0,2 5,2:虎 5:狗,2:蛇 5:兔,4,0,0,0,false
+2025329,local_csv_mixed_source_unverified,蛇,2,2 4,龍,false,馬,false,0,2 4,2:猴 4:狗,2:狗 4:鷄,4,0,0,0,false
+2025330,local_csv_mixed_source_unverified,蛇,2,2 4,龍,false,馬,true,1,2 4,2:狗 4:狗,2:狗 4:羊,4,0,0,0,false
+2025330,local_csv_mixed_source_unverified,狗,2,1 3,鷄,false,豬,false,0,1 3,3:蛇,1:蛇 3:蛇,3,0,0,0,false
+2025331,local_csv_mixed_source_unverified,龍,2,3 7,兔,false,蛇,false,0,3,3:馬,3:猴,2,0,0,1,false
+2025332,local_csv_mixed_source_unverified,狗,2,1 6,鷄,true,豬,true,2,1 6,6:豬,1:羊,2,0,1,0,false
+2025333,local_csv_mixed_source_unverified,豬,2,1 2,狗,false,鼠,true,1,1 2,2:豬,1:豬 2:馬,3,2,0,0,false
+2025334,local_csv_mixed_source_unverified,牛,2,2 3,鼠,false,虎,false,0,2 3,2:羊 3:牛,2:牛 3:鷄,4,2,0,0,false
+2025334,local_csv_mixed_source_unverified,蛇,2,5 6,龍,false,馬,false,0,5 6,5:鷄 6:蛇,5:蛇,3,2,0,0,false
+2025335,local_csv_mixed_source_unverified,猴,2,1 3,羊,true,鷄,false,1,1 3,3:羊,1:羊 3:豬,3,0,2,0,false
+2025336,local_csv_mixed_source_unverified,鼠,2,2 6,豬,false,牛,true,1,2 6,2:狗 6:蛇,2:兔,3,0,0,0,false
+2025337,local_csv_mixed_source_unverified,狗,2,2 5,鷄,true,豬,false,1,2 5,2:蛇 5:馬,2:鼠 5:龍,4,0,0,0,false
+2025338,local_csv_mixed_source_unverified,猴,2,3 6,羊,false,鷄,false,0,3 6,3:馬 6:蛇,3:兔,3,0,0,0,false
+2025339,local_csv_mixed_source_unverified,馬,3,1 4 7,蛇,false,羊,false,0,1 4,4:虎,1:猴 4:兔,3,0,0,1,false
+2025340,local_csv_mixed_source_unverified,虎,2,4 7,牛,true,兔,true,2,4,4:兔,4:猴,2,0,1,1,false
+2025340,local_csv_mixed_source_unverified,猴,2,5 6,羊,false,鷄,true,1,5 6,5:虎 6:猴,5:猴,3,2,0,0,false
+2025341,local_csv_mixed_source_unverified,鼠,2,3 7,豬,true,牛,true,2,3,3:猴,3:豬,2,0,1,1,false
+2025342,local_csv_mixed_source_unverified,牛,2,1 3,鼠,false,虎,true,1,1 3,3:豬,1:豬 3:兔,3,0,0,0,false
+2025343,local_csv_mixed_source_unverified,羊,2,1 6,馬,false,猴,true,1,1 6,6:猴,1:鷄,2,0,1,0,false
+2025344,local_csv_mixed_source_unverified,羊,2,1 5,馬,false,猴,true,1,1 5,5:猴,1:鷄 5:虎,3,0,1,0,false
+2025345,local_csv_mixed_source_unverified,羊,2,2 4,馬,true,猴,false,1,2 4,2:牛 4:鷄,2:鷄 4:狗,4,0,0,0,false
+2025346,local_csv_mixed_source_unverified,猴,2,4 5,羊,true,鷄,false,1,4 5,4:虎 5:猴,4:猴 5:狗,4,2,0,0,false
+2025347,local_csv_mixed_source_unverified,蛇,2,4 7,龍,true,馬,true,2,4,4:龍,4:虎,2,0,1,1,false
+2025348,local_csv_mixed_source_unverified,猴,2,5 6,羊,false,鷄,true,1,5 6,5:鷄 6:猴,5:猴,3,2,1,0,false
+2025349,local_csv_mixed_source_unverified,虎,2,4 5,牛,false,兔,true,1,4 5,4:兔 5:虎,4:虎 5:猴,4,2,1,0,false
+2025349,local_csv_mixed_source_unverified,猴,2,6 7,羊,true,鷄,true,2,6,6:虎,,1,0,0,1,false
+2025350,local_csv_mixed_source_unverified,羊,2,4 6,馬,false,猴,true,1,4 6,4:鼠 6:虎,4:虎,3,0,0,0,false
+2025351,local_csv_mixed_source_unverified,虎,2,1 7,牛,false,兔,true,1,1,,1:兔,1,0,1,1,false
+2025351,local_csv_mixed_source_unverified,兔,2,2 3,虎,true,龍,false,1,2 3,2:虎 3:兔,2:兔 3:馬,4,2,1,0,false
+2025352,local_csv_mixed_source_unverified,龍,2,4 6,兔,false,蛇,true,1,4 6,4:牛 6:猴,4:猴,3,0,0,0,false
+2025353,local_csv_mixed_source_unverified,龍,2,1 5,兔,false,蛇,true,1,1 5,5:猴,1:鼠 5:馬,3,0,0,0,false
+2025354,local_csv_mixed_source_unverified,虎,2,3 5,牛,true,兔,true,2,3 5,3:兔 5:牛,3:牛 5:馬,4,0,3,0,false
+2025355,local_csv_mixed_source_unverified,鼠,2,3 6,豬,true,牛,false,1,3 6,3:鷄 6:兔,3:虎,3,0,0,0,false
+2025356,local_csv_mixed_source_unverified,馬,2,4 7,蛇,true,羊,true,2,4,4:狗,4:蛇,2,0,1,1,false
+2025357,local_csv_mixed_source_unverified,蛇,2,4 7,龍,true,馬,true,2,4,4:龍,4:豬,2,0,1,1,false
+2025358,local_csv_mixed_source_unverified,鼠,2,4 5,豬,true,牛,false,1,4 5,4:豬 5:鼠,4:鼠 5:羊,4,2,1,0,false
+2025358,local_csv_mixed_source_unverified,豬,2,3 7,狗,false,鼠,true,1,3,3:猴,3:鼠,2,0,1,1,false
+2025359,local_csv_mixed_source_unverified,鼠,2,3 6,豬,false,牛,false,0,3 6,3:龍 6:鷄,3:羊,3,0,0,0,false
+2025359,local_csv_mixed_source_unverified,羊,2,4 7,馬,false,猴,false,0,4,4:鼠,4:鷄,2,0,0,1,false
+2025360,local_csv_mixed_source_unverified,兔,3,1 4 5,虎,false,龍,false,0,1 4 5,4:狗 5:兔,1:鼠 4:兔 5:馬,5,2,0,0,false
+2025361,local_csv_mixed_source_unverified,龍,2,3 4,兔,false,蛇,false,0,3 4,3:羊 4:龍,3:龍 4:鷄,4,2,0,0,false
+2025362,local_csv_mixed_source_unverified,鼠,2,4 5,豬,false,牛,false,0,4 5,4:蛇 5:鼠,4:鼠 5:狗,4,2,0,0,false
+2025362,local_csv_mixed_source_unverified,羊,2,2 7,馬,false,猴,false,0,2,2:鷄,2:蛇,2,0,0,1,false
+2025363,local_csv_mixed_source_unverified,鷄,2,2 5,猴,false,狗,false,0,2 5,2:羊 5:虎,2:蛇 5:兔,4,0,0,0,false
+2025364,local_csv_mixed_source_unverified,豬,2,1 5,狗,false,鼠,false,0,1 5,5:羊,1:猴 5:虎,3,0,0,0,false
+2026002,local_csv_mixed_source_unverified,兔,2,4 5,虎,true,龍,false,1,4 5,4:虎 5:兔,4:兔 5:羊,4,2,1,0,false
+2026003,local_csv_mixed_source_unverified,鼠,2,1 5,豬,true,牛,true,2,1 5,5:兔,1:狗 5:牛,3,0,1,0,false
+2026004,local_csv_mixed_source_unverified,豬,2,2 3,狗,false,鼠,false,0,2 3,2:猴 3:豬,2:豬 3:羊,4,2,0,0,false
+2026005,local_csv_mixed_source_unverified,豬,2,2 7,狗,true,鼠,false,1,2,2:猴,2:狗,2,0,1,1,false
+2026007,local_csv_mixed_source_unverified,虎,2,1 2,牛,true,兔,true,2,1 2,2:虎,1:虎 2:鷄,3,2,0,0,false
+2026008,local_csv_mixed_source_unverified,牛,2,1 5,鼠,false,虎,false,0,1 5,5:豬,1:兔 5:鷄,3,0,0,0,false
+2026008,local_csv_mixed_source_unverified,鷄,2,6 7,猴,false,狗,false,0,6,6:牛,,1,0,0,1,false
+2026009,local_csv_mixed_source_unverified,鼠,2,2 3,豬,true,牛,true,2,2 3,2:牛 3:鼠,2:鼠 3:蛇,4,2,1,0,false
+2026010,local_csv_mixed_source_unverified,羊,2,1 5,馬,true,猴,false,1,1 5,5:蛇,1:龍 5:鼠,3,0,0,0,false
+2026012,local_csv_mixed_source_unverified,鷄,2,3 6,猴,false,狗,true,1,3 6,3:龍 6:牛,3:狗,3,0,1,0,false
+2026013,local_csv_mixed_source_unverified,蛇,2,5 7,龍,false,馬,false,0,5,5:兔,5:鼠,2,0,0,1,false
+2026014,local_csv_mixed_source_unverified,龍,2,1 7,兔,false,蛇,true,1,1,,1:蛇,1,0,1,1,false
+2026014,local_csv_mixed_source_unverified,豬,2,5 6,狗,true,鼠,false,1,5 6,5:狗 6:豬,5:豬,3,2,1,0,false
+2026015,local_csv_mixed_source_unverified,狗,2,2 4,鷄,true,豬,true,2,2 4,2:猴 4:鼠,2:鼠 4:兔,4,0,0,0,false
+2026016,local_csv_mixed_source_unverified,龍,2,4 6,兔,false,蛇,false,0,4 6,4:馬 6:虎,4:虎,3,0,0,0,false
+2026016,local_csv_mixed_source_unverified,馬,2,2 3,蛇,false,羊,false,0,2 3,2:猴 3:馬,2:馬 3:龍,4,2,0,0,false
+2026017,local_csv_mixed_source_unverified,狗,2,1 7,鷄,true,豬,true,2,1,,1:鼠,1,0,0,1,false
+2026018,local_csv_mixed_source_unverified,兔,2,6 7,虎,true,龍,false,1,6,6:蛇,,1,0,0,1,false
+2026018,local_csv_mixed_source_unverified,豬,2,3 4,狗,false,鼠,true,1,3 4,3:鼠 4:豬,3:豬 4:蛇,4,2,1,0,false
+2026019,local_csv_mixed_source_unverified,猴,2,2 7,羊,false,鷄,true,1,2,2:鼠,2:鷄,2,0,1,1,false
+2026019,local_csv_mixed_source_unverified,豬,2,4 5,狗,false,鼠,true,1,4 5,4:鷄 5:豬,4:豬 5:蛇,4,2,0,0,false
+2026020,local_csv_mixed_source_unverified,馬,2,6 7,蛇,true,羊,true,2,6,6:羊,,1,0,1,1,false
+2026020,local_csv_mixed_source_unverified,羊,2,4 5,馬,true,猴,false,1,4 5,4:龍 5:羊,4:羊 5:馬,4,2,1,0,false
+2026021,local_csv_mixed_source_unverified,鷄,2,2 3,猴,true,狗,false,1,2 3,2:羊 3:鷄,2:鷄 3:豬,4,2,0,0,false
+2026022,local_csv_mixed_source_unverified,鼠,2,6 7,豬,false,牛,false,0,6,6:猴,,1,0,0,1,false
+2026022,local_csv_mixed_source_unverified,狗,2,2 3,鷄,false,豬,false,0,2 3,2:兔 3:狗,2:狗 3:蛇,4,2,0,0,false
+2026023,local_csv_mixed_source_unverified,鼠,2,1 5,豬,true,牛,true,2,1 5,5:龍,1:牛 5:豬,3,0,2,0,false
+2026025,local_csv_mixed_source_unverified,猴,2,1 2,羊,false,鷄,true,1,1 2,2:猴,1:猴 2:牛,3,2,0,0,false
+2026026,local_csv_mixed_source_unverified,蛇,2,4 5,龍,false,馬,true,1,4 5,4:馬 5:蛇,4:蛇 5:鼠,4,2,1,0,false
+2026027,local_csv_mixed_source_unverified,猴,2,3 4,羊,true,鷄,true,2,3 4,3:虎 4:猴,3:猴 4:鼠,4,2,0,0,false
+2026028,local_csv_mixed_source_unverified,兔,2,4 7,虎,true,龍,false,1,4,4:虎,4:狗,2,0,1,1,false
+2026030,local_csv_mixed_source_unverified,羊,2,3 5,馬,false,猴,false,0,3 5,3:鼠 5:蛇,3:蛇 5:虎,4,0,0,0,false
+2026031,local_csv_mixed_source_unverified,龍,2,1 7,兔,false,蛇,true,1,1,,1:蛇,1,0,1,1,false
+2026031,local_csv_mixed_source_unverified,豬,2,3 4,狗,false,鼠,false,0,3 4,3:蛇 4:豬,3:豬 4:羊,4,2,0,0,false
+2026032,local_csv_mixed_source_unverified,羊,2,1 3,馬,false,猴,true,1,1 3,3:牛,1:牛 3:狗,3,0,0,0,false
+2026033,local_csv_mixed_source_unverified,猴,2,2 3,羊,true,鷄,true,2,2 3,2:龍 3:猴,2:猴 3:鷄,4,2,1,0,false
+2026034,local_csv_mixed_source_unverified,羊,2,3 6,馬,true,猴,false,1,3 6,3:鷄 6:鼠,3:馬,3,0,1,0,false
+2026035,local_csv_mixed_source_unverified,狗,2,1 3,鷄,false,豬,true,1,1 3,3:羊,1:羊 3:馬,3,0,0,0,false
+2026036,local_csv_mixed_source_unverified,兔,2,2 5,虎,false,龍,false,0,2 5,2:狗 5:狗,2:羊 5:馬,4,0,0,0,false
+2026036,local_csv_mixed_source_unverified,狗,2,1 4,鷄,false,豬,false,0,1 4,4:羊,1:兔 4:兔,3,0,0,0,false
+2026038,local_csv_mixed_source_unverified,鼠,2,1 7,豬,false,牛,false,0,1,,1:虎,1,0,0,1,false
+2026039,local_csv_mixed_source_unverified,狗,2,2 3,鷄,false,豬,true,1,2 3,2:豬 3:狗,2:狗 3:牛,4,2,1,0,false
+2026041,local_csv_mixed_source_unverified,狗,3,2 4 5,鷄,false,豬,false,0,2 4 5,2:龍 4:牛 5:狗,2:牛 4:狗 5:兔,6,2,0,0,false
+2026043,local_csv_mixed_source_unverified,鷄,2,1 5,猴,false,狗,false,0,1 5,5:虎,1:羊 5:兔,3,0,0,0,false
+2026045,local_csv_mixed_source_unverified,蛇,2,4 7,龍,true,馬,false,1,4,4:猴,4:鼠,2,0,0,1,false
+2026046,local_csv_mixed_source_unverified,兔,2,5 7,虎,false,龍,false,0,5,5:猴,5:馬,2,0,0,1,false
+2026047,local_csv_mixed_source_unverified,羊,3,2 3 6,馬,false,猴,true,1,2 3 6,2:虎 3:羊 6:猴,2:羊 3:鼠,5,2,1,0,false
+2026048,local_csv_mixed_source_unverified,豬,2,1 4,狗,false,鼠,false,0,1 4,4:虎,1:蛇 4:鷄,3,0,0,0,false
+2026049,local_csv_mixed_source_unverified,馬,2,4 7,蛇,false,羊,true,1,4,4:鷄,4:羊,2,0,1,1,false
+2026050,local_csv_mixed_source_unverified,馬,2,2 4,蛇,false,羊,false,0,2 4,2:鷄 4:牛,2:牛 4:狗,4,0,0,0,false
+2026051,local_csv_mixed_source_unverified,牛,2,2 4,鼠,false,虎,false,0,2 4,2:兔 4:豬,2:豬 4:蛇,4,0,0,0,false
+2026051,local_csv_mixed_source_unverified,蛇,2,5 6,龍,false,馬,true,1,5 6,5:牛 6:蛇,5:蛇,3,2,0,0,false
+2026052,local_csv_mixed_source_unverified,蛇,2,3 7,龍,true,馬,true,2,3,3:鷄,3:馬,2,0,1,1,false
+2026053,local_csv_mixed_source_unverified,虎,2,4 5,牛,true,兔,true,2,4 5,4:狗 5:虎,4:虎 5:牛,4,2,1,0,false
+2026054,local_csv_mixed_source_unverified,馬,2,1 5,蛇,false,羊,true,1,1 5,5:鼠,1:牛 5:豬,3,0,0,0,false
+2026055,local_csv_mixed_source_unverified,狗,2,4 6,鷄,false,豬,true,1,4 6,4:豬 6:龍,4:龍,3,0,1,0,false
+2026056,local_csv_mixed_source_unverified,狗,2,1 2,鷄,true,豬,false,1,1 2,2:狗,1:狗 2:牛,3,2,0,0,false
+2026058,local_csv_mixed_source_unverified,狗,2,4 5,鷄,false,豬,true,1,4 5,4:馬 5:狗,4:狗 5:兔,4,2,0,0,false
+2026059,local_csv_mixed_source_unverified,鼠,2,2 4,豬,false,牛,false,0,2 4,2:虎 4:羊,2:羊 4:兔,4,0,0,0,false
+2026059,local_csv_mixed_source_unverified,羊,2,3 6,馬,false,猴,false,0,3 6,3:鼠 6:兔,3:鼠,3,0,0,0,false
+2026060,local_csv_mixed_source_unverified,龍,2,2 5,兔,true,蛇,false,1,2 5,2:虎 5:鷄,2:兔 5:馬,4,0,1,0,false
+2026061,local_csv_mixed_source_unverified,虎,2,2 7,牛,false,兔,false,0,2,2:鷄,2:豬,2,0,0,1,false
+2026061,local_csv_mixed_source_unverified,馬,2,4 6,蛇,true,羊,false,1,4 6,4:豬 6:蛇,4:蛇,3,0,2,0,false
+2026062,local_csv_mixed_source_unverified,牛,2,3 6,鼠,false,虎,true,1,3 6,3:虎 6:猴,3:馬,3,0,1,0,false
+2026063,local_csv_mixed_source_unverified,蛇,2,2 4,龍,false,馬,true,1,2 4,2:羊 4:馬,2:馬 4:豬,4,0,2,0,false
+2026064,local_csv_mixed_source_unverified,豬,2,1 4,狗,false,鼠,false,0,1 4,4:兔,1:猴 4:鷄,3,0,0,0,false
+2026065,local_csv_mixed_source_unverified,虎,2,3 7,牛,false,兔,false,0,3,3:狗,3:蛇,2,0,0,1,false
+2026065,local_csv_mixed_source_unverified,蛇,2,1 4,龍,false,馬,false,0,1 4,4:虎,1:狗 4:狗,3,0,0,0,false
+2026065,local_csv_mixed_source_unverified,狗,2,2 5,鷄,false,豬,false,0,2 5,2:蛇 5:蛇,2:虎 5:羊,4,0,0,0,false
+2026066,local_csv_mixed_source_unverified,羊,2,1 3,馬,true,猴,false,1,1 3,3:豬,1:豬 3:豬,3,0,0,0,false
+2026066,local_csv_mixed_source_unverified,豬,2,2 4,狗,false,鼠,false,0,2 4,2:羊 4:羊,2:羊 4:蛇,4,0,0,0,false
+2026067,local_csv_mixed_source_unverified,牛,2,2 3,鼠,false,虎,true,1,2 3,2:龍 3:牛,2:牛 3:馬,4,2,0,0,false
+2026068,local_csv_mixed_source_unverified,蛇,3,2 4 5,龍,false,馬,true,1,2 4 5,2:馬 4:馬 5:蛇,2:馬 4:蛇 5:狗,6,2,3,0,false
+2026068,local_csv_mixed_source_unverified,馬,2,1 3,蛇,true,羊,false,1,1 3,3:蛇,1:蛇 3:蛇,3,0,3,0,false
+2026069,local_csv_mixed_source_unverified,羊,2,6 7,馬,false,猴,true,1,6,6:豬,,1,0,0,1,false
+2026069,local_csv_mixed_source_unverified,鷄,2,3 4,猴,true,狗,false,1,3 4,3:兔 4:鷄,3:鷄 4:豬,4,2,0,0,false
+2026070,local_csv_mixed_source_unverified,虎,2,2 5,牛,false,兔,false,0,2 5,2:猴 5:鷄,2:猴 5:鼠,4,0,0,0,false
+2026070,local_csv_mixed_source_unverified,猴,2,1 3,羊,false,鷄,true,1,1 3,3:虎,1:虎 3:鷄,3,0,1,0,false
+2026071,local_csv_mixed_source_unverified,虎,2,4 5,牛,true,兔,false,1,4 5,4:馬 5:虎,4:虎 5:豬,4,2,0,0,false
+2026071,local_csv_mixed_source_unverified,豬,2,1 6,狗,false,鼠,false,0,1 6,6:虎,1:牛,2,0,0,0,false
+2026072,local_csv_mixed_source_unverified,馬,2,3 5,蛇,false,羊,true,1,3 5,3:兔 5:牛,3:牛 5:豬,4,0,0,0,false
+2026074,local_csv_mixed_source_unverified,馬,2,3 4,蛇,false,羊,true,1,3 4,3:鼠 4:馬,3:馬 4:羊,4,2,1,0,false
+2026074,local_csv_mixed_source_unverified,羊,2,1 5,馬,true,猴,false,1,1 5,5:馬,1:鼠 5:豬,3,0,1,0,false
+2026076,local_csv_mixed_source_unverified,羊,2,1 3,馬,false,猴,false,0,1 3,3:鼠,1:鼠 3:鷄,3,0,0,0,false
+2026077,local_csv_mixed_source_unverified,馬,2,1 4,蛇,false,羊,false,0,1 4,4:鷄,1:豬 4:龍,3,0,0,0,false
+2026078,local_csv_mixed_source_unverified,鷄,2,3 7,猴,false,狗,true,1,3,3:虎,3:狗,2,0,1,1,false
+2026080,local_csv_mixed_source_unverified,牛,2,2 6,鼠,false,虎,true,1,2 6,2:狗 6:狗,2:虎,3,0,1,0,false
+2026080,local_csv_mixed_source_unverified,狗,2,1 5,鷄,false,豬,false,0,1 5,5:羊,1:牛 5:牛,3,0,0,0,false
+2026081,local_csv_mixed_source_unverified,虎,2,6 7,牛,false,兔,true,1,6,6:猴,,1,0,0,1,false
+2026082,local_csv_mixed_source_unverified,龍,2,1 7,兔,false,蛇,false,0,1,,1:狗,1,0,0,1,false
+2026082,local_csv_mixed_source_unverified,馬,2,4 6,蛇,false,羊,false,0,4 6,4:狗 6:虎,4:虎,3,0,0,0,false
+2026082,local_csv_mixed_source_unverified,狗,2,2 3,鷄,false,豬,false,0,2 3,2:龍 3:狗,2:狗 3:馬,4,2,0,0,false
+2026084,local_csv_mixed_source_unverified,鼠,2,1 6,豬,true,牛,false,1,1 6,6:豬,1:羊,2,0,1,0,false
+2026086,local_csv_mixed_source_unverified,蛇,2,3 5,龍,true,馬,false,1,3 5,3:羊 5:羊,3:羊 5:鷄,4,0,0,0,false
+2026086,local_csv_mixed_source_unverified,羊,3,2 4 7,馬,false,猴,false,0,2 4,2:龍 4:蛇,2:蛇 4:蛇,4,0,0,1,false
+2026087,local_csv_mixed_source_unverified,虎,2,1 4,牛,false,兔,false,0,1 4,4:狗,1:馬 4:猴,3,0,0,0,false
+2026087,local_csv_mixed_source_unverified,蛇,2,6 7,龍,false,馬,true,1,6,6:猴,,1,0,0,1,false
+2026088,local_csv_mixed_source_unverified,牛,2,3 6,鼠,false,虎,false,0,3 6,3:鷄 6:羊,3:鷄,3,0,0,0,false
+2026088,local_csv_mixed_source_unverified,鷄,2,2 4,猴,false,狗,false,0,2 4,2:兔 4:牛,2:牛 4:羊,4,0,0,0,false
+2026089,local_csv_mixed_source_unverified,鷄,2,3 6,猴,false,狗,true,1,3 6,3:豬 6:狗,3:虎,3,0,1,0,false
+2026090,local_csv_mixed_source_unverified,虎,2,2 4,牛,false,兔,false,0,2 4,2:羊 4:豬,2:豬 4:馬,4,0,0,0,false
+2026090,local_csv_mixed_source_unverified,羊,2,1 7,馬,true,猴,false,1,1,,1:虎,1,0,0,1,false
+2026090,local_csv_mixed_source_unverified,豬,2,3 6,狗,false,鼠,false,0,3 6,3:虎 6:馬,3:虎,3,0,0,0,false
+2026091,local_csv_mixed_source_unverified,虎,2,2 4,牛,true,兔,false,1,2 4,2:豬 4:豬,2:豬 4:牛,4,0,1,0,false
+2026091,local_csv_mixed_source_unverified,豬,2,1 3,狗,false,鼠,false,0,1 3,3:虎,1:虎 3:虎,3,0,0,0,false
+2026092,local_csv_mixed_source_unverified,牛,2,2 7,鼠,true,虎,false,1,2,2:鷄,2:馬,2,0,0,1,false
+2026093,local_csv_mixed_source_unverified,兔,2,6 7,虎,false,龍,false,0,6,6:羊,,1,0,0,1,false
+2026094,local_csv_mixed_source_unverified,兔,3,1 3 4,虎,true,龍,false,1,1 3 4,3:馬 4:兔,1:馬 3:兔 4:鼠,5,2,0,0,false
+2026095,local_csv_mixed_source_unverified,龍,2,1 2,兔,false,蛇,true,1,1 2,2:龍,1:龍 2:馬,3,2,0,0,false
+2026096,local_csv_mixed_source_unverified,馬,2,2 5,蛇,true,羊,false,1,2 5,2:猴 5:虎,2:蛇 5:龍,4,0,1,0,false
+2026097,local_csv_mixed_source_unverified,豬,2,2 3,狗,false,鼠,false,0,2 3,2:兔 3:豬,2:豬 3:蛇,4,2,0,0,false
+2026098,local_csv_mixed_source_unverified,豬,2,2 5,狗,false,鼠,false,0,2 5,2:羊 5:蛇,2:龍 5:馬,4,0,0,0,false
+2026099,local_csv_mixed_source_unverified,鷄,2,1 3,猴,false,狗,false,0,1 3,3:豬,1:豬 3:牛,3,0,0,0,false
+2026100,local_csv_mixed_source_unverified,羊,2,1 6,馬,false,猴,false,0,1 6,6:龍,1:狗,2,0,0,0,false
+2026100,local_csv_mixed_source_unverified,狗,2,2 7,鷄,false,豬,true,1,2,2:羊,2:兔,2,0,0,1,false
+2026101,local_csv_mixed_source_unverified,鷄,2,1 4,猴,false,狗,false,0,1 4,4:蛇,1:豬 4:豬,3,0,0,0,false
+2026101,local_csv_mixed_source_unverified,豬,2,2 5,狗,false,鼠,false,0,2 5,2:鷄 5:鷄,2:蛇 5:羊,4,0,0,0,false
+2026102,local_csv_mixed_source_unverified,龍,2,2 5,兔,false,蛇,false,0,2 5,2:猴 5:鷄,2:豬 5:羊,4,0,0,0,false
+2026102,local_csv_mixed_source_unverified,豬,2,3 7,狗,false,鼠,false,0,3,3:龍,3:鷄,2,0,0,1,false
+2026103,local_csv_mixed_source_unverified,牛,2,4 7,鼠,false,虎,false,0,4,4:馬,4:龍,2,0,0,1,false
+2026103,local_csv_mixed_source_unverified,龍,2,2 5,兔,true,蛇,false,1,2 5,2:鷄 5:牛,2:馬 5:兔,4,0,1,0,false
+2026104,local_csv_mixed_source_unverified,龍,2,3 5,兔,false,蛇,false,0,3 5,3:狗 5:馬,3:馬 5:羊,4,0,0,0,false
+2026104,local_csv_mixed_source_unverified,馬,2,4 7,蛇,false,羊,true,1,4,4:龍,4:龍,2,0,0,1,false
+2026105,local_csv_mixed_source_unverified,豬,2,1 2,狗,false,鼠,true,1,1 2,2:豬,1:豬 2:虎,3,2,0,0,false
+2026106,local_csv_mixed_source_unverified,鷄,2,5 7,猴,true,狗,false,1,5,5:猴,5:兔,2,0,1,1,false
+2026107,local_csv_mixed_source_unverified,鷄,2,2 5,猴,true,狗,false,1,2 5,2:猴 5:鼠,2:虎 5:牛,4,0,1,0,false
+2026108,local_csv_mixed_source_unverified,牛,2,1 2,鼠,false,虎,false,0,1 2,2:牛,1:牛 2:蛇,3,2,0,0,false
+2026108,local_csv_mixed_source_unverified,蛇,2,3 4,龍,false,馬,false,0,3 4,3:牛 4:蛇,3:蛇 4:羊,4,2,0,0,false
+2026109,local_csv_mixed_source_unverified,鼠,3,2 3 5,豬,true,牛,false,1,2 3 5,2:蛇 3:鼠 5:羊,2:鼠 3:羊 5:豬,6,2,1,0,false
+2026110,local_csv_mixed_source_unverified,鼠,2,3 6,豬,false,牛,true,1,3 6,3:龍 6:狗,3:虎,3,0,0,0,false
+2026111,local_csv_mixed_source_unverified,狗,2,3 6,鷄,false,豬,false,0,3 6,3:猴 6:蛇,3:虎,3,0,0,0,false
+2026112,local_csv_mixed_source_unverified,鼠,2,2 4,豬,true,牛,true,2,2 4,2:龍 4:牛,2:牛 4:豬,4,0,3,0,false
+2026114,local_csv_mixed_source_unverified,馬,2,4 6,蛇,false,羊,true,1,4 6,4:鷄 6:羊,4:羊,3,0,2,0,false
+2026115,local_csv_mixed_source_unverified,兔,2,2 7,虎,true,龍,false,1,2,2:狗,2:馬,2,0,0,1,false
+2026116,local_csv_mixed_source_unverified,鷄,3,2 4 7,猴,false,狗,true,1,2 4,2:龍 4:兔,2:兔 4:羊,4,0,0,1,false
+2026117,local_csv_mixed_source_unverified,鼠,2,5 6,豬,false,牛,false,0,5 6,5:狗 6:鼠,5:鼠,3,2,0,0,false
+2026117,local_csv_mixed_source_unverified,狗,2,1 4,鷄,true,豬,false,1,1 4,4:鷄,1:蛇 4:鼠,3,0,1,0,false
+2026118,local_csv_mixed_source_unverified,馬,2,2 5,蛇,true,羊,false,1,2 5,2:蛇 5:鷄,2:鷄 5:兔,4,0,1,0,false
+2026118,local_csv_mixed_source_unverified,鷄,2,3 4,猴,false,狗,false,0,3 4,3:馬 4:鷄,3:鷄 4:馬,4,2,0,0,false
+2026119,local_csv_mixed_source_unverified,牛,2,2 5,鼠,false,虎,false,0,2 5,2:蛇 5:鷄,2:豬 5:兔,4,0,0,0,false
+2026120,local_csv_mixed_source_unverified,牛,2,1 7,鼠,true,虎,false,1,1,,1:羊,1,0,0,1,false
+2026120,local_csv_mixed_source_unverified,羊,2,2 5,馬,false,猴,true,1,2 5,2:牛 5:猴,2:鼠 5:豬,4,0,1,0,false
+2026121,local_csv_mixed_source_unverified,狗,2,1 2,鷄,false,豬,true,1,1 2,2:狗,1:狗 2:猴,3,2,0,0,false
+2026121,local_csv_mixed_source_unverified,豬,2,6 7,狗,true,鼠,false,1,6,6:牛,,1,0,0,1,false
+2026122,local_csv_mixed_source_unverified,馬,2,5 7,蛇,false,羊,false,0,5,5:鷄,5:狗,2,0,0,1,false
+2026124,local_csv_mixed_source_unverified,虎,2,2 4,牛,false,兔,false,0,2 4,2:鷄 4:鷄,2:鷄 4:羊,4,0,0,0,false
+2026124,local_csv_mixed_source_unverified,鷄,3,1 3 6,猴,false,狗,false,0,1 3 6,3:虎 6:羊,1:虎 3:虎,4,0,0,0,false
+2026125,local_csv_mixed_source_unverified,鼠,3,2 3 7,豬,false,牛,true,1,2 3,2:兔 3:鼠,2:鼠 3:牛,4,2,1,1,false
+2026126,local_csv_mixed_source_unverified,龍,2,1 4,兔,false,蛇,false,0,1 4,4:虎,1:狗 4:馬,3,0,0,0,false
+2026126,local_csv_mixed_source_unverified,馬,2,5 7,蛇,false,羊,false,0,5,5:龍,5:鷄,2,0,0,1,false
+2026127,local_csv_mixed_source_unverified,龍,2,3 4,兔,false,蛇,true,1,3 4,3:豬 4:龍,3:龍 4:鼠,4,2,0,0,false
+2026128,local_csv_mixed_source_unverified,馬,2,1 7,蛇,true,羊,false,1,1,,1:鷄,1,0,0,1,false
+2026129,local_csv_mixed_source_unverified,虎,2,5 7,牛,false,兔,true,1,5,5:狗,5:馬,2,0,0,1,false
+2026130,local_csv_mixed_source_unverified,虎,3,1 5 7,牛,false,兔,false,0,1 5,5:猴,1:蛇 5:馬,3,0,0,1,false
+2026131,local_csv_mixed_source_unverified,馬,2,5 6,蛇,false,羊,true,1,5 6,5:豬 6:馬,5:馬,3,2,0,0,false
+2026132,local_csv_mixed_source_unverified,猴,2,2 6,羊,true,鷄,false,1,2 6,2:羊 6:龍,2:豬,3,0,1,0,false
+2026132,local_csv_mixed_source_unverified,豬,2,3 4,狗,false,鼠,false,0,3 4,3:猴 4:豬,3:豬 4:龍,4,2,0,0,false
+2026133,local_csv_mixed_source_unverified,蛇,3,1 2 5,龍,false,馬,true,1,1 2 5,2:蛇 5:馬,1:蛇 2:猴 5:豬,5,2,1,0,false
+2026134,local_csv_mixed_source_unverified,馬,2,6 7,蛇,false,羊,true,1,6,6:鷄,,1,0,0,1,false
+2026134,local_csv_mixed_source_unverified,鷄,2,2 5,猴,false,狗,false,0,2 5,2:羊 5:豬,2:兔 5:馬,4,0,0,0,false
+2026135,local_csv_mixed_source_unverified,牛,2,5 7,鼠,false,虎,false,0,5,5:豬,5:猴,2,0,0,1,false
+2026135,local_csv_mixed_source_unverified,猴,2,2 6,羊,false,鷄,false,0,2 6,2:豬 6:牛,2:狗,3,0,0,0,false
+2026135,local_csv_mixed_source_unverified,豬,2,1 4,狗,true,鼠,false,1,1 4,4:狗,1:猴 4:牛,3,0,1,0,false
+2026136,local_csv_mixed_source_unverified,羊,3,3 6 7,馬,true,猴,false,1,3 6,3:蛇 6:龍,3:虎,3,0,0,1,false
+2026137,local_csv_mixed_source_unverified,鼠,2,5 6,豬,true,牛,false,1,5 6,5:虎 6:鼠,5:鼠,3,2,0,0,false
+2026137,local_csv_mixed_source_unverified,豬,2,2 3,狗,false,鼠,true,1,2 3,2:羊 3:豬,2:豬 3:虎,4,2,0,0,false
+2026138,local_csv_mixed_source_unverified,鷄,2,2 6,猴,false,狗,false,0,2 6,2:蛇 6:豬,2:牛,3,0,0,0,false
+2026139,local_csv_mixed_source_unverified,羊,3,3 5 7,馬,true,猴,false,1,3 5,3:狗 5:馬,3:馬 5:牛,4,0,2,1,false
+2026140,local_csv_mixed_source_unverified,兔,2,4 7,虎,false,龍,false,0,4,4:牛,4:鷄,2,0,0,1,false
+2026140,local_csv_mixed_source_unverified,鷄,3,2 5 6,猴,false,狗,false,0,2 5 6,2:馬 5:兔 6:鷄,2:牛 5:鷄,5,2,0,0,false
+2026141,local_csv_mixed_source_unverified,豬,2,2 6,狗,true,鼠,true,2,2 6,2:鼠 6:鷄,2:虎,3,0,1,0,false
+2026142,local_csv_mixed_source_unverified,猴,2,6 7,羊,false,鷄,false,0,6,6:牛,,1,0,0,1,false
+2026142,local_csv_mixed_source_unverified,狗,2,1 4,鷄,false,豬,false,0,1 4,4:蛇,1:龍 4:牛,3,0,0,0,false
+2026143,local_csv_mixed_source_unverified,蛇,2,2 5,龍,false,馬,true,1,2 5,2:馬 5:豬,2:牛 5:狗,4,0,1,0,false
+2026143,local_csv_mixed_source_unverified,豬,2,4 7,狗,true,鼠,false,1,4,4:牛,4:蛇,2,0,0,1,false
+2026144,local_csv_mixed_source_unverified,鼠,2,2 7,豬,false,牛,false,0,2,2:猴,2:虎,2,0,0,1,false
+2026145,local_csv_mixed_source_unverified,馬,2,3 5,蛇,false,羊,true,1,3 5,3:鼠 5:豬,3:豬 5:牛,4,0,0,0,false
+2026146,local_csv_mixed_source_unverified,牛,2,2 7,鼠,true,虎,true,2,2,2:猴,2:豬,2,0,0,1,false
+2026147,local_csv_mixed_source_unverified,牛,2,3 4,鼠,true,虎,true,2,3 4,3:兔 4:牛,3:牛 4:鼠,4,2,1,0,false
+2026148,local_csv_mixed_source_unverified,兔,2,1 5,虎,false,龍,true,1,1 5,5:猴,1:羊 5:龍,3,0,1,0,false
+2026148,local_csv_mixed_source_unverified,羊,2,2 7,馬,false,猴,true,1,2,2:兔,2:鼠,2,0,0,1,false
+2026149,local_csv_mixed_source_unverified,兔,2,1 5,虎,false,龍,true,1,1 5,5:狗,1:牛 5:豬,3,0,0,0,false
+2026149,local_csv_mixed_source_unverified,豬,2,3 6,狗,true,鼠,false,1,3 6,3:牛 6:兔,3:狗,3,0,1,0,false
+2026151,local_csv_mixed_source_unverified,虎,2,3 6,牛,true,兔,false,1,3 6,3:龍 6:豬,3:牛,3,0,1,0,false
+2026151,local_csv_mixed_source_unverified,龍,2,1 2,兔,false,蛇,false,0,1 2,2:龍,1:龍 2:虎,3,2,0,0,false
+2026153,local_csv_mixed_source_unverified,兔,2,4 6,虎,true,龍,false,1,4 6,4:狗 6:牛,4:牛,3,0,0,0,false
+2026154,local_csv_mixed_source_unverified,鷄,2,1 6,猴,true,狗,false,1,1 6,6:猴,1:兔,2,0,1,0,false
+2026155,local_csv_mixed_source_unverified,馬,2,2 4,蛇,false,羊,false,0,2 4,2:狗 4:鷄,2:鷄 4:兔,4,0,0,0,false
+2026156,local_csv_mixed_source_unverified,馬,2,5 7,蛇,false,羊,true,1,5,5:龍,5:羊,2,0,1,1,false
+2026157,local_csv_mixed_source_unverified,鼠,2,1 4,豬,false,牛,false,0,1 4,4:猴,1:馬 4:虎,3,0,0,0,false
+2026158,local_csv_mixed_source_unverified,羊,2,2 5,馬,true,猴,true,2,2 5,2:鼠 5:馬,2:龍 5:猴,4,0,2,0,false
+2026159,local_csv_mixed_source_unverified,兔,2,2 3,虎,true,龍,true,2,2 3,2:羊 3:兔,2:兔 3:虎,4,2,1,0,false
+2026160,local_csv_mixed_source_unverified,蛇,2,3 7,龍,false,馬,true,1,3,3:兔,3:馬,2,0,1,1,false
+2026161,local_csv_mixed_source_unverified,鷄,2,5 6,猴,false,狗,false,0,5 6,5:鼠 6:鷄,5:鷄,3,2,0,0,false
+2026164,local_csv_mixed_source_unverified,蛇,2,3 6,龍,true,馬,false,1,3 6,3:兔 6:龍,3:羊,3,0,1,0,false
+2026165,local_csv_mixed_source_unverified,馬,2,4 6,蛇,true,羊,false,1,4 6,4:狗 6:蛇,4:蛇,3,0,2,0,false
+2026165,local_csv_mixed_source_unverified,猴,2,1 2,羊,false,鷄,false,0,1 2,2:猴,1:猴 2:狗,3,2,0,0,false
+2026166,local_csv_mixed_source_unverified,兔,2,4 6,虎,false,龍,true,1,4 6,4:馬 6:狗,4:狗,3,0,0,0,false
+2026167,local_csv_mixed_source_unverified,鼠,2,5 7,豬,false,牛,false,0,5,5:龍,5:猴,2,0,0,1,false
+2026167,local_csv_mixed_source_unverified,龍,2,2 4,兔,true,蛇,false,1,2 4,2:猴 4:兔,2:兔 4:鼠,4,0,2,0,false
+2026167,local_csv_mixed_source_unverified,猴,2,1 6,羊,false,鷄,false,0,1 6,6:鼠,1:龍,2,0,0,0,false
+2026168,local_csv_mixed_source_unverified,龍,2,1 7,兔,true,蛇,false,1,1,,1:猴,1,0,0,1,false
+2026169,local_csv_mixed_source_unverified,豬,2,1 4,狗,false,鼠,false,0,1 4,4:牛,1:馬 4:兔,3,0,0,0,false
+2026170,local_csv_mixed_source_unverified,龍,2,1 7,兔,false,蛇,true,1,1,,1:鷄,1,0,0,1,false
+2026170,local_csv_mixed_source_unverified,鷄,2,2 6,猴,false,狗,false,0,2 6,2:龍 6:豬,2:牛,3,0,0,0,false
+2026171,local_csv_mixed_source_unverified,兔,2,3 7,虎,false,龍,false,0,3,3:蛇,3:鼠,2,0,0,1,false
+2026172,local_csv_mixed_source_unverified,豬,2,6 7,狗,true,鼠,false,1,6,6:狗,,1,0,1,1,false
+2026173,local_csv_mixed_source_unverified,兔,2,3 4,虎,false,龍,true,1,3 4,3:牛 4:兔,3:兔 4:馬,4,2,0,0,false
+2026175,local_csv_mixed_source_unverified,鼠,2,1 2,豬,false,牛,true,1,1 2,2:鼠,1:鼠 2:牛,3,2,1,0,false
+2026176,local_csv_mixed_source_unverified,蛇,2,3 5,龍,true,馬,false,1,3 5,3:鼠 5:羊,3:羊 5:龍,4,0,1,0,false
+2026177,local_csv_mixed_source_unverified,蛇,2,5 7,龍,false,馬,true,1,5,5:馬,5:豬,2,0,1,1,false
+2026178,local_csv_mixed_source_unverified,鷄,2,2 3,猴,false,狗,false,0,2 3,2:蛇 3:鷄,2:鷄 3:豬,4,2,0,0,false
+2026180,local_csv_mixed_source_unverified,馬,2,3 5,蛇,true,羊,false,1,3 5,3:鷄 5:牛,3:牛 5:鼠,4,0,0,0,false
+2026181,local_csv_mixed_source_unverified,虎,2,1 2,牛,true,兔,false,1,1 2,2:虎,1:虎 2:牛,3,2,1,0,false
+2026182,local_csv_mixed_source_unverified,龍,2,1 6,兔,false,蛇,false,0,1 6,6:羊,1:猴,2,0,0,0,false
+2026182,local_csv_mixed_source_unverified,狗,2,3 4,鷄,false,豬,false,0,3 4,3:猴 4:狗,3:狗 4:羊,4,2,0,0,false
+2026184,local_csv_mixed_source_unverified,馬,2,5 7,蛇,false,羊,true,1,5,5:羊,5:豬,2,0,1,1,false
+2026184,local_csv_mixed_source_unverified,羊,2,2 4,馬,true,猴,true,2,2 4,2:豬 4:猴,2:猴 4:馬,4,0,3,0,false
+2026184,local_csv_mixed_source_unverified,豬,2,1 6,狗,false,鼠,false,0,1 6,6:馬,1:羊,2,0,0,0,false
+2026185,local_csv_mixed_source_unverified,牛,2,1 6,鼠,false,虎,true,1,1 6,6:羊,1:猴,2,0,0,0,false
+2026185,local_csv_mixed_source_unverified,羊,2,5 7,馬,false,猴,true,1,5,5:虎,5:牛,2,0,0,1,false
+2026186,local_csv_mixed_source_unverified,虎,3,1 2 5,牛,false,兔,false,0,1 2 5,2:虎 5:馬,1:虎 2:鷄 5:蛇,5,2,0,0,false
+2026187,local_csv_mixed_source_unverified,羊,2,2 3,馬,true,猴,true,2,2 3,2:猴 3:羊,2:羊 3:蛇,4,2,1,0,false
+2026188,local_csv_mixed_source_unverified,蛇,2,1 5,龍,false,馬,true,1,1 5,5:鷄,1:虎 5:馬,3,0,1,0,false
+2026191,local_csv_mixed_source_unverified,鼠,2,1 2,豬,false,牛,false,0,1 2,2:鼠,1:鼠 2:龍,3,2,0,0,false
+2026192,local_csv_mixed_source_unverified,馬,3,5 6 7,蛇,false,羊,false,0,5 6,5:豬 6:馬,5:馬,3,2,0,1,false
+2026193,local_csv_mixed_source_unverified,馬,2,2 3,蛇,true,羊,false,1,2 3,2:蛇 3:馬,2:馬 3:猴,4,2,1,0,false
+2026193,local_csv_mixed_source_unverified,狗,2,5 7,鷄,false,豬,false,0,5,5:猴,5:虎,2,0,0,1,false
+2026194,local_csv_mixed_source_unverified,鷄,2,3 6,猴,false,狗,true,1,3 6,3:狗 6:兔,3:龍,3,0,1,0,false
+2026196,local_csv_mixed_source_unverified,龍,2,1 7,兔,false,蛇,false,0,1,,1:馬,1,0,0,1,false
+2026197,local_csv_mixed_source_unverified,兔,2,1 6,虎,false,龍,false,0,1 6,6:豬,1:鼠,2,0,0,0,false
+2026197,local_csv_mixed_source_unverified,豬,2,5 7,狗,false,鼠,true,1,5,5:羊,5:兔,2,0,0,1,false
+2026198,local_csv_mixed_source_unverified,羊,3,1 5 6,馬,false,猴,true,1,1 5 6,5:狗 6:羊,1:猴 5:羊,4,2,1,0,false
+2026198,local_csv_mixed_source_unverified,狗,2,3 4,鷄,false,豬,false,0,3 4,3:猴 4:狗,3:狗 4:羊,4,2,0,0,false
+2026199,local_csv_mixed_source_unverified,虎,2,1 5,牛,true,兔,false,1,1 5,5:狗,1:馬 5:蛇,3,0,0,0,false
+2026200,local_csv_mixed_source_unverified,虎,2,3 6,牛,false,兔,false,0,3 6,3:鷄 6:猴,3:豬,3,0,0,0,false
+2026201,local_csv_mixed_source_unverified,鼠,2,3 5,豬,true,牛,false,1,3 5,3:兔 5:蛇,3:蛇 5:馬,4,0,0,0,false
+2026202,local_csv_mixed_source_unverified,馬,2,3 5,蛇,false,羊,false,0,3 5,3:龍 5:猴,3:猴 5:狗,4,0,0,0,false
+2026202,local_csv_mixed_source_unverified,狗,2,1 6,鷄,false,豬,false,0,1 6,6:馬,1:龍,2,0,0,0,false
+2026203,local_csv_mixed_source_unverified,馬,2,6 7,蛇,false,羊,true,1,6,6:豬,,1,0,0,1,false
+2026204,local_csv_mixed_source_unverified,虎,2,3 7,牛,false,兔,false,0,3,3:羊,3:蛇,2,0,0,1,false
+2026205,local_csv_mixed_source_unverified,龍,2,3 7,兔,true,蛇,false,1,3,3:虎,3:羊,2,0,0,1,false
+2026206,local_csv_mixed_source_unverified,馬,2,2 3,蛇,false,羊,false,0,2 3,2:狗 3:馬,2:馬 3:龍,4,2,0,0,false
+2026206,local_csv_mixed_source_unverified,猴,2,6 7,羊,false,鷄,false,0,6,6:兔,,1,0,0,1,false
+2026208,local_csv_mixed_source_unverified,鼠,2,1 7,豬,false,牛,false,0,1,,1:羊,1,0,0,1,false
+2026208,local_csv_mixed_source_unverified,兔,2,3 6,虎,false,龍,false,0,3 6,3:羊 6:猴,3:猴,3,0,0,0,false
+2026208,local_csv_mixed_source_unverified,猴,2,4 5,羊,true,鷄,false,1,4 5,4:兔 5:猴,4:猴 5:兔,4,2,0,0,false
+2026209,local_csv_mixed_source_unverified,豬,2,1 7,狗,true,鼠,false,1,1,,1:虎,1,0,0,1,false
+2026210,local_csv_mixed_source_unverified,馬,2,2 7,蛇,false,羊,true,1,2,2:兔,2:龍,2,0,0,1,false
+2026211,local_csv_mixed_source_unverified,馬,3,1 4 7,蛇,true,羊,true,2,1 4,4:龍,1:羊 4:蛇,3,0,2,1,false
+2026212,local_csv_mixed_source_unverified,鼠,2,1 5,豬,true,牛,true,2,1 5,5:龍,1:豬 5:龍,3,0,1,0,false
+2026212,local_csv_mixed_source_unverified,龍,2,4 6,兔,true,蛇,false,1,4 6,4:兔 6:鼠,4:鼠,3,0,1,0,false
+2026214,local_csv_mixed_source_unverified,鼠,2,5 6,豬,false,牛,true,1,5 6,5:蛇 6:鼠,5:鼠,3,2,0,0,false
+2026215,local_csv_mixed_source_unverified,蛇,2,2 7,龍,false,馬,true,1,2,2:鼠,2:牛,2,0,0,1,false
+2026215,local_csv_mixed_source_unverified,馬,2,4 5,蛇,true,羊,false,1,4 5,4:牛 5:馬,4:馬 5:猴,4,2,0,0,false
+2026216,local_csv_mixed_source_unverified,豬,2,3 4,狗,true,鼠,false,1,3 4,3:虎 4:豬,3:豬 4:羊,4,2,0,0,false
+2026217,local_csv_mixed_source_unverified,牛,2,4 5,鼠,true,虎,false,1,4 5,4:猴 5:牛,4:牛 5:鼠,4,2,1,0,false
+2026218,local_csv_mixed_source_unverified,蛇,2,1 4,龍,false,馬,true,1,1 4,4:猴,1:馬 4:鷄,3,0,1,0,false
+2026218,local_csv_mixed_source_unverified,猴,2,3 6,羊,false,鷄,true,1,3 6,3:馬 6:鷄,3:蛇,3,0,1,0,false
+2026219,local_csv_mixed_source_unverified,鼠,3,1 3 7,豬,true,牛,false,1,1 3,3:虎,1:虎 3:豬,3,0,1,1,false
+2026219,local_csv_mixed_source_unverified,虎,2,2 5,牛,false,兔,false,0,2 5,2:鼠 5:豬,2:鼠 5:鷄,4,0,0,0,false
+2026220,local_csv_mixed_source_unverified,龍,2,1 2,兔,true,蛇,true,2,1 2,2:龍,1:龍 2:兔,3,2,1,0,false
+2026220,local_csv_mixed_source_unverified,羊,2,4 7,馬,true,猴,false,1,4,4:兔,4:蛇,2,0,0,1,false
+2026221,local_csv_mixed_source_unverified,羊,2,1 4,馬,true,猴,false,1,1 4,4:牛,1:蛇 4:鷄,3,0,0,0,false
+2026222,local_csv_mixed_source_unverified,蛇,3,2 6 7,龍,true,馬,true,2,2 6,2:馬 6:牛,2:猴,3,0,1,1,false
+2026224,local_csv_mixed_source_unverified,馬,2,1 4,蛇,false,羊,true,1,1 4,4:豬,1:鼠 4:牛,3,0,0,0,false
+2026225,local_csv_mixed_source_unverified,鼠,2,1 5,豬,false,牛,false,0,1 5,5:鷄,1:鷄 5:蛇,3,0,0,0,false
+2026225,local_csv_mixed_source_unverified,鷄,2,2 4,猴,false,狗,false,0,2 4,2:鼠 4:龍,2:龍 4:鼠,4,0,0,0,false
+2026226,local_csv_mixed_source_unverified,虎,2,3 7,牛,false,兔,true,1,3,3:猴,3:蛇,2,0,0,1,false
+2026227,local_csv_mixed_source_unverified,鼠,2,4 6,豬,false,牛,false,0,4 6,4:虎 6:馬,4:馬,3,0,0,0,false
+2026228,local_csv_mixed_source_unverified,牛,2,4 6,鼠,false,虎,true,1,4 6,4:豬 6:虎,4:虎,3,0,2,0,false
+2026228,local_csv_mixed_source_unverified,蛇,2,1 2,龍,false,馬,false,0,1 2,2:蛇,1:蛇 2:豬,3,2,0,0,false
+2026230,local_csv_mixed_source_unverified,兔,2,1 7,虎,false,龍,false,0,1,,1:蛇,1,0,0,1,false
+2026230,local_csv_mixed_source_unverified,蛇,2,2 4,龍,false,馬,true,1,2 4,2:兔 4:猴,2:猴 4:馬,4,0,1,0,false
+2026231,local_csv_mixed_source_unverified,猴,2,3 4,羊,false,鷄,true,1,3 4,3:鷄 4:猴,3:猴 4:豬,4,2,1,0,false
+2026231,local_csv_mixed_source_unverified,豬,2,5 7,狗,false,鼠,false,0,5,5:猴,5:馬,2,0,0,1,false
+2026232,local_csv_mixed_source_unverified,虎,2,1 3,牛,true,兔,true,2,1 3,3:鷄,1:鷄 3:兔,3,0,1,0,false
+2026232,local_csv_mixed_source_unverified,鷄,2,2 5,猴,false,狗,false,0,2 5,2:虎 5:兔,2:虎 5:豬,4,0,0,0,false
+2026233,local_csv_mixed_source_unverified,虎,2,2 3,牛,true,兔,true,2,2 3,2:牛 3:虎,2:虎 3:馬,4,2,1,0,false
+2026234,local_csv_mixed_source_unverified,鼠,2,4 5,豬,false,牛,true,1,4 5,4:馬 5:鼠,4:鼠 5:虎,4,2,0,0,false
+2026234,local_csv_mixed_source_unverified,馬,2,1 3,蛇,false,羊,false,0,1 3,3:牛,1:牛 3:鼠,3,0,0,0,false
+2026235,local_csv_mixed_source_unverified,豬,2,5 7,狗,true,鼠,false,1,5,5:虎,5:狗,2,0,1,1,false
+2026236,local_csv_mixed_source_unverified,蛇,2,1 5,龍,false,馬,false,0,1 5,5:狗,1:猴 5:虎,3,0,0,0,false
+2026236,local_csv_mixed_source_unverified,猴,2,2 7,羊,false,鷄,false,0,2,2:蛇,2:牛,2,0,0,1,false
+2026237,local_csv_mixed_source_unverified,羊,2,2 7,馬,true,猴,true,2,2,2:猴,2:蛇,2,0,1,1,false
+2026238,local_csv_mixed_source_unverified,猴,2,1 3,羊,false,鷄,false,0,1 3,3:豬,1:豬 3:兔,3,0,0,0,false
+2026239,local_csv_mixed_source_unverified,鼠,2,2 6,豬,false,牛,false,0,2 6,2:猴 6:鷄,2:鷄,3,0,0,0,false
+2026239,local_csv_mixed_source_unverified,虎,2,4 7,牛,false,兔,false,0,4,4:鷄,4:鷄,2,0,0,1,false
+2026239,local_csv_mixed_source_unverified,鷄,2,3 5,猴,true,狗,false,1,3 5,3:鼠 5:虎,3:虎 5:鼠,4,0,0,0,false
+2026240,local_csv_mixed_source_unverified,蛇,2,1 4,龍,true,馬,true,2,1 4,4:鷄,1:鷄 4:兔,3,0,0,0,false
+2026240,local_csv_mixed_source_unverified,鷄,2,2 3,猴,false,狗,false,0,2 3,2:蛇 3:鷄,2:鷄 3:蛇,4,2,0,0,false
+2026241,local_csv_mixed_source_unverified,虎,2,1 6,牛,true,兔,false,1,1 6,6:牛,1:狗,2,0,1,0,false
+2026241,local_csv_mixed_source_unverified,狗,2,2 4,鷄,false,豬,false,0,2 4,2:虎 4:龍,2:龍 4:牛,4,0,0,0,false
+2026243,local_csv_mixed_source_unverified,羊,2,3 6,馬,false,猴,false,0,3 6,3:虎 6:狗,3:鷄,3,0,0,0,false
+2026243,local_csv_mixed_source_unverified,狗,2,5 7,鷄,true,豬,false,1,5,5:鷄,5:羊,2,0,1,1,false
+2026244,local_csv_mixed_source_unverified,狗,2,1 5,鷄,true,豬,false,1,1 5,5:虎,1:蛇 5:兔,3,0,0,0,false
+2026245,local_csv_mixed_source_unverified,蛇,3,3 4 6,龍,false,馬,true,1,3 4 6,3:猴 4:蛇 6:馬,3:蛇 4:馬,5,2,2,0,false
+2026246,local_csv_mixed_source_unverified,鷄,2,1 4,猴,false,狗,false,0,1 4,4:鼠,1:羊 4:豬,3,0,0,0,false
+2026247,local_csv_mixed_source_unverified,兔,2,6 7,虎,true,龍,true,2,6,6:鷄,,1,0,0,1,false
+2026248,local_csv_mixed_source_unverified,龍,2,4 6,兔,false,蛇,true,1,4 6,4:馬 6:蛇,4:蛇,3,0,2,0,false
+2026248,local_csv_mixed_source_unverified,蛇,2,2 5,龍,true,馬,true,2,2 5,2:鼠 5:龍,2:馬 5:龍,4,0,3,0,false
+2026249,local_csv_mixed_source_unverified,虎,2,1 6,牛,false,兔,false,0,1 6,6:蛇,1:鷄,2,0,0,0,false
+2026251,local_csv_mixed_source_unverified,牛,2,2 7,鼠,false,虎,false,0,2,2:狗,2:猴,2,0,0,1,false
+2026251,local_csv_mixed_source_unverified,狗,2,1 6,鷄,false,豬,true,1,1 6,6:豬,1:牛,2,0,1,0,false
+2026253,local_csv_mixed_source_unverified,兔,2,4 7,虎,true,龍,true,2,4,4:龍,4:馬,2,0,1,1,false
+2026253,local_csv_mixed_source_unverified,馬,2,5 6,蛇,false,羊,false,0,5 6,5:兔 6:馬,5:馬,3,2,0,0,false
+2026254,local_csv_mixed_source_unverified,蛇,2,1 7,龍,false,馬,false,0,1,,1:豬,1,0,0,1,false
+2026255,local_csv_mixed_source_unverified,猴,2,4 6,羊,true,鷄,true,2,4 6,4:牛 6:龍,4:龍,3,0,0,0,false
+2026256,local_csv_mixed_source_unverified,龍,2,2 6,兔,true,蛇,false,1,2 6,2:兔 6:鼠,2:狗,3,0,1,0,false
+2026256,local_csv_mixed_source_unverified,馬,2,4 7,蛇,false,羊,false,0,4,4:狗,4:鼠,2,0,0,1,false
+2026257,local_csv_mixed_source_unverified,龍,2,4 5,兔,false,蛇,false,0,4 5,4:猴 5:龍,4:龍 5:狗,4,2,0,0,false
+2026258,local_csv_mixed_source_unverified,猴,2,2 4,羊,false,鷄,true,1,2 4,2:龍 4:狗,2:狗 4:虎,4,0,0,0,false
+2026259,local_csv_mixed_source_unverified,鼠,2,1 5,豬,false,牛,true,1,1 5,5:羊,1:狗 5:牛,3,0,1,0,false
+2026260,local_csv_mixed_source_unverified,豬,3,3 4 7,狗,false,鼠,false,0,3 4,3:蛇 4:豬,3:豬 4:牛,4,2,0,1,false
+2026264,local_csv_mixed_source_unverified,鷄,2,1 5,猴,false,狗,true,1,1 5,5:鼠,1:牛 5:羊,3,0,0,0,false
+2026266,local_csv_mixed_source_unverified,牛,2,2 6,鼠,false,虎,true,1,2 6,2:蛇 6:狗,2:馬,3,0,0,0,false
+2026267,local_csv_mixed_source_unverified,兔,2,1 7,虎,true,龍,false,1,1,,1:豬,1,0,0,1,false
+2026268,local_csv_mixed_source_unverified,羊,2,1 6,馬,false,猴,true,1,1 6,6:鼠,1:鷄,2,0,0,0,false
+2026269,local_csv_mixed_source_unverified,兔,2,2 6,虎,true,龍,false,1,2 6,2:鼠 6:蛇,2:羊,3,0,0,0,false
+2026273,local_csv_mixed_source_unverified,牛,2,1 5,鼠,false,虎,true,1,1 5,5:兔,1:龍 5:虎,3,0,1,0,false
+2026273,local_csv_mixed_source_unverified,虎,2,6 7,牛,true,兔,true,2,6,6:牛,,1,0,1,1,false
+2026274,local_csv_mixed_source_unverified,羊,2,1 6,馬,false,猴,false,0,1 6,6:龍,1:兔,2,0,0,0,false
+2026276,local_csv_mixed_source_unverified,蛇,2,1 7,龍,false,馬,false,0,1,,1:狗,1,0,0,1,false
+2026277,local_csv_mixed_source_unverified,猴,2,2 7,羊,false,鷄,false,0,2,2:虎,2:蛇,2,0,0,1,false
+2026279,local_csv_mixed_source_unverified,蛇,2,4 6,龍,false,馬,false,0,4 6,4:猴 6:牛,4:牛,3,0,0,0,false
+2026280,local_csv_mixed_source_unverified,虎,2,4 6,牛,false,兔,true,1,4 6,4:兔 6:龍,4:龍,3,0,1,0,false
+2026280,local_csv_mixed_source_unverified,龍,2,5 7,兔,true,蛇,true,2,5,5:虎,5:虎,2,0,0,1,false
+2026281,local_csv_mixed_source_unverified,鷄,2,1 7,猴,false,狗,true,1,1,,1:鼠,1,0,0,1,false
+2026282,local_csv_mixed_source_unverified,豬,2,1 6,狗,false,鼠,false,0,1 6,6:虎,1:龍,2,0,0,0,false
+2026283,local_csv_mixed_source_unverified,牛,2,4 7,鼠,false,虎,false,0,4,4:龍,4:狗,2,0,0,1,false
+2026285,local_csv_mixed_source_unverified,鼠,2,3 7,豬,true,牛,false,1,3,3:狗,3:龍,2,0,0,1,false
+2026286,local_csv_mixed_source_unverified,馬,3,1 2 6,蛇,false,羊,true,1,1 2 6,2:馬 6:虎,1:馬 2:兔,4,2,0,0,false
+2026287,local_csv_mixed_source_unverified,猴,2,2 4,羊,false,鷄,false,0,2 4,2:鼠 4:蛇,2:蛇 4:牛,4,0,0,0,false
+2026288,local_csv_mixed_source_unverified,虎,2,3 4,牛,false,兔,false,0,3 4,3:羊 4:虎,3:虎 4:鷄,4,2,0,0,false
+2026291,local_csv_mixed_source_unverified,虎,2,3 7,牛,false,兔,false,0,3,3:鷄,3:蛇,2,0,0,1,false
+2026291,local_csv_mixed_source_unverified,蛇,2,4 6,龍,false,馬,false,0,4 6,4:虎 6:鷄,4:鷄,3,0,0,0,false
+2026291,local_csv_mixed_source_unverified,鷄,2,2 5,猴,false,狗,false,0,2 5,2:豬 5:蛇,2:虎 5:蛇,4,0,0,0,false
+2026292,local_csv_mixed_source_unverified,兔,2,5 6,虎,false,龍,true,1,5 6,5:猴 6:兔,5:兔,3,2,0,0,false
+2026293,local_csv_mixed_source_unverified,馬,2,4 5,蛇,true,羊,true,2,4 5,4:羊 5:馬,4:馬 5:狗,4,2,1,0,false
+2026294,local_csv_mixed_source_unverified,鷄,2,3 5,猴,false,狗,false,0,3 5,3:鼠 5:蛇,3:蛇 5:龍,4,0,0,0,false
+2026295,local_csv_mixed_source_unverified,馬,2,5 7,蛇,false,羊,false,0,5,5:虎,5:猴,2,0,0,1,false
+2026296,local_csv_mixed_source_unverified,鼠,2,2 6,豬,false,牛,false,0,2 6,2:蛇 6:龍,2:蛇,3,0,0,0,false
+2026296,local_csv_mixed_source_unverified,蛇,2,1 3,龍,true,馬,false,1,1 3,3:鼠,1:鼠 3:狗,3,0,0,0,false
+2026297,local_csv_mixed_source_unverified,馬,2,3 7,蛇,true,羊,false,1,3,3:兔,3:蛇,2,0,1,1,false
+2026297,local_csv_mixed_source_unverified,狗,2,5 6,鷄,false,豬,false,0,5 6,5:蛇 6:狗,5:狗,3,2,0,0,false
+2026298,local_csv_mixed_source_unverified,鼠,2,1 6,豬,true,牛,false,1,1 6,6:馬,1:羊,2,0,0,0,false
+2026300,local_csv_mixed_source_unverified,牛,2,5 6,鼠,false,虎,true,1,5 6,5:虎 6:牛,5:牛,3,2,1,0,false
+2026300,local_csv_mixed_source_unverified,虎,2,2 4,牛,true,兔,false,1,2 4,2:馬 4:猴,2:猴 4:牛,4,0,1,0,false
+2026301,local_csv_mixed_source_unverified,虎,2,2 7,牛,false,兔,false,0,2,2:龍,2:猴,2,0,0,1,false
+2026301,local_csv_mixed_source_unverified,猴,2,3 4,羊,false,鷄,false,0,3 4,3:虎 4:猴,3:猴 4:蛇,4,2,0,0,false
+2026302,local_csv_mixed_source_unverified,蛇,2,2 3,龍,false,馬,true,1,2 3,2:鷄 3:蛇,2:蛇 3:馬,4,2,1,0,false
+2026303,local_csv_mixed_source_unverified,兔,2,2 3,虎,true,龍,true,2,2 3,2:豬 3:兔,2:兔 3:龍,4,2,1,0,false
+2026304,local_csv_mixed_source_unverified,羊,2,2 6,馬,true,猴,true,2,2 6,2:猴 6:馬,2:鷄,3,0,2,0,false
+2026306,local_csv_mixed_source_unverified,龍,2,1 7,兔,true,蛇,true,2,1,,1:馬,1,0,0,1,false
+2026307,local_csv_mixed_source_unverified,馬,2,3 5,蛇,true,羊,true,2,3 5,3:蛇 5:狗,3:狗 5:龍,4,0,1,0,false
+2026308,local_csv_mixed_source_unverified,兔,3,2 3 6,虎,false,龍,false,0,2 3 6,2:馬 3:兔 6:牛,2:兔 3:豬,5,2,0,0,false
+2026309,local_csv_mixed_source_unverified,鷄,2,1 4,猴,false,狗,false,0,1 4,4:牛,1:龍 4:兔,3,0,0,0,false
+2026310,local_csv_mixed_source_unverified,鷄,2,3 7,猴,true,狗,false,1,3,3:猴,3:蛇,2,0,1,1,false
+2026311,local_csv_mixed_source_unverified,兔,2,2 6,虎,false,龍,false,0,2 6,2:豬 6:鼠,2:馬,3,0,0,0,false
+2026312,local_csv_mixed_source_unverified,鼠,2,1 4,豬,true,牛,false,1,1 4,4:兔,1:鷄 4:豬,3,0,1,0,false
+2026313,local_csv_mixed_source_unverified,鼠,2,5 7,豬,true,牛,false,1,5,5:龍,5:豬,2,0,1,1,false
+2026313,local_csv_mixed_source_unverified,龍,2,2 4,兔,false,蛇,false,0,2 4,2:狗 4:狗,2:狗 4:鼠,4,0,0,0,false
+2026313,local_csv_mixed_source_unverified,狗,2,1 3,鷄,false,豬,true,1,1 3,3:龍,1:龍 3:龍,3,0,0,0,false
+2026314,local_csv_mixed_source_unverified,馬,2,1 4,蛇,true,羊,false,1,1 4,4:狗,1:蛇 4:鷄,3,0,1,0,false
+2026315,local_csv_mixed_source_unverified,狗,2,2 5,鷄,true,豬,false,1,2 5,2:牛 5:龍,2:馬 5:鷄,4,0,1,0,false
+2026316,local_csv_mixed_source_unverified,鷄,2,3 4,猴,false,狗,true,1,3 4,3:兔 4:鷄,3:鷄 4:狗,4,2,1,0,false
+2026317,local_csv_mixed_source_unverified,鼠,2,1 5,豬,false,牛,true,1,1 5,5:鷄,1:馬 5:羊,3,0,0,0,false
+2026318,local_csv_mixed_source_unverified,蛇,3,3 5 7,龍,false,馬,true,1,3 5,3:羊 5:狗,3:狗 5:馬,4,0,1,1,false
+2026319,local_csv_mixed_source_unverified,龍,2,2 3,兔,false,蛇,false,0,2 3,2:牛 3:龍,2:龍 3:馬,4,2,0,0,false
+2026319,local_csv_mixed_source_unverified,馬,2,4 5,蛇,false,羊,false,0,4 5,4:龍 5:馬,4:馬 5:狗,4,2,0,0,false
+2026320,local_csv_mixed_source_unverified,鷄,2,4 6,猴,false,狗,false,0,4 6,4:豬 6:羊,4:羊,3,0,0,0,false
+2026320,local_csv_mixed_source_unverified,豬,2,3 7,狗,false,鼠,false,0,3,3:虎,3:鷄,2,0,0,1,false
+2026321,local_csv_mixed_source_unverified,猴,2,3 5,羊,false,鷄,false,0,3 5,3:狗 5:豬,3:豬 5:馬,4,0,0,0,false
+2026322,local_csv_mixed_source_unverified,鼠,3,2 3 7,豬,true,牛,true,2,2 3,2:猴 3:鼠,2:鼠 3:虎,4,2,0,1,false
+2026323,local_csv_mixed_source_unverified,狗,2,1 4,鷄,false,豬,true,1,1 4,4:蛇,1:豬 4:龍,3,0,1,0,false
+2026324,local_csv_mixed_source_unverified,鼠,2,1 7,豬,false,牛,false,0,1,,1:兔,1,0,0,1,false
+2026325,local_csv_mixed_source_unverified,虎,2,1 6,牛,false,兔,false,0,1 6,6:龍,1:馬,2,0,0,0,false
+2026325,local_csv_mixed_source_unverified,龍,2,5 7,兔,false,蛇,false,0,5,5:馬,5:虎,2,0,0,1,false
+2026325,local_csv_mixed_source_unverified,馬,2,2 4,蛇,false,羊,false,0,2 4,2:虎 4:鷄,2:鷄 4:龍,4,0,0,0,false
+2026326,local_csv_mixed_source_unverified,猴,2,6 7,羊,true,鷄,true,2,6,6:虎,,1,0,0,1,false
+2026327,local_csv_mixed_source_unverified,狗,2,1 7,鷄,true,豬,false,1,1,,1:馬,1,0,0,1,false
+2026329,local_csv_mixed_source_unverified,狗,2,1 4,鷄,true,豬,true,2,1 4,4:鷄,1:牛 4:鼠,3,0,1,0,false
+2026330,local_csv_mixed_source_unverified,豬,2,3 4,狗,false,鼠,false,0,3 4,3:猴 4:豬,3:豬 4:牛,4,2,0,0,false
+2026331,local_csv_mixed_source_unverified,龍,2,1 3,兔,true,蛇,true,2,1 3,3:牛,1:牛 3:猴,3,0,0,0,false
+2026333,local_csv_mixed_source_unverified,鼠,2,3 7,豬,true,牛,true,2,3,3:龍,3:狗,2,0,0,1,false
+2026334,local_csv_mixed_source_unverified,虎,2,3 6,牛,false,兔,true,1,3 6,3:兔 6:狗,3:豬,3,0,1,0,false
+2026335,local_csv_mixed_source_unverified,鷄,3,4 6 7,猴,false,狗,true,1,4 6,4:虎 6:鼠,4:鼠,3,0,0,1,false
+2026337,user_provided_unverified,蛇,2,3 7,龍,true,馬,true,2,3,3:龍,3:狗,2,0,1,1,false
+2026338,user_provided_unverified,鷄,2,2 5,猴,false,狗,true,1,2 5,2:蛇 5:狗,2:鼠 5:兔,4,0,1,0,false
+2026339,user_provided_unverified,蛇,2,4 7,龍,true,馬,true,2,4,4:牛,4:羊,2,0,0,1,false

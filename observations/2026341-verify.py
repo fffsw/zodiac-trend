@@ -14,6 +14,7 @@ from pathlib import Path
 HERE=Path(__file__).resolve().parent
 ROOT=HERE.parent
 ARCH=HERE/"archive/2026340-v1-all7"
+ARCH341=HERE/"archive/2026341-v1-all7"
 MANIFEST=HERE/"2026341.sha256"
 Z=["鼠","牛","虎","兔","龍","蛇","馬","羊","猴","鷄","狗","豬"]
 MAP={1:"馬",2:"蛇",3:"龍",4:"兔",5:"虎",6:"牛",7:"鼠",8:"豬",9:"狗",10:"鷄",11:"猴",12:"羊",
@@ -26,13 +27,16 @@ CORE_PATHS=[
  "observations/2026340-all7-reanalysis.py",
  "observations/2026341-index.html","observations/2026341-analysis.md","observations/2026341-design.json",
  "observations/2026341-manual-audit-metadata.json","observations/2026341-all7-draws.csv",
- "observations/2026341-all7-zodiac-profile.csv","observations/2026341-all7-intersections.csv",
+ "observations/2026341-all7-zodiac-profile.csv","observations/2026341-short-window-volatility.csv",
+ "observations/2026341-short-window-5draw-blocks.csv","observations/2026341-all7-intersections.csv",
  "observations/2026341-all7-draw-structure-summary.json","observations/2026341-position-neighbor-audit.csv",
  "observations/2026341-repeat-identity-neighbor-audit.csv","observations/2026341-saved-plan-review.csv",
  "observations/2026341-340-settlement.json","observations/2026341-all7-reanalysis.py",
  "observations/2026341-frontend-qc.js","observations/2026341-frontend-qc.json","observations/2026341-verify.py",
  "observations/archive/2026340-v1-all7/README.md",
  "observations/archive/2026340-v1-all7/ORIGINAL-2026340.sha256",
+ "observations/archive/2026341-v1-all7/README.md",
+ "observations/archive/2026341-v1-all7/ORIGINAL-2026341.sha256",
 ]
 
 
@@ -49,10 +53,17 @@ def old_entries():
     return parsed
 
 
+def original_341_entries():
+    lines=(ARCH341/"ORIGINAL-2026341.sha256").read_text(encoding="utf-8").splitlines()
+    return [line.split("  ",1) for line in lines]
+
+
 def manifest_paths():
     paths=set(CORE_PATHS)
     for _,rel in old_entries():
         paths.add((ARCH/"snapshot"/rel).relative_to(ROOT).as_posix())
+    for _,rel in original_341_entries():
+        paths.add((ARCH341/"snapshot"/rel).relative_to(ROOT).as_posix())
     return sorted(paths)
 
 
@@ -95,6 +106,22 @@ def check_frozen_340():
     return len(entries)
 
 
+def check_frozen_341_v1():
+    original=ARCH341/"ORIGINAL-2026341.sha256"
+    assert original.is_file()
+    entries=original_341_entries()
+    assert len(entries)==126 and len({rel for _,rel in entries})==126
+    for expected,rel in entries:
+        snap=ARCH341/"snapshot"/rel
+        assert snap.is_file(),f"missing 341-v1 snapshot: {rel}"
+        assert sha(snap)==expected,f"341-v1 snapshot SHA mismatch: {rel}"
+    old_design=json.loads((ARCH341/"snapshot/observations/2026341-design.json").read_text(encoding="utf-8"))
+    old_proposal=old_design["proposal"]
+    assert old_proposal["top_zodiac"]=="狗"
+    assert old_proposal["unique_display_zodiacs"]==["狗","馬","羊","蛇","龍"]
+    return len(entries)
+
+
 def check_local_links(path:Path):
     text=path.read_text(encoding="utf-8")
     failures=[]
@@ -134,7 +161,7 @@ def check_chart():
     assert "2026090–2026340 · 251期数据" in current
     m=re.search(r"const MANUAL_SITE_DECISIONS_V50=(\{.*?\});\s*let COLS=",current,re.S); assert m
     decisions=json.loads(m.group(1))
-    assert decisions["2026340"]=={"U":[4,5,6,7,9,10],"top":10,"A":6,"B":7,"C":5,"D":4,"top_overlap_mode":"coverage"}
+    assert decisions["2026340"]=={"U":[0,1,2,3,5,8],"top":0,"A":1,"B":2,"C":8,"D":3,"top_overlap_mode":"coverage"}
     return len(data["rows"])
 
 
@@ -146,9 +173,9 @@ def run_runtime_qc():
     saved=json.loads((HERE/"2026341-frontend-qc.json").read_text(encoding="utf-8"))
     assert runtime==saved,"saved dashboard QC JSON is stale"
     assert runtime["range"]==[2026090,2026340] and runtime["target"]==2026341
-    assert runtime["manual_341_slots"]["top"]==10
-    assert runtime["manual_341_slots"]["pair"]==[6,7]
-    assert runtime["manual_341_slots"]["triple"]==[6,5,4]
+    assert runtime["manual_341_slots"]["top"]==0
+    assert runtime["manual_341_slots"]["pair"]==[1,2]
+    assert runtime["manual_341_slots"]["triple"]==[1,8,3]
     assert runtime["restored_special_display"]["number_marker"]=="green"
     assert runtime["restored_special_display"]["zodiac_marker"]=="green"
     return runtime
@@ -188,17 +215,32 @@ def main():
     p=design["proposal"]
     assert design["target"]==2026341 and design["analysis_cutoff"]==2026340
     assert design["publication_authorized"] is True and design["authorization_quote"]=="你复盘确定好就上线，不用问我。"
-    assert p["universe_zodiacs"]==["龍","蛇","馬","羊","鷄","狗"]
-    assert p["top_zodiac"]=="狗" and p["pair_zodiacs"]==["馬","羊"]
-    assert p["triple_zodiacs"]==["馬","蛇","龍"] and p["shared_pair_triple_identity"]=="馬"
-    assert p["undisplayed_reserve_zodiacs"]==["鷄"]
-    assert p["current_2026_map_code_count_universe"]==25 and p["current_2026_map_code_count_display"]==21
-    assert p["display_codes_sorted"]==[1,2,3,9,12,13,14,15,21,24,25,26,27,33,36,37,38,39,45,48,49]
+    assert p["universe_zodiacs"]==["鼠","牛","虎","兔","蛇","猴"]
+    assert p["top_zodiac"]=="鼠" and p["pair_zodiacs"]==["牛","虎"]
+    assert p["triple_zodiacs"]==["牛","猴","兔"] and p["shared_pair_triple_identity"]=="牛"
+    assert p["undisplayed_reserve_zodiacs"]==["蛇"]
+    assert p["current_2026_map_code_count_universe"]==24 and p["current_2026_map_code_count_display"]==20
+    assert p["display_codes_sorted"]==[4,5,6,7,11,16,17,18,19,23,28,29,30,31,35,40,41,42,43,47]
+    assert p["previous_v1_display_overlap_count_with_340_result"]==5
+    assert p["previous_v1_display_overlap_with_340_result"]==["狗","馬","羊","蛇","龍"]
+    assert p["display_overlap_count_with_340_result"]==1 and p["display_overlap_with_340_result"]==["牛"]
     assert summary["target_period"]==2026341 and summary["analysis_cutoff_period"]==2026340
     assert summary["seven_ball_equal_weight"] is True
     assert summary["position_7_independent_for_sequence_analysis"] is True
     assert summary["position_7_is_still_included_in_all_ball_frequencies_and_identity_sets"] is True
     assert summary["source_disclosure"]["user_provided_rows"]==[2026337,2026338,2026339,2026340]
+    short=summary["short_window_volatility"]
+    all_scope=short["scopes"]["combined_through_2026340"]
+    local_scope=short["scopes"]["local_only_through_2026336"]
+    assert all_scope["windows"]["5"]["current_period_range"]==[2026336,2026340]
+    assert all_scope["windows"]["5"]["comparison_period_range"]==[2026331,2026335]
+    assert all_scope["windows"]["5"]["current_user_provided_draws"]==4
+    assert all_scope["windows"]["5"]["zodiacs"]["蛇"]["current_balls"]==7
+    assert all_scope["windows"]["5"]["zodiacs"]["蛇"]["comparison_balls"]==2
+    assert local_scope["windows"]["5"]["current_period_range"]==[2026332,2026336]
+    assert local_scope["windows"]["5"]["zodiacs"]["蛇"]["delta_balls"]==0
+    assert short["last_four_user_provided_draws_2026337_to_2026340"]["ball_counts"]["蛇"]==6
+    assert len(all_scope["last_45_split_into_nine_nonoverlapping_5_draw_blocks"])==9
     assert summary["saved_plan_review"]["record_count"]==29
     assert summary["saved_plan_review"]["top_hits"]==18
     assert summary["saved_plan_review"]["pair_at_least_one_hits"]==25
@@ -241,23 +283,33 @@ def main():
         profile=list(csv.DictReader(f))
     assert [r["zodiac"] for r in profile]==Z
     assert (profile[8]["zodiac"],profile[8]["w10_balls"],profile[8]["w10_periods"],profile[8]["all_balls"],profile[8]["all_periods"])==("猴","3","3","619","509")
+    with (HERE/"2026341-short-window-volatility.csv").open(encoding="utf-8-sig",newline="") as f:
+        volatility_rows=list(csv.DictReader(f))
+    assert len(volatility_rows)==2*4*12
+    snake5=next(r for r in volatility_rows if r["scope"]=="combined_through_2026340" and r["window_draws"]=="5" and r["zodiac"]=="蛇")
+    assert snake5["current_balls"]=="7" and snake5["comparison_balls"]=="2" and snake5["current_user_provided_draws"]=="4"
+    with (HERE/"2026341-short-window-5draw-blocks.csv").open(encoding="utf-8-sig",newline="") as f:
+        block_rows=list(csv.DictReader(f))
+    assert len(block_rows)==2*9*12
 
     report=(HERE/"2026341-analysis.md").read_text(encoding="utf-8")
     page=(HERE/"2026341-index.html").read_text(encoding="utf-8")
-    for text in ["12生肖逐球频数","逐期命中与漏项","第七位独立处理","来源、日期", "不保证命中"]:
+    for text in ["短期波动","最近5、10、20、45期","12生肖逐球频数","逐期命中与漏项","第七位独立处理","来源、日期", "不保证命中"]:
         if text not in report and text not in page: raise AssertionError("required disclosure missing: "+text)
     assert "2026341" in report and "猴" in report
     for z in Z: assert f"|{z}|" in report
-    for path in (HERE/"2026341-index.html",HERE/"index.html",ARCH/"README.md"):
+    for path in (HERE/"2026341-index.html",HERE/"index.html",ARCH/"README.md",ARCH341/"README.md"):
         check_local_links(path)
     chart_rows=check_chart()
     runtime=run_runtime_qc()
     frozen_count=check_frozen_340()
+    frozen_v1_count=check_frozen_341_v1()
     if not MANIFEST.is_file(): raise AssertionError("341 SHA manifest missing")
     manifest_count=check_manifest()
     print(json.dumps({"status":"PASS_341_RELEASE_QA","input_rows":len(rows),"chart_rows":chart_rows,
                       "saved_plans":summary["saved_plan_review"]["record_count"],"frozen_340_sha_entries":frozen_count,
-                      "sha_manifest_entries":manifest_count,"dashboard_runtime_qc":runtime["status"],
+                      "frozen_341_v1_sha_entries":frozen_v1_count,"sha_manifest_entries":manifest_count,
+                      "dashboard_runtime_qc":runtime["status"],
                       "plan":{"top":p["top_zodiac"],"pair":p["pair_zodiacs"],"triple":p["triple_zodiacs"],
                               "shared":p["shared_pair_triple_identity"]}},ensure_ascii=False,indent=2))
 

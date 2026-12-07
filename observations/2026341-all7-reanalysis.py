@@ -35,6 +35,8 @@ GROUP_SIZE = mod.GROUP_SIZE
 
 OUTPUT_NAMES = [
     "2026341-all7-zodiac-profile.csv",
+    "2026341-short-window-volatility.csv",
+    "2026341-short-window-5draw-blocks.csv",
     "2026341-all7-intersections.csv",
     "2026341-position-neighbor-audit.csv",
     "2026341-repeat-identity-neighbor-audit.csv",
@@ -106,6 +108,129 @@ def json_bytes(value):
     return (json.dumps(value, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
 
 
+def count_window(selected):
+    balls = Counter(z for row in selected for z in row["zodiacs"])
+    periods = Counter(z for row in selected for z in set(row["zodiacs"]))
+    return balls, periods
+
+
+def build_short_window_volatility(rows, local_rows):
+    """Compare adjacent, non-overlapping 5/10/20/45-draw windows.
+
+    The combined series ends at user-provided, unverified 2026340; the sensitivity
+    series excludes all four user-provided rows and ends at local 2026336.
+    """
+    assert len(local_rows) == 1067 and local_rows[-1]["period"] == 2026336
+    assert [r["period"] for r in rows[-4:]] == [2026337, 2026338, 2026339, 2026340]
+    scopes = {}
+    for name, series in (("combined_through_2026340", rows),
+                         ("local_only_through_2026336", local_rows)):
+        windows = {}
+        for n in (5, 10, 20, 45):
+            current = series[-n:]
+            previous = series[-2*n:-n]
+            assert len(current) == n and len(previous) == n
+            cb, cp = count_window(current)
+            pb, pp = count_window(previous)
+            windows[str(n)] = {
+                "current_period_range": [current[0]["period"], current[-1]["period"]],
+                "comparison_period_range": [previous[0]["period"], previous[-1]["period"]],
+                "current_user_provided_draws": sum(r["source"] == "user_provided_unverified" for r in current),
+                "comparison_user_provided_draws": sum(r["source"] == "user_provided_unverified" for r in previous),
+                "zodiacs": {
+                    z: {
+                        "current_balls": cb[z], "comparison_balls": pb[z],
+                        "delta_balls": cb[z] - pb[z],
+                        "current_appearance_periods": cp[z], "comparison_appearance_periods": pp[z],
+                        "delta_appearance_periods": cp[z] - pp[z],
+                    } for z in Z
+                },
+            }
+        recent45 = series[-45:]
+        blocks = [recent45[i:i+5] for i in range(0, 45, 5)]
+        assert len(blocks) == 9 and all(len(block) == 5 for block in blocks)
+        block_records = []
+        block_balls = {z: [] for z in Z}
+        block_periods = {z: [] for z in Z}
+        for index, block in enumerate(blocks, 1):
+            cb, cp = count_window(block)
+            record = {
+                "block_index_oldest_first": index,
+                "period_range": [block[0]["period"], block[-1]["period"]],
+                "user_provided_draws": sum(r["source"] == "user_provided_unverified" for r in block),
+                "zodiacs": {z: {"balls": cb[z], "appearance_periods": cp[z]} for z in Z},
+            }
+            block_records.append(record)
+            for z in Z:
+                block_balls[z].append(cb[z])
+                block_periods[z].append(cp[z])
+        block_stats = {}
+        for z in Z:
+            series_counts = block_balls[z]
+            block_stats[z] = {
+                "ball_counts_oldest_to_newest": series_counts,
+                "appearance_periods_oldest_to_newest": block_periods[z],
+                "mean_balls_per_5_draw_block": round(sum(series_counts) / 9, 3),
+                "population_sd_balls_per_5_draw_block": round(
+                    math.sqrt(sum((x - sum(series_counts) / 9) ** 2 for x in series_counts) / 9), 3),
+                "ball_count_range": max(series_counts) - min(series_counts),
+                "latest_block_balls": series_counts[-1],
+            }
+        scopes[name] = {
+            "cutoff_period": series[-1]["period"],
+            "draw_count": len(series),
+            "user_provided_draw_count": sum(r["source"] == "user_provided_unverified" for r in series),
+            "windows": windows,
+            "last_45_split_into_nine_nonoverlapping_5_draw_blocks": block_records,
+            "five_draw_block_volatility": block_stats,
+        }
+    tail = rows[-4:]
+    tail_balls, tail_periods = count_window(tail)
+    return {
+        "method": "For each N in 5, 10, 20, 45, compare the latest N draws with the immediately preceding, non-overlapping N draws. Ball counts include all seven balls; appearance-period counts count each zodiac at most once per draw.",
+        "scopes": scopes,
+        "last_four_user_provided_draws_2026337_to_2026340": {
+            "source_status": "User-provided; source, date, mapping, and predraw status not independently verified.",
+            "ball_counts": {z: tail_balls[z] for z in Z},
+            "appearance_period_counts": {z: tail_periods[z] for z in Z},
+        },
+        "interpretation_limit": "Descriptive historical volatility only. The 5/10/20/45 windows overlap across scales and are not independent evidence; no next-draw probability or guarantee is inferred.",
+    }
+
+
+def short_window_csv_rows(short_window):
+    comparison_rows = []
+    block_rows = []
+    for scope_name, scope in short_window["scopes"].items():
+        for window, record in scope["windows"].items():
+            for z in Z:
+                m = record["zodiacs"][z]
+                comparison_rows.append({
+                    "scope": scope_name, "window_draws": int(window),
+                    "current_start_period": record["current_period_range"][0],
+                    "current_end_period": record["current_period_range"][1],
+                    "comparison_start_period": record["comparison_period_range"][0],
+                    "comparison_end_period": record["comparison_period_range"][1],
+                    "current_user_provided_draws": record["current_user_provided_draws"],
+                    "comparison_user_provided_draws": record["comparison_user_provided_draws"],
+                    "zodiac": z, "current_balls": m["current_balls"],
+                    "comparison_balls": m["comparison_balls"], "delta_balls": m["delta_balls"],
+                    "current_appearance_periods": m["current_appearance_periods"],
+                    "comparison_appearance_periods": m["comparison_appearance_periods"],
+                    "delta_appearance_periods": m["delta_appearance_periods"],
+                })
+        for block in scope["last_45_split_into_nine_nonoverlapping_5_draw_blocks"]:
+            for z in Z:
+                block_rows.append({
+                    "scope": scope_name, "block_index_oldest_first": block["block_index_oldest_first"],
+                    "block_start_period": block["period_range"][0], "block_end_period": block["period_range"][1],
+                    "user_provided_draws": block["user_provided_draws"], "zodiac": z,
+                    "ball_count": block["zodiacs"][z]["balls"],
+                    "appearance_periods": block["zodiacs"][z]["appearance_periods"],
+                })
+    return comparison_rows, block_rows
+
+
 def ordered_unique(values):
     out = []
     for value in values:
@@ -151,8 +276,17 @@ def build_report(rows, rolling, ring_stats, summary, settlement, backtest, candi
     def zlist(values): return "、".join(values) if values else "無"
     def source_label(source):
         return "用户提供·未核验" if source == "user_provided_unverified" else "本地混合源·未核验"
+    volatility = summary["short_window_volatility"]
+    combined = volatility["scopes"]["combined_through_2026340"]
+    local_only = volatility["scopes"]["local_only_through_2026336"]
+    p = candidate["proposal"]
+    def window_cell(scope, window, zodiac):
+        m = scope["windows"][str(window)]["zodiacs"][zodiac]
+        return (f"{m['current_balls']}/{m['current_appearance_periods']} 对 "
+                f"{m['comparison_balls']}/{m['comparison_appearance_periods']}；"
+                f"球数Δ{m['delta_balls']:+d}、出镜期Δ{m['delta_appearance_periods']:+d}")
     all_key = str(len(rows))
-    A("# 341期全七球复盘与人工展示方案")
+    A("# 341期全七球复盘与短期波动重析")
     A("")
     A("> **目标2026341期（341期）；资料截止2026340期（340期）。** 340记录只来自用户提供，来源、日期、号码—生肖映射及赛前状态未经独立核验；未查询外部340结果。340赛前页面与其100项SHA清单已冻结归档。本报告的341候选按用户“你复盘确定好就上线，不用问我”的授权定稿；没有使用341开奖结果。")
     A("")
@@ -171,7 +305,46 @@ def build_report(rows, rolling, ring_stats, summary, settlement, backtest, candi
     A(f"- 位置1–6：{'、'.join(s['main6_positions_1_to_6'])}；同肖紧邻边{s['main6_adjacent_same_zodiac_edges']}条，环邻肖位置边{s['main6_adjacent_ring_neighbor_edges']}条（馬–蛇、蛇–龍）。第七位龍与前六第{s['position7_matches_main6_positions'][0]}位同身份；第七位不接作位置6的右邻。")
     A(f"- 339→340按生肖身份去重的交集{len(settlement['prior_339_to_340_identity_intersection'])}个：{zlist(settlement['prior_339_to_340_identity_intersection'])}。这是描述事实，不设为341的重肖配额。")
     A("")
-    A("## 二、已保存方案逐期命中与漏项")
+    A("## 二、短期波动与数据敏感性（341重定的主依据）")
+    A("")
+    A("口径：每个窗口都把最近N期与紧邻此前、互不重叠的N期比较；球数按全部7球逐球计，出镜期按每期同肖去重。不同长度窗口彼此嵌套，不能当成独立证据相加。")
+    A(f"- 合并序列截至{combined['cutoff_period']}，近5/10/20/45期窗口含337–340用户提供、未核验记录中的{combined['user_provided_draw_count']}期；本地敏感性序列截至{local_only['cutoff_period']}，排除全部4期用户提供记录。")
+    for scope, label in ((combined, "合并序列（含337–340用户提供记录）"),
+                         (local_only, "敏感性复核（仅本地序列，截止2026336）")):
+        A("")
+        A(f"### {label}")
+        A("")
+        for n in (5,10,20,45):
+            w = scope["windows"][str(n)]
+            A(f"- {n}期：当前{w['current_period_range'][0]}–{w['current_period_range'][1]}，对照{w['comparison_period_range'][0]}–{w['comparison_period_range'][1]}；当前窗内用户提供期数{w['current_user_provided_draws']}。")
+        A("")
+        A("|生肖|近5期|近10期|近20期|近45期|")
+        A("|---|---|---|---|---|")
+        for z in Z:
+            A(f"|{z}|" + "|".join(window_cell(scope,n,z) for n in (5,10,20,45)) + "|")
+    tail = volatility["last_four_user_provided_draws_2026337_to_2026340"]
+    snake5 = combined["windows"]["5"]["zodiacs"]["蛇"]
+    local_snake5 = local_only["windows"]["5"]["zodiacs"]["蛇"]
+    tail_snake_balls = tail["ball_counts"]["蛇"]
+    tail_snake_periods = tail["appearance_period_counts"]["蛇"]
+    A("")
+    A(f"- **尾部敏感性：**合并版蛇近5期为{snake5['current_balls']}球/{snake5['current_appearance_periods']}期，对照{snake5['comparison_balls']}球/{snake5['comparison_appearance_periods']}期；其中337–340四条用户记录贡献{tail_snake_balls}球、{tail_snake_periods}个出镜期。排除这四条后，本地截至336的近5期蛇为{local_snake5['current_balls']}球/{local_snake5['current_appearance_periods']}期，对照{local_snake5['comparison_balls']}球/{local_snake5['comparison_appearance_periods']}期，波动方向不同。")
+    A("- 其他跨窗反差：鼠在合并近20/45期较前窗分别增3/7球，但近5/10各减2；牛近5/10/20分别增1/3/4球、近45减3；虎与猴近20各增6球，但近10分别减4/5；兔近10增2、近20减5。它们是窗口间的历史摆动，不构成反转或延续预测。")
+    A("")
+    A("### 近45期分成九个不重叠5期块：波动形状与来源敏感性")
+    A("")
+    A("以下计数按较早至较近排列；SD是9个5期块球数的总体标准差，仅作描述。合并版最后一块含337–340四条用户记录；本地版末块止于336，二者分块边界相差4期。完整逐块数据见[5期分块CSV](2026341-short-window-5draw-blocks.csv)，相邻窗口比较见[波动CSV](2026341-short-window-volatility.csv)。")
+    A("")
+    A("|生肖|合并版9块球数|SD／范围|本地版9块球数|SD／范围|")
+    A("|---|---|---:|---|---:|")
+    for z in ("鼠","牛","虎","兔","猴","蛇"):
+        a = combined["five_draw_block_volatility"][z]
+        b = local_only["five_draw_block_volatility"][z]
+        A(f"|{z}|{'、'.join(map(str,a['ball_counts_oldest_to_newest']))}|{a['population_sd_balls_per_5_draw_block']:.2f}／{a['ball_count_range']}|{'、'.join(map(str,b['ball_counts_oldest_to_newest']))}|{b['population_sd_balls_per_5_draw_block']:.2f}／{b['ball_count_range']}|")
+    A("")
+    A(f"- **341展示取舍：**top{p['top_zodiac']}；二肖{'＋'.join(p['pair_zodiacs'])}；三肖{'＋'.join(p['triple_zodiacs'])}；显示5肖{'、'.join(p['unique_display_zodiacs'])}，仅340独肖中{('、'.join(p['display_overlap_with_340_result']) if p['display_overlap_with_340_result'] else '無')}（{p['display_overlap_count_with_340_result']}/5）。上一版可见5肖{ '、'.join(p['previous_v1_displayed_zodiacs']) }恰为340独肖5/5；本次不把340重复当配额，但避免继续整组重叠。")
+    A("")
+    A("## 三、已保存方案逐期命中与漏项")
     A("")
     A("保存档案共29条可结算方案，覆盖目标期至340；来源混合，337–340为用户提供且未独立核验。历史记录并非统一预注册的连续盲测。每期结果中的独肖按身份去重。")
     A("")
@@ -184,7 +357,7 @@ def build_report(rows, rolling, ring_stats, summary, settlement, backtest, candi
     A("")
     A(f"- 描述性汇总：top {b['top_hits']}/{n}；二肖至少中1个{b['pair_at_least_one_hits']}/{n}、全中{b['pair_full_hits']}/{n}；三肖至少中1个{b['triple_at_least_one_hits']}/{n}、全中{b['triple_full_hits']}/{n}；六肖池累计{b['universe_hit_slots']}/{b['universe_total_slots']}，均值{b['universe_hit_slots']/n:.2f}个/方案，全中{b['universe_full_hits']}/{n}。这些是留存记录的结果，不是未来胜率。")
     A("")
-    A("## 三、12生肖逐球频数与出镜期")
+    A("## 四、12生肖逐球频数与出镜期")
     A("")
     A(f"每个球逐球计频；同一期出镜期按生肖身份去重。窗口包含340，完整底表{len(rows)}期。2026048以前沿用混合来源旧标签，不使用2026号码映射回填。")
     A("")
@@ -200,7 +373,7 @@ def build_report(rows, rolling, ring_stats, summary, settlement, backtest, candi
     mstats = [rolling[str(w)]["猴"] for w in (10,20,45,100,250)]
     A(f"- 猴完整保留：近10 {mstats[0]['balls']}球/{mstats[0]['periods']}期、近20 {mstats[1]['balls']}/{mstats[1]['periods']}、近45 {mstats[2]['balls']}/{mstats[2]['periods']}、近100 {mstats[3]['balls']}/{mstats[3]['periods']}、近250 {mstats[4]['balls']}/{mstats[4]['periods']}、全期{rolling['all']['猴']['balls']}/{rolling['all']['猴']['periods']}。低频不等于不可能，340漏猴也不是单独剔除依据。")
     A("")
-    A("## 四、生肖环2连/3连及重肖左右环邻")
+    A("## 五、生肖环2连/3连及重肖左右环邻")
     A("")
     A("环邻按12生肖环序计算；先把单期7球压成生肖身份集合，再统计环边和连续段。它不等同于号码数组位置相邻。")
     A("")
@@ -228,7 +401,7 @@ def build_report(rows, rolling, ring_stats, summary, settlement, backtest, candi
         row=r250["per_zodiac"][z]; h=row["ring_neighbor_sides_histogram_0_1_2"]
         A(f"|{z}|{row['repeated_identity_instances']}|{h['0']}|{h['1']}|{h['2']}|")
     A("")
-    A("## 五、位置数组邻接：第七位独立处理")
+    A("## 六、位置数组邻接：第七位独立处理")
     A("")
     A("主号数组只统计位置1–2至5–6五条边；第七球纳入全部球频、生肖集合、重肖身份及环邻统计，但不当作位置6的右邻。数组顺序不代表实际抽取时间先后。")
     A("")
@@ -250,24 +423,28 @@ def build_report(rows, rolling, ring_stats, summary, settlement, backtest, candi
     A(f"- 第七位与前六存在同身份号码的期数：{q7['position7_zodiac_matches_any_main6_draws']}/{len(rows)}；前六匹配球数分布见结构JSON与逐期审计表。")
     A(f"- 340位置1–6羊、狗、马、蛇、龙、牛：同肖紧邻0条，生肖环邻肖2条；第七位龍与位置5同身份，但不补成位置6邻接。")
     A("")
-    A("## 六、341人工方案（按授权定稿）")
+    A("## 七、341人工方案（按授权定稿）")
     A("")
     p=candidate["proposal"]
-    A(f"- **六肖池：**{'、'.join(p['universe_zodiacs'])}；**top：**{p['top_zodiac']}；**二肖：**{'＋'.join(p['pair_zodiacs'])}；**三肖：**{'＋'.join(p['triple_zodiacs'])}；二、三肖只共享{p['shared_pair_triple_identity']}；**未展示替补：**{'、'.join(p['undisplayed_reserve_zodiacs'])}。实际展示5肖、21码。")
+    A(f"- **六肖池：**{'、'.join(p['universe_zodiacs'])}；**top：**{p['top_zodiac']}；**二肖：**{'＋'.join(p['pair_zodiacs'])}；**三肖：**{'＋'.join(p['triple_zodiacs'])}；二、三肖只共享{p['shared_pair_triple_identity']}；**未展示替补：**{'、'.join(p['undisplayed_reserve_zodiacs'])}。实际展示{len(p['unique_display_zodiacs'])}肖、{p['current_2026_map_code_count_display']}码。")
     A("")
     A("按当前2026号码—生肖映射列码（该映射与来源未独立认证）：")
     codes=p["number_codes_2026_map"]
-    A(f"- top狗：{'、'.join(f'{n:02d}' for n in codes['狗'])}。")
-    A(f"- 二肖馬＋羊：馬{'、'.join(f'{n:02d}' for n in codes['馬'])}；羊{'、'.join(f'{n:02d}' for n in codes['羊'])}。")
-    A(f"- 三肖馬＋蛇＋龍：馬{'、'.join(f'{n:02d}' for n in codes['馬'])}；蛇{'、'.join(f'{n:02d}' for n in codes['蛇'])}；龍{'、'.join(f'{n:02d}' for n in codes['龍'])}。")
-    A(f"- 雞為六肖池未展示替補：{'、'.join(f'{n:02d}' for n in codes['鷄'])}。可见21码：`{' '.join(f'{n:02d}' for n in p['display_codes_sorted'])}`。")
+    A(f"- top{p['top_zodiac']}：{'、'.join(f'{n:02d}' for n in codes[p['top_zodiac']])}。")
+    A(f"- 二肖{'＋'.join(p['pair_zodiacs'])}：" + "；".join(f"{z}{'、'.join(f'{n:02d}' for n in codes[z])}" for z in p["pair_zodiacs"]) + "。")
+    A(f"- 三肖{'＋'.join(p['triple_zodiacs'])}：" + "；".join(f"{z}{'、'.join(f'{n:02d}' for n in codes[z])}" for z in p["triple_zodiacs"]) + "。")
+    reserve=p["undisplayed_reserve_zodiacs"][0]
+    A(f"- {reserve}为六肖池未展示替补：{'、'.join(f'{n:02d}' for n in codes[reserve])}。可见码：`{' '.join(f'{n:02d}' for n in p['display_codes_sorted'])}`。")
     A("")
-    A("### 取舍、反方与共享风险")
+    A("### 短波动取舍、反方与共享风险")
     A("")
-    A("- 结构取舍：二肖馬–羊为环邻二连；三肖龍–蛇–馬沿生肖环连续。top狗与两组合分列；鸡转为未展示替补，回应340中“未展示替补狗出现”的复盘问题，但这不是反向补偿或命中保证。")
-    A(f"- 频数背景（全部7球逐球计数，窗口包含340）：狗近20/45/100球数{rolling['20']['狗']['balls']}/{rolling['45']['狗']['balls']}/{rolling['100']['狗']['balls']}；馬{rolling['20']['馬']['balls']}/{rolling['45']['馬']['balls']}/{rolling['100']['馬']['balls']}；蛇{rolling['20']['蛇']['balls']}/{rolling['45']['蛇']['balls']}/{rolling['100']['蛇']['balls']}；龍{rolling['20']['龍']['balls']}/{rolling['45']['龍']['balls']}/{rolling['100']['龍']['balls']}。雞近100/250球数{rolling['100']['鷄']['balls']}/{rolling['250']['鷄']['balls']}；猴仍留在完整12肖审计但本方案不选。")
-    A("- 反方：龍近100/250球数可能低于其4码映射在均匀参照下的期望；其入选主要基于人工结构取舍与340中的重复龍，并非频率优势。羊、猴也不因短窗偏低而被判定不可能。")
-    A("- 共享风险：馬同时进入二、三肖，若馬缺席两组合都会不完整。用户要求二、三肖至少共享一个身份，本方案满足但保留该共失风险；top狗独立不能消除此风险。")
+    w = combined["windows"]
+    A(f"- top{p['top_zodiac']}选鼠是人工结构位，不是“概率最高”结论：鼠近20/45窗分别较前窗增{w['20']['zodiacs']['鼠']['delta_balls']:+d}/{w['45']['zodiacs']['鼠']['delta_balls']:+d}球，但近5/10窗各{w['5']['zodiacs']['鼠']['delta_balls']:+d}/{w['10']['zodiacs']['鼠']['delta_balls']:+d}球，呈中期累积、极短窗回落的混合信号。")
+    A(f"- 牛、虎、猴、兔用于二／三肖：牛近10/20增{w['10']['zodiacs']['牛']['delta_balls']:+d}/{w['20']['zodiacs']['牛']['delta_balls']:+d}球但近45{w['45']['zodiacs']['牛']['delta_balls']:+d}；虎近20增{w['20']['zodiacs']['虎']['delta_balls']:+d}、近10{w['10']['zodiacs']['虎']['delta_balls']:+d}；猴近20增{w['20']['zodiacs']['猴']['delta_balls']:+d}、近10{w['10']['zodiacs']['猴']['delta_balls']:+d}；兔近10增{w['10']['zodiacs']['兔']['delta_balls']:+d}、近20{w['20']['zodiacs']['兔']['delta_balls']:+d}。牛＋虎成二肖；牛＋猴＋兔成三肖；不是同一方向的“热肖”拼盘。")
+    A(f"- 蛇近5/10合并窗最突出（Δ{w['5']['zodiacs']['蛇']['delta_balls']:+d}/{w['10']['zodiacs']['蛇']['delta_balls']:+d}球），但该跃升对337–340四条未核验用户记录高度敏感，且蛇也在340独肖中；故放在未展示替补，不把这段尖峰当稳健信号。")
+    A("- 生肖环结构：牛–虎为一条环邻边；三肖牛、猴、兔不组成连续环段。选择重点是短窗方向不一致及减少旧案整组重肖，不为追求表面连肖而牺牲来源敏感性。")
+    A(f"- 340重合复核：新显示生肖中与340独肖重合{p['display_overlap_count_with_340_result']}/5（{'、'.join(p['display_overlap_with_340_result']) or '無'}），较上一版5/5降低；这是针对全重合问题的版本审视，不表示避重能提高下一期命中率。")
+    A(f"- 共享风险：{p['shared_pair_triple_identity']}同时进入二、三肖，若该肖缺席两组合都会不完整；top{p['top_zodiac']}独立，不能消除此共失风险。")
     A("")
     A("### 49码均匀不放回模型参照（仅数学对照）")
     A("")
@@ -276,17 +453,18 @@ def build_report(rows, rolling, ring_stats, summary, settlement, backtest, candi
     A("|事件|组合参照|")
     A("|---|---:|")
     probs=model["complete_column_probabilities"]
-    A(f"|top狗完整|{pct3(probs['top'])}|")
-    A(f"|二肖馬＋羊完整|{pct3(probs['pair'])}|")
-    A(f"|三肖馬＋蛇＋龍完整|{pct3(probs['triple'])}|")
+    A(f"|top{p['top_zodiac']}完整|{pct3(probs['top'])}|")
+    A(f"|二肖{'＋'.join(p['pair_zodiacs'])}完整|{pct3(probs['pair'])}|")
+    A(f"|三肖{'＋'.join(p['triple_zodiacs'])}完整|{pct3(probs['triple'])}|")
     for k in range(4): A(f"|恰有{k}栏完整|{pct3(probs['exactly_0_1_2_3_complete_columns'][str(k)])}|")
     A("")
     A("这只是49码均匀组合的理论参照，不是澳门实际开奖概率、预测能力或收益保证；候选不是统一预注册盲测。")
     A("")
-    A("## 七、来源、口径与发布边界")
+    A("## 八、来源、口径与发布边界")
     A("")
     A("- 底表共1071期：本地混合来源未核验1067期，用户提供未核验337–340共4期。来源、日期和映射不因保存于CSV而获认证。历史早期生肖标签保留，不用2026映射回填。")
     A("- 340赛前发布版本、100项原SHA及其文件快照冻结在[`archive/2026340-v1-all7/`](archive/2026340-v1-all7/README.md)。冻结页当时称“340结果未查询或使用”，只描述该历史时点；340用户数据后来用于本复盘，未回写冻结快照。")
+    A("- 341初版展示狗、馬、羊、蛇、龍与340独肖全部重合；初版126项SHA及快照已冻结在[`archive/2026341-v1-all7/`](archive/2026341-v1-all7/README.md)，本次重析不覆盖旧版。")
     A("- 341方案已按用户明确授权定稿；公开页面上线是否完成，以Git提交、Pages部署及线上SHA核验为准。统计是描述性分析，不保证命中、收益或任何预测优势。")
     A("")
     return "\n".join(lines).rstrip() + "\n"
@@ -295,8 +473,10 @@ def build_report(rows, rolling, ring_stats, summary, settlement, backtest, candi
 def build():
     rows = read_rows()
     decisions = load_decisions()
-    assert decisions["2026340"] == {"U":[4,5,6,7,9,10],"top":10,"A":6,"B":7,"C":5,"D":4,"top_overlap_mode":"coverage"}
+    assert decisions["2026340"] == {"U":[0,1,2,3,5,8],"top":0,"A":1,"B":2,"C":8,"D":3,"top_overlap_mode":"coverage"}
     assert decisions["2026339"]["top"] == 9
+    local_rows = [r for r in rows if r["source"] == "local_csv_mixed_source_unverified"]
+    short_window = build_short_window_volatility(rows, local_rows)
 
     rolling = {}
     for window in (10,20,45,100,250):
@@ -398,22 +578,50 @@ def build():
     }
 
     codes={z:[n for n in range(1,50) if MAP[n]==z] for z in Z}
+    universe=["鼠","牛","虎","兔","蛇","猴"]
+    top_zodiac="鼠"
+    pair_zodiacs=["牛","虎"]
+    triple_zodiacs=["牛","猴","兔"]
+    shared_identity="牛"
+    display_zodiacs=ordered_unique([top_zodiac,*pair_zodiacs,*triple_zodiacs])
+    reserve_zodiacs=[z for z in universe if z not in display_zodiacs]
+    previous_v1_displayed=["狗","馬","羊","蛇","龍"]
+    previous_v1_overlap=[z for z in previous_v1_displayed if z in actual340]
+    display_overlap=[z for z in display_zodiacs if z in actual340]
+    assert previous_v1_overlap==previous_v1_displayed and display_overlap==["牛"]
+    pool_codes={n for z in universe for n in codes[z]}
+    display_codes=sorted({n for z in display_zodiacs for n in codes[z]})
+    combined_windows=short_window["scopes"]["combined_through_2026340"]["windows"]
+    local_windows=short_window["scopes"]["local_only_through_2026336"]["windows"]
+    tail_source=short_window["last_four_user_provided_draws_2026337_to_2026340"]
+    candidate_rationale=[
+        "先比较最近5/10/20/45期与紧邻的同长度前窗；另以本地序列截止2026336做敏感性复核。337–340由用户提供且未独立核验，不把合并窗口的短尖峰单独当成预测信号。",
+        f"Top鼠作为人工结构位：合并近20/45期差值{combined_windows['20']['zodiacs']['鼠']['delta_balls']:+d}/{combined_windows['45']['zodiacs']['鼠']['delta_balls']:+d}球，近5/10期却各{combined_windows['5']['zodiacs']['鼠']['delta_balls']:+d}球；呈中期偏强、极短窗回落的混合走势，不代表概率最高。",
+        f"二肖牛＋虎、三肖牛＋猴＋兔：牛近10/20期差值{combined_windows['10']['zodiacs']['牛']['delta_balls']:+d}/{combined_windows['20']['zodiacs']['牛']['delta_balls']:+d}，虎与猴近20期均{combined_windows['20']['zodiacs']['虎']['delta_balls']:+d}、近10期分别{combined_windows['10']['zodiacs']['虎']['delta_balls']:+d}/{combined_windows['10']['zodiacs']['猴']['delta_balls']:+d}，兔近10/20期为{combined_windows['10']['zodiacs']['兔']['delta_balls']:+d}/{combined_windows['20']['zodiacs']['兔']['delta_balls']:+d}。这些方向不一致，属波动组合而非单向热度排序。",
+        f"蛇近5/10合并窗上涨{combined_windows['5']['zodiacs']['蛇']['delta_balls']:+d}/{combined_windows['10']['zodiacs']['蛇']['delta_balls']:+d}球，但337–340四条未核验用户记录本身贡献{tail_source['ball_counts']['蛇']}球/{tail_source['appearance_period_counts']['蛇']}期；且蛇在340结果出现，故只留作未展示替补以降低尾部来源敏感性。",
+        f"上一版可见生肖对340为{len(previous_v1_overlap)}/5重合；本版为{len(display_overlap)}/5（{'、'.join(display_overlap)}）。这是针对版本重复问题的审视，不是避开已开奖生肖可提高命中率的证据。",
+    ]
     proposal={
         "status":"user_authorized_nonofficial_candidate_for_341",
-        "universe_zodiacs":["龍","蛇","馬","羊","鷄","狗"],
-        "top_zodiac":"狗",
-        "A_zodiac":"馬","B_zodiac":"羊","C_zodiac":"蛇","D_zodiac":"龍",
-        "pair_zodiacs":["馬","羊"],"triple_zodiacs":["馬","蛇","龍"],
-        "shared_pair_triple_identity":"馬",
-        "unique_display_zodiacs":["狗","馬","羊","蛇","龍"],
-        "undisplayed_reserve_zodiacs":["鷄"],
-        "current_2026_map_code_count_universe":25,
-        "current_2026_map_code_count_display":21,
-        "number_codes_2026_map":{z:codes[z] for z in ["狗","馬","羊","蛇","龍","鷄"]},
-        "display_codes_sorted":sorted({n for z in ["狗","馬","羊","蛇","龍"] for n in codes[z]}),
+        "universe_zodiacs":universe,
+        "top_zodiac":top_zodiac,
+        "A_zodiac":"牛","B_zodiac":"虎","C_zodiac":"猴","D_zodiac":"兔",
+        "pair_zodiacs":pair_zodiacs,"triple_zodiacs":triple_zodiacs,
+        "shared_pair_triple_identity":shared_identity,
+        "unique_display_zodiacs":display_zodiacs,
+        "undisplayed_reserve_zodiacs":reserve_zodiacs,
+        "current_2026_map_code_count_universe":len(pool_codes),
+        "current_2026_map_code_count_display":len(display_codes),
+        "number_codes_2026_map":{z:codes[z] for z in universe},
+        "display_codes_sorted":display_codes,
+        "previous_v1_displayed_zodiacs":previous_v1_displayed,
+        "previous_v1_display_overlap_with_340_result":previous_v1_overlap,
+        "previous_v1_display_overlap_count_with_340_result":len(previous_v1_overlap),
+        "display_overlap_with_340_result":display_overlap,
+        "display_overlap_count_with_340_result":len(display_overlap),
         "result_2026341_queried_or_used":False,
         "selection_is_not_accuracy_evidence":True,
-        "shared_identity_risk":"Horse (馬) is present in both combination groups; absence of 馬 makes both groups incomplete.",
+        "shared_identity_risk":"Ox (牛) is present in both combination groups; absence of 牛 makes both groups incomplete.",
     }
     model=candidate_model(proposal)
     current_candidate={
@@ -426,11 +634,10 @@ def build():
 
     recent_pairs=rows[-251:]
     recent_hist,_=mod.transition_hist(recent_pairs)
-    local_rows=rows[:1067]
     local_hist,_=mod.transition_hist(local_rows)
     unique_ways=mod.unique_distribution_ways()
     summary={
-        "schema_version":"2026341-all7-review-v1",
+        "schema_version":"2026341-all7-review-v2",
         "target_period":2026341,"analysis_cutoff_period":2026340,
         "seven_ball_equal_weight":True,
         "position_7_independent_for_sequence_analysis":True,
@@ -441,6 +648,7 @@ def build():
             "official_source_date_mapping_and_predraw_status_independently_verified":False,
             "historical_zodiacs_before_2026048":"Preserved per-row from mixed-source input; not remapped using the 2026 map."},
         "rolling_ball_frequency":rolling,
+        "short_window_volatility":short_window,
         "recent250_draw_structure":{"periods":[rows[-250]["period"],rows[-1]["period"]],
             "distinct_zodiac_count_observed":{str(k):structure_recent[k] for k in range(1,8)},
             "draws_with_any_repeated_zodiac":repeat_draws,
@@ -461,20 +669,20 @@ def build():
         "uniform_model_reference_not_real_world_odds":True,
     }
     design={
-        "schema_version":"2026341-all7-manual-review-v1",
+        "schema_version":"2026341-all7-manual-review-v2",
         "target":2026341,"analysis_cutoff":2026340,
-        "analysis_basis":"All seven balls contribute equally to ball frequency and zodiac identity sets. Positions 1–6 form the ordered line for sequence-neighbor checks; position 7 is independent for sequence adjacency. Zodiac-ring adjacency is separate.",
+        "analysis_basis":"All seven balls contribute equally to ball frequency and zodiac identity sets. Short-term volatility compares the latest non-overlapping 5/10/20/45-draw windows with the immediately preceding same-length windows, plus a sensitivity run excluding user-provided 2026337–2026340. Positions 1–6 form the ordered line for sequence-neighbor checks; position 7 is independent for sequence adjacency. Zodiac-ring adjacency is separate.",
         "source_2026340":"User-provided, date/source/mapping/predraw status not independently verified.",
         "result_2026341_queried_or_used":False,
         "official_source_date_zodiac_mapping_and_predraw_status_independently_verified":False,
         "publication_authorized":True,
         "authorization_quote":"你复盘确定好就上线，不用问我。",
         "proposal":proposal,
-        "candidate_rationale":[
-            "二肖馬–羊为生肖环邻对；三肖龍–蛇–馬沿生肖环连续。",
-            "Top狗单列；二、三肖按用户要求共享馬，明确承认共享位缺席会同时影响两栏。",
-            "以近窗频数作描述背景，不把单期或历史频数当作预测优势；雞为未展示替补。",
-        ],
+        "candidate_rationale":candidate_rationale,
+        "previous_version_comparison":{"v1_displayed_zodiacs":previous_v1_displayed,
+            "v1_overlap_with_340_result":previous_v1_overlap,
+            "v2_displayed_zodiacs":display_zodiacs,"v2_overlap_with_340_result":display_overlap,
+            "interpretation":"Version review only; reducing overlap with the preceding result is not evidence of improved predictive accuracy."},
         "selection_is_not_accuracy_evidence":True,
         "model_reference":model,
     }
@@ -497,12 +705,17 @@ def build():
         "formal_predraw_preregistration":False,"predraw_status_authenticated":False,
         "frozen_340_release":"archive/2026340-v1-all7/",
         "original_340_sha_entries":100,
-        "candidate_preserves_pair_triple_shared_identity":"馬",
+        "candidate_preserves_pair_triple_shared_identity":"牛",
+        "short_window_volatility_scopes":["combined_through_2026340","local_only_through_2026336"],
+        "previous_version_reanalysis_due_to_display_overlap_with_340":True,
     }
 
     report=build_report(rows,rolling,ring_stats,summary,settlement,backtest,design,model)
+    volatility_rows, block_rows = short_window_csv_rows(short_window)
     output_data={
         "2026341-all7-zodiac-profile.csv":csv_bytes(profile,list(profile[0])),
+        "2026341-short-window-volatility.csv":csv_bytes(volatility_rows,list(volatility_rows[0])),
+        "2026341-short-window-5draw-blocks.csv":csv_bytes(block_rows,list(block_rows[0])),
         "2026341-all7-intersections.csv":csv_bytes(intersections,list(intersections[0])),
         "2026341-position-neighbor-audit.csv":csv_bytes(position_rows,list(position_rows[0])),
         "2026341-repeat-identity-neighbor-audit.csv":csv_bytes(repeated_rows,list(repeated_rows[0])),
