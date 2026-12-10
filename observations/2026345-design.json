@@ -1,0 +1,131 @@
+{
+  "schema_version": "2026345-user-authorized-manual-review-v1",
+  "target_period": 2026345,
+  "analysis_cutoff_period": 2026344,
+  "publication_authorized": true,
+  "authorization_quote": "选择好就上线，确保是按照以前历史的进行，查看skill流程",
+  "status": "user_authorized_nonofficial_scenario_candidate; screenshot dates conflict with current system date",
+  "source_cutoff": "User screenshot records for 2026341–2026344; not independently verified.",
+  "date_warning": "Screenshot dates show 2026-12-07 through 2026-12-10, later than current system date 2026-10-13. The dates are not placed in chart rows and the result source is not authenticated.",
+  "seven_ball_method": "All seven balls equally counted. Ball frequency counts repeat identities per ball; draw appearance counts deduplicate within a period. The seventh ball is included in seven-ball counts and not treated as the right neighbor of position 6.",
+  "proposal": {
+    "universe_zodiacs": [
+      "鼠",
+      "牛",
+      "龍",
+      "馬",
+      "鷄",
+      "狗"
+    ],
+    "top_zodiac": "狗",
+    "A_zodiac": "牛",
+    "B_zodiac": "鼠",
+    "C_zodiac": "鷄",
+    "D_zodiac": "龍",
+    "pair_zodiacs": [
+      "牛",
+      "鼠"
+    ],
+    "triple_zodiacs": [
+      "牛",
+      "鷄",
+      "龍"
+    ],
+    "shared_pair_triple_identity": "牛",
+    "display_zodiacs_in_chart_order": [
+      "狗",
+      "牛",
+      "鼠",
+      "鷄",
+      "龍"
+    ],
+    "display_zodiacs_in_report_order": [
+      "狗",
+      "鼠",
+      "牛",
+      "鷄",
+      "龍"
+    ],
+    "undisplayed_reserve_zodiacs": [
+      "馬"
+    ],
+    "current_2026_map_code_count_universe": 25,
+    "current_2026_map_code_count_display": 20,
+    "number_codes_2026_map": {
+      "鼠": [
+        7,
+        19,
+        31,
+        43
+      ],
+      "牛": [
+        6,
+        18,
+        30,
+        42
+      ],
+      "龍": [
+        3,
+        15,
+        27,
+        39
+      ],
+      "馬": [
+        1,
+        13,
+        25,
+        37,
+        49
+      ],
+      "鷄": [
+        10,
+        22,
+        34,
+        46
+      ],
+      "狗": [
+        9,
+        21,
+        33,
+        45
+      ]
+    },
+    "display_codes_sorted": [
+      3,
+      6,
+      7,
+      9,
+      10,
+      15,
+      18,
+      19,
+      21,
+      22,
+      27,
+      30,
+      31,
+      33,
+      34,
+      39,
+      42,
+      43,
+      45,
+      46
+    ],
+    "site_engine_format": "legacy v5.0 shared-A slots: top, A/B pair, A/C/D triple; one Universe identity is not displayed and is the reserve.",
+    "shared_identity_risk": "牛 is shared by pair and triple; absence makes both combinations incomplete."
+  },
+  "analysis_method": {
+    "current_vs_previous_nonoverlapping_windows": [
+      5,
+      10,
+      20,
+      35,
+      45,
+      100,
+      250
+    ],
+    "selection_logic": "Use 20/35/45-draw cross-window direction as main structure; 10-draw as short warning; 100/250 as background. Avoid treating one period or prior overlap as predictive evidence.",
+    "limits": "Overlapping windows are correlated; source rows are unverified; counts do not change draw odds or guarantee outcomes."
+  }
+}

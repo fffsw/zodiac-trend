@@ -1,0 +1,217 @@
+{
+  "target_341_result_unique_zodiacs": [
+    "鼠",
+    "牛",
+    "兔",
+    "馬",
+    "鷄"
+  ],
+  "v1": {
+    "version": "341-v1-initial",
+    "pool": [
+      "狗",
+      "馬",
+      "羊",
+      "蛇",
+      "龍",
+      "鷄"
+    ],
+    "top": [
+      "狗"
+    ],
+    "pair": [
+      "馬",
+      "羊"
+    ],
+    "triple": [
+      "馬",
+      "蛇",
+      "龍"
+    ],
+    "display": [
+      "狗",
+      "馬",
+      "羊",
+      "蛇",
+      "龍"
+    ],
+    "reserve": [
+      "鷄"
+    ]
+  },
+  "v2": {
+    "version": "341-v2-last-predraw",
+    "pool": [
+      "鼠",
+      "牛",
+      "虎",
+      "兔",
+      "蛇",
+      "猴"
+    ],
+    "top": [
+      "鼠"
+    ],
+    "pair": [
+      "牛",
+      "虎"
+    ],
+    "triple": [
+      "牛",
+      "猴",
+      "兔"
+    ],
+    "display": [
+      "鼠",
+      "牛",
+      "虎",
+      "猴",
+      "兔"
+    ],
+    "reserve": [
+      "蛇"
+    ]
+  },
+  "settlement": {
+    "341-v1-initial": {
+      "top": {
+        "hits": 0,
+        "slots": 1,
+        "hit_zodiacs": "",
+        "missed_zodiacs": "狗"
+      },
+      "pair": {
+        "hits": 1,
+        "slots": 2,
+        "hit_zodiacs": "馬",
+        "missed_zodiacs": "羊"
+      },
+      "triple": {
+        "hits": 1,
+        "slots": 3,
+        "hit_zodiacs": "馬",
+        "missed_zodiacs": "蛇、龍"
+      },
+      "pool": {
+        "hits": 2,
+        "slots": 6,
+        "hit_zodiacs": "馬、鷄",
+        "missed_zodiacs": "狗、羊、蛇、龍"
+      },
+      "display": {
+        "hits": 1,
+        "slots": 5,
+        "hit_zodiacs": "馬",
+        "missed_zodiacs": "狗、羊、蛇、龍"
+      },
+      "reserve": {
+        "hits": 1,
+        "slots": 1,
+        "hit_zodiacs": "鷄",
+        "missed_zodiacs": ""
+      }
+    },
+    "341-v2-last-predraw": {
+      "top": {
+        "hits": 1,
+        "slots": 1,
+        "hit_zodiacs": "鼠",
+        "missed_zodiacs": ""
+      },
+      "pair": {
+        "hits": 1,
+        "slots": 2,
+        "hit_zodiacs": "牛",
+        "missed_zodiacs": "虎"
+      },
+      "triple": {
+        "hits": 2,
+        "slots": 3,
+        "hit_zodiacs": "牛、兔",
+        "missed_zodiacs": "猴"
+      },
+      "pool": {
+        "hits": 3,
+        "slots": 6,
+        "hit_zodiacs": "鼠、牛、兔",
+        "missed_zodiacs": "虎、蛇、猴"
+      },
+      "display": {
+        "hits": 3,
+        "slots": 5,
+        "hit_zodiacs": "鼠、牛、兔",
+        "missed_zodiacs": "虎、猴"
+      },
+      "reserve": {
+        "hits": 0,
+        "slots": 1,
+        "hit_zodiacs": "",
+        "missed_zodiacs": "蛇"
+      }
+    }
+  },
+  "predraw_plan_status_by_period": {
+    "2026341": "v2 is last saved before draw; v1 retained as version audit",
+    "2026342": "no saved predraw plan found",
+    "2026343": "no saved predraw plan found",
+    "2026344": "no saved predraw plan found"
+  },
+  "v2_fixed_list_stress_not_predraw_results": [
+    {
+      "period": 2026341,
+      "source": "user_provided_unverified",
+      "v2_pool_hits": "鼠、牛、兔",
+      "v2_pool_hit_count": 3,
+      "v2_pool_size": 6,
+      "v2_display_hits": "鼠、牛、兔",
+      "v2_display_hit_count": 3,
+      "v2_display_size": 5,
+      "is_predraw_settlement": true
+    },
+    {
+      "period": 2026342,
+      "source": "user_provided_unverified",
+      "v2_pool_hits": "牛、虎、兔、蛇",
+      "v2_pool_hit_count": 4,
+      "v2_pool_size": 6,
+      "v2_display_hits": "牛、虎、兔",
+      "v2_display_hit_count": 3,
+      "v2_display_size": 5,
+      "is_predraw_settlement": false
+    },
+    {
+      "period": 2026343,
+      "source": "user_provided_unverified",
+      "v2_pool_hits": "鼠",
+      "v2_pool_hit_count": 1,
+      "v2_pool_size": 6,
+      "v2_display_hits": "鼠",
+      "v2_display_hit_count": 1,
+      "v2_display_size": 5,
+      "is_predraw_settlement": false
+    },
+    {
+      "period": 2026344,
+      "source": "user_provided_unverified",
+      "v2_pool_hits": "兔、蛇、猴",
+      "v2_pool_hit_count": 3,
+      "v2_pool_size": 6,
+      "v2_display_hits": "猴、兔",
+      "v2_display_hit_count": 2,
+      "v2_display_size": 5,
+      "is_predraw_settlement": false
+    }
+  ],
+  "saved_plans_2026309_to_2026340": {
+    "reference": "2026341-saved-plan-review.csv",
+    "count": 29,
+    "top_hits": "18/29",
+    "pair_at_least_one": "25/29",
+    "pair_full": "9/29",
+    "triple_at_least_one": "29/29",
+    "triple_full": "1/29",
+    "pool_hits": "93/172",
+    "mean_pool_hits": "3.21/6",
+    "caveat": "Mixed sources; not a uniform prospective blind test."
+  }
+}
