@@ -1,0 +1,155 @@
+{
+  "schema_version": "2026346-user-authorized-manual-candidate-v1",
+  "target_period": 2026346,
+  "analysis_cutoff_period": 2026345,
+  "publication_authorized": true,
+  "authorization_quote": "选择好就上线，确保是按照以前历史的进行，查看skill流程",
+  "status": "user_authorized_nonofficial_conditional_candidate",
+  "proposal": {
+    "universe_zodiacs": [
+      "狗",
+      "鷄",
+      "牛",
+      "龍",
+      "鼠",
+      "馬"
+    ],
+    "top_zodiac": "狗",
+    "A_zodiac": "鷄",
+    "B_zodiac": "牛",
+    "C_zodiac": "龍",
+    "D_zodiac": "鼠",
+    "pair_zodiacs": [
+      "鷄",
+      "牛"
+    ],
+    "triple_zodiacs": [
+      "鷄",
+      "龍",
+      "鼠"
+    ],
+    "shared_pair_triple_identity": "鷄",
+    "display_zodiacs_in_chart_order": [
+      "狗",
+      "鷄",
+      "牛",
+      "龍",
+      "鼠"
+    ],
+    "undisplayed_reserve_zodiacs": [
+      "馬"
+    ],
+    "current_2026_map_code_count_universe": 25,
+    "current_2026_map_code_count_display": 20,
+    "number_codes_2026_map": {
+      "狗": [
+        9,
+        21,
+        33,
+        45
+      ],
+      "鷄": [
+        10,
+        22,
+        34,
+        46
+      ],
+      "牛": [
+        6,
+        18,
+        30,
+        42
+      ],
+      "龍": [
+        3,
+        15,
+        27,
+        39
+      ],
+      "鼠": [
+        7,
+        19,
+        31,
+        43
+      ],
+      "馬": [
+        1,
+        13,
+        25,
+        37,
+        49
+      ]
+    },
+    "display_codes_sorted": [
+      3,
+      6,
+      7,
+      9,
+      10,
+      15,
+      18,
+      19,
+      21,
+      22,
+      27,
+      30,
+      31,
+      33,
+      34,
+      39,
+      42,
+      43,
+      45,
+      46
+    ],
+    "universe_codes_sorted": [
+      1,
+      3,
+      6,
+      7,
+      9,
+      10,
+      13,
+      15,
+      18,
+      19,
+      21,
+      22,
+      25,
+      27,
+      30,
+      31,
+      33,
+      34,
+      37,
+      39,
+      42,
+      43,
+      45,
+      46,
+      49
+    ],
+    "site_engine_format": "legacy v5.0 shared-A slots: top, A/B pair, A/C/D triple; one Universe identity is not displayed and is the reserve.",
+    "shared_identity_risk": "鷄 is shared by pair and triple; if absent, both combination columns are incomplete."
+  },
+  "analysis_method": {
+    "counting": "All seven balls equally included; ball count includes repeats, appearance periods deduplicate within each draw.",
+    "current_vs_previous_nonoverlapping_windows": [
+      5,
+      10,
+      20,
+      35,
+      45,
+      100,
+      250
+    ],
+    "selection_logic": "20/35/45-window direction is primary; 10-window is a short-term caution; 100/250 are background. Human heuristic only.",
+    "limits": "Overlapping windows are correlated; dataset and recent screenshot results are unverified; counts do not alter odds or guarantee outcomes."
+  },
+  "source_warnings": [
+    "345 user screenshot visibly identifies period 2026345 and numbers/zodiac labels but no draw date.",
+    "341–344 screenshots display 2026-12-07 through 2026-12-10; these dates conflict with the session reference date 2026-10-13 and are not independently authenticated.",
+    "Official source and number-to-zodiac mapping are not independently verified.",
+    "All 1076 rows are mixed-source and unverified: 1067 local mixed-source rows, 4 user-provided rows, 5 user screenshots."
+  ]
+}

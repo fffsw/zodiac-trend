@@ -1,0 +1,591 @@
+{
+  "schema_version": "2026346-seven-ball-review-v1",
+  "target_period": 2026346,
+  "analysis_cutoff_period": 2026345,
+  "input_rows": 1076,
+  "source_counts": {
+    "local_csv_mixed_source_unverified": 1067,
+    "user_provided_unverified": 4,
+    "user_provided_screenshot_unverified": 5
+  },
+  "counting_method": "all seven balls count; repeated balls affect ball count; appearance periods deduplicate within each draw",
+  "periods": {
+    "2026341": {
+      "actual_unique_zodiacs": [
+        "鼠",
+        "牛",
+        "兔",
+        "馬",
+        "鷄"
+      ],
+      "source": "user screenshot / unverified",
+      "plan_status": "v2 is last saved predraw; v1 retained as version audit",
+      "v1": {
+        "top": [
+          "狗"
+        ],
+        "pair": [
+          "馬",
+          "羊"
+        ],
+        "triple": [
+          "馬",
+          "蛇",
+          "龍"
+        ],
+        "pool": [
+          "狗",
+          "馬",
+          "羊",
+          "蛇",
+          "龍",
+          "鷄"
+        ],
+        "display": [
+          "狗",
+          "馬",
+          "羊",
+          "蛇",
+          "龍"
+        ],
+        "reserve": [
+          "鷄"
+        ]
+      },
+      "v2": {
+        "top": [
+          "鼠"
+        ],
+        "pair": [
+          "牛",
+          "虎"
+        ],
+        "triple": [
+          "牛",
+          "猴",
+          "兔"
+        ],
+        "pool": [
+          "鼠",
+          "牛",
+          "虎",
+          "兔",
+          "蛇",
+          "猴"
+        ],
+        "display": [
+          "鼠",
+          "牛",
+          "虎",
+          "猴",
+          "兔"
+        ],
+        "reserve": [
+          "蛇"
+        ]
+      },
+      "settlement": {
+        "v1": {
+          "top": {
+            "hits": [],
+            "missed": [
+              "狗"
+            ],
+            "hit_count": 0,
+            "slot_count": 1
+          },
+          "pair": {
+            "hits": [
+              "馬"
+            ],
+            "missed": [
+              "羊"
+            ],
+            "hit_count": 1,
+            "slot_count": 2
+          },
+          "triple": {
+            "hits": [
+              "馬"
+            ],
+            "missed": [
+              "蛇",
+              "龍"
+            ],
+            "hit_count": 1,
+            "slot_count": 3
+          },
+          "pool": {
+            "hits": [
+              "馬",
+              "鷄"
+            ],
+            "missed": [
+              "狗",
+              "羊",
+              "蛇",
+              "龍"
+            ],
+            "hit_count": 2,
+            "slot_count": 6
+          },
+          "display": {
+            "hits": [
+              "馬"
+            ],
+            "missed": [
+              "狗",
+              "羊",
+              "蛇",
+              "龍"
+            ],
+            "hit_count": 1,
+            "slot_count": 5
+          },
+          "reserve": {
+            "hits": [
+              "鷄"
+            ],
+            "missed": [],
+            "hit_count": 1,
+            "slot_count": 1
+          }
+        },
+        "v2": {
+          "top": {
+            "hits": [
+              "鼠"
+            ],
+            "missed": [],
+            "hit_count": 1,
+            "slot_count": 1
+          },
+          "pair": {
+            "hits": [
+              "牛"
+            ],
+            "missed": [
+              "虎"
+            ],
+            "hit_count": 1,
+            "slot_count": 2
+          },
+          "triple": {
+            "hits": [
+              "牛",
+              "兔"
+            ],
+            "missed": [
+              "猴"
+            ],
+            "hit_count": 2,
+            "slot_count": 3
+          },
+          "pool": {
+            "hits": [
+              "鼠",
+              "牛",
+              "兔"
+            ],
+            "missed": [
+              "虎",
+              "蛇",
+              "猴"
+            ],
+            "hit_count": 3,
+            "slot_count": 6
+          },
+          "display": {
+            "hits": [
+              "鼠",
+              "牛",
+              "兔"
+            ],
+            "missed": [
+              "虎",
+              "猴"
+            ],
+            "hit_count": 3,
+            "slot_count": 5
+          },
+          "reserve": {
+            "hits": [],
+            "missed": [
+              "蛇"
+            ],
+            "hit_count": 0,
+            "slot_count": 1
+          }
+        }
+      }
+    },
+    "2026342": {
+      "actual_unique_zodiacs": [
+        "牛",
+        "虎",
+        "兔",
+        "蛇",
+        "羊",
+        "鷄",
+        "狗"
+      ],
+      "predraw_plan_found": false,
+      "score": "not scored; no saved predraw plan found"
+    },
+    "2026343": {
+      "actual_unique_zodiacs": [
+        "鼠",
+        "龍",
+        "馬",
+        "鷄",
+        "狗"
+      ],
+      "predraw_plan_found": false,
+      "score": "not scored; no saved predraw plan found"
+    },
+    "2026344": {
+      "actual_unique_zodiacs": [
+        "兔",
+        "蛇",
+        "馬",
+        "羊",
+        "猴",
+        "鷄",
+        "豬"
+      ],
+      "predraw_plan_found": false,
+      "score": "not scored; no saved predraw plan found"
+    },
+    "2026345": {
+      "balls": [
+        1,
+        37,
+        23,
+        39,
+        21,
+        30,
+        46
+      ],
+      "zodiacs": [
+        "馬",
+        "馬",
+        "猴",
+        "龍",
+        "狗",
+        "牛",
+        "鷄"
+      ],
+      "actual_unique_zodiacs": [
+        "牛",
+        "龍",
+        "馬",
+        "猴",
+        "鷄",
+        "狗"
+      ],
+      "distinct_zodiac_count": 6,
+      "repeat_extra_balls": 1,
+      "repeated_zodiacs": [
+        "馬×2"
+      ],
+      "source": "user screenshot / unverified",
+      "date_shown": null,
+      "candidate_source": "published 2026345-design.json",
+      "candidate": {
+        "pool": [
+          "鼠",
+          "牛",
+          "龍",
+          "馬",
+          "鷄",
+          "狗"
+        ],
+        "top": [
+          "狗"
+        ],
+        "pair": [
+          "牛",
+          "鼠"
+        ],
+        "triple": [
+          "牛",
+          "鷄",
+          "龍"
+        ],
+        "display": [
+          "狗",
+          "鼠",
+          "牛",
+          "鷄",
+          "龍"
+        ],
+        "reserve": [
+          "馬"
+        ],
+        "display_codes": [
+          3,
+          6,
+          7,
+          9,
+          10,
+          15,
+          18,
+          19,
+          21,
+          22,
+          27,
+          30,
+          31,
+          33,
+          34,
+          39,
+          42,
+          43,
+          45,
+          46
+        ]
+      },
+      "settlement": {
+        "top": {
+          "hits": [
+            "狗"
+          ],
+          "missed": [],
+          "hit_count": 1,
+          "slot_count": 1
+        },
+        "pair": {
+          "hits": [
+            "牛"
+          ],
+          "missed": [
+            "鼠"
+          ],
+          "hit_count": 1,
+          "slot_count": 2
+        },
+        "triple": {
+          "hits": [
+            "牛",
+            "鷄",
+            "龍"
+          ],
+          "missed": [],
+          "hit_count": 3,
+          "slot_count": 3
+        },
+        "pool": {
+          "hits": [
+            "牛",
+            "龍",
+            "馬",
+            "鷄",
+            "狗"
+          ],
+          "missed": [
+            "鼠"
+          ],
+          "hit_count": 5,
+          "slot_count": 6
+        },
+        "display": {
+          "hits": [
+            "狗",
+            "牛",
+            "鷄",
+            "龍"
+          ],
+          "missed": [
+            "鼠"
+          ],
+          "hit_count": 4,
+          "slot_count": 5
+        },
+        "reserve": {
+          "hits": [
+            "馬"
+          ],
+          "missed": [],
+          "hit_count": 1,
+          "slot_count": 1
+        }
+      },
+      "actual_number_hits_in_display": [
+        21,
+        30,
+        39,
+        46
+      ],
+      "actual_number_hits_in_reserve": [
+        1,
+        37
+      ],
+      "actual_number_outside_pool": [
+        23
+      ]
+    }
+  },
+  "posthoc_stress_not_predraw_score": {
+    "reference": "2026345-v2-fixed-list-stress.csv",
+    "2026342_to_2026344_pool_hit_slots": [
+      4,
+      1,
+      3
+    ],
+    "2026342_to_2026344_display_hit_slots": [
+      3,
+      1,
+      2
+    ],
+    "caveat": "Fixed 341-v2 list applied after results were known; not a forecast score."
+  },
+  "saved_plans_2026309_to_2026340": {
+    "reference": "2026341-saved-plan-review.csv",
+    "count": 29,
+    "top_hits": "18/29",
+    "pair_at_least_one": "25/29",
+    "pair_full": "9/29",
+    "triple_at_least_one": "29/29",
+    "triple_full": "1/29",
+    "pool_hits": "93/172",
+    "mean_pool_hits": "3.21/6",
+    "caveat": "Mixed sources; not a uniform prospective blind test."
+  },
+  "window_ranges": {
+    "5": {
+      "current": [
+        "2026341",
+        "2026345"
+      ],
+      "previous": [
+        "2026336",
+        "2026340"
+      ],
+      "current_user_or_screenshot_rows": 5,
+      "previous_user_or_screenshot_rows": 4
+    },
+    "10": {
+      "current": [
+        "2026336",
+        "2026345"
+      ],
+      "previous": [
+        "2026326",
+        "2026335"
+      ],
+      "current_user_or_screenshot_rows": 9,
+      "previous_user_or_screenshot_rows": 0
+    },
+    "20": {
+      "current": [
+        "2026326",
+        "2026345"
+      ],
+      "previous": [
+        "2026306",
+        "2026325"
+      ],
+      "current_user_or_screenshot_rows": 9,
+      "previous_user_or_screenshot_rows": 0
+    },
+    "35": {
+      "current": [
+        "2026311",
+        "2026345"
+      ],
+      "previous": [
+        "2026276",
+        "2026310"
+      ],
+      "current_user_or_screenshot_rows": 9,
+      "previous_user_or_screenshot_rows": 0
+    },
+    "45": {
+      "current": [
+        "2026301",
+        "2026345"
+      ],
+      "previous": [
+        "2026256",
+        "2026300"
+      ],
+      "current_user_or_screenshot_rows": 9,
+      "previous_user_or_screenshot_rows": 0
+    },
+    "100": {
+      "current": [
+        "2026246",
+        "2026345"
+      ],
+      "previous": [
+        "2026146",
+        "2026245"
+      ],
+      "current_user_or_screenshot_rows": 9,
+      "previous_user_or_screenshot_rows": 0
+    },
+    "250": {
+      "current": [
+        "2026096",
+        "2026345"
+      ],
+      "previous": [
+        "2025211",
+        "2026095"
+      ],
+      "current_user_or_screenshot_rows": 9,
+      "previous_user_or_screenshot_rows": 0
+    }
+  },
+  "full_history_zodiacs": {
+    "鼠": {
+      "balls": 656,
+      "appearance_periods": 522
+    },
+    "牛": {
+      "balls": 591,
+      "appearance_periods": 480
+    },
+    "虎": {
+      "balls": 632,
+      "appearance_periods": 510
+    },
+    "兔": {
+      "balls": 613,
+      "appearance_periods": 501
+    },
+    "龍": {
+      "balls": 621,
+      "appearance_periods": 486
+    },
+    "蛇": {
+      "balls": 676,
+      "appearance_periods": 539
+    },
+    "馬": {
+      "balls": 636,
+      "appearance_periods": 517
+    },
+    "羊": {
+      "balls": 622,
+      "appearance_periods": 506
+    },
+    "猴": {
+      "balls": 621,
+      "appearance_periods": 511
+    },
+    "鷄": {
+      "balls": 621,
+      "appearance_periods": 496
+    },
+    "狗": {
+      "balls": 628,
+      "appearance_periods": 504
+    },
+    "豬": {
+      "balls": 615,
+      "appearance_periods": 497
+    }
+  },
+  "date_and_source_warning": "341–344 screenshots display 2026-12-07 through 2026-12-10, inconsistent with the session reference date 2026-10-13; 345 screenshot has no visible date. All source/date/mapping claims remain unverified."
+}

@@ -1,8 +1,18 @@
 # 生肖开奖走势与非官方观察档案
 
-这是 GitHub Pages 静态站点仓库。**当前版本入口**：[走势图](https://fffsw.github.io/zodiac-trend/) · [观察索引](https://fffsw.github.io/zodiac-trend/observations/) · [345候选与341–344复盘](https://fffsw.github.io/zodiac-trend/observations/2026345-index.html)。本地预览不等于上线；只有正常推送、Pages部署完成并通过线上核验，才可称正式发布。
+这是 GitHub Pages 静态站点仓库。**当前版本入口**：[走势图](https://fffsw.github.io/zodiac-trend/) · [观察索引](https://fffsw.github.io/zodiac-trend/observations/) · [346候选与341–345复盘](https://fffsw.github.io/zodiac-trend/observations/2026346-index.html)。本地预览不等于上线；只有正常推送、Pages部署完成并通过线上核验，才可称正式发布。
 
-## 当前345版本（用户指示发布；条件性、非官方）
+
+## 当前346版本（用户授权发布；条件性、非官方）
+
+- 346人工候选：六肖狗、鷄、牛、龍、鼠、馬；top狗；二肖鷄＋牛；三肖鷄＋龍＋鼠；馬为未展示替补；展示5肖为狗、鷄、牛、龍、鼠。二／三肖共享鷄。展示20码：`03 06 07 09 10 15 18 19 21 22 27 30 31 33 34 39 42 43 45 46`。候选为条件性人工排序，不代表预测优势、中奖或收益保证。
+- 本版基于1076行混合来源七球底表：1067条本地混合来源未核验记录、4条用户提供记录、5张用户截图记录。341–344截图显示2026-12-07至12-10，与本版系统参考日期2026-10-13存在时点不一致；345截图只显示期号、不显示日期。来源、日期、号码—生肖映射均未独立认证；走势图日期留空并标记用户截图/未核验。
+- 345候选严格按原开奖前方案结算：top狗1/1、二肖牛/鼠1/2、三肖牛/鷄/龍3/3、六肖池5/6、展示5肖4/5、未展示替补馬1/1（替补不计展示命中）。342–344没有可核实赛前方案，未补造成绩。341按最后赛前版本v2正式结算，v1留作版本审计。
+- [346观察首页](observations/2026346-index.html) · [完整逐期分析与12生肖](observations/2026346-analysis.md) · [七球走势图](zodiac_trend.html)。
+- [1076期七球底表](observations/2026346-all7-draws.csv) · [337–345用户输入审计](observations/2026346-user-input-audit.csv) · [12生肖多窗口账本](observations/2026346-zodiac-ledger.csv) · [341–345方案结算CSV/JSON](observations/2026346-plan-settlement.csv) / [JSON](observations/2026346-plan-settlement.json)。
+- [346候选JSON](observations/2026346-design.json) · [来源与授权元数据](observations/2026346-manual-audit-metadata.json) · [复算生成器](observations/2026346-build.py) · [独立验证器](observations/2026346-verify.py) · [前端运行时QC脚本](observations/2026346-frontend-qc.js) · [前端QC报告](observations/2026346-frontend-qc.json) · [SHA-256清单](observations/2026346.sha256)。345历史资料与SHA保留，不回写。
+
+## 345历史版本与原始发布说明（保留；不覆写）
 
 - 2026345候选：六肖鼠、牛、龍、馬、鷄、狗；top狗；二肖鼠＋牛；三肖牛＋鷄＋龍；馬为未展示替补；展示5肖20码。二／三肖共享牛。它是人工结构选择，不代表预测优势、中奖或收益保证。
 - 本次复盘输入为本地混合来源未核验1067期（2024001–2026336）＋337–340四期用户／页面记录＋341–344四期用户截图，共1075期。341–344号码、生肖、日期及官方来源未独立核验；截图日期标为2026-12-07至12-10，与当前系统日期2026-10-13冲突。故四期在走势图日期留空、标作用户截图未核验；345方案只在“截图记录准确”的情景下讨论，不宣称这些开奖在当前日期已经发生。
