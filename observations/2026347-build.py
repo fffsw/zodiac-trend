@@ -588,10 +588,15 @@ def build():
     d['rows']=sorted(d['rows'],key=lambda x:x[0])[-251:]
     assert len(d['rows'])==251 and d['rows'][0][0]==2026096 and d['rows'][-1]==newrow
     chart_text=old[:m.start(1)]+json.dumps(d,ensure_ascii=False,separators=(',',':'))+old[m.end(1):]
-    chart_text=re.sub(r'(<small id="h1sub">).*?(</small>)',r'\g<1>新澳门 2026096–2026346 · 251期数据 · 2026341–346双源核对；337–340仍未核验\g<2>',chart_text,count=1)
-    chart_text=chart_text.replace('id="sourceWarning346"','id="sourceWarning347"')
-    warn='<div id="sourceWarning347" style="margin:10px 12px;padding:10px 14px;border-left:4px solid #b45309;background:#fff7e6;color:#5c4511;line-height:1.5;border-radius:6px"><b>来源/日期提示：</b>2026341–2026346的期号、日期、七球顺序及生肖标签已与macaujc历史JSON和kj.10260档案交叉核对一致；不代表官方/监管认证。341–344截图显示日期，345/346截图不显示日期。337–340和1067条旧记录仍未独立核验。旧346版有关2026-10-13时点的未来日期提示已过时，本版按2026-12-12项目时点更正。347候选已在346截点预注册，仅为非官方条件性人工排序。<a href="observations/2026347-index.html">347复盘与来源说明</a></div>'
-    chart_text=re.sub(r'<div id="sourceWarning347"[^>]*>.*?</div>',warn,chart_text,count=1,flags=re.S)
+    chart_text=re.sub(r'(<small id="h1sub">).*?(</small>)',r'\g<1>新澳门 2026096–2026346 · 251期数据\g<2>',chart_text,count=1)
+    if 'class="review-link"' not in chart_text:
+        marker='  <span class="opt-label">视图</span>'
+        assert marker in chart_text
+        chart_text=chart_text.replace(marker,'  <a href="observations/2026347-index.html" class="review-link">347复盘</a>'+chr(10)+marker,1)
+    # User requested removing the source/date warning banner from the live chart.
+    # Full provenance remains in the 347 review and audit artifacts.
+    chart_text=re.sub(r'<div id="sourceWarning(?:346|347)"[^>]*>.*?</div>','',chart_text,count=1,flags=re.S)
+    assert not re.search(r'<div id="sourceWarning(?:346|347)"',chart_text)
     chart_text=chart_text.replace('const userProvidedManual = r[0]>=2026334 && r[0]<=2026345;','const userProvidedManual = r[0]>=2026334 && r[0]<=2026340;')
     chart_text=chart_text.replace('人工方案展示 · 346覆盖型·六肖含替补·无摇号','人工方案展示 · 347覆盖型·六肖含替补·无摇号')
     dm=re.search(r'const MANUAL_SITE_DECISIONS_V50=(\{.*?\});\s*let COLS=',chart_text,re.S);assert dm,'manual v5.0 mapping missing'

@@ -285,8 +285,11 @@ def validate(write_report=False):
         assert r==expect,(r[0],r,expect)
     drow=decisions['2026346']
     assert drow=={'U':[0,1,4,6,9,10],'top':10,'A':9,'B':1,'C':4,'D':0,'top_overlap_mode':'coverage'}
-    assert '2026347' not in str(decisions) and 'sourceWarning347' in chart and 'sourceWarning346' not in chart
-    assert '2026-12-12项目时点更正' in chart and 'userProvidedManual = r[0]>=2026334 && r[0]<=2026340;' in chart
+    assert '2026347' not in str(decisions) and 'sourceWarning347' not in chart and 'sourceWarning346' not in chart
+    assert '来源/日期提示' not in chart and '2026-12-12项目时点更正' not in chart
+    assert '新澳门 2026096–2026346 · 251期数据' in chart
+    assert '<a href="observations/2026347-index.html" class="review-link">347复盘</a>' in chart
+    assert 'userProvidedManual = r[0]>=2026334 && r[0]<=2026340;' in chart
     assert '人工方案展示 · 347覆盖型·六肖含替补·无摇号' in chart
     # New public index/report surfaces, disclosures, key links, no premature 347 result.
     home=(OBS/'2026347-index.html').read_text(encoding='utf-8');obsidx=(OBS/'index.html').read_text(encoding='utf-8')
@@ -295,16 +298,18 @@ def validate(write_report=False):
     assert smoke['status']=='FRONTEND_RUNTIME_SMOKE_PASS' and smoke['periods']==251 and smoke['latest_period']==2026346 and smoke['next_period']==2026347
     assert smoke['views']==['number','zodiac'] and smoke['ranges']==[50,100,250]
     assert smoke['candidate_ui']=={'top':'狗','pair':['鷄','牛'],'triple':['鷄','龍','鼠'],'reserve_hidden':'馬'}
+    assert smoke['source_date_prompt_removed'] is True and smoke['review_provenance_retained'] is True
     assert smoke['external_network']=='not used'
     for s in ('2026347开奖前预注册候选','狗','鷄','牛','龍','鼠','馬','不等于官方','2026-12-12 21:32:32','15、30','18'):
         assert s in home,s
-    for t in ('条件性人工排序','341–346','不代表官方/监管认证'):
-        assert t in chart or t in rootread or t in obsidx
+    assert '条件性' in rootread and '341–346' in home and '不等于官方/监管认证' in home
     assert '当前版本入口' in rootread and '347候选' in rootread and '347候选与346复盘' in rootread
     assert '347期：346赛后复盘' in obsread and '347候选与346赛后复盘' in obsidx
     assert '当前候选为347' in obsidx and '已开奖前预注册' in obsidx
     assert '10月13日时点提示已在本版更正' in obsidx
-    assert 'sourceWarning347' in chart and '337–340' in chart and '非官方条件性人工排序' in chart
+    assert '来源/日期提示' not in chart and '旧346版有关2026-10-13时点的未来日期提示已过时' not in chart
+    assert '来源与日期边界' in home and '不等于官方/监管认证' in home
+    assert '337–340及1067条本地混合记录仍未独立核验' in home
     # Verify all relative links on the 347 landing page resolve in the repository.
     for href in re.findall(r'href="([^"]+)"',home):
         if href.startswith(('http:','https:','mailto:','#','javascript:')):continue
@@ -319,7 +324,9 @@ def validate(write_report=False):
       'settlement_346':{r['slot']:f"{r['hits']}/{r['slots']}" for r in got},
       'pre_registration_created':pre['created'],'pre_registration_self_md5':pre['self_md5'],
       'chart_range':[cr[0][0],cr[-1][0]],'archive_link_check':'PASS','historical_346_SHA':hist,
-      'release_manifest':release_manifest,'official_certification':False,'future_347_result_included':False}
+      'release_manifest':release_manifest,'dashboard_source_date_prompt_removed':smoke['source_date_prompt_removed'],
+      'provenance_retained_in_review':smoke['review_provenance_retained'],
+      'official_certification':False,'future_347_result_included':False}
     if write_report:
         write_json(OBS/'2026347-verify-report.json',report)
     return report

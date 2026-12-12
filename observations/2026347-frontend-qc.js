@@ -8,13 +8,16 @@ const assert = require('node:assert/strict');
 
 const root = path.resolve(__dirname, '..');
 const html = fs.readFileSync(path.join(root, 'zodiac_trend.html'), 'utf8');
-const expectedIds = ['h1sub','t-num','t-zod','omBtn','sourceWarning347','sc','grid','btnClear','btnAdd','btnDel','count','drawIn','drawSp','btnDraw','btnUndoDraw','drawMsg','btnMaxZod','btnT33','btnE22','entOut'];
+const expectedIds = ['h1sub','t-num','t-zod','omBtn','sc','grid','btnClear','btnAdd','btnDel','count','drawIn','drawSp','btnDraw','btnUndoDraw','drawMsg','btnMaxZod','btnT33','btnE22','entOut'];
 const actualIds = new Set([...html.matchAll(/\bid="([^"]+)"/g)].map(m => m[1]));
 for (const id of expectedIds) assert(actualIds.has(id), `missing expected DOM id: ${id}`);
-assert.match(html, /2026341–2026346/);
-assert.match(html, /337–340/);
-assert.match(html, /非官方条件性人工排序/);
-assert.match(html, /2026347-index\.html/);
+assert.doesNotMatch(html,/来源\/日期提示/);
+assert.doesNotMatch(html,/2026-12-12项目时点更正/);
+assert.doesNotMatch(html,/id="sourceWarning(?:346|347)"/);
+assert.match(html,/class="review-link">347复盘<\/a>/);
+const reviewHtml=fs.readFileSync(path.join(root,'observations/2026347-index.html'),'utf8');
+assert.match(reviewHtml,/来源与日期边界/);
+assert.match(reviewHtml,/不等于官方\/监管认证/);
 const inlineScripts = [...html.matchAll(/<script\b(?![^>]*\bsrc=)[^>]*>([\s\S]*?)<\/script>/gi)];
 assert.equal(inlineScripts.length, 1, 'expected exactly one inline self-contained dashboard script');
 const script = inlineScripts[0][1];
@@ -149,13 +152,13 @@ assert.equal(vm.runInContext('ALL[ALL.length-1][0]',context),2026346);
 assert.equal(elements.get('count').textContent,'第 2026347 期');
 assert.equal(localValues.size,0,'temporary interaction test must leave no browser-storage records');
 
-// Verify the visible source warning and candidate string before reporting PASS.
-assert.match(html,/id="sourceWarning347"/);
+// Verify the dashboard banner is gone while detailed provenance remains in the review page.
+assert.doesNotMatch(html,/sourceWarning|来源\/日期提示|旧346版有关2026-10-13/);
+assert.match(reviewHtml,/来源与日期边界/);
 assert.match(html,/狗为top，鷄\/牛为二，鷄\/龍\/鼠为三，馬为未展示替补/);
-assert.match(html,/347候选已在346截点预注册/);
 const report={status:'FRONTEND_RUNTIME_SMOKE_PASS',mode:'Node vm with isolated DOM/localStorage shims',
   periods:251,latest_period:latest,next_period:latest+1,views:['number','zodiac'],ranges:[50,100,250],
   candidate_ui:{top:'狗',pair:['鷄','牛'],triple:['鷄','龍','鼠'],reserve_hidden:'馬'},
   prediction_rows:'add/delete/mark/clear passed',draw_entry:'invalid rejected; valid append and undo passed; no persistent storage',
-  visible_warning:'PASS',external_network:'not used'};
+  source_date_prompt_removed:true,review_provenance_retained:true,external_network:'not used'};
 console.log(JSON.stringify(report,null,2));
