@@ -1,0 +1,88 @@
+{
+  "status": "PASS_2026347_INDEPENDENT_VALIDATION",
+  "rows": 1077,
+  "latest_period": 2026346,
+  "source_counts": {
+    "local_csv_mixed_source_unverified": 1067,
+    "user_provided_unverified": 4,
+    "user_screenshot_crosschecked_two_sources": 6
+  },
+  "source_crosscheck_periods": [
+    2026341,
+    2026342,
+    2026343,
+    2026344,
+    2026345,
+    2026346
+  ],
+  "window_rows_independently_recomputed": 84,
+  "candidate": {
+    "universe_zodiacs": [
+      "狗",
+      "鷄",
+      "牛",
+      "龍",
+      "鼠",
+      "馬"
+    ],
+    "top_zodiac": "狗",
+    "A_zodiac": "鷄",
+    "B_zodiac": "牛",
+    "C_zodiac": "龍",
+    "D_zodiac": "鼠",
+    "pair_zodiacs": [
+      "鷄",
+      "牛"
+    ],
+    "triple_zodiacs": [
+      "鷄",
+      "龍",
+      "鼠"
+    ],
+    "shared_pair_triple_identity": "鷄",
+    "display_zodiacs_in_chart_order": [
+      "狗",
+      "鷄",
+      "牛",
+      "龍",
+      "鼠"
+    ],
+    "undisplayed_reserve_zodiacs": [
+      "馬"
+    ],
+    "selection_note": "A fresh review at the 2026346 cutoff: dog is positive across the main 20/35/45 and background 100/250 windows; chicken and ox retain multi-window support; dragon/rat are lower-confidence trio slots; horse is held as the unshown reserve because its window directions conflict and its 2026 map has five numbers. Similarity to the prior 346 list is not used as evidence."
+  },
+  "settlement_346": {
+    "top": "0/1",
+    "pair": "1/2",
+    "triple": "1/3",
+    "pool": "2/6",
+    "display": "2/5",
+    "reserve": "0/1"
+  },
+  "pre_registration_created": "2026-12-12T23:48:06+08:00",
+  "pre_registration_self_md5": "04924f58c8be7986affe67be4112b96b",
+  "chart_range": [
+    2026096,
+    2026346
+  ],
+  "archive_link_check": "PASS",
+  "historical_346_SHA": {
+    "status": "PASS",
+    "entries": 34,
+    "shared_files_snapshot_count": 4,
+    "snapshotted_paths": [
+      "README.md",
+      "observations/README.md",
+      "observations/index.html",
+      "zodiac_trend.html"
+    ]
+  },
+  "release_manifest": {
+    "entries": 46,
+    "status": "PASS",
+    "verify_report_included": true
+  },
+  "official_certification": false,
+  "future_347_result_included": false
+}

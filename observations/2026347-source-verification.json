@@ -1,0 +1,308 @@
+{
+  "schema_version": "two-source-draw-crosscheck-v2",
+  "retrieved_at_utc": "2026-12-12T15:45:15+00:00",
+  "retrieved_at_hong_kong": "2026-12-12T23:45:15+08:00",
+  "scope": "User screenshot records 2026341–2026346; screenshot dates are visibly present for 341–344 only.",
+  "method": "For each period, compare exact period, date, ordered six main balls plus seventh special ball, and zodiac labels between the period-specific JSON endpoint and the archived HTML page. Normalize 雞/雞/鷄-equivalent glyphs to 鷄; independently check 2026 number-to-zodiac mapping and the user-supplied screenshot transcription.",
+  "sources": [
+    {
+      "label": "macaujc history JSON endpoint",
+      "url_template": "https://history.macaumarksix.com/history/macaujc2/expect/{period}",
+      "distinct_domain": "history.macaumarksix.com",
+      "http_statuses": {
+        "2026341": 200,
+        "2026342": 200,
+        "2026343": 200,
+        "2026344": 200,
+        "2026345": 200,
+        "2026346": 200
+      },
+      "response_sha256_by_period": {
+        "2026341": "fa9034e4d81b246b4f2f39d320f38c2d390b73392ed699ad0df083c6f20283d7",
+        "2026342": "c23d9a4ffb92d189bc6f80d9e58051c7bced8fff3bcddf79edb1e516e752222f",
+        "2026343": "3cf0809df35e5b8b330a5c851bb64426c585f53107a686b4ea7b5efcf048703b",
+        "2026344": "5438245fa73e37ab79f331fe0e905c1eb9311a8f69aba3cee877bc581bf24e22",
+        "2026345": "108db2d2d64c3e97397ffe1487d93d54dde76ae568602fbce31b44ed32f5d106",
+        "2026346": "1a8ffc77ec55c56e451d4d12dde06e392bbd0ad91ff1653e1ab19daf7b6889bc"
+      },
+      "provenance_caveat": "The response identifies macaujc.com as its data source. Separate endpoint/domain does not establish independent official or regulatory certification."
+    },
+    {
+      "label": "kj.10260 historical archive page",
+      "url": "https://kj.10260.net/kj/history/2033.html",
+      "http_status": 200,
+      "page_sha256": "750b8065e1a0a317d6739ca2d9fd04bab3b830586bf9e485f2297e1f180818c6",
+      "page_bytes": 3460612,
+      "provenance_caveat": "Third-party historical archive; not represented as an official operator or regulator."
+    }
+  ],
+  "user_screenshot_transcription": {
+    "screenshots": [
+      {
+        "file": "image-4.png",
+        "periods": [
+          2026341,
+          2026342,
+          2026343,
+          2026344
+        ],
+        "dates_visible": true,
+        "sha256": "92e88cd8d84be640281407ea9ab245cb9dcca9cd179e905b4559602f826f528a"
+      },
+      {
+        "file": "image-5.png",
+        "periods": [
+          2026345
+        ],
+        "dates_visible": false,
+        "sha256": "7c6f14e98a4e6439819caf5783aaf15f9a497efc0f1169f46d115bd7d89934a1"
+      },
+      {
+        "file": "image-6.png",
+        "periods": [
+          2026346
+        ],
+        "dates_visible": false,
+        "sha256": "e58c8cf639ae4cffa3740497a814cce6e49707b4b5fed4ff176c3aef52d8e910"
+      }
+    ],
+    "dates_visible_for_periods": [
+      2026341,
+      2026342,
+      2026343,
+      2026344
+    ],
+    "dates_not_visible_for_periods": [
+      2026345,
+      2026346
+    ]
+  },
+  "agreement": "PASS: all six periods match the user screenshot transcription and both endpoints for period/date/order/seven balls/zodiac labels after glyph normalization; 2026 mapping also agrees.",
+  "official_or_regulatory_certification": false,
+  "records": [
+    {
+      "period": 2026341,
+      "date": "2026-12-07",
+      "openTime": "2026-12-07 21:32:32",
+      "numbers": [
+        28,
+        1,
+        43,
+        31,
+        42,
+        10,
+        4
+      ],
+      "zodiacs": [
+        "兔",
+        "馬",
+        "鼠",
+        "鼠",
+        "牛",
+        "鷄",
+        "兔"
+      ],
+      "api_zodiac_labels_raw": [
+        "兔",
+        "馬",
+        "鼠",
+        "鼠",
+        "牛",
+        "雞",
+        "兔"
+      ],
+      "api_response_sha256": "fa9034e4d81b246b4f2f39d320f38c2d390b73392ed699ad0df083c6f20283d7",
+      "archive_title": "新澳门六合彩 2026年12月07日 第2026341期",
+      "archive_page_sha256": "750b8065e1a0a317d6739ca2d9fd04bab3b830586bf9e485f2297e1f180818c6"
+    },
+    {
+      "period": 2026342,
+      "date": "2026-12-08",
+      "openTime": "2026-12-08 21:32:32",
+      "numbers": [
+        14,
+        9,
+        28,
+        5,
+        10,
+        6,
+        12
+      ],
+      "zodiacs": [
+        "蛇",
+        "狗",
+        "兔",
+        "虎",
+        "鷄",
+        "牛",
+        "羊"
+      ],
+      "api_zodiac_labels_raw": [
+        "蛇",
+        "狗",
+        "兔",
+        "虎",
+        "雞",
+        "牛",
+        "羊"
+      ],
+      "api_response_sha256": "c23d9a4ffb92d189bc6f80d9e58051c7bced8fff3bcddf79edb1e516e752222f",
+      "archive_title": "新澳门六合彩 2026年12月08日 第2026342期",
+      "archive_page_sha256": "750b8065e1a0a317d6739ca2d9fd04bab3b830586bf9e485f2297e1f180818c6"
+    },
+    {
+      "period": 2026343,
+      "date": "2026-12-09",
+      "openTime": "2026-12-09 21:32:32",
+      "numbers": [
+        31,
+        10,
+        19,
+        9,
+        45,
+        39,
+        1
+      ],
+      "zodiacs": [
+        "鼠",
+        "鷄",
+        "鼠",
+        "狗",
+        "狗",
+        "龍",
+        "馬"
+      ],
+      "api_zodiac_labels_raw": [
+        "鼠",
+        "雞",
+        "鼠",
+        "狗",
+        "狗",
+        "龍",
+        "馬"
+      ],
+      "api_response_sha256": "3cf0809df35e5b8b330a5c851bb64426c585f53107a686b4ea7b5efcf048703b",
+      "archive_title": "新澳门六合彩 2026年12月09日 第2026343期",
+      "archive_page_sha256": "750b8065e1a0a317d6739ca2d9fd04bab3b830586bf9e485f2297e1f180818c6"
+    },
+    {
+      "period": 2026344,
+      "date": "2026-12-10",
+      "openTime": "2026-12-10 21:32:32",
+      "numbers": [
+        34,
+        36,
+        38,
+        20,
+        23,
+        40,
+        13
+      ],
+      "zodiacs": [
+        "鷄",
+        "羊",
+        "蛇",
+        "豬",
+        "猴",
+        "兔",
+        "馬"
+      ],
+      "api_zodiac_labels_raw": [
+        "雞",
+        "羊",
+        "蛇",
+        "豬",
+        "猴",
+        "兔",
+        "馬"
+      ],
+      "api_response_sha256": "5438245fa73e37ab79f331fe0e905c1eb9311a8f69aba3cee877bc581bf24e22",
+      "archive_title": "新澳门六合彩 2026年12月10日 第2026344期",
+      "archive_page_sha256": "750b8065e1a0a317d6739ca2d9fd04bab3b830586bf9e485f2297e1f180818c6"
+    },
+    {
+      "period": 2026345,
+      "date": "2026-12-11",
+      "openTime": "2026-12-11 21:32:32",
+      "numbers": [
+        1,
+        37,
+        23,
+        39,
+        21,
+        30,
+        46
+      ],
+      "zodiacs": [
+        "馬",
+        "馬",
+        "猴",
+        "龍",
+        "狗",
+        "牛",
+        "鷄"
+      ],
+      "api_zodiac_labels_raw": [
+        "馬",
+        "馬",
+        "猴",
+        "龍",
+        "狗",
+        "牛",
+        "雞"
+      ],
+      "api_response_sha256": "108db2d2d64c3e97397ffe1487d93d54dde76ae568602fbce31b44ed32f5d106",
+      "archive_title": "新澳门六合彩 2026年12月11日 第2026345期",
+      "archive_page_sha256": "750b8065e1a0a317d6739ca2d9fd04bab3b830586bf9e485f2297e1f180818c6"
+    },
+    {
+      "period": 2026346,
+      "date": "2026-12-12",
+      "openTime": "2026-12-12 21:32:32",
+      "numbers": [
+        30,
+        15,
+        36,
+        20,
+        5,
+        47,
+        18
+      ],
+      "zodiacs": [
+        "牛",
+        "龍",
+        "羊",
+        "豬",
+        "虎",
+        "猴",
+        "牛"
+      ],
+      "api_zodiac_labels_raw": [
+        "牛",
+        "龍",
+        "羊",
+        "豬",
+        "虎",
+        "猴",
+        "牛"
+      ],
+      "api_response_sha256": "1a8ffc77ec55c56e451d4d12dde06e392bbd0ad91ff1653e1ab19daf7b6889bc",
+      "archive_title": "新澳门六合彩 2026年12月12日 第2026346期",
+      "archive_page_sha256": "750b8065e1a0a317d6739ca2d9fd04bab3b830586bf9e485f2297e1f180818c6"
+    }
+  ],
+  "captures": {
+    "directory": "observations/archive/2026347-sources/",
+    "api_files": {
+      "2026341": "api-2026341.json",
+      "2026342": "api-2026342.json",
+      "2026343": "api-2026343.json",
+      "2026344": "api-2026344.json",
+      "2026345": "api-2026345.json",
+      "2026346": "api-2026346.json"
+    },
+    "archive_gzip": "kj-history-2033.html.gz",
+    "archive_gzip_sha256": "6cb872f427fa0d86246590b9abbb633af6109981456843446ab1c71c4a9b3ffe",
+    "archive_uncompressed_sha256": "750b8065e1a0a317d6739ca2d9fd04bab3b830586bf9e485f2297e1f180818c6"
+  }
+}

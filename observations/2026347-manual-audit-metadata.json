@@ -1,0 +1,54 @@
+{
+  "schema_version": "2026347-manual-audit-metadata-v1",
+  "target_period": 2026347,
+  "analysis_cutoff_period": 2026346,
+  "publication_authorized": true,
+  "authorization_scope": "User directed a full historical-workflow review, selection, and live publication using the supplied draw data.",
+  "candidate": {
+    "universe_zodiacs": [
+      "狗",
+      "鷄",
+      "牛",
+      "龍",
+      "鼠",
+      "馬"
+    ],
+    "top_zodiac": "狗",
+    "A_zodiac": "鷄",
+    "B_zodiac": "牛",
+    "C_zodiac": "龍",
+    "D_zodiac": "鼠",
+    "pair_zodiacs": [
+      "鷄",
+      "牛"
+    ],
+    "triple_zodiacs": [
+      "鷄",
+      "龍",
+      "鼠"
+    ],
+    "shared_pair_triple_identity": "鷄",
+    "display_zodiacs_in_chart_order": [
+      "狗",
+      "鷄",
+      "牛",
+      "龍",
+      "鼠"
+    ],
+    "undisplayed_reserve_zodiacs": [
+      "馬"
+    ],
+    "selection_note": "A fresh review at the 2026346 cutoff: dog is positive across the main 20/35/45 and background 100/250 windows; chicken and ox retain multi-window support; dragon/rat are lower-confidence trio slots; horse is held as the unshown reserve because its window directions conflict and its 2026 map has five numbers. Similarity to the prior 346 list is not used as evidence."
+  },
+  "source_counts": {
+    "local_csv_mixed_source_unverified": 1067,
+    "user_provided_unverified": 4,
+    "user_screenshot_crosschecked_two_sources": 6
+  },
+  "source_verification_path": "2026347-source-verification.json",
+  "source_verification_sha256": "700ebb2b17a6bc32fcf9131fa2cef94adac2eed674bf65a61b20b79143de2ba6",
+  "official_or_regulatory_certification": false,
+  "previous_346_release_preserved_at": "158d9e5edb043d5e564ff7c278dc33f5bcdd6608",
+  "previous_346_files_overwritten": false,
+  "prohibited_legacy_deploy_script_executed": false
+}
