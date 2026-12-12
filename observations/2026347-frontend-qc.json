@@ -16,15 +16,24 @@
   "candidate_ui": {
     "top": "狗",
     "pair": [
-      "鷄",
-      "牛"
+      "牛",
+      "鷄"
     ],
     "triple": [
+      "牛",
+      "龍",
+      "馬"
+    ],
+    "display": [
+      "狗",
+      "牛",
       "鷄",
       "龍",
-      "鼠"
+      "馬"
     ],
-    "reserve_hidden": "馬"
+    "reserve": [
+      "羊"
+    ]
   },
   "prediction_rows": "add/delete/mark/clear passed",
   "draw_entry": "invalid rejected; valid append and undo passed; no persistent storage",

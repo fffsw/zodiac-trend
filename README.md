@@ -1,16 +1,16 @@
 # 生肖开奖走势与非官方观察档案
 
-这是 GitHub Pages 静态站点仓库。**当前版本入口**：[走势图（347候选）](https://fffsw.github.io/zodiac-trend/) · [观察索引](https://fffsw.github.io/zodiac-trend/observations/) · [347候选与346复盘](https://fffsw.github.io/zodiac-trend/observations/2026347-index.html)。本地预览不等于上线；只有正常推送、Pages部署完成并通过线上核验，才可称正式发布。
+这是 GitHub Pages 静态站点仓库。**当前版本入口**：[走势图（347候选）](https://fffsw.github.io/zodiac-trend/) · [观察索引](https://fffsw.github.io/zodiac-trend/observations/) · [347候选修订01与346复盘](https://fffsw.github.io/zodiac-trend/observations/2026347-amendment-01-index.html)。本地预览不等于上线；只有正常推送、Pages部署完成并通过线上核验，才可称正式发布。
 
 
-## 当前347版本（开奖前已预注册；非官方、条件性）
+## 当前347版本（开奖前修订01；原始预注册保留）
 
-- **347候选：**六肖狗、鷄、牛、龍、鼠、馬；top狗；二肖鷄＋牛；三肖鷄＋龍＋鼠；展示5肖狗、鷄、牛、龍、鼠，馬为未展示替补。展示20码`03 06 07 09 10 15 18 19 21 22 27 30 31 33 34 39 42 43 45 46`。完整理由与风险见[347复盘首页](observations/2026347-index.html)和[完整分析](observations/2026347-analysis.md)。
-- 347候选已在开奖前登记于[`pre-registration/2026347.json`](pre-registration/2026347.json)，截止346。数据SHA、来源证据SHA、窗口指标、候选与Asia/Hong_Kong时点均记录；self-MD5不是签名或可信时间戳。
-- 346为`30牛、15龍、36羊、20豬、05虎、47猴＋18牛`。341–346期号、日期、顺序及标签与macaujc历史JSON、kj.10260归档相符，但非官方/监管认证。341–344日期见用户截图，345–346日期来自网页端点；337–340与1067条本地旧记录仍未独立核验。
-- 346原候选结算：top狗0/1、二肖鷄/牛1/2、三肖鷄/龍/鼠1/3、六肖池2/6、展示2/5、替补馬0/1；20码中15、30及特码18共3/20。见[结算CSV/JSON](observations/2026347-plan-settlement.csv)和[完整结算](observations/2026347-plan-settlement.json)。
-- [双源记录](observations/2026347-source-verification.json) · [1077期底表](observations/2026347-all7-draws.csv) · [来源审计](observations/2026347-user-input-audit.csv) · [12肖账本](observations/2026347-zodiac-ledger.csv) · [SHA清单](observations/2026347.sha256)。
-- [构建器](observations/2026347-build.py) · [独立验证器](observations/2026347-verify.py) · [前端smoke](observations/2026347-frontend-qc.js) · [独立验证报告](observations/2026347-verify-report.json) · [smoke结果](observations/2026347-frontend-qc.json)。旧346页面、报告和SHA清单保留；本版在[更正说明](observations/2026347-analysis.md)更新其过时日期提示。
+- **当前候选（非官方、条件性）：**六肖狗、牛、鷄、龍、馬、羊；top狗；二肖牛＋鷄；三肖牛＋龍＋馬；展示狗、牛、鷄、龍、馬，羊为替补。展示21码：`01 03 06 09 10 13 15 18 21 22 25 27 30 33 34 37 39 42 45 46 49`。
+- 修订01于347结果出现前完成；原始[`pre-registration/2026347.json`](pre-registration/2026347.json)不改写，新增[`修订预注册`](pre-registration/2026347-amendment-01.json)。完整理由见[修订复盘页](observations/2026347-amendment-01-index.html)、[分析全文](observations/2026347-amendment-01-analysis.md)和[分数JSON](observations/2026347-amendment-01-score.json)。
+- 修订使用明示的标准化多窗口排名；该权重/规则是在查看346截点数据后按本轮需求设定，属于探索性分析，不是查看数据前预注册的模型，也未做样本外验证。三种权重下六肖池集合相同，但馬/羊的展示与替补次序敏感。历史频率不改变未来开奖结果概率。
+- 346原候选结算保持原样：top狗0/1、二肖鷄/牛1/2、三肖鷄/龍/鼠1/3、六肖池2/6、展示2/5、替补馬0/1；展示20码中15、30及特码18共3/20。该结算对应原始v0，不回改为修订候选。
+- 341–346与两网页端点交叉一致不等于官方/监管认证；337–340及1067条本地混合记录仍未独立核验。原始页面：[初版347页面](observations/2026347-index.html) · [初版分析](observations/2026347-analysis.md) · [初版发布快照](observations/archive/2026347-revision0/README.md)。
+- [走势图](https://fffsw.github.io/zodiac-trend/) · [当前观察索引](https://fffsw.github.io/zodiac-trend/observations/) · [发布前347状态核验](observations/2026347-prepublish-status-check.json) · [来源核验](observations/2026347-source-verification.json) · [12肖账本](observations/2026347-zodiac-ledger.csv) · [SHA清单](observations/2026347.sha256) · [验证器](observations/2026347-verify.py) · [前端smoke](observations/2026347-frontend-qc.js)。
 
 ## 346历史发布（保留；赛后在347复盘中结算）
 

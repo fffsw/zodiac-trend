@@ -1,0 +1,1051 @@
+{
+  "schema_version": "2026347-standardized-trend-score-amendment-v1",
+  "target_period": 2026347,
+  "analysis_cutoff_period": 2026346,
+  "input": {
+    "path": "observations/2026347-all7-draws.csv",
+    "rows": 1077,
+    "latest_period": 2026346,
+    "sha256": "a19bb54a8a308c1d5415667a2d0952b8bdecd7053aec333bf8ffc3a00a16b346"
+  },
+  "formula": "For each window N, compute delta ball count and delta distinct-appearance-periods between current N and prior non-overlapping N; population-z-standardize each metric across 12 zodiacs; window_score=0.5*(z_ball+z_appearance); overall=sum(weight_N*window_score_N).",
+  "standardization": "Population standard deviation across the 12 zodiac identities within each window.",
+  "weights": {
+    "5": 0.07,
+    "10": 0.1,
+    "20": 0.2,
+    "35": 0.2,
+    "45": 0.18,
+    "100": 0.15,
+    "250": 0.1
+  },
+  "window_components": {
+    "5": {
+      "鼠": {
+        "delta_balls": -1,
+        "delta_appearance_periods": -1,
+        "z_ball": -0.5773502691896258,
+        "z_appearance": -0.8307471607356974,
+        "window_score": -0.7040487149626616,
+        "weighted_contribution": -0.04928341004738632
+      },
+      "牛": {
+        "delta_balls": 0,
+        "delta_appearance_periods": -1,
+        "z_ball": 0.0,
+        "z_appearance": -0.8307471607356974,
+        "window_score": -0.4153735803678487,
+        "weighted_contribution": -0.029076150625749413
+      },
+      "虎": {
+        "delta_balls": 2,
+        "delta_appearance_periods": 2,
+        "z_ball": 1.1547005383792517,
+        "z_appearance": 1.3054598240132387,
+        "window_score": 1.2300801811962452,
+        "weighted_contribution": 0.08610561268373718
+      },
+      "兔": {
+        "delta_balls": -2,
+        "delta_appearance_periods": -1,
+        "z_ball": -1.1547005383792517,
+        "z_appearance": -0.8307471607356974,
+        "window_score": -0.9927238495574746,
+        "weighted_contribution": -0.06949066946902323
+      },
+      "龍": {
+        "delta_balls": -1,
+        "delta_appearance_periods": 0,
+        "z_ball": -0.5773502691896258,
+        "z_appearance": -0.11867816581938534,
+        "window_score": -0.34801421750450556,
+        "weighted_contribution": -0.02436099522531539
+      },
+      "蛇": {
+        "delta_balls": -4,
+        "delta_appearance_periods": -2,
+        "z_ball": -2.3094010767585034,
+        "z_appearance": -1.5428161556520095,
+        "window_score": -1.9261086162052563,
+        "weighted_contribution": -0.13482760313436795
+      },
+      "馬": {
+        "delta_balls": 0,
+        "delta_appearance_periods": -1,
+        "z_ball": 0.0,
+        "z_appearance": -0.8307471607356974,
+        "window_score": -0.4153735803678487,
+        "weighted_contribution": -0.029076150625749413
+      },
+      "羊": {
+        "delta_balls": 0,
+        "delta_appearance_periods": 0,
+        "z_ball": 0.0,
+        "z_appearance": -0.11867816581938534,
+        "window_score": -0.05933908290969267,
+        "weighted_contribution": -0.004153735803678487
+      },
+      "猴": {
+        "delta_balls": 2,
+        "delta_appearance_periods": 2,
+        "z_ball": 1.1547005383792517,
+        "z_appearance": 1.3054598240132387,
+        "window_score": 1.2300801811962452,
+        "weighted_contribution": 0.08610561268373718
+      },
+      "鷄": {
+        "delta_balls": 1,
+        "delta_appearance_periods": 2,
+        "z_ball": 0.5773502691896258,
+        "z_appearance": 1.3054598240132387,
+        "window_score": 0.9414050466014323,
+        "weighted_contribution": 0.06589835326210026
+      },
+      "狗": {
+        "delta_balls": 1,
+        "delta_appearance_periods": 0,
+        "z_ball": 0.5773502691896258,
+        "z_appearance": -0.11867816581938534,
+        "window_score": 0.22933605168512025,
+        "weighted_contribution": 0.01605352361795842
+      },
+      "豬": {
+        "delta_balls": 2,
+        "delta_appearance_periods": 2,
+        "z_ball": 1.1547005383792517,
+        "z_appearance": 1.3054598240132387,
+        "window_score": 1.2300801811962452,
+        "weighted_contribution": 0.08610561268373718
+      }
+    },
+    "10": {
+      "鼠": {
+        "delta_balls": -3,
+        "delta_appearance_periods": -4,
+        "z_ball": -1.147638083514009,
+        "z_appearance": -1.8474044564757477,
+        "window_score": -1.4975212699948783,
+        "weighted_contribution": -0.14975212699948784
+      },
+      "牛": {
+        "delta_balls": 1,
+        "delta_appearance_periods": 0,
+        "z_ball": 0.38254602783800296,
+        "z_appearance": 0.08032193289024989,
+        "window_score": 0.23143398036412643,
+        "weighted_contribution": 0.023143398036412646
+      },
+      "虎": {
+        "delta_balls": -4,
+        "delta_appearance_periods": -3,
+        "z_ball": -1.5301841113520118,
+        "z_appearance": -1.3654728591342482,
+        "window_score": -1.44782848524313,
+        "weighted_contribution": -0.144782848524313
+      },
+      "兔": {
+        "delta_balls": 2,
+        "delta_appearance_periods": 1,
+        "z_ball": 0.7650920556760059,
+        "z_appearance": 0.5622535302317493,
+        "window_score": 0.6636727929538776,
+        "weighted_contribution": 0.06636727929538776
+      },
+      "龍": {
+        "delta_balls": 3,
+        "delta_appearance_periods": 3,
+        "z_ball": 1.147638083514009,
+        "z_appearance": 1.526116724914748,
+        "window_score": 1.3368774042143785,
+        "weighted_contribution": 0.13368774042143786
+      },
+      "蛇": {
+        "delta_balls": 4,
+        "delta_appearance_periods": 2,
+        "z_ball": 1.5301841113520118,
+        "z_appearance": 1.0441851275732486,
+        "window_score": 1.2871846194626302,
+        "weighted_contribution": 0.12871846194626302
+      },
+      "馬": {
+        "delta_balls": 2,
+        "delta_appearance_periods": 1,
+        "z_ball": 0.7650920556760059,
+        "z_appearance": 0.5622535302317493,
+        "window_score": 0.6636727929538776,
+        "weighted_contribution": 0.06636727929538776
+      },
+      "羊": {
+        "delta_balls": 2,
+        "delta_appearance_periods": 2,
+        "z_ball": 0.7650920556760059,
+        "z_appearance": 1.0441851275732486,
+        "window_score": 0.9046385916246272,
+        "weighted_contribution": 0.09046385916246273
+      },
+      "猴": {
+        "delta_balls": 0,
+        "delta_appearance_periods": 0,
+        "z_ball": 0.0,
+        "z_appearance": 0.08032193289024989,
+        "window_score": 0.04016096644512494,
+        "weighted_contribution": 0.004016096644512495
+      },
+      "鷄": {
+        "delta_balls": -1,
+        "delta_appearance_periods": 0,
+        "z_ball": -0.38254602783800296,
+        "z_appearance": 0.08032193289024989,
+        "window_score": -0.15111204747387652,
+        "weighted_contribution": -0.015111204747387653
+      },
+      "狗": {
+        "delta_balls": -3,
+        "delta_appearance_periods": -2,
+        "z_ball": -1.147638083514009,
+        "z_appearance": -0.8835412617927488,
+        "window_score": -1.0155896726533788,
+        "weighted_contribution": -0.10155896726533789
+      },
+      "豬": {
+        "delta_balls": -3,
+        "delta_appearance_periods": -2,
+        "z_ball": -1.147638083514009,
+        "z_appearance": -0.8835412617927488,
+        "window_score": -1.0155896726533788,
+        "weighted_contribution": -0.10155896726533789
+      }
+    },
+    "20": {
+      "鼠": {
+        "delta_balls": 0,
+        "delta_appearance_periods": 3,
+        "z_ball": 0.0,
+        "z_appearance": 0.7184026689225976,
+        "window_score": 0.3592013344612988,
+        "weighted_contribution": 0.07184026689225977
+      },
+      "牛": {
+        "delta_balls": 8,
+        "delta_appearance_periods": 7,
+        "z_ball": 2.4688535993934706,
+        "z_appearance": 2.097735793253985,
+        "window_score": 2.2832946963237277,
+        "weighted_contribution": 0.45665893926474554
+      },
+      "虎": {
+        "delta_balls": 0,
+        "delta_appearance_periods": 0,
+        "z_ball": 0.0,
+        "z_appearance": -0.3160971743259429,
+        "window_score": -0.15804858716297146,
+        "weighted_contribution": -0.031609717432594296
+      },
+      "兔": {
+        "delta_balls": -1,
+        "delta_appearance_periods": 1,
+        "z_ball": -0.3086066999241838,
+        "z_appearance": 0.028736106756903915,
+        "window_score": -0.13993529658363996,
+        "weighted_contribution": -0.027987059316727993
+      },
+      "龍": {
+        "delta_balls": -2,
+        "delta_appearance_periods": -1,
+        "z_ball": -0.6172133998483676,
+        "z_appearance": -0.6609304554087897,
+        "window_score": -0.6390719276285787,
+        "weighted_contribution": -0.12781438552571575
+      },
+      "蛇": {
+        "delta_balls": -2,
+        "delta_appearance_periods": -2,
+        "z_ball": -0.6172133998483676,
+        "z_appearance": -1.0057637364916365,
+        "window_score": -0.8114885681700021,
+        "weighted_contribution": -0.16229771363400045
+      },
+      "馬": {
+        "delta_balls": -3,
+        "delta_appearance_periods": 0,
+        "z_ball": -0.9258200997725514,
+        "z_appearance": -0.3160971743259429,
+        "window_score": -0.6209586370492471,
+        "weighted_contribution": -0.12419172740984943
+      },
+      "羊": {
+        "delta_balls": 3,
+        "delta_appearance_periods": 3,
+        "z_ball": 0.9258200997725514,
+        "z_appearance": 0.7184026689225976,
+        "window_score": 0.8221113843475745,
+        "weighted_contribution": 0.1644222768695149
+      },
+      "猴": {
+        "delta_balls": 1,
+        "delta_appearance_periods": 3,
+        "z_ball": 0.3086066999241838,
+        "z_appearance": 0.7184026689225976,
+        "window_score": 0.5135046844233907,
+        "weighted_contribution": 0.10270093688467814
+      },
+      "鷄": {
+        "delta_balls": -3,
+        "delta_appearance_periods": -2,
+        "z_ball": -0.9258200997725514,
+        "z_appearance": -1.0057637364916365,
+        "window_score": -0.965791918132094,
+        "weighted_contribution": -0.1931583836264188
+      },
+      "狗": {
+        "delta_balls": 3,
+        "delta_appearance_periods": 3,
+        "z_ball": 0.9258200997725514,
+        "z_appearance": 0.7184026689225976,
+        "window_score": 0.8221113843475745,
+        "weighted_contribution": 0.1644222768695149
+      },
+      "豬": {
+        "delta_balls": -4,
+        "delta_appearance_periods": -4,
+        "z_ball": -1.2344267996967353,
+        "z_appearance": -1.6954302986573304,
+        "window_score": -1.4649285491770327,
+        "weighted_contribution": -0.29298570983540656
+      }
+    },
+    "35": {
+      "鼠": {
+        "delta_balls": 8,
+        "delta_appearance_periods": 2,
+        "z_ball": 1.0674576691236612,
+        "z_appearance": 0.41179402570849843,
+        "window_score": 0.7396258474160798,
+        "weighted_contribution": 0.14792516948321596
+      },
+      "牛": {
+        "delta_balls": 5,
+        "delta_appearance_periods": 6,
+        "z_ball": 0.6671610432022883,
+        "z_appearance": 1.1438722936347179,
+        "window_score": 0.9055166684185031,
+        "weighted_contribution": 0.18110333368370063
+      },
+      "虎": {
+        "delta_balls": -8,
+        "delta_appearance_periods": -5,
+        "z_ball": -1.0674576691236612,
+        "z_appearance": -0.8693429431623856,
+        "window_score": -0.9684003061430234,
+        "weighted_contribution": -0.1936800612286047
+      },
+      "兔": {
+        "delta_balls": -11,
+        "delta_appearance_periods": -7,
+        "z_ball": -1.4677542950450342,
+        "z_appearance": -1.2353820771254953,
+        "window_score": -1.3515681860852649,
+        "weighted_contribution": -0.270313637217053
+      },
+      "龍": {
+        "delta_balls": 5,
+        "delta_appearance_periods": 2,
+        "z_ball": 0.6671610432022883,
+        "z_appearance": 0.41179402570849843,
+        "window_score": 0.5394775344553934,
+        "weighted_contribution": 0.10789550689107869
+      },
+      "蛇": {
+        "delta_balls": -6,
+        "delta_appearance_periods": -6,
+        "z_ball": -0.800593251842746,
+        "z_appearance": -1.0523625101439404,
+        "window_score": -0.9264778809933432,
+        "weighted_contribution": -0.18529557619866865
+      },
+      "馬": {
+        "delta_balls": -3,
+        "delta_appearance_periods": -1,
+        "z_ball": -0.400296625921373,
+        "z_appearance": -0.13726467523616614,
+        "window_score": -0.26878065057876954,
+        "weighted_contribution": -0.05375613011575391
+      },
+      "羊": {
+        "delta_balls": 2,
+        "delta_appearance_periods": 3,
+        "z_ball": 0.2668644172809153,
+        "z_appearance": 0.5948135926900533,
+        "window_score": 0.43083900498548433,
+        "weighted_contribution": 0.08616780099709687
+      },
+      "猴": {
+        "delta_balls": -5,
+        "delta_appearance_periods": -4,
+        "z_ball": -0.6671610432022883,
+        "z_appearance": -0.6863233761808307,
+        "window_score": -0.6767422096915595,
+        "weighted_contribution": -0.13534844193831191
+      },
+      "鷄": {
+        "delta_balls": 3,
+        "delta_appearance_periods": 3,
+        "z_ball": 0.400296625921373,
+        "z_appearance": 0.5948135926900533,
+        "window_score": 0.4975551093057131,
+        "weighted_contribution": 0.09951102186114263
+      },
+      "狗": {
+        "delta_balls": 16,
+        "delta_appearance_periods": 11,
+        "z_ball": 2.1349153382473225,
+        "z_appearance": 2.058970128542492,
+        "window_score": 2.0969427333949073,
+        "weighted_contribution": 0.4193885466789815
+      },
+      "豬": {
+        "delta_balls": -6,
+        "delta_appearance_periods": -7,
+        "z_ball": -0.800593251842746,
+        "z_appearance": -1.2353820771254953,
+        "window_score": -1.0179876644841206,
+        "weighted_contribution": -0.20359753289682414
+      }
+    },
+    "45": {
+      "鼠": {
+        "delta_balls": 1,
+        "delta_appearance_periods": -4,
+        "z_ball": 0.12451456127293807,
+        "z_appearance": -0.5247797706783288,
+        "window_score": -0.20013260470269537,
+        "weighted_contribution": -0.03602386884648517
+      },
+      "牛": {
+        "delta_balls": 1,
+        "delta_appearance_periods": 4,
+        "z_ball": 0.12451456127293807,
+        "z_appearance": 0.7669858186837113,
+        "window_score": 0.44575018997832466,
+        "weighted_contribution": 0.08023503419609844
+      },
+      "虎": {
+        "delta_balls": -17,
+        "delta_appearance_periods": -13,
+        "z_ball": -2.1167475416399473,
+        "z_appearance": -1.978016058710624,
+        "window_score": -2.0473818001752857,
+        "weighted_contribution": -0.3685287240315514
+      },
+      "兔": {
+        "delta_balls": -1,
+        "delta_appearance_periods": -3,
+        "z_ball": -0.12451456127293807,
+        "z_appearance": -0.3633090720080738,
+        "window_score": -0.24391181664050593,
+        "weighted_contribution": -0.043904126995291066
+      },
+      "龍": {
+        "delta_balls": 7,
+        "delta_appearance_periods": 3,
+        "z_ball": 0.8716019289105665,
+        "z_appearance": 0.6055151200134563,
+        "window_score": 0.7385585244620114,
+        "weighted_contribution": 0.13294053440316206
+      },
+      "蛇": {
+        "delta_balls": 1,
+        "delta_appearance_periods": 0,
+        "z_ball": 0.12451456127293807,
+        "z_appearance": 0.12110302400269125,
+        "window_score": 0.12280879263781466,
+        "weighted_contribution": 0.02210558267480664
+      },
+      "馬": {
+        "delta_balls": 9,
+        "delta_appearance_periods": 9,
+        "z_ball": 1.1206310514564426,
+        "z_appearance": 1.5743393120349862,
+        "window_score": 1.3474851817457143,
+        "weighted_contribution": 0.24254733271422857
+      },
+      "羊": {
+        "delta_balls": -4,
+        "delta_appearance_periods": -3,
+        "z_ball": -0.4980582450917523,
+        "z_appearance": -0.3633090720080738,
+        "window_score": -0.43068365854991303,
+        "weighted_contribution": -0.07752305853898435
+      },
+      "猴": {
+        "delta_balls": -9,
+        "delta_appearance_periods": -7,
+        "z_ball": -1.1206310514564426,
+        "z_appearance": -1.0091918666890938,
+        "window_score": -1.0649114590727682,
+        "weighted_contribution": -0.19168406263309826
+      },
+      "鷄": {
+        "delta_balls": 6,
+        "delta_appearance_periods": 3,
+        "z_ball": 0.7470873676376284,
+        "z_appearance": 0.6055151200134563,
+        "window_score": 0.6763012438255424,
+        "weighted_contribution": 0.12173422388859761
+      },
+      "狗": {
+        "delta_balls": 13,
+        "delta_appearance_periods": 8,
+        "z_ball": 1.618689296548195,
+        "z_appearance": 1.4128686133647312,
+        "window_score": 1.515778954956463,
+        "weighted_contribution": 0.27284021189216334
+      },
+      "豬": {
+        "delta_balls": -7,
+        "delta_appearance_periods": -6,
+        "z_ball": -0.8716019289105665,
+        "z_appearance": -0.8477211680188388,
+        "window_score": -0.8596615484647027,
+        "weighted_contribution": -0.15473907872364648
+      }
+    },
+    "100": {
+      "鼠": {
+        "delta_balls": -7,
+        "delta_appearance_periods": -6,
+        "z_ball": -1.1067971810589328,
+        "z_appearance": -1.291189301117677,
+        "window_score": -1.1989932410883049,
+        "weighted_contribution": -0.1798489861632457
+      },
+      "牛": {
+        "delta_balls": 2,
+        "delta_appearance_periods": 0,
+        "z_ball": 0.31622776601683794,
+        "z_appearance": -0.3021932406871159,
+        "window_score": 0.007017262664861024,
+        "weighted_contribution": 0.0010525893997291535
+      },
+      "虎": {
+        "delta_balls": -4,
+        "delta_appearance_periods": 0,
+        "z_ball": -0.6324555320336759,
+        "z_appearance": -0.3021932406871159,
+        "window_score": -0.46732438636039586,
+        "weighted_contribution": -0.07009865795405938
+      },
+      "兔": {
+        "delta_balls": -3,
+        "delta_appearance_periods": -3,
+        "z_ball": -0.4743416490252569,
+        "z_appearance": -0.7966912709023963,
+        "window_score": -0.6355164599638266,
+        "weighted_contribution": -0.09532746899457398
+      },
+      "龍": {
+        "delta_balls": -2,
+        "delta_appearance_periods": -3,
+        "z_ball": -0.31622776601683794,
+        "z_appearance": -0.7966912709023963,
+        "window_score": -0.5564595184596172,
+        "weighted_contribution": -0.08346892776894257
+      },
+      "蛇": {
+        "delta_balls": 5,
+        "delta_appearance_periods": 9,
+        "z_ball": 0.7905694150420948,
+        "z_appearance": 1.1813008499587259,
+        "window_score": 0.9859351325004103,
+        "weighted_contribution": 0.14789026987506154
+      },
+      "馬": {
+        "delta_balls": -6,
+        "delta_appearance_periods": -1,
+        "z_ball": -0.9486832980505138,
+        "z_appearance": -0.46702591742554267,
+        "window_score": -0.7078546077380282,
+        "weighted_contribution": -0.10617819116070423
+      },
+      "羊": {
+        "delta_balls": -4,
+        "delta_appearance_periods": 4,
+        "z_ball": -0.6324555320336759,
+        "z_appearance": 0.35713746626659154,
+        "window_score": -0.13765903288354217,
+        "weighted_contribution": -0.020648854932531324
+      },
+      "猴": {
+        "delta_balls": -8,
+        "delta_appearance_periods": -7,
+        "z_ball": -1.2649110640673518,
+        "z_appearance": -1.4560219778561039,
+        "window_score": -1.3604665209617277,
+        "weighted_contribution": -0.20406997814425915
+      },
+      "鷄": {
+        "delta_balls": 11,
+        "delta_appearance_periods": 10,
+        "z_ball": 1.7392527130926085,
+        "z_appearance": 1.3461335266971526,
+        "window_score": 1.5426931198948806,
+        "weighted_contribution": 0.23140396798423207
+      },
+      "狗": {
+        "delta_balls": 10,
+        "delta_appearance_periods": 9,
+        "z_ball": 1.5811388300841895,
+        "z_appearance": 1.1813008499587259,
+        "window_score": 1.3812198400214577,
+        "weighted_contribution": 0.20718297600321864
+      },
+      "豬": {
+        "delta_balls": 6,
+        "delta_appearance_periods": 10,
+        "z_ball": 0.9486832980505138,
+        "z_appearance": 1.3461335266971526,
+        "window_score": 1.1474084123738333,
+        "weighted_contribution": 0.17211126185607498
+      }
+    },
+    "250": {
+      "鼠": {
+        "delta_balls": 14,
+        "delta_appearance_periods": 5,
+        "z_ball": 0.6396763273389353,
+        "z_appearance": 0.21231084467835196,
+        "window_score": 0.4259935860086436,
+        "weighted_contribution": 0.04259935860086436
+      },
+      "牛": {
+        "delta_balls": -3,
+        "delta_appearance_periods": 3,
+        "z_ball": -0.13707349871548616,
+        "z_appearance": 0.07459570218428582,
+        "window_score": -0.031238898265600168,
+        "weighted_contribution": -0.003123889826560017
+      },
+      "虎": {
+        "delta_balls": 4,
+        "delta_appearance_periods": 6,
+        "z_ball": 0.18276466495398153,
+        "z_appearance": 0.281168415925385,
+        "window_score": 0.23196654043968326,
+        "weighted_contribution": 0.023196654043968326
+      },
+      "兔": {
+        "delta_balls": 0,
+        "delta_appearance_periods": 5,
+        "z_ball": 0.0,
+        "z_appearance": 0.21231084467835196,
+        "window_score": 0.10615542233917598,
+        "weighted_contribution": 0.0106155422339176
+      },
+      "龍": {
+        "delta_balls": 25,
+        "delta_appearance_periods": 20,
+        "z_ball": 1.1422791559623846,
+        "z_appearance": 1.245174413383848,
+        "window_score": 1.1937267846731163,
+        "weighted_contribution": 0.11937267846731164
+      },
+      "蛇": {
+        "delta_balls": -31,
+        "delta_appearance_periods": -25,
+        "z_ball": -1.4164261533933569,
+        "z_appearance": -1.8534162927326403,
+        "window_score": -1.6349212230629986,
+        "weighted_contribution": -0.16349212230629986
+      },
+      "馬": {
+        "delta_balls": 34,
+        "delta_appearance_periods": 23,
+        "z_ball": 1.553499652108843,
+        "z_appearance": 1.4517471271249471,
+        "window_score": 1.502623389616895,
+        "weighted_contribution": 0.1502623389616895
+      },
+      "羊": {
+        "delta_balls": -36,
+        "delta_appearance_periods": -16,
+        "z_ball": -1.6448819845858338,
+        "z_appearance": -1.2336981515093426,
+        "window_score": -1.4392900680475882,
+        "weighted_contribution": -0.1439290068047588
+      },
+      "猴": {
+        "delta_balls": -30,
+        "delta_appearance_periods": -19,
+        "z_ball": -1.3707349871548615,
+        "z_appearance": -1.440270865250442,
+        "window_score": -1.4055029262026517,
+        "weighted_contribution": -0.14055029262026517
+      },
+      "鷄": {
+        "delta_balls": 24,
+        "delta_appearance_periods": 16,
+        "z_ball": 1.0965879897238893,
+        "z_appearance": 0.9697441283957158,
+        "window_score": 1.0331660590598024,
+        "weighted_contribution": 0.10331660590598024
+      },
+      "狗": {
+        "delta_balls": 2,
+        "delta_appearance_periods": 7,
+        "z_ball": 0.09138233247699076,
+        "z_appearance": 0.35002598717241806,
+        "window_score": 0.22070415982470443,
+        "weighted_contribution": 0.022070415982470445
+      },
+      "豬": {
+        "delta_balls": -3,
+        "delta_appearance_periods": -2,
+        "z_ball": -0.13707349871548616,
+        "z_appearance": -0.26969215405087954,
+        "window_score": -0.20338282638318284,
+        "weighted_contribution": -0.020338282638318286
+      }
+    }
+  },
+  "balanced_ranking": [
+    {
+      "rank": 1,
+      "zodiac": "狗",
+      "score": 1.000399
+    },
+    {
+      "rank": 2,
+      "zodiac": "牛",
+      "score": 0.709993
+    },
+    {
+      "rank": 3,
+      "zodiac": "鷄",
+      "score": 0.413595
+    },
+    {
+      "rank": 4,
+      "zodiac": "龍",
+      "score": 0.258252
+    },
+    {
+      "rank": 5,
+      "zodiac": "馬",
+      "score": 0.145975
+    },
+    {
+      "rank": 6,
+      "zodiac": "羊",
+      "score": 0.094799
+    },
+    {
+      "rank": 7,
+      "zodiac": "鼠",
+      "score": -0.152544
+    },
+    {
+      "rank": 8,
+      "zodiac": "蛇",
+      "score": -0.347199
+    },
+    {
+      "rank": 9,
+      "zodiac": "兔",
+      "score": -0.43004
+    },
+    {
+      "rank": 10,
+      "zodiac": "猴",
+      "score": -0.47883
+    },
+    {
+      "rank": 11,
+      "zodiac": "豬",
+      "score": -0.515003
+    },
+    {
+      "rank": 12,
+      "zodiac": "虎",
+      "score": -0.699398
+    }
+  ],
+  "sensitivity_profiles": {
+    "recent_weighted": {
+      "weights": {
+        "5": 0.1,
+        "10": 0.15,
+        "20": 0.25,
+        "35": 0.2,
+        "45": 0.15,
+        "100": 0.1,
+        "250": 0.05
+      },
+      "ranking": [
+        "狗",
+        "牛",
+        "羊",
+        "鷄",
+        "龍",
+        "馬",
+        "鼠",
+        "猴",
+        "蛇",
+        "兔",
+        "豬",
+        "虎"
+      ],
+      "top6_set": [
+        "牛",
+        "狗",
+        "羊",
+        "馬",
+        "鷄",
+        "龍"
+      ],
+      "scores": {
+        "狗": 0.872036,
+        "牛": 0.811107,
+        "羊": 0.271125,
+        "鷄": 0.23691,
+        "龍": 0.228682,
+        "馬": 0.055486,
+        "鼠": -0.185927,
+        "猴": -0.243999,
+        "蛇": -0.352432,
+        "兔": -0.39985,
+        "豬": -0.623538,
+        "虎": -0.6696
+      }
+    },
+    "mid_long_weighted": {
+      "weights": {
+        "5": 0.03,
+        "10": 0.07,
+        "20": 0.25,
+        "35": 0.25,
+        "45": 0.2,
+        "100": 0.12,
+        "250": 0.08
+      },
+      "ranking": [
+        "狗",
+        "牛",
+        "鷄",
+        "龍",
+        "羊",
+        "馬",
+        "鼠",
+        "蛇",
+        "兔",
+        "猴",
+        "豬",
+        "虎"
+      ],
+      "top6_set": [
+        "牛",
+        "狗",
+        "羊",
+        "馬",
+        "鷄",
+        "龍"
+      ],
+      "scores": {
+        "狗": 1.152111,
+        "牛": 0.888435,
+        "鷄": 0.303642,
+        "龍": 0.234677,
+        "羊": 0.156983,
+        "馬": 0.116325,
+        "鼠": -0.001067,
+        "蛇": -0.390092,
+        "兔": -0.472752,
+        "猴": -0.489774,
+        "豬": -0.705432,
+        "虎": -0.793056
+      }
+    },
+    "balanced": {
+      "weights": {
+        "5": 0.07,
+        "10": 0.1,
+        "20": 0.2,
+        "35": 0.2,
+        "45": 0.18,
+        "100": 0.15,
+        "250": 0.1
+      },
+      "ranking": [
+        "狗",
+        "牛",
+        "鷄",
+        "龍",
+        "馬",
+        "羊",
+        "鼠",
+        "蛇",
+        "兔",
+        "猴",
+        "豬",
+        "虎"
+      ],
+      "top6_set": [
+        "牛",
+        "狗",
+        "羊",
+        "馬",
+        "鷄",
+        "龍"
+      ],
+      "scores": {
+        "狗": 1.000399,
+        "牛": 0.709993,
+        "鷄": 0.413595,
+        "龍": 0.258252,
+        "馬": 0.145975,
+        "羊": 0.094799,
+        "鼠": -0.152544,
+        "蛇": -0.347199,
+        "兔": -0.43004,
+        "猴": -0.47883,
+        "豬": -0.515003,
+        "虎": -0.699398
+      }
+    }
+  },
+  "candidate": {
+    "proposal": {
+      "universe_zodiacs": [
+        "狗",
+        "牛",
+        "鷄",
+        "龍",
+        "馬",
+        "羊"
+      ],
+      "top_zodiac": "狗",
+      "A_zodiac": "牛",
+      "B_zodiac": "鷄",
+      "C_zodiac": "龍",
+      "D_zodiac": "馬",
+      "pair_zodiacs": [
+        "牛",
+        "鷄"
+      ],
+      "triple_zodiacs": [
+        "牛",
+        "龍",
+        "馬"
+      ],
+      "shared_pair_triple_identity": "牛",
+      "display_zodiacs_in_chart_order": [
+        "狗",
+        "牛",
+        "鷄",
+        "龍",
+        "馬"
+      ],
+      "undisplayed_reserve_zodiacs": [
+        "羊"
+      ],
+      "selection_rule": "rank by the frozen balanced standardized multi-window trend score; top six form pool; ranks 1–5 are displayed; rank 6 is reserve."
+    },
+    "display_codes_sorted": [
+      1,
+      3,
+      6,
+      9,
+      10,
+      13,
+      15,
+      18,
+      21,
+      22,
+      25,
+      27,
+      30,
+      33,
+      34,
+      37,
+      39,
+      42,
+      45,
+      46,
+      49
+    ],
+    "universe_codes_sorted": [
+      1,
+      3,
+      6,
+      9,
+      10,
+      12,
+      13,
+      15,
+      18,
+      21,
+      22,
+      24,
+      25,
+      27,
+      30,
+      33,
+      34,
+      36,
+      37,
+      39,
+      42,
+      45,
+      46,
+      48,
+      49
+    ],
+    "number_codes_2026_map": {
+      "狗": [
+        9,
+        21,
+        33,
+        45
+      ],
+      "牛": [
+        6,
+        18,
+        30,
+        42
+      ],
+      "鷄": [
+        10,
+        22,
+        34,
+        46
+      ],
+      "龍": [
+        3,
+        15,
+        27,
+        39
+      ],
+      "馬": [
+        1,
+        13,
+        25,
+        37,
+        49
+      ],
+      "羊": [
+        12,
+        24,
+        36,
+        48
+      ]
+    },
+    "display_code_count": 21,
+    "pool_code_count": 25,
+    "shared_identity_risk": "牛 is shared by the pair and triple; if it is absent, both columns are affected."
+  },
+  "limits": [
+    "Descriptive, manually selected heuristic; not a trained or out-of-sample validated prediction model.",
+    "Window statistics are correlated; ball counts and appearance periods are also related.",
+    "Recent windows include user-supplied screenshot records cross-checked to two web endpoints; endpoints may share upstream data.",
+    "Scores are relative rankings, not probabilities or evidence of improved odds."
+  ]
+}

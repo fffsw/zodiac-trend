@@ -1,20 +1,22 @@
 #!/usr/bin/env python3
-"""Independent, offline-first validator for the 2026347 release.
+"""Independent, offline-first validator for the initial 347 lock and amendment-01.
 
-This implementation is separate from the build script: it reads the emitted
-artifacts and recomputes counts/settlements/chart row wiring from the CSV.
-It does not mutate any source data. `--write-report` saves a validation receipt.
+This implementation is separate from both builders: it recomputes source rows,
+settlements, window statistics, amendment scores, chart wiring and immutable
+pre-registration checks. It does not mutate source data. `--write-report` saves
+an updated validation receipt.
 """
 from __future__ import annotations
 import argparse,csv,gzip,hashlib,json,re,subprocess
 from collections import Counter
-from datetime import datetime
+from datetime import datetime,timezone
 from pathlib import Path
 
 ROOT=Path(__file__).resolve().parents[1];OBS=ROOT/'observations';DATA=OBS/'2026347-all7-draws.csv'
 BASE_COMMIT='158d9e5edb043d5e564ff7c278dc33f5bcdd6608'
 ZODIACS=['鼠','牛','虎','兔','龍','蛇','馬','羊','猴','鷄','狗','豬']
 WINDOWS=[5,10,20,35,45,100,250]
+AMENDMENT_WEIGHTS={5:.07,10:.10,20:.20,35:.20,45:.18,100:.15,250:.10}
 BALL_TO_ZOD={1:'馬',2:'蛇',3:'龍',4:'兔',5:'虎',6:'牛',7:'鼠',8:'豬',9:'狗',10:'鷄',11:'猴',12:'羊',13:'馬',14:'蛇',15:'龍',16:'兔',17:'虎',18:'牛',19:'鼠',20:'豬',21:'狗',22:'鷄',23:'猴',24:'羊',25:'馬',26:'蛇',27:'龍',28:'兔',29:'虎',30:'牛',31:'鼠',32:'豬',33:'狗',34:'鷄',35:'猴',36:'羊',37:'馬',38:'蛇',39:'龍',40:'兔',41:'虎',42:'牛',43:'鼠',44:'豬',45:'狗',46:'鷄',47:'猴',48:'羊',49:'馬'}
 CODES={'鼠':[7,19,31,43],'牛':[6,18,30,42],'虎':[5,17,29,41],'兔':[4,16,28,40],
  '龍':[3,15,27,39],'蛇':[2,14,26,38],'馬':[1,13,25,37,49],'羊':[12,24,36,48],
@@ -34,6 +36,21 @@ def ordered(items):return [z for z in ZODIACS if z in set(items)]
 def md5_check(obj):
     x=dict(obj);x['self_md5']=''
     return hashlib.md5(json.dumps(x,ensure_ascii=False,sort_keys=True,indent=2).encode()).hexdigest()
+def standardized_trend_rank(lmap,weights):
+    scores={z:0.0 for z in ZODIACS};components={}
+    for w in WINDOWS:
+        db={z:int(lmap[(w,z)]['delta_ball_count']) for z in ZODIACS}
+        da={z:int(lmap[(w,z)]['delta_appearance_periods']) for z in ZODIACS}
+        def zscore(d):
+            vals=list(d.values());mu=sum(vals)/len(vals)
+            sd=(sum((x-mu)**2 for x in vals)/len(vals))**.5
+            assert sd>0
+            return {z:(d[z]-mu)/sd for z in ZODIACS}
+        zb=zscore(db);za=zscore(da)
+        components[w]={z:.5*(zb[z]+za[z]) for z in ZODIACS}
+        for z in ZODIACS:scores[z]+=weights[w]*components[w][z]
+    ranking=sorted(ZODIACS,key=lambda z:(-scores[z],ZODIACS.index(z)))
+    return scores,ranking,components
 def parse_chart(chart):
     m=re.search(r'const DATA=(\{.*?\}), ZN=DATA\.order',chart,re.S)
     assert m,'chart DATA block missing'
@@ -77,7 +94,22 @@ def verify_release_manifest(ignore_report_hash=False):
       'observations/2026347-frontend-qc.js','observations/2026347-frontend-qc.json',
       'observations/2026347-design.json','observations/2026347-analysis.md','observations/2026347-index.html',
       'observations/2026347-zodiac-ledger.csv','observations/2026347-plan-settlement.csv',
-      'observations/2026347-plan-settlement.json','observations/2026346.sha256',
+      'observations/2026347-plan-settlement.json','observations/2026347-amendment-01-build.py',
+      'observations/2026347-amendment-01-analysis.md','observations/2026347-amendment-01-index.html',
+      'observations/2026347-amendment-01-score.json','observations/2026347-amendment-01-forward-check.json',
+      'observations/2026347-prepublish-status-check.json',
+      'pre-registration/2026347-amendment-01.json','observations/2026346.sha256',
+      'observations/archive/2026347-revision0/README.md',
+      'observations/archive/2026347-revision0/2026347-v0-release.sha256',
+      'observations/archive/2026347-revision0/snapshot-index.json',
+      'observations/archive/2026347-revision0/snapshot/zodiac_trend.html',
+      'observations/archive/2026347-revision0/snapshot/observations/2026347-index.html',
+      'observations/archive/2026347-revision0/snapshot/observations/2026347-analysis.md',
+      'observations/archive/2026347-revision0/snapshot/observations/2026347-design.json',
+      'observations/archive/2026347-revision0/snapshot/observations/2026347-verify-report.json',
+      'observations/archive/2026347-revision0/snapshot/observations/2026347-frontend-qc.json',
+      'observations/archive/2026347-revision0/snapshot/observations/2026347.sha256',
+      'observations/archive/2026347-revision0/snapshot/pre-registration/2026347.json',
       'observations/archive/2026346-release-snapshot/ORIGINAL-2026346.sha256',
       'observations/archive/2026346-release-snapshot/shared-root-README.md',
       'observations/archive/2026347-sources/kj-history-2033.html.gz',
@@ -114,6 +146,21 @@ def verify_history_manifest():
         expected,rel=line.split('  ',1)
         assert itemmap[rel]['sha256']==expected and itemmap[rel]['verified_copy']==resolved[rel]
     return {'status':'PASS','entries':len(entries),'shared_files_snapshot_count':len(used_archive),'snapshotted_paths':used_archive}
+
+def verify_v0_snapshot():
+    base='8892727fe473e8972f8b5eedd8b07f6fc2638f71'
+    a=OBS/'archive/2026347-revision0';manifest=a/'2026347-v0-release.sha256'
+    pinned=subprocess.check_output(['git','show',f'{base}:observations/2026347.sha256'],cwd=ROOT)
+    assert manifest.read_bytes()==pinned,'archived v0 manifest differs from the pre-amendment commit'
+    idx=read_json(a/'snapshot-index.json');assert idx['source_commit']==base
+    for rel,h in idx['checksums'].items():
+        p=a/'snapshot'/rel;assert p.is_file() and digest(p)==h,(rel,'v0 snapshot checksum mismatch')
+    entries=manifest.read_text(encoding='utf-8').splitlines()
+    for line in entries:
+        h,rel=line.split('  ',1);raw=subprocess.check_output(['git','show',f'{base}:{rel}'],cwd=ROOT)
+        assert digest_bytes(raw)==h,(rel,'v0 manifest does not match pinned pre-amendment tree')
+    return {'status':'PASS_INITIAL_347_VERSION_PRESERVED','manifest_entries':len(entries),
+      'snapshotted_paths':len(idx['snapshotted_paths']),'source_commit':base}
 
 def validate(write_report=False):
     base=read_csv(OBS/'2026346-all7-draws.csv');rows=read_csv(OBS/'2026347-all7-draws.csv')
@@ -276,6 +323,65 @@ def validate(write_report=False):
     assert shown==candidate_detail['display_codes_sorted']==design['display_codes_sorted'] and len(shown)==20 and len(set(shown))==20
     assert pool==candidate_detail['universe_codes_sorted']==design['universe_codes_sorted'] and len(pool)==25
     assert candidate_detail['number_codes_2026_map']==design['number_codes_2026_map']=={z:CODES[z] for z in cand['universe_zodiacs']}
+    # Verify additive pre-draw amendment-01 without changing the original registration.
+    amend=read_json(ROOT/'pre-registration/2026347-amendment-01.json')
+    assert amend['self_md5']==md5_check(amend) and amend['target_period']==2026347
+    assert amend['revision']=='amendment-01' and amend['analysis_cutoff_period']==2026346
+    assert amend['original_registration']['path']=='pre-registration/2026347.json'
+    assert amend['original_registration']['retained_unchanged'] is True
+    assert amend['original_registration']['self_md5']==pre['self_md5']
+    assert amend['original_registration']['sha256']==digest(ROOT/'pre-registration/2026347.json')
+    assert amend['input_commitment']['sha256']==digest(DATA)
+    assert amend['input_commitment']['source_verification_sha256']==digest(OBS/'2026347-source-verification.json')
+    fresh1=OBS/'2026347-amendment-01-forward-check.json';fresh1j=read_json(fresh1)
+    assert amend['freshness_check']['sha256']==digest(fresh1)
+    assert fresh1j['status']=='PASS_347_STILL_UNOPENED_BEFORE_AMENDMENT_01'
+    assert fresh1j['api_http_status']==200 and fresh1j['api_result_count']==0
+    assert fresh1j['archive_http_status']==200 and fresh1j['period_347_absent_from_archive'] is True
+    assert amend['freshness_check']['checked_at_hong_kong']==fresh1j['checked_at_hong_kong']
+    assert datetime.fromisoformat(amend['created'])>=datetime.fromisoformat(fresh1j['checked_at_hong_kong'])
+    prepublish_path=OBS/'2026347-prepublish-status-check.json';prepublish=read_json(prepublish_path)
+    assert prepublish['status']=='PASS_347_ABSENT_AT_PUBLICATION_PRECHECK' and prepublish['target_period']==2026347
+    api_check=prepublish['sources']['api'];archive_check=prepublish['sources']['historical_archive']
+    assert api_check['http_status']==200 and api_check['result'] is True and api_check['record_count']==0 and api_check['period_347_present'] is False
+    assert archive_check['http_status']==200 and archive_check['period_347_present'] is False
+    assert datetime.fromisoformat(prepublish['checked_at_utc'])>=datetime.fromisoformat(amend['created']).astimezone(timezone.utc)
+    assert datetime.fromisoformat(prepublish['started_at_utc'])<=datetime.fromisoformat(prepublish['checked_at_utc'])
+    assert 'not proof' in prepublish['note'] and 'not' in prepublish['note']
+    score_path=OBS/'2026347-amendment-01-score.json'
+    assert amend['score_report']['path']=='observations/2026347-amendment-01-score.json'
+    assert amend['score_report']['sha256']==digest(score_path),'amendment must pin the exact score report it references'
+    score_doc=read_json(score_path)
+    assert score_doc['input']['sha256']==digest(DATA) and score_doc['candidate']==amend['candidate']
+    score,rank,components=standardized_trend_rank(lmap,AMENDMENT_WEIGHTS)
+    assert rank==['狗','牛','鷄','龍','馬','羊','鼠','蛇','兔','猴','豬','虎']
+    expected_rank=[{'rank':i+1,'zodiac':z,'score':round(score[z],6)} for i,z in enumerate(rank)]
+    assert score_doc['balanced_ranking']==expected_rank==amend['balanced_ranking']
+    assert score_doc['weights']=={str(k):v for k,v in AMENDMENT_WEIGHTS.items()}
+    for profile_name,profile in amend['sensitivity_profiles'].items():
+        pw={int(k):v for k,v in profile['weights'].items()}
+        ps,pr,_=standardized_trend_rank(lmap,pw)
+        assert profile['ranking']==pr and set(profile['top6_set'])==set(pr[:6])
+        assert set(pr[:6])==set(rank[:6])
+        assert all(abs(profile['scores'][z]-round(ps[z],6))<1e-9 for z in ZODIACS)
+    cp=amend['candidate']['proposal']
+    assert cp=={'universe_zodiacs':['狗','牛','鷄','龍','馬','羊'],'top_zodiac':'狗','A_zodiac':'牛','B_zodiac':'鷄',
+      'C_zodiac':'龍','D_zodiac':'馬','pair_zodiacs':['牛','鷄'],'triple_zodiacs':['牛','龍','馬'],
+      'shared_pair_triple_identity':'牛','display_zodiacs_in_chart_order':['狗','牛','鷄','龍','馬'],
+      'undisplayed_reserve_zodiacs':['羊'],'selection_rule':cp['selection_rule']}
+    shown1=sorted(n for z in cp['display_zodiacs_in_chart_order'] for n in CODES[z])
+    pool1=sorted(n for z in cp['universe_zodiacs'] for n in CODES[z])
+    assert shown1==amend['candidate']['display_codes_sorted']==[1,3,6,9,10,13,15,18,21,22,25,27,30,33,34,37,39,42,45,46,49]
+    assert len(shown1)==21 and len(set(shown1))==21
+    assert pool1==amend['candidate']['universe_codes_sorted'] and len(pool1)==25
+    assert amend['candidate']['display_code_count']==21 and amend['candidate']['pool_code_count']==25
+    v0=pre['candidate']['proposal']
+    assert set(v0['universe_zodiacs'])-set(cp['universe_zodiacs'])=={'鼠'}
+    assert set(cp['universe_zodiacs'])-set(v0['universe_zodiacs'])=={'羊'}
+    snapshot_status=verify_v0_snapshot()
+    original_snapshot=OBS/'archive/2026347-revision0/snapshot/pre-registration/2026347.json'
+    assert original_snapshot.is_file() and digest(original_snapshot)==digest(ROOT/'pre-registration/2026347.json')
+    assert digest(original_snapshot)==amend['original_registration']['sha256'],'current original lock must equal the immutable v0 snapshot'
     # The live chart has exactly the source-backed 251 periods and the matching manual slots.
     chart=(ROOT/'zodiac_trend.html').read_text(encoding='utf-8');d,decisions=parse_chart(chart);cr=d['rows']
     assert len(cr)==251 and cr[0][0]==2026096 and cr[-1][0]==2026346
@@ -284,11 +390,11 @@ def validate(write_report=False):
         expect=[int(r[0]),date,balls(full)[:6],[ZODIACS.index(z) for z in zods(full)[:6]],balls(full)[6],ZODIACS.index(zods(full)[6])]
         assert r==expect,(r[0],r,expect)
     drow=decisions['2026346']
-    assert drow=={'U':[0,1,4,6,9,10],'top':10,'A':9,'B':1,'C':4,'D':0,'top_overlap_mode':'coverage'}
+    assert drow=={'U':[1,4,6,7,9,10],'top':10,'A':1,'B':9,'C':4,'D':6,'top_overlap_mode':'coverage'}
     assert '2026347' not in str(decisions) and 'sourceWarning347' not in chart and 'sourceWarning346' not in chart
     assert '来源/日期提示' not in chart and '2026-12-12项目时点更正' not in chart
     assert '新澳门 2026096–2026346 · 251期数据' in chart
-    assert '<a href="observations/2026347-index.html" class="review-link">347复盘</a>' in chart
+    assert '<a href="observations/2026347-amendment-01-index.html" class="review-link">347修订</a>' in chart
     assert 'userProvidedManual = r[0]>=2026334 && r[0]<=2026340;' in chart
     assert '人工方案展示 · 347覆盖型·六肖含替补·无摇号' in chart
     # New public index/report surfaces, disclosures, key links, no premature 347 result.
@@ -297,30 +403,56 @@ def validate(write_report=False):
     smoke=read_json(OBS/'2026347-frontend-qc.json')
     assert smoke['status']=='FRONTEND_RUNTIME_SMOKE_PASS' and smoke['periods']==251 and smoke['latest_period']==2026346 and smoke['next_period']==2026347
     assert smoke['views']==['number','zodiac'] and smoke['ranges']==[50,100,250]
-    assert smoke['candidate_ui']=={'top':'狗','pair':['鷄','牛'],'triple':['鷄','龍','鼠'],'reserve_hidden':'馬'}
+    assert smoke['candidate_ui']=={'top':'狗','pair':['牛','鷄'],'triple':['牛','龍','馬'],
+      'display':['狗','牛','鷄','龍','馬'],'reserve':['羊']}
     assert smoke['source_date_prompt_removed'] is True and smoke['review_provenance_retained'] is True
     assert smoke['external_network']=='not used'
     for s in ('2026347开奖前预注册候选','狗','鷄','牛','龍','鼠','馬','不等于官方','2026-12-12 21:32:32','15、30','18'):
         assert s in home,s
     assert '条件性' in rootread and '341–346' in home and '不等于官方/监管认证' in home
-    assert '当前版本入口' in rootread and '347候选' in rootread and '347候选与346复盘' in rootread
-    assert '347期：346赛后复盘' in obsread and '347候选与346赛后复盘' in obsidx
-    assert '当前候选为347' in obsidx and '已开奖前预注册' in obsidx
-    assert '10月13日时点提示已在本版更正' in obsidx
+    currentpage=(OBS/'2026347-amendment-01-index.html').read_text(encoding='utf-8')
+    amendment_analysis=(OBS/'2026347-amendment-01-analysis.md').read_text(encoding='utf-8')
+    revision_utc=datetime.fromisoformat(amend['created']).astimezone(timezone.utc).isoformat(timespec='seconds')
+    method_timing_phrase='评分权重/规则是在查看截至346的数据后'
+    assert method_timing_phrase in currentpage and method_timing_phrase in amendment_analysis
+    assert '不是在查看数据前预注册' in currentpage and '并非在查看数据前预注册' in amendment_analysis
+    assert '未做样本外验证' in rootread and '查看346截点数据后' in rootread
+    assert revision_utc in currentpage and revision_utc in amendment_analysis
+    assert all(f'**{z}（' in amendment_analysis for z in ZODIACS),'all 12 zodiac-level tradeoff rationales must be present'
+    assert '逐肖取舍理由' in currentpage and '## 四、逐肖取舍' in amendment_analysis
+    for href in re.findall(r'\]\(([^)]+)\)',amendment_analysis):
+        if href.startswith(('http:','https:','mailto:','#','javascript:')):continue
+        assert (OBS/href.split('#',1)[0]).resolve().is_file(),f'broken amendment analysis link {href}'
+    assert '当前版本入口' in rootread and '347候选修订01与346复盘' in rootread
+    assert '347期：原始锁定与修订01' in obsread and '347候选修订01与346复盘' in obsidx
+    assert '当前候选为347修订01' in obsidx and 'amendment-01' in obsidx
+    assert '版本提示' in home and '当前网站采用开奖前修订01' in home
     assert '来源/日期提示' not in chart and '旧346版有关2026-10-13时点的未来日期提示已过时' not in chart
     assert '来源与日期边界' in home and '不等于官方/监管认证' in home
     assert '337–340及1067条本地混合记录仍未独立核验' in home
-    # Verify all relative links on the 347 landing page resolve in the repository.
-    for href in re.findall(r'href="([^"]+)"',home):
-        if href.startswith(('http:','https:','mailto:','#','javascript:')):continue
-        path=(OBS/href.split('#',1)[0]).resolve()
-        if write_report and href=='2026347-verify-report.json' and not path.exists():continue
-        assert path.is_file(),f'broken 347 landing link {href}'
+    assert '当前候选（修订01）' in currentpage and '展示21码' in currentpage
+    assert '牛 ＋ 鷄' in currentpage and '牛 ＋ 龍 ＋ 馬' in currentpage and '替补' in currentpage
+    assert '../pre-registration/2026347.json' in currentpage and '../pre-registration/2026347-amendment-01.json' in currentpage
+    assert '不等于官方/监管认证' in currentpage and '历史频数' in currentpage
+    # Verify all relative links on both the original and amended 347 pages resolve.
+    for page,label in ((home,'original 347 page'),(currentpage,'amendment-01 page')):
+        for href in re.findall(r'href="([^"]+)"',page):
+            if href.startswith(('http:','https:','mailto:','#','javascript:')):continue
+            path=(OBS/href.split('#',1)[0]).resolve()
+            assert path.is_file(),f'broken {label} link {href}'
     assert not any(int(r['period'])>=2026347 for r in rows)
     hist=verify_history_manifest();release_manifest=verify_release_manifest(ignore_report_hash=write_report)
     report={'status':'PASS_2026347_INDEPENDENT_VALIDATION','rows':len(rows),'latest_period':int(rows[-1]['period']),
       'source_counts':dict(source_counts),'source_crosscheck_periods':sorted(source_records),
-      'window_rows_independently_recomputed':len(ledger),'candidate':cand,
+      'window_rows_independently_recomputed':len(ledger),'candidate':cand,'candidate_revision_01':cp,
+      'revision_01_created':amend['created'],'revision_01_self_md5':amend['self_md5'],
+      'revision_01_balanced_ranking':amend['balanced_ranking'],'revision_01_created_utc':revision_utc,
+      'revision_01_method_timing_disclosed':'PASS_POST_DATA_EXPLORATORY_NOT_OUT_OF_SAMPLE_VALIDATED',
+      'revision_01_score_report_sha256_commitment':'PASS','original_registration_preserved':True,
+      'original_registration_v0_snapshot_sha256':'PASS','revision_01_freshness_check':fresh1j['status'],
+      'prepublish_status_check':{'status':prepublish['status'],'checked_at_utc':prepublish['checked_at_utc'],
+        'api_sha256':api_check['response_sha256'],'archive_sha256':archive_check['response_sha256']},
+      'revision_0_snapshot':snapshot_status,
       'settlement_346':{r['slot']:f"{r['hits']}/{r['slots']}" for r in got},
       'pre_registration_created':pre['created'],'pre_registration_self_md5':pre['self_md5'],
       'chart_range':[cr[0][0],cr[-1][0]],'archive_link_check':'PASS','historical_346_SHA':hist,

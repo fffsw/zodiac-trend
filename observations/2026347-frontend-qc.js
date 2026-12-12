@@ -14,9 +14,11 @@ for (const id of expectedIds) assert(actualIds.has(id), `missing expected DOM id
 assert.doesNotMatch(html,/来源\/日期提示/);
 assert.doesNotMatch(html,/2026-12-12项目时点更正/);
 assert.doesNotMatch(html,/id="sourceWarning(?:346|347)"/);
-assert.match(html,/class="review-link">347复盘<\/a>/);
-const reviewHtml=fs.readFileSync(path.join(root,'observations/2026347-index.html'),'utf8');
-assert.match(reviewHtml,/来源与日期边界/);
+assert.match(html,/class="review-link">347修订<\/a>/);
+const reviewHtml=fs.readFileSync(path.join(root,'observations/2026347-amendment-01-index.html'),'utf8');
+const originalReviewHtml=fs.readFileSync(path.join(root,'observations/2026347-index.html'),'utf8');
+assert.match(reviewHtml,/修订01/);
+assert.match(originalReviewHtml,/来源与日期边界/);
 assert.match(reviewHtml,/不等于官方\/监管认证/);
 const inlineScripts = [...html.matchAll(/<script\b(?![^>]*\bsrc=)[^>]*>([\s\S]*?)<\/script>/gi)];
 assert.equal(inlineScripts.length, 1, 'expected exactly one inline self-contained dashboard script');
@@ -106,8 +108,10 @@ assert.equal(elements.get('count').textContent,'第 2026347 期','next-period ba
 assert.equal(grid.predCount,2,'dashboard starts with two prediction rows');
 assert.match(grid.innerHTML,/人工|<tfoot>/);
 const candidateMarkup=elements.get('entOut').innerHTML;
-for(const z of ['狗','鷄','牛','龍','鼠']) assert(candidateMarkup.includes(`>${z}</span>`),`manual 347 candidate missing visible zodiac ${z}`);
-assert(!candidateMarkup.includes('>馬</span>'),'undisplayed reserve 馬 must not appear in display chips');
+for(const z of ['狗','牛','鷄','龍','馬']) assert(candidateMarkup.includes(`>${z}</span>`),`manual 347 candidate missing visible zodiac ${z}`);
+assert(!candidateMarkup.includes('>羊</span>'),'undisplayed reserve 羊 must not appear in display chips');
+const runtimePlan=JSON.parse(vm.runInContext(`JSON.stringify((()=>{const p=entPicks_v50(),d=_manualDecisionV50(),q=_manualPoolsV50(d);return {top:ZN[p.top],pair:p.t2.map(x=>ZN[x]),triple:p.t3.map(x=>ZN[x]),display:p.cands.map(x=>ZN[x]),reserve:q.reserves.map(x=>ZN[x])};})())`,context));
+assert.deepEqual(runtimePlan,{top:'狗',pair:['牛','鷄'],triple:['牛','龍','馬'],display:['狗','牛','鷄','龍','馬'],reserve:['羊']},'runtime slot mapping must match amendment-01');
 
 // Exercise both table views and all three range controls.
 elements.get('t-zod').onclick();
@@ -154,11 +158,12 @@ assert.equal(localValues.size,0,'temporary interaction test must leave no browse
 
 // Verify the dashboard banner is gone while detailed provenance remains in the review page.
 assert.doesNotMatch(html,/sourceWarning|来源\/日期提示|旧346版有关2026-10-13/);
-assert.match(reviewHtml,/来源与日期边界/);
-assert.match(html,/狗为top，鷄\/牛为二，鷄\/龍\/鼠为三，馬为未展示替补/);
+assert.match(reviewHtml,/修订01/);
+assert.match(originalReviewHtml,/来源与日期边界/);
+assert.match(html,/狗为top，牛\/鷄为二，牛\/龍\/馬为三，羊为未展示替补/);
 const report={status:'FRONTEND_RUNTIME_SMOKE_PASS',mode:'Node vm with isolated DOM/localStorage shims',
   periods:251,latest_period:latest,next_period:latest+1,views:['number','zodiac'],ranges:[50,100,250],
-  candidate_ui:{top:'狗',pair:['鷄','牛'],triple:['鷄','龍','鼠'],reserve_hidden:'馬'},
+  candidate_ui:runtimePlan,
   prediction_rows:'add/delete/mark/clear passed',draw_entry:'invalid rejected; valid append and undo passed; no persistent storage',
   source_date_prompt_removed:true,review_provenance_retained:true,external_network:'not used'};
 console.log(JSON.stringify(report,null,2));

@@ -1,0 +1,27 @@
+{
+  "schema_version": "2026347-prepublish-status-check-v1",
+  "status": "PASS_347_ABSENT_AT_PUBLICATION_PRECHECK",
+  "target_period": 2026347,
+  "checked_at_utc": "2026-12-12T16:21:42+00:00",
+  "checked_at_hong_kong": "2026-12-13T00:21:42+08:00",
+  "started_at_utc": "2026-12-12T16:21:40+00:00",
+  "sources": {
+    "api": {
+      "url": "https://history.macaumarksix.com/history/macaujc2/expect/2026347",
+      "http_status": 200,
+      "response_sha256": "db0d7b5aa12160ff15faec6c74f29ed00c7d3f8ff4f77223b105311cc2a53e95",
+      "response_bytes": 90,
+      "result": true,
+      "record_count": 0,
+      "period_347_present": false
+    },
+    "historical_archive": {
+      "url": "https://kj.10260.net/kj/history/2033.html",
+      "http_status": 200,
+      "response_sha256": "750b8065e1a0a317d6739ca2d9fd04bab3b830586bf9e485f2297e1f180818c6",
+      "response_bytes": 3460612,
+      "period_347_present": false
+    }
+  },
+  "note": "Both public endpoints returned HTTP 200 with no 2026347 record at this check time. This is a point-in-time freshness observation, not proof of official draw timing or official/regulatory certification; the endpoints may share upstream data."
+}

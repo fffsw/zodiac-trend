@@ -2,9 +2,11 @@
 
 这里公开保存每期网站展示的选前记录及结构审计；不生成特码A/S/B/C，也不把替补视为展示栏位。2026310仅使用截至2026309的历史。历史频率与结构观察不能改变随机开奖概率，栏目不是最高置信或投注建议。
 
-## 2026347：346截点的开奖前候选
+## 2026347：原始锁定与修订01
 
-- [预注册JSON](2026347.json) · [统计与复盘](../observations/2026347-analysis.md) · [候选设计](../observations/2026347-design.json) · [双源核验](../observations/2026347-source-verification.json)。目标347，输入截止346；self-MD5不是可信时间戳或数字签名。
+- **初版锁定（保留、不覆盖）：**[2026347.json](2026347.json)，截止346；完整内容与self-MD5保持原样。
+- **当前修订01（347结果前追加）：**[amendment-01 JSON](2026347-amendment-01.json) · [修订分析](../observations/2026347-amendment-01-analysis.md) · [候选页面](../observations/2026347-amendment-01-index.html) · [分数/敏感性JSON](../observations/2026347-amendment-01-score.json) · [修订时检查](../observations/2026347-amendment-01-forward-check.json) · [发布前状态核验](../observations/2026347-prepublish-status-check.json)。原始候选因用户要求重新分析而保留作v0，修订01为当前站点展示候选；两者时间和内容均可区分。
+- 评分权重/规则在查看346截点数据后设定，属于探索性分析，并非查看数据前预注册或样本外验证的模型。self-MD5/SHA是内容完整性校验，不是数字签名、可信时间戳或官方开奖时间证明。
 
 2026310：`2026310.json`为仅网站预注册，`2026310-structure.json`为结构审计，`2026310-analysis.md`为选前报告，`2026310-page.html`为当期冻结页面快照（不是后续期的实时页面），`2026310.sha256`为上述不可变快照的SHA-256清单。哈希及本地记录不是签名或独立可信时间证明；查看提交和部署时间可核对公开发布记录。后续期应新增文件，不覆写旧期。
 

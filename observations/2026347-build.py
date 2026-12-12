@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
-"""Auditable 2026347 workflow for the static-site repository.
+"""Historical builder for the original 2026347 v0 lock.
+
+After amendment-01, do not use --build to restore the superseded candidate. Use 2026347-amendment-01-build.py for the current site candidate. The original registration remains untouched.
 
 Modes are separate gates: preview -> backup/write -> pre-register -> build.
 This repository uses observations/*.csv (ascending rows, UTF-8 BOM/LF) and an
@@ -687,6 +689,8 @@ def main():
     g.add_argument('--step1-preview',action='store_true');g.add_argument('--step1-write',action='store_true')
     g.add_argument('--preregister',action='store_true');g.add_argument('--build',action='store_true')
     a=ap.parse_args()
+    if a.build and (ROOT/'pre-registration/2026347-amendment-01.json').exists():
+        ap.error('the original v0 builder is frozen after amendment-01; refusing to overwrite the active revision. Use 2026347-amendment-01-build.py for read-only manifest refreshes and release verification.')
     if a.step1_preview:preview()
     elif a.step1_write:write_step1()
     elif a.preregister:preregister()

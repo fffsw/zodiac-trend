@@ -1,0 +1,436 @@
+{
+  "schema_version": "manual-forward-prereg-amendment-v1",
+  "period": 2026347,
+  "target_period": 2026347,
+  "revision": "amendment-01",
+  "created": "2026-12-13T00:14:36+08:00",
+  "timezone": "Asia/Hong_Kong",
+  "status": "user-requested pre-draw amendment; active candidate for 347; original lock preserved",
+  "analysis_cutoff_period": 2026346,
+  "authorization_scope": "User explicitly selected: reanalyze and revise 347, preserve original pre-registration, and publish.",
+  "reason": "After comparing the 346 and initial 347 candidates, the complete selected list and 20-code display were identical. At the user's request, re-rank the same 346-cutoff data using an explicit, reproducible standardized multi-window score; do not overwrite the original lock.",
+  "supersedes_for_current_display": "pre-registration/2026347.json",
+  "original_registration": {
+    "path": "pre-registration/2026347.json",
+    "self_md5": "04924f58c8be7986affe67be4112b96b",
+    "sha256": "fb334133b0b4c7c69fcb5c6a863b19417820f24806a987a8a9666bc5d52da579",
+    "candidate": {
+      "universe_zodiacs": [
+        "狗",
+        "鷄",
+        "牛",
+        "龍",
+        "鼠",
+        "馬"
+      ],
+      "top_zodiac": "狗",
+      "A_zodiac": "鷄",
+      "B_zodiac": "牛",
+      "C_zodiac": "龍",
+      "D_zodiac": "鼠",
+      "pair_zodiacs": [
+        "鷄",
+        "牛"
+      ],
+      "triple_zodiacs": [
+        "鷄",
+        "龍",
+        "鼠"
+      ],
+      "shared_pair_triple_identity": "鷄",
+      "display_zodiacs_in_chart_order": [
+        "狗",
+        "鷄",
+        "牛",
+        "龍",
+        "鼠"
+      ],
+      "undisplayed_reserve_zodiacs": [
+        "馬"
+      ],
+      "selection_note": "A fresh review at the 2026346 cutoff: dog is positive across the main 20/35/45 and background 100/250 windows; chicken and ox retain multi-window support; dragon/rat are lower-confidence trio slots; horse is held as the unshown reserve because its window directions conflict and its 2026 map has five numbers. Similarity to the prior 346 list is not used as evidence."
+    },
+    "retained_unchanged": true
+  },
+  "freshness_check": {
+    "path": "observations/2026347-amendment-01-forward-check.json",
+    "sha256": "c79a5d105b960705f873209fc77cd7c2957c01ae0bf58bc01c612fca9b6a438a",
+    "checked_at_hong_kong": "2026-12-13T00:14:36+08:00",
+    "api_result_count": 0,
+    "archive_period_347_absent": true
+  },
+  "input_commitment": {
+    "path": "observations/2026347-all7-draws.csv",
+    "rows": 1077,
+    "latest_period": 2026346,
+    "sha256": "a19bb54a8a308c1d5415667a2d0952b8bdecd7053aec333bf8ffc3a00a16b346",
+    "source_verification_path": "observations/2026347-source-verification.json",
+    "source_verification_sha256": "700ebb2b17a6bc32fcf9131fa2cef94adac2eed674bf65a61b20b79143de2ba6"
+  },
+  "method": {
+    "windows": [
+      5,
+      10,
+      20,
+      35,
+      45,
+      100,
+      250
+    ],
+    "comparison": "current N draws versus immediately preceding non-overlapping N draws",
+    "ball_and_appearance_weight_each": 0.5,
+    "population_zscore_across_12_zodiacs": true,
+    "balanced_weights": {
+      "5": 0.07,
+      "10": 0.1,
+      "20": 0.2,
+      "35": 0.2,
+      "45": 0.18,
+      "100": 0.15,
+      "250": 0.1
+    },
+    "rank_tie_break": "fixed zodiac order in observations/2026347-amendment-01-build.py",
+    "roles": "rank 1 top; ranks 2/3 pair A/B; ranks 2/4/5 triple A/C/D; ranks 1-6 pool; ranks 1-5 display; rank 6 reserve.",
+    "not_probability_model": true
+  },
+  "score_report": {
+    "path": "observations/2026347-amendment-01-score.json",
+    "sha256": "b7022011efc76d3b1f5cc9cb41f03f190a9ce3ecefb476429f66439590466615"
+  },
+  "balanced_ranking": [
+    {
+      "rank": 1,
+      "zodiac": "狗",
+      "score": 1.000399
+    },
+    {
+      "rank": 2,
+      "zodiac": "牛",
+      "score": 0.709993
+    },
+    {
+      "rank": 3,
+      "zodiac": "鷄",
+      "score": 0.413595
+    },
+    {
+      "rank": 4,
+      "zodiac": "龍",
+      "score": 0.258252
+    },
+    {
+      "rank": 5,
+      "zodiac": "馬",
+      "score": 0.145975
+    },
+    {
+      "rank": 6,
+      "zodiac": "羊",
+      "score": 0.094799
+    },
+    {
+      "rank": 7,
+      "zodiac": "鼠",
+      "score": -0.152544
+    },
+    {
+      "rank": 8,
+      "zodiac": "蛇",
+      "score": -0.347199
+    },
+    {
+      "rank": 9,
+      "zodiac": "兔",
+      "score": -0.43004
+    },
+    {
+      "rank": 10,
+      "zodiac": "猴",
+      "score": -0.47883
+    },
+    {
+      "rank": 11,
+      "zodiac": "豬",
+      "score": -0.515003
+    },
+    {
+      "rank": 12,
+      "zodiac": "虎",
+      "score": -0.699398
+    }
+  ],
+  "sensitivity_profiles": {
+    "recent_weighted": {
+      "weights": {
+        "5": 0.1,
+        "10": 0.15,
+        "20": 0.25,
+        "35": 0.2,
+        "45": 0.15,
+        "100": 0.1,
+        "250": 0.05
+      },
+      "ranking": [
+        "狗",
+        "牛",
+        "羊",
+        "鷄",
+        "龍",
+        "馬",
+        "鼠",
+        "猴",
+        "蛇",
+        "兔",
+        "豬",
+        "虎"
+      ],
+      "top6_set": [
+        "牛",
+        "狗",
+        "羊",
+        "馬",
+        "鷄",
+        "龍"
+      ],
+      "scores": {
+        "狗": 0.872036,
+        "牛": 0.811107,
+        "羊": 0.271125,
+        "鷄": 0.23691,
+        "龍": 0.228682,
+        "馬": 0.055486,
+        "鼠": -0.185927,
+        "猴": -0.243999,
+        "蛇": -0.352432,
+        "兔": -0.39985,
+        "豬": -0.623538,
+        "虎": -0.6696
+      }
+    },
+    "mid_long_weighted": {
+      "weights": {
+        "5": 0.03,
+        "10": 0.07,
+        "20": 0.25,
+        "35": 0.25,
+        "45": 0.2,
+        "100": 0.12,
+        "250": 0.08
+      },
+      "ranking": [
+        "狗",
+        "牛",
+        "鷄",
+        "龍",
+        "羊",
+        "馬",
+        "鼠",
+        "蛇",
+        "兔",
+        "猴",
+        "豬",
+        "虎"
+      ],
+      "top6_set": [
+        "牛",
+        "狗",
+        "羊",
+        "馬",
+        "鷄",
+        "龍"
+      ],
+      "scores": {
+        "狗": 1.152111,
+        "牛": 0.888435,
+        "鷄": 0.303642,
+        "龍": 0.234677,
+        "羊": 0.156983,
+        "馬": 0.116325,
+        "鼠": -0.001067,
+        "蛇": -0.390092,
+        "兔": -0.472752,
+        "猴": -0.489774,
+        "豬": -0.705432,
+        "虎": -0.793056
+      }
+    },
+    "balanced": {
+      "weights": {
+        "5": 0.07,
+        "10": 0.1,
+        "20": 0.2,
+        "35": 0.2,
+        "45": 0.18,
+        "100": 0.15,
+        "250": 0.1
+      },
+      "ranking": [
+        "狗",
+        "牛",
+        "鷄",
+        "龍",
+        "馬",
+        "羊",
+        "鼠",
+        "蛇",
+        "兔",
+        "猴",
+        "豬",
+        "虎"
+      ],
+      "top6_set": [
+        "牛",
+        "狗",
+        "羊",
+        "馬",
+        "鷄",
+        "龍"
+      ],
+      "scores": {
+        "狗": 1.000399,
+        "牛": 0.709993,
+        "鷄": 0.413595,
+        "龍": 0.258252,
+        "馬": 0.145975,
+        "羊": 0.094799,
+        "鼠": -0.152544,
+        "蛇": -0.347199,
+        "兔": -0.43004,
+        "猴": -0.47883,
+        "豬": -0.515003,
+        "虎": -0.699398
+      }
+    }
+  },
+  "candidate": {
+    "proposal": {
+      "universe_zodiacs": [
+        "狗",
+        "牛",
+        "鷄",
+        "龍",
+        "馬",
+        "羊"
+      ],
+      "top_zodiac": "狗",
+      "A_zodiac": "牛",
+      "B_zodiac": "鷄",
+      "C_zodiac": "龍",
+      "D_zodiac": "馬",
+      "pair_zodiacs": [
+        "牛",
+        "鷄"
+      ],
+      "triple_zodiacs": [
+        "牛",
+        "龍",
+        "馬"
+      ],
+      "shared_pair_triple_identity": "牛",
+      "display_zodiacs_in_chart_order": [
+        "狗",
+        "牛",
+        "鷄",
+        "龍",
+        "馬"
+      ],
+      "undisplayed_reserve_zodiacs": [
+        "羊"
+      ],
+      "selection_rule": "rank by the frozen balanced standardized multi-window trend score; top six form pool; ranks 1–5 are displayed; rank 6 is reserve."
+    },
+    "display_codes_sorted": [
+      1,
+      3,
+      6,
+      9,
+      10,
+      13,
+      15,
+      18,
+      21,
+      22,
+      25,
+      27,
+      30,
+      33,
+      34,
+      37,
+      39,
+      42,
+      45,
+      46,
+      49
+    ],
+    "universe_codes_sorted": [
+      1,
+      3,
+      6,
+      9,
+      10,
+      12,
+      13,
+      15,
+      18,
+      21,
+      22,
+      24,
+      25,
+      27,
+      30,
+      33,
+      34,
+      36,
+      37,
+      39,
+      42,
+      45,
+      46,
+      48,
+      49
+    ],
+    "number_codes_2026_map": {
+      "狗": [
+        9,
+        21,
+        33,
+        45
+      ],
+      "牛": [
+        6,
+        18,
+        30,
+        42
+      ],
+      "鷄": [
+        10,
+        22,
+        34,
+        46
+      ],
+      "龍": [
+        3,
+        15,
+        27,
+        39
+      ],
+      "馬": [
+        1,
+        13,
+        25,
+        37,
+        49
+      ],
+      "羊": [
+        12,
+        24,
+        36,
+        48
+      ]
+    },
+    "display_code_count": 21,
+    "pool_code_count": 25,
+    "shared_identity_risk": "牛 is shared by the pair and triple; if it is absent, both columns are affected."
+  },
+  "self_md5": "a969fe01b4dec522786e35bfb8e28693"
+}

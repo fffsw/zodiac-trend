@@ -52,6 +52,124 @@
     ],
     "selection_note": "A fresh review at the 2026346 cutoff: dog is positive across the main 20/35/45 and background 100/250 windows; chicken and ox retain multi-window support; dragon/rat are lower-confidence trio slots; horse is held as the unshown reserve because its window directions conflict and its 2026 map has five numbers. Similarity to the prior 346 list is not used as evidence."
   },
+  "candidate_revision_01": {
+    "universe_zodiacs": [
+      "狗",
+      "牛",
+      "鷄",
+      "龍",
+      "馬",
+      "羊"
+    ],
+    "top_zodiac": "狗",
+    "A_zodiac": "牛",
+    "B_zodiac": "鷄",
+    "C_zodiac": "龍",
+    "D_zodiac": "馬",
+    "pair_zodiacs": [
+      "牛",
+      "鷄"
+    ],
+    "triple_zodiacs": [
+      "牛",
+      "龍",
+      "馬"
+    ],
+    "shared_pair_triple_identity": "牛",
+    "display_zodiacs_in_chart_order": [
+      "狗",
+      "牛",
+      "鷄",
+      "龍",
+      "馬"
+    ],
+    "undisplayed_reserve_zodiacs": [
+      "羊"
+    ],
+    "selection_rule": "rank by the frozen balanced standardized multi-window trend score; top six form pool; ranks 1–5 are displayed; rank 6 is reserve."
+  },
+  "revision_01_created": "2026-12-13T00:14:36+08:00",
+  "revision_01_self_md5": "a969fe01b4dec522786e35bfb8e28693",
+  "revision_01_balanced_ranking": [
+    {
+      "rank": 1,
+      "zodiac": "狗",
+      "score": 1.000399
+    },
+    {
+      "rank": 2,
+      "zodiac": "牛",
+      "score": 0.709993
+    },
+    {
+      "rank": 3,
+      "zodiac": "鷄",
+      "score": 0.413595
+    },
+    {
+      "rank": 4,
+      "zodiac": "龍",
+      "score": 0.258252
+    },
+    {
+      "rank": 5,
+      "zodiac": "馬",
+      "score": 0.145975
+    },
+    {
+      "rank": 6,
+      "zodiac": "羊",
+      "score": 0.094799
+    },
+    {
+      "rank": 7,
+      "zodiac": "鼠",
+      "score": -0.152544
+    },
+    {
+      "rank": 8,
+      "zodiac": "蛇",
+      "score": -0.347199
+    },
+    {
+      "rank": 9,
+      "zodiac": "兔",
+      "score": -0.43004
+    },
+    {
+      "rank": 10,
+      "zodiac": "猴",
+      "score": -0.47883
+    },
+    {
+      "rank": 11,
+      "zodiac": "豬",
+      "score": -0.515003
+    },
+    {
+      "rank": 12,
+      "zodiac": "虎",
+      "score": -0.699398
+    }
+  ],
+  "revision_01_created_utc": "2026-12-12T16:14:36+00:00",
+  "revision_01_method_timing_disclosed": "PASS_POST_DATA_EXPLORATORY_NOT_OUT_OF_SAMPLE_VALIDATED",
+  "revision_01_score_report_sha256_commitment": "PASS",
+  "original_registration_preserved": true,
+  "original_registration_v0_snapshot_sha256": "PASS",
+  "revision_01_freshness_check": "PASS_347_STILL_UNOPENED_BEFORE_AMENDMENT_01",
+  "prepublish_status_check": {
+    "status": "PASS_347_ABSENT_AT_PUBLICATION_PRECHECK",
+    "checked_at_utc": "2026-12-12T16:21:42+00:00",
+    "api_sha256": "db0d7b5aa12160ff15faec6c74f29ed00c7d3f8ff4f77223b105311cc2a53e95",
+    "archive_sha256": "750b8065e1a0a317d6739ca2d9fd04bab3b830586bf9e485f2297e1f180818c6"
+  },
+  "revision_0_snapshot": {
+    "status": "PASS_INITIAL_347_VERSION_PRESERVED",
+    "manifest_entries": 46,
+    "snapshotted_paths": 8,
+    "source_commit": "8892727fe473e8972f8b5eedd8b07f6fc2638f71"
+  },
   "settlement_346": {
     "top": "0/1",
     "pair": "1/2",
@@ -79,7 +197,7 @@
     ]
   },
   "release_manifest": {
-    "entries": 46,
+    "entries": 64,
     "status": "PASS",
     "verify_report_included": true
   },
