@@ -1,0 +1,96 @@
+{
+  "schema_version": "2026349-independent-verification-v1",
+  "status": "PASS_2026349_INDEPENDENT_ARCHIVE_REPLAY_VALIDATION",
+  "scope": "Offline recomputation and byte-integrity checks; not official result certification, digital signature, trusted timestamp, or evidence of predictive edge.",
+  "input": {
+    "input_sha256": "9f3d7f3df61da1948882830eb7a35a02742e5bb70884d5a391122a29857a77ac",
+    "rows": 1079,
+    "latest_period": 2026348,
+    "period_347_screenshot_issue_visible": true,
+    "period_347_screenshot_date_visible": false,
+    "period_348_screenshot_issue_and_date_visible": false
+  },
+  "sources": {
+    "348_crosscheck": "PASS_API_AND_ARCHIVE_ORDERED_RESULT",
+    "349_freshness": "PASS_TWO_CAPTURED_ENDPOINTS_EMPTY",
+    "freshness_checked_at_hong_kong": "2026-12-15T03:18:25+08:00",
+    "api_response_sha256": "b9eff80cd6b58eff554ee4333fc067a9c6d70afeab101456ade610e4640559b1",
+    "archive_response_sha256": "de85464be1731c7f68f059518370e54935afaeb17960e3f1db6eda1d76122fa0"
+  },
+  "selection": {
+    "manual_reviews": 12,
+    "prev_identities": [
+      "鼠",
+      "羊",
+      "龍",
+      "虎",
+      "蛇",
+      "猴"
+    ],
+    "top_overlap_mode": "coverage",
+    "selection": {
+      "universe": [
+        "龍",
+        "牛",
+        "狗",
+        "鷄",
+        "馬",
+        "羊"
+      ],
+      "top": "龍",
+      "pair": [
+        "牛",
+        "狗"
+      ],
+      "triple": [
+        "牛",
+        "鷄",
+        "馬"
+      ],
+      "display": [
+        "龍",
+        "牛",
+        "狗",
+        "鷄",
+        "馬"
+      ],
+      "reserve": [
+        "羊"
+      ]
+    }
+  },
+  "metrics": {
+    "windows_recomputed": 8,
+    "zodiac_window_cells": 96,
+    "age_cells_recomputed": 72,
+    "number_routes_recomputed": 49
+  },
+  "probabilities": {
+    "denominator": 85900584,
+    "coverage_complete_column_ways": [
+      31305372,
+      43614900,
+      10169432,
+      810880
+    ],
+    "display_code_coverage": 0.9862161589029477,
+    "universe_code_coverage": 0.9959708772177847,
+    "reserve_incremental_ways": 837936
+  },
+  "settlement_and_preservation": {
+    "348_candidate_preserved": true,
+    "348_manifest_entries": 11,
+    "settlement_top": "1/1",
+    "pair": "1/2 incomplete",
+    "triple": "1/3 incomplete",
+    "display_numbers": "2/21"
+  },
+  "preregistration_and_rendering": {
+    "preregistration_self_md5": "PASS",
+    "source_note_commitment": "PASS",
+    "chart_periods": 253,
+    "chart_latest_period": 2026348,
+    "chart_candidate_key": "2026348 → 2026349",
+    "frontend_smoke": "PASS"
+  }
+}

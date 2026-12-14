@@ -1,0 +1,391 @@
+{
+  "schema_version": "2026349-v5-manual-candidate-v1",
+  "status": "conditional_pre_registered_nonofficial",
+  "target_period": 2026349,
+  "analysis_cutoff_period": 2026348,
+  "input_commitment": {
+    "path": "observations/2026349-all7-draws.csv",
+    "rows": 1079,
+    "latest_period": 2026348,
+    "sha256": "9f3d7f3df61da1948882830eb7a35a02742e5bb70884d5a391122a29857a77ac"
+  },
+  "source_status": {
+    "period_348": "user screenshot crosschecked against two third-party web endpoints; screenshot date not visible, 2026-12-14 date taken from matching endpoint records; not official/regulatory certification.",
+    "period_347": "user-provided screenshot transcription; date not visible and not independently verified.",
+    "historical_provenance": "1067 mixed-source rows remain unverified; 337–340 are user-provided/unverified; 341–346 crosschecked to two web endpoints but not official."
+  },
+  "method": {
+    "policy": "website manual-selection v5.0; six-zodiac Universe and every role fixed manually after reviewing all twelve zodiacs.",
+    "windows": [
+      10,
+      20,
+      35,
+      40,
+      45,
+      60,
+      100,
+      250
+    ],
+    "comparison": "current N draws vs immediately preceding non-overlapping N draws; rows are ordered draw sequence, not arithmetic period-number distance.",
+    "counting": "All seven balls; duplicate balls count individually; appearances deduplicate each zodiac within each draw.",
+    "calibration": {
+      "basis": "Normalize a 5-number zodiac to a four-number equivalent for 2026 comparisons.",
+      "balls": "delta_balls * 4/k, where k is the zodiac number-count in the 2026 map.",
+      "appearance_periods": "delta_appearance_periods * q(4)/q(k), q(k)=1-C(49-k,7)/C(49,7), using seven draws from 49.",
+      "scope": "Primary W35/W40/W45 deltas; calibration corrects map-size only and is descriptive, not predictive."
+    },
+    "no_composite_score_or_lottery": true,
+    "prev_definition": "Distinct zodiac identities in the previous draw including the special ball; used as a marker, not a quota."
+  },
+  "previous_draw": {
+    "period": 2026348,
+    "numbers": [
+      43,
+      12,
+      15,
+      31,
+      17,
+      26,
+      23
+    ],
+    "zodiacs": [
+      "鼠",
+      "羊",
+      "龍",
+      "鼠",
+      "虎",
+      "蛇",
+      "猴"
+    ],
+    "distinct_identities": [
+      "鼠",
+      "羊",
+      "龍",
+      "虎",
+      "蛇",
+      "猴"
+    ]
+  },
+  "selection": {
+    "universe_zodiacs": [
+      "龍",
+      "牛",
+      "狗",
+      "鷄",
+      "馬",
+      "羊"
+    ],
+    "top_zodiac": "龍",
+    "A_zodiac": "牛",
+    "B_zodiac": "狗",
+    "C_zodiac": "鷄",
+    "D_zodiac": "馬",
+    "pair_zodiacs": [
+      "牛",
+      "狗"
+    ],
+    "triple_zodiacs": [
+      "牛",
+      "鷄",
+      "馬"
+    ],
+    "display_zodiacs": [
+      "龍",
+      "牛",
+      "狗",
+      "鷄",
+      "馬"
+    ],
+    "reserve_zodiacs": [
+      "羊"
+    ],
+    "display_identity_count": 5,
+    "display_previous_identity_count": 1,
+    "universe_previous_identity_count": 2,
+    "top_overlap_mode": "coverage",
+    "top_separate_from_A_to_D": true,
+    "shared_A_risk": "牛 is shared by pair and triple; if 牛 is absent, both combination columns are incomplete.",
+    "display_codes_sorted": [
+      1,
+      3,
+      6,
+      9,
+      10,
+      13,
+      15,
+      18,
+      21,
+      22,
+      25,
+      27,
+      30,
+      33,
+      34,
+      37,
+      39,
+      42,
+      45,
+      46,
+      49
+    ],
+    "display_code_count": 21,
+    "universe_codes_sorted": [
+      1,
+      3,
+      6,
+      9,
+      10,
+      12,
+      13,
+      15,
+      18,
+      21,
+      22,
+      24,
+      25,
+      27,
+      30,
+      33,
+      34,
+      36,
+      37,
+      39,
+      42,
+      45,
+      46,
+      48,
+      49
+    ],
+    "universe_code_count": 25,
+    "pool_zodiacs_v5": [
+      "牛",
+      "狗",
+      "鷄",
+      "馬",
+      "羊"
+    ],
+    "pool_codes_sorted_v5": [
+      1,
+      6,
+      9,
+      10,
+      12,
+      13,
+      18,
+      21,
+      22,
+      24,
+      25,
+      30,
+      33,
+      34,
+      36,
+      37,
+      42,
+      45,
+      46,
+      48,
+      49
+    ],
+    "number_codes_2026_map": {
+      "龍": [
+        3,
+        15,
+        27,
+        39
+      ],
+      "牛": [
+        6,
+        18,
+        30,
+        42
+      ],
+      "狗": [
+        9,
+        21,
+        33,
+        45
+      ],
+      "鷄": [
+        10,
+        22,
+        34,
+        46
+      ],
+      "馬": [
+        1,
+        13,
+        25,
+        37,
+        49
+      ],
+      "羊": [
+        12,
+        24,
+        36,
+        48
+      ]
+    }
+  },
+  "probability_audit": {
+    "uniform_model": "A uniformly random 7-number subset drawn from 49; columns complete when every identity required by that column appears at least once among the seven.",
+    "selected_coverage_architecture": {
+      "denominator": 85900584,
+      "distribution_complete_columns_0_1_2_3": {
+        "0": {
+          "ways": 31305372,
+          "probability": 0.36443724294121216,
+          "percent": 36.44372429412121
+        },
+        "1": {
+          "ways": 43614900,
+          "probability": 0.5077369439071566,
+          "percent": 50.77369439071567
+        },
+        "2": {
+          "ways": 10169432,
+          "probability": 0.11838606359183775,
+          "percent": 11.838606359183775
+        },
+        "3": {
+          "ways": 810880,
+          "probability": 0.009439749559793447,
+          "percent": 0.9439749559793447
+        }
+      },
+      "individual_column_completion": {
+        "top": {
+          "ways": 40520964,
+          "probability": 0.47171930751949254,
+          "percent": 47.171930751949255
+        },
+        "pair": {
+          "ways": 17623284,
+          "probability": 0.2051590708626614,
+          "percent": 20.515907086266143
+        },
+        "triple": {
+          "ways": 8242156,
+          "probability": 0.09594994138805855,
+          "percent": 9.594994138805855
+        }
+      }
+    },
+    "concentrated_alternative": {
+      "denominator": 85900584,
+      "distribution_complete_columns_0_1_2_3": {
+        "0": {
+          "ways": 45379620,
+          "probability": 0.5282806924805075,
+          "percent": 52.828069248050745
+        },
+        "1": {
+          "ways": 17500524,
+          "probability": 0.203729976969656,
+          "percent": 20.372997696965598
+        },
+        "2": {
+          "ways": 20175440,
+          "probability": 0.23486964884895312,
+          "percent": 23.48696488489531
+        },
+        "3": {
+          "ways": 2845000,
+          "probability": 0.03311968170088343,
+          "percent": 3.311968170088343
+        }
+      },
+      "individual_column_completion": {
+        "top": {
+          "ways": 40520964,
+          "probability": 0.47171930751949254,
+          "percent": 47.171930751949255
+        },
+        "pair": {
+          "ways": 17623284,
+          "probability": 0.2051590708626614,
+          "percent": 20.515907086266143
+        },
+        "triple": {
+          "ways": 8242156,
+          "probability": 0.09594994138805855,
+          "percent": 9.594994138805855
+        }
+      }
+    },
+    "display_codes": 21,
+    "display_any_number_probability": 0.9862161589029477,
+    "universe_codes": 25,
+    "universe_any_number_probability": 0.9959708772177847,
+    "pool_zodiacs": [
+      "牛",
+      "狗",
+      "鷄",
+      "馬",
+      "羊"
+    ],
+    "pool_codes_sorted": [
+      1,
+      6,
+      9,
+      10,
+      12,
+      13,
+      18,
+      21,
+      22,
+      24,
+      25,
+      30,
+      33,
+      34,
+      36,
+      37,
+      42,
+      45,
+      46,
+      48,
+      49
+    ],
+    "reserve_opportunity_cost": {
+      "denominator": 85900584,
+      "reserve_codes": [
+        12,
+        24,
+        36,
+        48
+      ],
+      "display_code_count": 21,
+      "universe_code_count": 25,
+      "uniform_7_of_49_display_coverage_probability": 0.9862161589029477,
+      "uniform_7_of_49_universe_coverage_probability": 0.9959708772177847,
+      "extra_ways_covered_only_when_reserve_is_added": 837936,
+      "incremental_probability": 0.009754718314837069
+    },
+    "shared_A_absence_risk": {
+      "A_zodiac": "牛",
+      "ways_absent": 45379620,
+      "denominator": 85900584,
+      "probability_absent": 0.5282806924805075,
+      "interpretation": "If the common A identity is absent, both pair and triple columns are incomplete."
+    }
+  },
+  "limits": [
+    "No historical pattern changes the fair-draw probability of a number.",
+    "The exact combinatorial table is only a uniform 7-of-49 structural model; it is not a forecast, expected profit, or betting advice.",
+    "Historical input has mixed provenance and no demonstrated out-of-sample predictive edge."
+  ],
+  "manual_decision_path": "observations/2026349-manual-decisions.json",
+  "analysis_report_path": "observations/2026349-analysis.md",
+  "archive_replay_context": {
+    "user_selected": "archive_replay",
+    "repository_base_commit": "d2a4f17",
+    "repository_commit_time_utc": "2026-12-14T11:55:05Z",
+    "freshness_capture_time_hong_kong": "2026-12-15T03:18:25+08:00",
+    "freshness_capture_time_utc": "2026-12-14T19:18:25Z",
+    "timezone_interpretation": "A timestamp written as 2026-12-15 in Asia/Hong_Kong (+08:00) converts to 2026-12-14 UTC; this states the timezone conversion only and is not a trusted timestamp or proof of contemporaneous pre-draw registration.",
+    "meaning": "The user explicitly selected archive_replay. This package reconstructs the saved project state and must not be backdated or described as authenticated contemporaneous live pre-draw registration. Git time, file hashes and third-party endpoint snapshots are provenance/integrity records, not an independent trusted clock. The chart keeps its existing style without a new source/date banner."
+  },
+  "source_verification_path": "observations/archive/2026349-sources/2026348-source-verification.json",
+  "freshness_check_path": "observations/2026349-forward-period-check.json"
+}

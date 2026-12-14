@@ -1,0 +1,109 @@
+{
+  "schema_version": "two-source-crosscheck-period-v1",
+  "retrieved_at_hong_kong": "2026-12-15T02:41:24+08:00",
+  "period": 2026348,
+  "screenshot_sha256": "6204d3b8ae42c4c4ba705cc620f5f527bb7e6ee84967997eda1e161a3508f1a2",
+  "screenshot_date_visible": false,
+  "screenshot_transcription": {
+    "main_six": [
+      43,
+      12,
+      15,
+      31,
+      17,
+      26
+    ],
+    "special": 23,
+    "zodiacs": [
+      "鼠",
+      "羊",
+      "龍",
+      "鼠",
+      "虎",
+      "蛇",
+      "猴"
+    ],
+    "wave": [
+      "綠",
+      "紅",
+      "藍",
+      "藍",
+      "綠",
+      "藍",
+      "紅"
+    ]
+  },
+  "sources": [
+    {
+      "label": "macaujc history JSON endpoint",
+      "url": "https://history.macaumarksix.com/history/macaujc2/expect/2026348",
+      "http_status": 200,
+      "sha256": "2ad78e686bb9e0b20766248c8f603665574130b3ac0e4567a2ad05d2b0635120",
+      "period": "2026348",
+      "draw_datetime": "2026-12-14 21:32:32",
+      "numbers": [
+        43,
+        12,
+        15,
+        31,
+        17,
+        26,
+        23
+      ],
+      "zodiacs": [
+        "鼠",
+        "羊",
+        "龍",
+        "鼠",
+        "虎",
+        "蛇",
+        "猴"
+      ],
+      "response_verification_flag": false
+    },
+    {
+      "label": "kj.10260 historical archive page",
+      "url": "https://kj.10260.net/kj/history/2033.html",
+      "http_status": 200,
+      "sha256_uncompressed": "de85464be1731c7f68f059518370e54935afaeb17960e3f1db6eda1d76122fa0",
+      "sha256_gzip": "7f694a70391863104b862b09438df1f5afbcfaa42918f5ff1a50cde89a104264",
+      "bytes_uncompressed": 3480444,
+      "bytes_gzip": 47894,
+      "contains_period_2026348": true
+    }
+  ],
+  "agreement": "PASS: period-specific API record and independent archive entry match the screenshot transcription for issue/date/order/seven numbers/zodiac labels after normalization.",
+  "independent_or_official_certification": false,
+  "caveat": "The user-provided screenshot itself does not show issue/date. Date 2026-12-14 is taken from the matching external records. These are third-party data endpoints and do not establish official/regulatory certification; they may share upstream data.",
+  "strict_archive_parse": {
+    "period_heading": "2026348",
+    "archive_date": "2026-12-14",
+    "ordered_numbers": [
+      43,
+      12,
+      15,
+      31,
+      17,
+      26,
+      23
+    ],
+    "ordered_zodiacs": [
+      "鼠",
+      "羊",
+      "龍",
+      "鼠",
+      "虎",
+      "蛇",
+      "猴"
+    ],
+    "matches_api_and_screenshot_transcription": true
+  },
+  "timeline_context": {
+    "screenshot_issue_visible": false,
+    "screenshot_date_visible": false,
+    "issue_assignment_basis": "Repository sequence had the 2026348 candidate at the latest chart row; the submitted screenshot then matched both period-specific third-party records for 2026348.",
+    "date_basis": "The matched records list 2026-12-14; the image itself does not show a date.",
+    "independent_or_official_certification": false,
+    "archive_replay_selected_by_user": true
+  }
+}
