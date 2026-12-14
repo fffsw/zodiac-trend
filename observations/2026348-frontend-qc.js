@@ -11,9 +11,7 @@ const html = fs.readFileSync(path.join(root, 'zodiac_trend.html'), 'utf8');
 const expectedIds = ['h1sub','t-num','t-zod','omBtn','sc','grid','btnClear','btnAdd','btnDel','count','drawIn','drawSp','btnDraw','btnUndoDraw','drawMsg','btnMaxZod','btnT33','btnE22','entOut'];
 const actualIds = new Set([...html.matchAll(/\bid="([^"]+)"/g)].map(m => m[1]));
 for (const id of expectedIds) assert(actualIds.has(id), `missing expected DOM id: ${id}`);
-assert.match(html,/id="sourceWarning348"/);
-assert.match(html,/截图未显示日期/);
-assert.match(html,/2026-12-14 UTC/);
+assert.doesNotMatch(html,/id="sourceWarning348"|来源\/日期提示|2026-12-14 UTC/);
 assert.doesNotMatch(html,/2026-10-13|时序冲突尚未解决/);
 assert.match(html,/class="review-link">348条件候选<\/a>/);
 assert.match(html,/class="review-link">347历史修订<\/a>/);
@@ -161,8 +159,8 @@ assert.equal(vm.runInContext('ALL[ALL.length-1][0]',context),2026347);
 assert.equal(elements.get('count').textContent,'第 2026348 期');
 assert.equal(localValues.size,0,'temporary interaction test must leave no browser-storage records');
 
-// Verify the source warning is visible and prior 347 evidence remains unchanged.
-assert.match(html,/sourceWarning348/);
+// Verify the requested source/date banner is absent from the chart while review provenance remains available.
+assert.doesNotMatch(html,/sourceWarning348|来源\/日期提示|2026-12-14 UTC/);
 assert.match(reviewHtml,/截图没有显示日期/);
 assert.match(oldReviewHtml,/修订01/);
 assert.match(originalReviewHtml,/来源与日期边界/);
@@ -171,5 +169,5 @@ const report={status:'FRONTEND_RUNTIME_SMOKE_PASS',mode:'Node vm with isolated D
   periods:252,latest_period:latest,next_period:latest+1,views:['number','zodiac'],ranges:[50,100,250],
   candidate_ui:runtimePlan,
   prediction_rows:'add/delete/mark/clear passed',draw_entry:'invalid rejected; valid append and undo passed; no persistent storage',
-  source_date_disclosure_visible:true,review_provenance_retained:true,external_network:'not used'};
+  source_date_banner_removed_from_chart:true,review_provenance_retained:true,external_network:'not used'};
 console.log(JSON.stringify(report,null,2));
