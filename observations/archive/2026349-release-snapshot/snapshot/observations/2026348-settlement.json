@@ -1,0 +1,215 @@
+{
+  "schema_version": "2026348-settlement-of-published-candidate-v1",
+  "target_period": 2026348,
+  "candidate_source": "observations/2026348-candidate.json; frozen prior to the 348 result; left unchanged.",
+  "result": {
+    "period": 2026348,
+    "date": "2026-12-14",
+    "date_visible_in_screenshot": false,
+    "numbers": [
+      43,
+      12,
+      15,
+      31,
+      17,
+      26,
+      23
+    ],
+    "main_six": [
+      43,
+      12,
+      15,
+      31,
+      17,
+      26
+    ],
+    "special_number": 23,
+    "zodiacs": [
+      "鼠",
+      "羊",
+      "龍",
+      "鼠",
+      "虎",
+      "蛇",
+      "猴"
+    ],
+    "distinct_zodiacs": [
+      "鼠",
+      "虎",
+      "龍",
+      "蛇",
+      "羊",
+      "猴"
+    ],
+    "distinct_zodiac_count": 6,
+    "repeat_extra_balls": 1,
+    "source_status": "user screenshot matched period-specific API and third-party archive; no official/regulatory certification"
+  },
+  "settlement": {
+    "top": {
+      "selection": [
+        "龍"
+      ],
+      "hits": [
+        "龍"
+      ],
+      "missed": [],
+      "hit_identity_count": 1,
+      "identity_count": 1,
+      "complete_column": true
+    },
+    "pair": {
+      "selection": [
+        "虎",
+        "豬"
+      ],
+      "hits": [
+        "虎"
+      ],
+      "missed": [
+        "豬"
+      ],
+      "hit_identity_count": 1,
+      "identity_count": 2,
+      "complete_column": false
+    },
+    "triple": {
+      "selection": [
+        "虎",
+        "馬",
+        "牛"
+      ],
+      "hits": [
+        "虎"
+      ],
+      "missed": [
+        "馬",
+        "牛"
+      ],
+      "hit_identity_count": 1,
+      "identity_count": 3,
+      "complete_column": false
+    },
+    "universe": {
+      "selection": [
+        "龍",
+        "虎",
+        "豬",
+        "馬",
+        "牛",
+        "鷄"
+      ],
+      "hits": [
+        "龍",
+        "虎"
+      ],
+      "missed": [
+        "豬",
+        "馬",
+        "牛",
+        "鷄"
+      ],
+      "hit_identity_count": 2,
+      "identity_count": 6,
+      "complete_column": false
+    },
+    "display": {
+      "selection": [
+        "龍",
+        "虎",
+        "豬",
+        "馬",
+        "牛"
+      ],
+      "hits": [
+        "龍",
+        "虎"
+      ],
+      "missed": [
+        "豬",
+        "馬",
+        "牛"
+      ],
+      "hit_identity_count": 2,
+      "identity_count": 5,
+      "complete_column": false
+    },
+    "reserve": {
+      "selection": [
+        "鷄"
+      ],
+      "hits": [],
+      "missed": [
+        "鷄"
+      ],
+      "hit_identity_count": 0,
+      "identity_count": 1,
+      "complete_column": false
+    },
+    "display_number_hits": [
+      15,
+      17
+    ],
+    "display_number_hit_count": 2,
+    "display_number_count": 21,
+    "universe_number_hits": [
+      15,
+      17
+    ],
+    "universe_number_count": 25,
+    "pair_complete": false,
+    "triple_complete": false
+  },
+  "transition_347_to_348": {
+    "previous_zodiacs": [
+      "虎",
+      "兔",
+      "龍",
+      "蛇",
+      "馬",
+      "鷄",
+      "豬"
+    ],
+    "current_zodiacs": [
+      "鼠",
+      "虎",
+      "龍",
+      "蛇",
+      "羊",
+      "猴"
+    ],
+    "shared_identity_count": 3,
+    "shared_identities": [
+      "虎",
+      "龍",
+      "蛇"
+    ],
+    "repeated_destination_ball_positions": [
+      "龍",
+      "虎",
+      "蛇"
+    ],
+    "repeated_destination_ball_position_count": 3,
+    "same_number_overlap": [
+      15
+    ]
+  },
+  "interpretation": "Retrospective settlement only. A hit is not evidence of an edge or improved future odds; no original 348 candidate or preregistration was altered.",
+  "candidate_integrity": {
+    "candidate_path": "observations/2026348-candidate.json",
+    "candidate_sha256": "16693731a9e59df41e103be1ab0f9400fa45af3d27c208943e17d03a59633e64",
+    "candidate_release_commit": "ccfb58a",
+    "chart_banner_removal_commit": "d2a4f17",
+    "original_candidate_and_original_2026348_manifest_modified": false,
+    "original_release_snapshot": "observations/archive/2026348-release-snapshot/"
+  },
+  "source_crosscheck": {
+    "verification_path": "observations/archive/2026349-sources/2026348-source-verification.json",
+    "verification_sha256": "d9b2a3b9c6498ceb315ea05644a8f422a2263bcf58fdd4a1de5bb1226adbbbd4",
+    "screenshot_sha256": "6204d3b8ae42c4c4ba705cc620f5f527bb7e6ee84967997eda1e161a3508f1a2",
+    "screenshot_issue_and_date_visible": false,
+    "date_from_matching_external_records": "2026-12-14",
+    "official_or_regulatory_certification": false
+  },
+  "settlement_scope": "Settle exactly the 2026348 candidate published in the preserved chart/observations record; do not retroactively substitute 2026349 v5.0 choices or treat the short-term candidate as an official forecast."
+}

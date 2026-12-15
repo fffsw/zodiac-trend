@@ -1,9 +1,20 @@
 # 观察、结算与复盘档案
 
-## 349 v5.0人工候选（归档回放）
+## 350 v5.0人工候选
+
+- **六肖：**馬、牛、狗、龍、鷄、鼠；Top馬；二牛＋狗；三牛＋龍＋鷄；展示馬、牛、狗、龍、鷄；鼠替补。coverage结构；展示21码、Universe 25码；共同A=牛。
+- [350说明页](2026350-index.html) · [完整12肖分析](2026350-analysis.md) · [人工决定](2026350-manual-decisions.json) · [候选JSON](2026350-candidate.json) · [预注册记录](../pre-registration/2026350.json) · [SHA清单](2026350.sha256)。
+
+## 349结算（原候选不回写）
+
+47猴、49馬、33狗、18牛、21狗、31鼠 + 48羊；原候选Top0/1，二牛＋狗2/2完整，三牛＋鷄＋馬2/3未完整，六肖4/6，展示3/5，替补羊1/1，展示21码4/21，Universe 25码5/25。
+
+- [349结算说明](2026349-settlement.md) · [机器结算](2026349-settlement.json) · [349冻结快照](archive/2026349-release-snapshot/README.md)。
+
+## 349历史候选（原版本保留；归档回放）
 
 - **六肖：**龍、牛、狗、鷄、馬、羊；Top龍；二牛＋狗；三牛＋鷄＋馬；展示龍、牛、狗、鷄、馬；羊为替补。coverage模式，显示21码、全集25码；共同A=牛。
-- [349完整分析](2026349-analysis.md) · [说明页](2026349-index.html) · [人工决定与12肖/PREV审计](2026349-manual-decisions.json) · [候选JSON](2026349-candidate.json) · [底表](2026349-all7-draws.csv) · [逐肖账本](2026349-zodiac-ledger.csv) · [49码路线](2026349-number-routes.csv) · [预注册](../pre-registration/2026349.json) · [349端点新鲜度](2026349-forward-period-check.json) · [来源记录](2026349-source-note.json) · [发布SHA](2026349.sha256)。
+- [349完整分析](2026349-analysis.md) · [说明页](2026349-index.html) · [人工决定与12肖/PREV审计](2026349-manual-decisions.json) · [候选JSON](2026349-candidate.json) · [底表](2026349-all7-draws.csv) · [逐肖账本](2026349-zodiac-ledger.csv) · [49码路线](2026349-number-routes.csv) · [预注册](../pre-registration/2026349.json) · [349端点新鲜度](2026349-forward-period-check.json) · [来源记录](2026349-source-note.json) · [原发布SHA（冻结快照）](archive/2026349-release-snapshot/2026349-original.sha256)。
 - 用户明确选择archive_replay；仓库提交与来源抓取的时间戳按原时区记录，香港时间2026-12-15对应UTC日期2026-12-14。换算只澄清时区，不是独立可信时间戳或实时赛前登记证明；不倒签。走势图不加来源/日期横幅，证据边界在详细档案保留。
 
 ## 348原候选的赛后结算（冻结原方案）

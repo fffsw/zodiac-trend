@@ -1,23 +1,24 @@
 # 生肖开奖走势与非官方观察档案
 
-这是 GitHub Pages 静态站点仓库。**当前图表入口**：[走势图（349条件候选）](https://fffsw.github.io/zodiac-trend/) · [观察索引](https://fffsw.github.io/zodiac-trend/observations/) · [349 v5.0分析与审计](https://fffsw.github.io/zodiac-trend/observations/2026349-index.html)。349资料按用户明确选择作归档回放；截图可见性、来源、保存时区和时间戳限制均记录在审计材料中。香港时间戳与UTC时间的换算只作时区说明，不等于独立可信时间戳或实时赛前登记证明；不倒签。走势图保留既有样式，不新增来源/日期/未核验提示横幅。历史页面及原始预注册另存，不覆写。本地预览不等于上线；仅普通推送、Pages部署完成并通过线上核验后，才可称正式发布。
+这是 GitHub Pages 静态站点仓库。**当前图表入口**：[走势图（350条件候选）](https://fffsw.github.io/zodiac-trend/) · [观察索引](https://fffsw.github.io/zodiac-trend/observations/) · [350 v5.0分析与审计](https://fffsw.github.io/zodiac-trend/observations/2026350-index.html)。走势图保留既有样式与既有来源布局；历史候选、预注册和冻结快照按期另存，不回写。
 
-## 当前349条件候选（v5.0人工审阅；非官方观察）
+## 当前350条件候选（v5.0人工审阅；非官方观察）
 
-- **数据截点：**2026348；目标期：2026349。六肖Universe：龍、牛、狗、鷄、馬、羊。Top龍；二肖牛＋狗；三肖牛＋鷄＋馬；展示五肖龍、牛、狗、鷄、馬；羊为未展示替补。Top与A–D分离，采用coverage结构；二/三肖共享A=牛。展示21码：`01 03 06 09 10 13 15 18 21 22 25 27 30 33 34 37 39 42 45 46 49`；六肖25码：`01 03 06 09 10 12 13 15 18 21 22 24 25 27 30 33 34 36 37 39 42 45 46 48 49`。v5.0人工选择，不用合成总分、自动排名或LCG。
-- **报告与审计：**[349说明页](observations/2026349-index.html) · [完整12肖分析](observations/2026349-analysis.md) · [候选JSON](observations/2026349-candidate.json) · [人工决定/逐肖及PREV复核](observations/2026349-manual-decisions.json) · [多窗账本](observations/2026349-zodiac-ledger.csv) · [49码路线](observations/2026349-number-routes.csv) · [预注册](pre-registration/2026349.json) · [SHA-256清单](observations/2026349.sha256)。
-- 349目标端点在保存的新鲜度抓取中未出现结果；该网页/API状态非官方开奖时间证明，不是可信时间戳。归档回放的时区换算、来源与时间限制见报告；不得把历史频率描述说成预测优势、中奖或收益保证。
+- **数据截点：**2026349；目标期：2026350。六肖：馬、牛、狗、龍、鷄、鼠。Top馬；二肖牛＋狗；三肖牛＋龍＋鷄；展示五肖馬、牛、狗、龍、鷄；鼠为未展示替补。Top与A–D分离，coverage结构；二/三肖共享A=牛。展示21码：`01 03 06 09 10 13 15 18 21 22 25 27 30 33 34 37 39 42 45 46 49`；六肖25码：`01 03 06 07 09 10 13 15 18 19 21 22 25 27 30 31 33 34 37 39 42 43 45 46 49`。人工逐肖定案，不用合成总分、自动排名或LCG。
+- **报告与审计：**[350说明页](observations/2026350-index.html) · [完整12肖分析](observations/2026350-analysis.md) · [候选JSON](observations/2026350-candidate.json) · [人工决定与PREV复核](observations/2026350-manual-decisions.json) · [多窗账本](observations/2026350-zodiac-ledger.csv) · [号码路线](observations/2026350-number-routes.csv) · [候选记录](pre-registration/2026350.json) · [SHA-256清单](observations/2026350.sha256)。
 
-## 348已发布候选的赛后结算（原候选不回写）
+## 349已发布候选结算（原候选不回写）
 
-- 结果记录为`43鼠、12羊、15龍、31鼠、17虎、26蛇 + 23猴`；原发布候选Top龍1/1、二虎＋豬1/2未完整、三虎＋馬＋牛1/3未完整、六肖池2/6、展示五肖2/5、替补鷄0/1、21码命中15和17共2/21。
-- 用户截图本身不显示期号/日期；映射为348依据项目序列及两个第三方端点记录。端点给出的日期为2026-12-14，未宣称官方/监管认证。旧候选与原SHA保持不变；[结算说明](observations/2026348-settlement.md) · [机器结算](observations/2026348-settlement.json) · [348原发布冻结快照](observations/archive/2026348-release-snapshot/README.md)。
+- 用户截图转录结果：`47猴、49馬、33狗、18牛、21狗、31鼠 + 48羊`。原349候选Top龍0/1；二牛＋狗2/2完整；三牛＋鷄＋馬2/3未完整；六肖4/6、展示五肖3/5、替补羊1/1；展示21码命中18、21、33、49共4/21；Universe 25码命中18、21、33、48、49共5/25。
+- [349结算说明](observations/2026349-settlement.md) · [机器结算](observations/2026349-settlement.json) · [349原发布冻结快照](observations/archive/2026349-release-snapshot/README.md) · [349原候选页](observations/2026349-index.html)。
 
-## 348历史候选（原版保留；赛后结算另列）
+## 349历史候选（原版本保留）
 
-- **原348候选（非官方、低置信）：**六肖龍、虎、豬、馬、牛、鷄；Top龍；二肖虎＋豬；三肖虎＋馬＋牛；展示五肖龍、虎、豬、馬、牛；鷄为未展示替补。展示21码：`01 03 05 06 08 13 15 17 18 20 25 27 29 30 32 37 39 41 42 44 49`；六肖池25码：`01 03 05 06 08 10 13 15 17 18 20 22 25 27 29 30 32 34 37 39 41 42 44 46 49`。原候选、预注册和SHA不回写。
-- 348候选时的来源脉络来自用户提供的347截图序列；347截图可见期号但未见日期，且未独立核验。348结果另据用户截图及项目序列映射，并由两个第三方端点逐球交叉核对；截图本身无期号/日期，端点日期不是官方/监管认证。
-- [348原说明页](observations/2026348-index.html) · [短期分析](observations/2026348-short-term-analysis.md) · [统计JSON](observations/2026348-short-term-analysis.json) · [候选JSON](observations/2026348-candidate.json) · [来源说明](observations/2026348-source-note.json) · [短期生肖矩阵](observations/2026348-short-term-zodiac-matrix.csv) · [前端Smoke](observations/2026348-frontend-qc.json) · [原SHA](observations/2026348.sha256) · [赛后结算](observations/2026348-settlement.md)。
+六肖龍、牛、狗、鷄、馬、羊；Top龍；二牛＋狗；三牛＋鷄＋馬；展示龍、牛、狗、鷄、馬，羊替补。原分析、预注册与SHA不回写，详见[349原候选报告](observations/2026349-analysis.md)及[349原发布SHA（冻结快照）](observations/archive/2026349-release-snapshot/2026349-original.sha256)。
+
+## 348已发布候选结算（原候选不回写）
+
+结果`43鼠、12羊、15龍、31鼠、17虎、26蛇 + 23猴`；Top龍1/1；二虎＋豬1/2未完整；三虎＋馬＋牛1/3未完整；六肖2/6、展示五肖2/5、替补鷄0/1；展示21码中15、17共2/21。原始快照保留于[348冻结档案](observations/archive/2026348-release-snapshot/README.md)，结算见[348 settlement](observations/2026348-settlement.md)。
 
 ## 347历史版本（开奖前修订01；原始预注册保留）
 

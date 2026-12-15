@@ -2,6 +2,12 @@
 
 这里公开保存每期网站展示的选前记录及结构审计；不生成特码A/S/B/C，也不把替补视为展示栏位。2026310仅使用截至2026309的历史。历史频率与结构观察不能改变随机开奖概率，栏目不是最高置信或投注建议。
 
+## 2026350 v5.0人工候选记录
+
+- 目标350，数据截点349；六肖馬、牛、狗、龍、鷄、鼠；Top馬，二牛＋狗，三牛＋龍＋鷄，展示五肖，鼠为替补。
+- [候选记录](2026350.json) · [完整分析](../observations/2026350-analysis.md) · [人工定案](../observations/2026350-manual-decisions.json) · [来源记录](../observations/2026350-source-note.json)。
+- 依据用户提供的349截图结果；执行v5.0全12肖与PREV逐一审阅，不合成评分、不摇号。
+
 ## 2026349 v5.0归档回放候选
 
 - [2026349人工预注册](2026349.json) · [分析全文](../observations/2026349-analysis.md) · [人工决定JSON](../observations/2026349-manual-decisions.json) · [候选结构JSON](../observations/2026349-candidate.json) · [348来源核验](../observations/archive/2026349-sources/2026348-source-verification.json) · [349前瞻状态检查](../observations/2026349-forward-period-check.json)。

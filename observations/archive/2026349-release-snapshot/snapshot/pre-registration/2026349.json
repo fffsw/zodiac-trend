@@ -1,0 +1,1860 @@
+{
+  "schema_version": "manual-forward-prereg-archive-replay-v1",
+  "period": 2026349,
+  "target_period": 2026349,
+  "analysis_cutoff_period": 2026348,
+  "created": "2026-12-15T03:18:25+08:00",
+  "created_utc": "2026-12-14T19:18:25Z",
+  "timezone": "Asia/Hong_Kong",
+  "status": "candidate_frozen_while_both_captured_endpoints_show_no_349_result; nonofficial and archive replay",
+  "archive_replay_context": {
+    "user_selected": "archive_replay",
+    "repository_base_commit": "d2a4f17",
+    "repository_commit_time_utc": "2026-12-14T11:55:05Z",
+    "freshness_capture_time_hong_kong": "2026-12-15T03:18:25+08:00",
+    "freshness_capture_time_utc": "2026-12-14T19:18:25Z",
+    "timezone_interpretation": "A timestamp written as 2026-12-15 in Asia/Hong_Kong (+08:00) converts to 2026-12-14 UTC; this states the timezone conversion only and is not a trusted timestamp or proof of contemporaneous pre-draw registration.",
+    "meaning": "The user explicitly selected archive_replay. This package reconstructs the saved project state and must not be backdated or described as authenticated contemporaneous live pre-draw registration. Git time, file hashes and third-party endpoint snapshots are provenance/integrity records, not an independent trusted clock. The chart keeps its existing style without a new source/date banner."
+  },
+  "authorization_scope": "User requested settlement of published 2026348 candidate, full v5.0 manual review for 2026349, synchronized page/preregistration, audit and publication; archive-replay timeline explicitly selected.",
+  "input_commitment": {
+    "path": "observations/2026349-all7-draws.csv",
+    "rows": 1079,
+    "latest_period": 2026348,
+    "sha256": "9f3d7f3df61da1948882830eb7a35a02742e5bb70884d5a391122a29857a77ac",
+    "screenshot_and_result_source_note_path": "observations/2026349-source-note.json",
+    "source_note_sha256": "b6fa3c791de0fba06aeb7a38ab88a9097e04c26a61a1bfe7a47eab6d5d26c32f",
+    "348_source_verification_path": "observations/archive/2026349-sources/2026348-source-verification.json",
+    "348_source_verification_sha256": "d9b2a3b9c6498ceb315ea05644a8f422a2263bcf58fdd4a1de5bb1226adbbbd4"
+  },
+  "pre_draw_freshness_check": {
+    "path": "observations/2026349-forward-period-check.json",
+    "sha256": "96299f1cb69bfa64073999a00c660b7b41357cbc2d59866b726166bfc537fca9",
+    "checked_at_hong_kong": "2026-12-15T03:18:25+08:00",
+    "checked_at_utc": "2026-12-14T19:18:25Z",
+    "api_result_count": 0,
+    "archive_period_349_absent": true,
+    "api_response_sha256": "b9eff80cd6b58eff554ee4333fc067a9c6d70afeab101456ade610e4640559b1",
+    "archive_response_sha256": "de85464be1731c7f68f059518370e54935afaeb17960e3f1db6eda1d76122fa0"
+  },
+  "source_evidence_status": "Screenshot transcription for 348 matches the period-specific API and one third-party historical archive for ordered seven numbers and zodiac labels. These sources are not official certification and may share upstream data; screenshot has no visible issue/date.",
+  "method": {
+    "policy": "Website manual-selection v5.0; six-member Universe and all roles decided manually after full twelve-zodiac review.",
+    "ball_count": 7,
+    "repeat_handling": "each ball counts; zodiac appearance is deduplicated within each draw",
+    "previous_draw_identity_rule": "PREV is distinct identities across all seven balls, including special; marker only, no quota.",
+    "windows": [
+      10,
+      20,
+      35,
+      40,
+      45,
+      60,
+      100,
+      250
+    ],
+    "comparison": "current N draw rows versus immediately preceding non-overlapping N rows; chronological row order, not integer issue-code distance.",
+    "selection_rule": "W35/W40/W45 primary; W10/W20 near-term; W60/W100/W250 background; inspect age blocks and each number route. No total score, no automatic ranking, no random selection.",
+    "calibration": "ball delta*4/k; appearance delta*q(4)/q(k); q(k)=1-C(49-k,7)/C(49,7), k=number count in 2026 zodiac map.",
+    "probability_model": "uniform 7-number subset from 49; exact combinatorial structure only, not official draw-mechanism certification."
+  },
+  "previous_draw": {
+    "period": 2026348,
+    "numbers": [
+      43,
+      12,
+      15,
+      31,
+      17,
+      26,
+      23
+    ],
+    "zodiacs": [
+      "鼠",
+      "羊",
+      "龍",
+      "鼠",
+      "虎",
+      "蛇",
+      "猴"
+    ],
+    "distinct_identities": [
+      "鼠",
+      "羊",
+      "龍",
+      "虎",
+      "蛇",
+      "猴"
+    ]
+  },
+  "window_observations_at_lock": {
+    "鼠": {
+      "10": {
+        "delta_balls": -1,
+        "delta_appearance_periods": -3
+      },
+      "20": {
+        "delta_balls": -2,
+        "delta_appearance_periods": 0
+      },
+      "35": {
+        "delta_balls": 3,
+        "delta_appearance_periods": 0,
+        "four_code_equivalent_delta_balls": 3.0,
+        "four_code_equivalent_delta_appearance_periods": 0.0
+      },
+      "40": {
+        "delta_balls": 7,
+        "delta_appearance_periods": 0,
+        "four_code_equivalent_delta_balls": 7.0,
+        "four_code_equivalent_delta_appearance_periods": 0.0
+      },
+      "45": {
+        "delta_balls": 5,
+        "delta_appearance_periods": -1,
+        "four_code_equivalent_delta_balls": 5.0,
+        "four_code_equivalent_delta_appearance_periods": -1.0
+      },
+      "60": {
+        "delta_balls": 8,
+        "delta_appearance_periods": 0
+      },
+      "100": {
+        "delta_balls": -7,
+        "delta_appearance_periods": -7
+      },
+      "250": {
+        "delta_balls": 17,
+        "delta_appearance_periods": 7
+      }
+    },
+    "牛": {
+      "10": {
+        "delta_balls": 0,
+        "delta_appearance_periods": -1
+      },
+      "20": {
+        "delta_balls": 8,
+        "delta_appearance_periods": 7
+      },
+      "35": {
+        "delta_balls": 6,
+        "delta_appearance_periods": 7,
+        "four_code_equivalent_delta_balls": 6.0,
+        "four_code_equivalent_delta_appearance_periods": 7.0
+      },
+      "40": {
+        "delta_balls": 2,
+        "delta_appearance_periods": 4,
+        "four_code_equivalent_delta_balls": 2.0,
+        "four_code_equivalent_delta_appearance_periods": 4.0
+      },
+      "45": {
+        "delta_balls": 1,
+        "delta_appearance_periods": 4,
+        "four_code_equivalent_delta_balls": 1.0,
+        "four_code_equivalent_delta_appearance_periods": 4.0
+      },
+      "60": {
+        "delta_balls": -6,
+        "delta_appearance_periods": -4
+      },
+      "100": {
+        "delta_balls": 4,
+        "delta_appearance_periods": 1
+      },
+      "250": {
+        "delta_balls": -2,
+        "delta_appearance_periods": 4
+      }
+    },
+    "虎": {
+      "10": {
+        "delta_balls": 0,
+        "delta_appearance_periods": 1
+      },
+      "20": {
+        "delta_balls": -2,
+        "delta_appearance_periods": -2
+      },
+      "35": {
+        "delta_balls": -4,
+        "delta_appearance_periods": -1,
+        "four_code_equivalent_delta_balls": -4.0,
+        "four_code_equivalent_delta_appearance_periods": -1.0
+      },
+      "40": {
+        "delta_balls": -14,
+        "delta_appearance_periods": -10,
+        "four_code_equivalent_delta_balls": -14.0,
+        "four_code_equivalent_delta_appearance_periods": -10.0
+      },
+      "45": {
+        "delta_balls": -16,
+        "delta_appearance_periods": -12,
+        "four_code_equivalent_delta_balls": -16.0,
+        "four_code_equivalent_delta_appearance_periods": -12.0
+      },
+      "60": {
+        "delta_balls": -13,
+        "delta_appearance_periods": -10
+      },
+      "100": {
+        "delta_balls": -3,
+        "delta_appearance_periods": 1
+      },
+      "250": {
+        "delta_balls": 2,
+        "delta_appearance_periods": 4
+      }
+    },
+    "兔": {
+      "10": {
+        "delta_balls": 1,
+        "delta_appearance_periods": 0
+      },
+      "20": {
+        "delta_balls": 3,
+        "delta_appearance_periods": 3
+      },
+      "35": {
+        "delta_balls": -11,
+        "delta_appearance_periods": -7,
+        "four_code_equivalent_delta_balls": -11.0,
+        "four_code_equivalent_delta_appearance_periods": -7.0
+      },
+      "40": {
+        "delta_balls": -9,
+        "delta_appearance_periods": -6,
+        "four_code_equivalent_delta_balls": -9.0,
+        "four_code_equivalent_delta_appearance_periods": -6.0
+      },
+      "45": {
+        "delta_balls": -4,
+        "delta_appearance_periods": -4,
+        "four_code_equivalent_delta_balls": -4.0,
+        "four_code_equivalent_delta_appearance_periods": -4.0
+      },
+      "60": {
+        "delta_balls": 4,
+        "delta_appearance_periods": 3
+      },
+      "100": {
+        "delta_balls": -3,
+        "delta_appearance_periods": -2
+      },
+      "250": {
+        "delta_balls": 0,
+        "delta_appearance_periods": 5
+      }
+    },
+    "龍": {
+      "10": {
+        "delta_balls": 4,
+        "delta_appearance_periods": 4
+      },
+      "20": {
+        "delta_balls": -1,
+        "delta_appearance_periods": 0
+      },
+      "35": {
+        "delta_balls": 1,
+        "delta_appearance_periods": 0,
+        "four_code_equivalent_delta_balls": 1.0,
+        "four_code_equivalent_delta_appearance_periods": 0.0
+      },
+      "40": {
+        "delta_balls": 5,
+        "delta_appearance_periods": 2,
+        "four_code_equivalent_delta_balls": 5.0,
+        "four_code_equivalent_delta_appearance_periods": 2.0
+      },
+      "45": {
+        "delta_balls": 10,
+        "delta_appearance_periods": 5,
+        "four_code_equivalent_delta_balls": 10.0,
+        "four_code_equivalent_delta_appearance_periods": 5.0
+      },
+      "60": {
+        "delta_balls": 6,
+        "delta_appearance_periods": 4
+      },
+      "100": {
+        "delta_balls": -5,
+        "delta_appearance_periods": -4
+      },
+      "250": {
+        "delta_balls": 26,
+        "delta_appearance_periods": 21
+      }
+    },
+    "蛇": {
+      "10": {
+        "delta_balls": 0,
+        "delta_appearance_periods": 0
+      },
+      "20": {
+        "delta_balls": 1,
+        "delta_appearance_periods": 1
+      },
+      "35": {
+        "delta_balls": -4,
+        "delta_appearance_periods": -4,
+        "four_code_equivalent_delta_balls": -4.0,
+        "four_code_equivalent_delta_appearance_periods": -4.0
+      },
+      "40": {
+        "delta_balls": -4,
+        "delta_appearance_periods": -3,
+        "four_code_equivalent_delta_balls": -4.0,
+        "four_code_equivalent_delta_appearance_periods": -3.0
+      },
+      "45": {
+        "delta_balls": -3,
+        "delta_appearance_periods": -2,
+        "four_code_equivalent_delta_balls": -3.0,
+        "four_code_equivalent_delta_appearance_periods": -2.0
+      },
+      "60": {
+        "delta_balls": 6,
+        "delta_appearance_periods": 8
+      },
+      "100": {
+        "delta_balls": 3,
+        "delta_appearance_periods": 9
+      },
+      "250": {
+        "delta_balls": -32,
+        "delta_appearance_periods": -26
+      }
+    },
+    "馬": {
+      "10": {
+        "delta_balls": 2,
+        "delta_appearance_periods": 1
+      },
+      "20": {
+        "delta_balls": -1,
+        "delta_appearance_periods": 1
+      },
+      "35": {
+        "delta_balls": 0,
+        "delta_appearance_periods": 2,
+        "four_code_equivalent_delta_balls": 0.0,
+        "four_code_equivalent_delta_appearance_periods": 1.703277
+      },
+      "40": {
+        "delta_balls": 1,
+        "delta_appearance_periods": 3,
+        "four_code_equivalent_delta_balls": 0.8,
+        "four_code_equivalent_delta_appearance_periods": 2.554915
+      },
+      "45": {
+        "delta_balls": 6,
+        "delta_appearance_periods": 6,
+        "four_code_equivalent_delta_balls": 4.8,
+        "four_code_equivalent_delta_appearance_periods": 5.10983
+      },
+      "60": {
+        "delta_balls": 5,
+        "delta_appearance_periods": 2
+      },
+      "100": {
+        "delta_balls": -6,
+        "delta_appearance_periods": -1
+      },
+      "250": {
+        "delta_balls": 36,
+        "delta_appearance_periods": 24
+      }
+    },
+    "羊": {
+      "10": {
+        "delta_balls": 3,
+        "delta_appearance_periods": 3
+      },
+      "20": {
+        "delta_balls": 1,
+        "delta_appearance_periods": 1
+      },
+      "35": {
+        "delta_balls": 4,
+        "delta_appearance_periods": 5,
+        "four_code_equivalent_delta_balls": 4.0,
+        "four_code_equivalent_delta_appearance_periods": 5.0
+      },
+      "40": {
+        "delta_balls": -3,
+        "delta_appearance_periods": -1,
+        "four_code_equivalent_delta_balls": -3.0,
+        "four_code_equivalent_delta_appearance_periods": -1.0
+      },
+      "45": {
+        "delta_balls": -5,
+        "delta_appearance_periods": -4,
+        "four_code_equivalent_delta_balls": -5.0,
+        "four_code_equivalent_delta_appearance_periods": -4.0
+      },
+      "60": {
+        "delta_balls": -1,
+        "delta_appearance_periods": 2
+      },
+      "100": {
+        "delta_balls": -1,
+        "delta_appearance_periods": 6
+      },
+      "250": {
+        "delta_balls": -34,
+        "delta_appearance_periods": -15
+      }
+    },
+    "猴": {
+      "10": {
+        "delta_balls": 0,
+        "delta_appearance_periods": 0
+      },
+      "20": {
+        "delta_balls": 0,
+        "delta_appearance_periods": 2
+      },
+      "35": {
+        "delta_balls": -2,
+        "delta_appearance_periods": -2,
+        "four_code_equivalent_delta_balls": -2.0,
+        "four_code_equivalent_delta_appearance_periods": -2.0
+      },
+      "40": {
+        "delta_balls": -5,
+        "delta_appearance_periods": -4,
+        "four_code_equivalent_delta_balls": -5.0,
+        "four_code_equivalent_delta_appearance_periods": -4.0
+      },
+      "45": {
+        "delta_balls": -7,
+        "delta_appearance_periods": -6,
+        "four_code_equivalent_delta_balls": -7.0,
+        "four_code_equivalent_delta_appearance_periods": -6.0
+      },
+      "60": {
+        "delta_balls": -12,
+        "delta_appearance_periods": -8
+      },
+      "100": {
+        "delta_balls": -6,
+        "delta_appearance_periods": -5
+      },
+      "250": {
+        "delta_balls": -30,
+        "delta_appearance_periods": -19
+      }
+    },
+    "鷄": {
+      "10": {
+        "delta_balls": -3,
+        "delta_appearance_periods": 0
+      },
+      "20": {
+        "delta_balls": -3,
+        "delta_appearance_periods": -2
+      },
+      "35": {
+        "delta_balls": 2,
+        "delta_appearance_periods": 2,
+        "four_code_equivalent_delta_balls": 2.0,
+        "four_code_equivalent_delta_appearance_periods": 2.0
+      },
+      "40": {
+        "delta_balls": 11,
+        "delta_appearance_periods": 7,
+        "four_code_equivalent_delta_balls": 11.0,
+        "four_code_equivalent_delta_appearance_periods": 7.0
+      },
+      "45": {
+        "delta_balls": 7,
+        "delta_appearance_periods": 4,
+        "four_code_equivalent_delta_balls": 7.0,
+        "four_code_equivalent_delta_appearance_periods": 4.0
+      },
+      "60": {
+        "delta_balls": 4,
+        "delta_appearance_periods": 1
+      },
+      "100": {
+        "delta_balls": 11,
+        "delta_appearance_periods": 10
+      },
+      "250": {
+        "delta_balls": 23,
+        "delta_appearance_periods": 15
+      }
+    },
+    "狗": {
+      "10": {
+        "delta_balls": -4,
+        "delta_appearance_periods": -4
+      },
+      "20": {
+        "delta_balls": -2,
+        "delta_appearance_periods": 0
+      },
+      "35": {
+        "delta_balls": 12,
+        "delta_appearance_periods": 9,
+        "four_code_equivalent_delta_balls": 12.0,
+        "four_code_equivalent_delta_appearance_periods": 9.0
+      },
+      "40": {
+        "delta_balls": 14,
+        "delta_appearance_periods": 9,
+        "four_code_equivalent_delta_balls": 14.0,
+        "four_code_equivalent_delta_appearance_periods": 9.0
+      },
+      "45": {
+        "delta_balls": 13,
+        "delta_appearance_periods": 8,
+        "four_code_equivalent_delta_balls": 13.0,
+        "four_code_equivalent_delta_appearance_periods": 8.0
+      },
+      "60": {
+        "delta_balls": 9,
+        "delta_appearance_periods": 6
+      },
+      "100": {
+        "delta_balls": 8,
+        "delta_appearance_periods": 7
+      },
+      "250": {
+        "delta_balls": 3,
+        "delta_appearance_periods": 8
+      }
+    },
+    "豬": {
+      "10": {
+        "delta_balls": -2,
+        "delta_appearance_periods": -1
+      },
+      "20": {
+        "delta_balls": -2,
+        "delta_appearance_periods": -2
+      },
+      "35": {
+        "delta_balls": -7,
+        "delta_appearance_periods": -8,
+        "four_code_equivalent_delta_balls": -7.0,
+        "four_code_equivalent_delta_appearance_periods": -8.0
+      },
+      "40": {
+        "delta_balls": -5,
+        "delta_appearance_periods": -6,
+        "four_code_equivalent_delta_balls": -5.0,
+        "four_code_equivalent_delta_appearance_periods": -6.0
+      },
+      "45": {
+        "delta_balls": -7,
+        "delta_appearance_periods": -6,
+        "four_code_equivalent_delta_balls": -7.0,
+        "four_code_equivalent_delta_appearance_periods": -6.0
+      },
+      "60": {
+        "delta_balls": -10,
+        "delta_appearance_periods": -7
+      },
+      "100": {
+        "delta_balls": 5,
+        "delta_appearance_periods": 9
+      },
+      "250": {
+        "delta_balls": -9,
+        "delta_appearance_periods": -4
+      }
+    }
+  },
+  "age_blocks_last_45": {
+    "鼠": {
+      "0–9": {
+        "periods": [
+          2026339,
+          2026348
+        ],
+        "draws": 10,
+        "balls": 6,
+        "appearance_periods": 3
+      },
+      "10–19": {
+        "periods": [
+          2026329,
+          2026338
+        ],
+        "draws": 10,
+        "balls": 7,
+        "appearance_periods": 6
+      },
+      "20–29": {
+        "periods": [
+          2026319,
+          2026328
+        ],
+        "draws": 10,
+        "balls": 7,
+        "appearance_periods": 4
+      },
+      "30–34": {
+        "periods": [
+          2026314,
+          2026318
+        ],
+        "draws": 5,
+        "balls": 3,
+        "appearance_periods": 2
+      },
+      "35–39": {
+        "periods": [
+          2026309,
+          2026313
+        ],
+        "draws": 5,
+        "balls": 5,
+        "appearance_periods": 3
+      },
+      "40–44": {
+        "periods": [
+          2026304,
+          2026308
+        ],
+        "draws": 5,
+        "balls": 2,
+        "appearance_periods": 2
+      }
+    },
+    "牛": {
+      "0–9": {
+        "periods": [
+          2026339,
+          2026348
+        ],
+        "draws": 10,
+        "balls": 7,
+        "appearance_periods": 6
+      },
+      "10–19": {
+        "periods": [
+          2026329,
+          2026338
+        ],
+        "draws": 10,
+        "balls": 7,
+        "appearance_periods": 7
+      },
+      "20–29": {
+        "periods": [
+          2026319,
+          2026328
+        ],
+        "draws": 10,
+        "balls": 3,
+        "appearance_periods": 3
+      },
+      "30–34": {
+        "periods": [
+          2026314,
+          2026318
+        ],
+        "draws": 5,
+        "balls": 2,
+        "appearance_periods": 2
+      },
+      "35–39": {
+        "periods": [
+          2026309,
+          2026313
+        ],
+        "draws": 5,
+        "balls": 1,
+        "appearance_periods": 1
+      },
+      "40–44": {
+        "periods": [
+          2026304,
+          2026308
+        ],
+        "draws": 5,
+        "balls": 3,
+        "appearance_periods": 3
+      }
+    },
+    "虎": {
+      "0–9": {
+        "periods": [
+          2026339,
+          2026348
+        ],
+        "draws": 10,
+        "balls": 4,
+        "appearance_periods": 4
+      },
+      "10–19": {
+        "periods": [
+          2026329,
+          2026338
+        ],
+        "draws": 10,
+        "balls": 4,
+        "appearance_periods": 3
+      },
+      "20–29": {
+        "periods": [
+          2026319,
+          2026328
+        ],
+        "draws": 10,
+        "balls": 10,
+        "appearance_periods": 9
+      },
+      "30–34": {
+        "periods": [
+          2026314,
+          2026318
+        ],
+        "draws": 5,
+        "balls": 0,
+        "appearance_periods": 0
+      },
+      "35–39": {
+        "periods": [
+          2026309,
+          2026313
+        ],
+        "draws": 5,
+        "balls": 0,
+        "appearance_periods": 0
+      },
+      "40–44": {
+        "periods": [
+          2026304,
+          2026308
+        ],
+        "draws": 5,
+        "balls": 1,
+        "appearance_periods": 1
+      }
+    },
+    "兔": {
+      "0–9": {
+        "periods": [
+          2026339,
+          2026348
+        ],
+        "draws": 10,
+        "balls": 6,
+        "appearance_periods": 5
+      },
+      "10–19": {
+        "periods": [
+          2026329,
+          2026338
+        ],
+        "draws": 10,
+        "balls": 5,
+        "appearance_periods": 5
+      },
+      "20–29": {
+        "periods": [
+          2026319,
+          2026328
+        ],
+        "draws": 10,
+        "balls": 2,
+        "appearance_periods": 2
+      },
+      "30–34": {
+        "periods": [
+          2026314,
+          2026318
+        ],
+        "draws": 5,
+        "balls": 1,
+        "appearance_periods": 1
+      },
+      "35–39": {
+        "periods": [
+          2026309,
+          2026313
+        ],
+        "draws": 5,
+        "balls": 5,
+        "appearance_periods": 4
+      },
+      "40–44": {
+        "periods": [
+          2026304,
+          2026308
+        ],
+        "draws": 5,
+        "balls": 5,
+        "appearance_periods": 3
+      }
+    },
+    "龍": {
+      "0–9": {
+        "periods": [
+          2026339,
+          2026348
+        ],
+        "draws": 10,
+        "balls": 8,
+        "appearance_periods": 7
+      },
+      "10–19": {
+        "periods": [
+          2026329,
+          2026338
+        ],
+        "draws": 10,
+        "balls": 4,
+        "appearance_periods": 3
+      },
+      "20–29": {
+        "periods": [
+          2026319,
+          2026328
+        ],
+        "draws": 10,
+        "balls": 7,
+        "appearance_periods": 5
+      },
+      "30–34": {
+        "periods": [
+          2026314,
+          2026318
+        ],
+        "draws": 5,
+        "balls": 2,
+        "appearance_periods": 2
+      },
+      "35–39": {
+        "periods": [
+          2026309,
+          2026313
+        ],
+        "draws": 5,
+        "balls": 4,
+        "appearance_periods": 3
+      },
+      "40–44": {
+        "periods": [
+          2026304,
+          2026308
+        ],
+        "draws": 5,
+        "balls": 3,
+        "appearance_periods": 2
+      }
+    },
+    "蛇": {
+      "0–9": {
+        "periods": [
+          2026339,
+          2026348
+        ],
+        "draws": 10,
+        "balls": 7,
+        "appearance_periods": 6
+      },
+      "10–19": {
+        "periods": [
+          2026329,
+          2026338
+        ],
+        "draws": 10,
+        "balls": 7,
+        "appearance_periods": 6
+      },
+      "20–29": {
+        "periods": [
+          2026319,
+          2026328
+        ],
+        "draws": 10,
+        "balls": 3,
+        "appearance_periods": 3
+      },
+      "30–34": {
+        "periods": [
+          2026314,
+          2026318
+        ],
+        "draws": 5,
+        "balls": 6,
+        "appearance_periods": 4
+      },
+      "35–39": {
+        "periods": [
+          2026309,
+          2026313
+        ],
+        "draws": 5,
+        "balls": 4,
+        "appearance_periods": 4
+      },
+      "40–44": {
+        "periods": [
+          2026304,
+          2026308
+        ],
+        "draws": 5,
+        "balls": 3,
+        "appearance_periods": 3
+      }
+    },
+    "馬": {
+      "0–9": {
+        "periods": [
+          2026339,
+          2026348
+        ],
+        "draws": 10,
+        "balls": 8,
+        "appearance_periods": 7
+      },
+      "10–19": {
+        "periods": [
+          2026329,
+          2026338
+        ],
+        "draws": 10,
+        "balls": 6,
+        "appearance_periods": 6
+      },
+      "20–29": {
+        "periods": [
+          2026319,
+          2026328
+        ],
+        "draws": 10,
+        "balls": 6,
+        "appearance_periods": 4
+      },
+      "30–34": {
+        "periods": [
+          2026314,
+          2026318
+        ],
+        "draws": 5,
+        "balls": 6,
+        "appearance_periods": 5
+      },
+      "35–39": {
+        "periods": [
+          2026309,
+          2026313
+        ],
+        "draws": 5,
+        "balls": 3,
+        "appearance_periods": 3
+      },
+      "40–44": {
+        "periods": [
+          2026304,
+          2026308
+        ],
+        "draws": 5,
+        "balls": 6,
+        "appearance_periods": 5
+      }
+    },
+    "羊": {
+      "0–9": {
+        "periods": [
+          2026339,
+          2026348
+        ],
+        "draws": 10,
+        "balls": 6,
+        "appearance_periods": 6
+      },
+      "10–19": {
+        "periods": [
+          2026329,
+          2026338
+        ],
+        "draws": 10,
+        "balls": 3,
+        "appearance_periods": 3
+      },
+      "20–29": {
+        "periods": [
+          2026319,
+          2026328
+        ],
+        "draws": 10,
+        "balls": 5,
+        "appearance_periods": 5
+      },
+      "30–34": {
+        "periods": [
+          2026314,
+          2026318
+        ],
+        "draws": 5,
+        "balls": 3,
+        "appearance_periods": 3
+      },
+      "35–39": {
+        "periods": [
+          2026309,
+          2026313
+        ],
+        "draws": 5,
+        "balls": 0,
+        "appearance_periods": 0
+      },
+      "40–44": {
+        "periods": [
+          2026304,
+          2026308
+        ],
+        "draws": 5,
+        "balls": 3,
+        "appearance_periods": 2
+      }
+    },
+    "猴": {
+      "0–9": {
+        "periods": [
+          2026339,
+          2026348
+        ],
+        "draws": 10,
+        "balls": 4,
+        "appearance_periods": 4
+      },
+      "10–19": {
+        "periods": [
+          2026329,
+          2026338
+        ],
+        "draws": 10,
+        "balls": 4,
+        "appearance_periods": 4
+      },
+      "20–29": {
+        "periods": [
+          2026319,
+          2026328
+        ],
+        "draws": 10,
+        "balls": 7,
+        "appearance_periods": 5
+      },
+      "30–34": {
+        "periods": [
+          2026314,
+          2026318
+        ],
+        "draws": 5,
+        "balls": 0,
+        "appearance_periods": 0
+      },
+      "35–39": {
+        "periods": [
+          2026309,
+          2026313
+        ],
+        "draws": 5,
+        "balls": 1,
+        "appearance_periods": 1
+      },
+      "40–44": {
+        "periods": [
+          2026304,
+          2026308
+        ],
+        "draws": 5,
+        "balls": 1,
+        "appearance_periods": 1
+      }
+    },
+    "鷄": {
+      "0–9": {
+        "periods": [
+          2026339,
+          2026348
+        ],
+        "draws": 10,
+        "balls": 6,
+        "appearance_periods": 6
+      },
+      "10–19": {
+        "periods": [
+          2026329,
+          2026338
+        ],
+        "draws": 10,
+        "balls": 9,
+        "appearance_periods": 6
+      },
+      "20–29": {
+        "periods": [
+          2026319,
+          2026328
+        ],
+        "draws": 10,
+        "balls": 6,
+        "appearance_periods": 5
+      },
+      "30–34": {
+        "periods": [
+          2026314,
+          2026318
+        ],
+        "draws": 5,
+        "balls": 6,
+        "appearance_periods": 5
+      },
+      "35–39": {
+        "periods": [
+          2026309,
+          2026313
+        ],
+        "draws": 5,
+        "balls": 6,
+        "appearance_periods": 4
+      },
+      "40–44": {
+        "periods": [
+          2026304,
+          2026308
+        ],
+        "draws": 5,
+        "balls": 2,
+        "appearance_periods": 2
+      }
+    },
+    "狗": {
+      "0–9": {
+        "periods": [
+          2026339,
+          2026348
+        ],
+        "draws": 10,
+        "balls": 5,
+        "appearance_periods": 4
+      },
+      "10–19": {
+        "periods": [
+          2026329,
+          2026338
+        ],
+        "draws": 10,
+        "balls": 9,
+        "appearance_periods": 8
+      },
+      "20–29": {
+        "periods": [
+          2026319,
+          2026328
+        ],
+        "draws": 10,
+        "balls": 9,
+        "appearance_periods": 7
+      },
+      "30–34": {
+        "periods": [
+          2026314,
+          2026318
+        ],
+        "draws": 5,
+        "balls": 5,
+        "appearance_periods": 4
+      },
+      "35–39": {
+        "periods": [
+          2026309,
+          2026313
+        ],
+        "draws": 5,
+        "balls": 2,
+        "appearance_periods": 1
+      },
+      "40–44": {
+        "periods": [
+          2026304,
+          2026308
+        ],
+        "draws": 5,
+        "balls": 3,
+        "appearance_periods": 3
+      }
+    },
+    "豬": {
+      "0–9": {
+        "periods": [
+          2026339,
+          2026348
+        ],
+        "draws": 10,
+        "balls": 3,
+        "appearance_periods": 3
+      },
+      "10–19": {
+        "periods": [
+          2026329,
+          2026338
+        ],
+        "draws": 10,
+        "balls": 5,
+        "appearance_periods": 4
+      },
+      "20–29": {
+        "periods": [
+          2026319,
+          2026328
+        ],
+        "draws": 10,
+        "balls": 5,
+        "appearance_periods": 4
+      },
+      "30–34": {
+        "periods": [
+          2026314,
+          2026318
+        ],
+        "draws": 5,
+        "balls": 1,
+        "appearance_periods": 1
+      },
+      "35–39": {
+        "periods": [
+          2026309,
+          2026313
+        ],
+        "draws": 5,
+        "balls": 4,
+        "appearance_periods": 4
+      },
+      "40–44": {
+        "periods": [
+          2026304,
+          2026308
+        ],
+        "draws": 5,
+        "balls": 3,
+        "appearance_periods": 3
+      }
+    }
+  },
+  "number_route_summary": {
+    "鼠": {
+      "window_45_ball_counts_by_number": {
+        "7": 6,
+        "19": 5,
+        "31": 10,
+        "43": 9
+      },
+      "window_45_total_balls": 30,
+      "top_two_route_share": 0.633333,
+      "routes_gap_at_least_10": 1,
+      "route_gaps_draws": {
+        "7": 12,
+        "19": 5,
+        "31": 0,
+        "43": 0
+      }
+    },
+    "牛": {
+      "window_45_ball_counts_by_number": {
+        "6": 7,
+        "18": 4,
+        "30": 7,
+        "42": 5
+      },
+      "window_45_total_balls": 23,
+      "top_two_route_share": 0.608696,
+      "routes_gap_at_least_10": 0,
+      "route_gaps_draws": {
+        "6": 6,
+        "18": 2,
+        "30": 2,
+        "42": 7
+      }
+    },
+    "虎": {
+      "window_45_ball_counts_by_number": {
+        "5": 6,
+        "17": 5,
+        "29": 2,
+        "41": 6
+      },
+      "window_45_total_balls": 19,
+      "top_two_route_share": 0.631579,
+      "routes_gap_at_least_10": 1,
+      "route_gaps_draws": {
+        "5": 2,
+        "17": 0,
+        "29": 14,
+        "41": 1
+      }
+    },
+    "兔": {
+      "window_45_ball_counts_by_number": {
+        "4": 6,
+        "16": 6,
+        "28": 5,
+        "40": 7
+      },
+      "window_45_total_balls": 24,
+      "top_two_route_share": 0.541667,
+      "routes_gap_at_least_10": 0,
+      "route_gaps_draws": {
+        "4": 1,
+        "16": 9,
+        "28": 6,
+        "40": 4
+      }
+    },
+    "龍": {
+      "window_45_ball_counts_by_number": {
+        "3": 8,
+        "15": 11,
+        "27": 4,
+        "39": 5
+      },
+      "window_45_total_balls": 28,
+      "top_two_route_share": 0.678571,
+      "routes_gap_at_least_10": 0,
+      "route_gaps_draws": {
+        "3": 8,
+        "15": 0,
+        "27": 8,
+        "39": 3
+      }
+    },
+    "蛇": {
+      "window_45_ball_counts_by_number": {
+        "2": 7,
+        "14": 9,
+        "26": 8,
+        "38": 6
+      },
+      "window_45_total_balls": 30,
+      "top_two_route_share": 0.566667,
+      "routes_gap_at_least_10": 0,
+      "route_gaps_draws": {
+        "2": 1,
+        "14": 6,
+        "26": 0,
+        "38": 4
+      }
+    },
+    "馬": {
+      "window_45_ball_counts_by_number": {
+        "1": 5,
+        "13": 9,
+        "25": 7,
+        "37": 6,
+        "49": 8
+      },
+      "window_45_total_balls": 35,
+      "top_two_route_share": 0.485714,
+      "routes_gap_at_least_10": 0,
+      "route_gaps_draws": {
+        "1": 3,
+        "13": 4,
+        "25": 9,
+        "37": 3,
+        "49": 1
+      }
+    },
+    "羊": {
+      "window_45_ball_counts_by_number": {
+        "12": 5,
+        "24": 6,
+        "36": 6,
+        "48": 3
+      },
+      "window_45_total_balls": 20,
+      "top_two_route_share": 0.6,
+      "routes_gap_at_least_10": 1,
+      "route_gaps_draws": {
+        "12": 0,
+        "24": 8,
+        "36": 2,
+        "48": 11
+      }
+    },
+    "猴": {
+      "window_45_ball_counts_by_number": {
+        "11": 2,
+        "23": 6,
+        "35": 2,
+        "47": 7
+      },
+      "window_45_total_balls": 17,
+      "top_two_route_share": 0.764706,
+      "routes_gap_at_least_10": 2,
+      "route_gaps_draws": {
+        "11": 11,
+        "23": 0,
+        "35": 16,
+        "47": 2
+      }
+    },
+    "鷄": {
+      "window_45_ball_counts_by_number": {
+        "10": 8,
+        "22": 7,
+        "34": 7,
+        "46": 13
+      },
+      "window_45_total_balls": 35,
+      "top_two_route_share": 0.6,
+      "routes_gap_at_least_10": 1,
+      "route_gaps_draws": {
+        "10": 5,
+        "22": 10,
+        "34": 4,
+        "46": 1
+      }
+    },
+    "狗": {
+      "window_45_ball_counts_by_number": {
+        "9": 12,
+        "21": 5,
+        "33": 7,
+        "45": 9
+      },
+      "window_45_total_balls": 33,
+      "top_two_route_share": 0.636364,
+      "routes_gap_at_least_10": 1,
+      "route_gaps_draws": {
+        "9": 5,
+        "21": 3,
+        "33": 11,
+        "45": 5
+      }
+    },
+    "豬": {
+      "window_45_ball_counts_by_number": {
+        "8": 6,
+        "20": 6,
+        "32": 5,
+        "44": 4
+      },
+      "window_45_total_balls": 21,
+      "top_two_route_share": 0.571429,
+      "routes_gap_at_least_10": 2,
+      "route_gaps_draws": {
+        "8": 15,
+        "20": 2,
+        "32": 1,
+        "44": 19
+      }
+    }
+  },
+  "manual_decision": {
+    "universe_zodiacs": [
+      "龍",
+      "牛",
+      "狗",
+      "鷄",
+      "馬",
+      "羊"
+    ],
+    "top_zodiac": "龍",
+    "A_zodiac": "牛",
+    "B_zodiac": "狗",
+    "C_zodiac": "鷄",
+    "D_zodiac": "馬",
+    "pair_zodiacs": [
+      "牛",
+      "狗"
+    ],
+    "triple_zodiacs": [
+      "牛",
+      "鷄",
+      "馬"
+    ],
+    "top_overlap_mode": "coverage",
+    "display_zodiacs": [
+      "龍",
+      "牛",
+      "狗",
+      "鷄",
+      "馬"
+    ],
+    "reserve_zodiacs": [
+      "羊"
+    ],
+    "universe_rationale": "六肖取龍、牛、狗、鷄、馬、羊。主窗与背景中，狗、牛、龍、鷄、馬各有不同程度的近期支持；羊仅作为短端脉冲且主窗转弱后的低置信替补。此为逐肖人工形态裁决，不是热度前六、总分或PREV配额。",
+    "slot_rationale": {
+      "top": "龍：W10 +4/+4；W35 +1/0、W40 +5/+2、W45 +10/+5；W250 +26/+21，但W100 -5/-4。W45中03与15两路共19/28球（67.9%），有路线集中风险。选为覆盖型的单独Top，不称最高置信或胜率优势。",
+      "A": "牛：W20 +8/+7、W35 +6/+7、W40 +2/+4、W45 +1/+4；W10 0/-1，W100 +4/+1、W250 -2/+4。近20条较强，主窗仍偏正；前二路线占W45的60.9%。让牛承担共同A，同时明确缺牛会令二、三肖一起不完整。",
+      "B": "狗：W35/W40/W45分别 +12/+9、+14/+9、+13/+8，W60/W100/W250也为正；但W10 -4/-4、W20 -2/0，显示最近端减速。与牛搭配是不同时间形态的人工选择，不声称生肖间有统计相关。",
+      "C": "鷄：W10 -3/0、W20 -3/-2；W35 +2/+2、W40 +11/+7、W45 +7/+4，并有W100 +11/+10、W250 +23/+15支持。属于短端偏弱、中窗恢复，且W45路线46较突出；作为三肖第三位，低端反转风险仍在。",
+      "D": "馬：此肖有5码，按4码等效校准后W35 0/+1.70、W40 +0.80/+2.55、W45 +4.80/+5.11；W10 +2/+1、W20 -1/+1，W100 -6/-1与W250 +36/+24背离。W45前二路线只占48.6%，但校准结果仍属低置信延续，不因5码而自动入选。"
+    },
+    "reserve_rationale": {
+      "羊": "W10 +3/+3、W20 +1/+1、W35 +4/+5，转为W40 -3/-1、W45 -5/-4，W250 -34/-15。虽为PREV且短端有脉冲，只留在六肖作唯一非展示替补；不占Top或组合位。"
+    },
+    "previous_draw_review": {
+      "distinct_identities": [
+        "鼠",
+        "羊",
+        "龍",
+        "虎",
+        "蛇",
+        "猴"
+      ],
+      "ball_counts": {
+        "鼠": 2,
+        "牛": 0,
+        "虎": 1,
+        "兔": 0,
+        "龍": 1,
+        "蛇": 1,
+        "馬": 0,
+        "羊": 1,
+        "猴": 1,
+        "鷄": 0,
+        "狗": 0,
+        "豬": 0
+      },
+      "identity_count": 6,
+      "no_fixed_carryover_quota": true,
+      "zodiac_by_zodiac": {
+        "鼠": "上期两球但仅一个身份；W35/40/45球差为+3/+7/+5，出镜差为0/0/-1，近10/20偏软；W100双负且W45由31、43两条路线贡献约63%。不把重复球位当成两个PREV身份，最终拒绝。",
+        "羊": "上期单球身份保留进六肖，但W35双正转为W40/W45双负，W250亦双负；只作非展示替补，不占top或组合槽。",
+        "龍": "上期单球身份保留并承担top；W10、W40、W45及W250方向支持，W100与单路集中是反向风险，属低置信人工取舍。",
+        "虎": "上期单球身份；W35/40/45为-4/-1、-14/-10、-16/-12，W60仍负，最近出现不足以覆盖主窗下行，拒绝。",
+        "蛇": "上期单球身份；W35/40/45持续负，W60/100转正但W250大幅负，明确窗口背离；不入六肖。",
+        "猴": "上期单球身份；W35/40/45与60/100/250均负，W45还由两条路线占约77%且两路间隔≥10，拒绝。"
+      }
+    },
+    "nonselected_zodiac_rationale": {
+      "鼠": "PREV上期有两球但仅一个身份。W35/W40/W45球差 +3/+7/+5，出镜差 0/0/-1；W10/W20偏软，W100双负。W45的31、43两路占19/30球（63.3%），是集中脉冲而非出镜面扩张；不因348重复鼠而晋升。",
+      "牛": "入选A，见逐槽说明。",
+      "虎": "PREV上期单球；W35/W40/W45为 -4/-1、-14/-10、-16/-12，W60仍为 -13/-10。W45的29号已间隔14期；最近一球不抵主窗回落，拒绝。",
+      "兔": "非PREV。W10/W20 +1/0、+3/+3，但W35/W40/W45仍为 -11/-7、-9/-6、-4/-4；W100双负、W250球数持平而出镜略正。短端转强未跟上主窗，拒绝。",
+      "龍": "入选Top，见逐槽说明；W100转负与03/15路线集中为反向风险。",
+      "蛇": "PREV上期单球；W35/W40/W45持续负，W60/W100为正而W250为 -32/-26，窗口背离。路线不算集中，但多窗方向不足以入六肖。",
+      "馬": "入选D，见5码校准后的逐槽说明。",
+      "羊": "保留为唯一非展示替补，见替补说明。",
+      "猴": "PREV上期单球；W35/W40/W45及W60/W100/W250均负。W45的23、47两路占13/17球（76.5%），11与35号间隔分别11、16期；近期供球集中且背景偏弱，拒绝。",
+      "鷄": "入选C，见逐槽说明；W10/W20仍为反向风险，46号路线需披露。",
+      "狗": "入选B，见逐槽说明；W10减速是主要反向证据。",
+      "豬": "非PREV。W35/W40/W45为 -7/-8、-5/-6、-7/-6，W60仍双负；虽W100转正，W250又为 -9/-4，近期弱势未被背景抵消。"
+    },
+    "all_12_zodiac_review_path": "observations/2026349-manual-decisions.json"
+  },
+  "candidate": {
+    "universe_zodiacs": [
+      "龍",
+      "牛",
+      "狗",
+      "鷄",
+      "馬",
+      "羊"
+    ],
+    "top_zodiac": "龍",
+    "A_zodiac": "牛",
+    "B_zodiac": "狗",
+    "C_zodiac": "鷄",
+    "D_zodiac": "馬",
+    "pair_zodiacs": [
+      "牛",
+      "狗"
+    ],
+    "triple_zodiacs": [
+      "牛",
+      "鷄",
+      "馬"
+    ],
+    "display_zodiacs": [
+      "龍",
+      "牛",
+      "狗",
+      "鷄",
+      "馬"
+    ],
+    "reserve_zodiacs": [
+      "羊"
+    ],
+    "display_identity_count": 5,
+    "display_previous_identity_count": 1,
+    "universe_previous_identity_count": 2,
+    "top_overlap_mode": "coverage",
+    "top_separate_from_A_to_D": true,
+    "shared_A_risk": "牛 is shared by pair and triple; if 牛 is absent, both combination columns are incomplete.",
+    "display_codes_sorted": [
+      1,
+      3,
+      6,
+      9,
+      10,
+      13,
+      15,
+      18,
+      21,
+      22,
+      25,
+      27,
+      30,
+      33,
+      34,
+      37,
+      39,
+      42,
+      45,
+      46,
+      49
+    ],
+    "display_code_count": 21,
+    "universe_codes_sorted": [
+      1,
+      3,
+      6,
+      9,
+      10,
+      12,
+      13,
+      15,
+      18,
+      21,
+      22,
+      24,
+      25,
+      27,
+      30,
+      33,
+      34,
+      36,
+      37,
+      39,
+      42,
+      45,
+      46,
+      48,
+      49
+    ],
+    "universe_code_count": 25,
+    "pool_zodiacs_v5": [
+      "牛",
+      "狗",
+      "鷄",
+      "馬",
+      "羊"
+    ],
+    "pool_codes_sorted_v5": [
+      1,
+      6,
+      9,
+      10,
+      12,
+      13,
+      18,
+      21,
+      22,
+      24,
+      25,
+      30,
+      33,
+      34,
+      36,
+      37,
+      42,
+      45,
+      46,
+      48,
+      49
+    ],
+    "number_codes_2026_map": {
+      "龍": [
+        3,
+        15,
+        27,
+        39
+      ],
+      "牛": [
+        6,
+        18,
+        30,
+        42
+      ],
+      "狗": [
+        9,
+        21,
+        33,
+        45
+      ],
+      "鷄": [
+        10,
+        22,
+        34,
+        46
+      ],
+      "馬": [
+        1,
+        13,
+        25,
+        37,
+        49
+      ],
+      "羊": [
+        12,
+        24,
+        36,
+        48
+      ]
+    }
+  },
+  "probability_audit": {
+    "uniform_model": "A uniformly random 7-number subset drawn from 49; columns complete when every identity required by that column appears at least once among the seven.",
+    "selected_coverage_architecture": {
+      "denominator": 85900584,
+      "distribution_complete_columns_0_1_2_3": {
+        "0": {
+          "ways": 31305372,
+          "probability": 0.36443724294121216,
+          "percent": 36.44372429412121
+        },
+        "1": {
+          "ways": 43614900,
+          "probability": 0.5077369439071566,
+          "percent": 50.77369439071567
+        },
+        "2": {
+          "ways": 10169432,
+          "probability": 0.11838606359183775,
+          "percent": 11.838606359183775
+        },
+        "3": {
+          "ways": 810880,
+          "probability": 0.009439749559793447,
+          "percent": 0.9439749559793447
+        }
+      },
+      "individual_column_completion": {
+        "top": {
+          "ways": 40520964,
+          "probability": 0.47171930751949254,
+          "percent": 47.171930751949255
+        },
+        "pair": {
+          "ways": 17623284,
+          "probability": 0.2051590708626614,
+          "percent": 20.515907086266143
+        },
+        "triple": {
+          "ways": 8242156,
+          "probability": 0.09594994138805855,
+          "percent": 9.594994138805855
+        }
+      }
+    },
+    "concentrated_alternative": {
+      "denominator": 85900584,
+      "distribution_complete_columns_0_1_2_3": {
+        "0": {
+          "ways": 45379620,
+          "probability": 0.5282806924805075,
+          "percent": 52.828069248050745
+        },
+        "1": {
+          "ways": 17500524,
+          "probability": 0.203729976969656,
+          "percent": 20.372997696965598
+        },
+        "2": {
+          "ways": 20175440,
+          "probability": 0.23486964884895312,
+          "percent": 23.48696488489531
+        },
+        "3": {
+          "ways": 2845000,
+          "probability": 0.03311968170088343,
+          "percent": 3.311968170088343
+        }
+      },
+      "individual_column_completion": {
+        "top": {
+          "ways": 40520964,
+          "probability": 0.47171930751949254,
+          "percent": 47.171930751949255
+        },
+        "pair": {
+          "ways": 17623284,
+          "probability": 0.2051590708626614,
+          "percent": 20.515907086266143
+        },
+        "triple": {
+          "ways": 8242156,
+          "probability": 0.09594994138805855,
+          "percent": 9.594994138805855
+        }
+      }
+    },
+    "display_codes": 21,
+    "display_any_number_probability": 0.9862161589029477,
+    "universe_codes": 25,
+    "universe_any_number_probability": 0.9959708772177847,
+    "pool_zodiacs": [
+      "牛",
+      "狗",
+      "鷄",
+      "馬",
+      "羊"
+    ],
+    "pool_codes_sorted": [
+      1,
+      6,
+      9,
+      10,
+      12,
+      13,
+      18,
+      21,
+      22,
+      24,
+      25,
+      30,
+      33,
+      34,
+      36,
+      37,
+      42,
+      45,
+      46,
+      48,
+      49
+    ],
+    "reserve_opportunity_cost": {
+      "denominator": 85900584,
+      "reserve_codes": [
+        12,
+        24,
+        36,
+        48
+      ],
+      "display_code_count": 21,
+      "universe_code_count": 25,
+      "uniform_7_of_49_display_coverage_probability": 0.9862161589029477,
+      "uniform_7_of_49_universe_coverage_probability": 0.9959708772177847,
+      "extra_ways_covered_only_when_reserve_is_added": 837936,
+      "incremental_probability": 0.009754718314837069
+    },
+    "shared_A_absence_risk": {
+      "A_zodiac": "牛",
+      "ways_absent": 45379620,
+      "denominator": 85900584,
+      "probability_absent": 0.5282806924805075,
+      "interpretation": "If the common A identity is absent, both pair and triple columns are incomplete."
+    }
+  },
+  "report_path": "observations/2026349-analysis.md",
+  "limitations": [
+    "Self-MD5 and SHA-256 are integrity checks, not a digital signature or trusted timestamp.",
+    "The archive replay is user-selected and is not a claim of authenticated contemporaneous live pre-draw registration; do not backdate it.",
+    "Historical observations do not change the per-number probability in a fair independent model; no edge or profit is claimed."
+  ],
+  "self_md5": "6ed86f172ec138c6f6eaa199b7fd813a"
+}
