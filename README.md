@@ -1,11 +1,20 @@
 # 生肖开奖走势与非官方观察档案
 
-这是 GitHub Pages 静态站点仓库。**当前图表入口**：[走势图（350条件候选）](https://fffsw.github.io/zodiac-trend/) · [观察索引](https://fffsw.github.io/zodiac-trend/observations/) · [350 v5.0分析与审计](https://fffsw.github.io/zodiac-trend/observations/2026350-index.html)。走势图保留既有样式与既有来源布局；历史候选、预注册和冻结快照按期另存，不回写。
+这是GitHub Pages静态站点。**当前入口**：[走势图](https://fffsw.github.io/zodiac-trend/) · [观察索引](https://fffsw.github.io/zodiac-trend/observations/) · [351说明与复盘](https://fffsw.github.io/zodiac-trend/observations/2026351-index.html)。走势图保持原样式，不加来源/日期横幅；旧候选与原SHA按期冻结。
 
-## 当前350条件候选（v5.0人工审阅；非官方观察）
+## 当前351条件候选（v5.0人工审阅；非官方观察）
 
-- **数据截点：**2026349；目标期：2026350。六肖：馬、牛、狗、龍、鷄、鼠。Top馬；二肖牛＋狗；三肖牛＋龍＋鷄；展示五肖馬、牛、狗、龍、鷄；鼠为未展示替补。Top与A–D分离，coverage结构；二/三肖共享A=牛。展示21码：`01 03 06 09 10 13 15 18 21 22 25 27 30 33 34 37 39 42 45 46 49`；六肖25码：`01 03 06 07 09 10 13 15 18 19 21 22 25 27 30 31 33 34 37 39 42 43 45 46 49`。人工逐肖定案，不用合成总分、自动排名或LCG。
-- **报告与审计：**[350说明页](observations/2026350-index.html) · [完整12肖分析](observations/2026350-analysis.md) · [候选JSON](observations/2026350-candidate.json) · [人工决定与PREV复核](observations/2026350-manual-decisions.json) · [多窗账本](observations/2026350-zodiac-ledger.csv) · [号码路线](observations/2026350-number-routes.csv) · [候选记录](pre-registration/2026350.json) · [SHA-256清单](observations/2026350.sha256)。
+- 截点350；目标351。六肖：馬、龍、狗、鷄、牛、鼠。Top馬；二龍＋狗；三龍＋鷄＋牛；展示馬、龍、狗、鷄、牛；鼠替补。coverage结构，二/三肖共享A=龍。展示21码：`01 03 06 09 10 13 15 18 21 22 25 27 30 33 34 37 39 42 45 46 49`；Universe 25码：`01 03 06 07 09 10 13 15 18 19 21 22 25 27 30 31 33 34 37 39 42 43 45 46 49`。
+- [351说明页](observations/2026351-index.html) · [失败复盘与全12肖分析](observations/2026351-analysis.md) · [候选JSON](observations/2026351-candidate.json) · [PREV与十二肖裁决](observations/2026351-manual-decisions.json) · [预注册](pre-registration/2026351.json) · [SHA-256](observations/2026351.sha256)。
+
+## 350已发布候选结算（原候选不回写）
+
+- 截图结果：`15龍、39龍、37馬、07鼠、23猴、20豬 + 17虎`。原Top馬1/1；二牛＋狗0/2；三牛＋龍＋鷄1/3；六肖3/6、展示2/5、替补鼠1/1；展示码3/21、Universe码4/25。失败原因重点见[350复盘](observations/2026351-analysis.md)。
+- [350结算](observations/2026350-settlement.md) · [机器结算](observations/2026350-settlement.json) · [350原发布冻结快照](observations/archive/2026350-release-snapshot/README.md)。
+
+## 350历史候选（原发布版本保留）
+
+六肖馬、牛、狗、龍、鷄、鼠；Top馬；二牛＋狗；三牛＋龍＋鷄；展示馬、牛、狗、龍、鷄；鼠替补。原候选、分析、审计与预注册见[350候选报告](observations/2026350-analysis.md)，原发布清单见[冻结SHA](observations/archive/2026350-release-snapshot/2026350-original.sha256)。
 
 ## 349已发布候选结算（原候选不回写）
 

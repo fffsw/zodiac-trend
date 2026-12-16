@@ -1,0 +1,43 @@
+{
+  "status": "FRONTEND_RUNTIME_SMOKE_PASS",
+  "mode": "Node vm with isolated DOM/localStorage shims",
+  "periods": 254,
+  "latest_period": 2026349,
+  "next_period": 2026350,
+  "views": [
+    "number",
+    "zodiac"
+  ],
+  "ranges": [
+    50,
+    100,
+    250
+  ],
+  "candidate_ui": {
+    "top": "馬",
+    "pair": [
+      "牛",
+      "狗"
+    ],
+    "triple": [
+      "牛",
+      "龍",
+      "鷄"
+    ],
+    "display": [
+      "馬",
+      "牛",
+      "狗",
+      "龍",
+      "鷄"
+    ],
+    "reserve": [
+      "鼠"
+    ]
+  },
+  "prediction_rows": "add/delete/mark/clear passed",
+  "draw_entry": "invalid rejected; valid append and undo passed; no persistent storage",
+  "source_date_banner_removed_from_chart": true,
+  "review_provenance_retained": true,
+  "external_network": "not used"
+}

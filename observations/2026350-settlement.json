@@ -1,0 +1,197 @@
+{
+  "schema_version": "2026350-settlement-of-published-candidate-v1",
+  "target_period": 2026350,
+  "candidate_source": "The unchanged published observations/2026350-candidate.json; original release is frozen under observations/archive/2026350-release-snapshot/.",
+  "result": {
+    "period": 2026350,
+    "displayed_date": "2026-12-16",
+    "displayed_datetime": "2026-12-16 21:32:32",
+    "issue_and_datetime_visible_in_user_screenshot": true,
+    "numbers": [
+      15,
+      39,
+      37,
+      7,
+      23,
+      20,
+      17
+    ],
+    "main_six": [
+      15,
+      39,
+      37,
+      7,
+      23,
+      20
+    ],
+    "special_number": 17,
+    "zodiacs": [
+      "龍",
+      "龍",
+      "馬",
+      "鼠",
+      "猴",
+      "豬",
+      "虎"
+    ],
+    "distinct_zodiacs": [
+      "鼠",
+      "虎",
+      "龍",
+      "馬",
+      "猴",
+      "豬"
+    ],
+    "distinct_zodiac_count": 6,
+    "repeat_extra_balls": 1,
+    "source_status": "transcribed from user-provided screenshot; no independent endpoint cross-check claimed"
+  },
+  "settlement": {
+    "top": {
+      "selection": [
+        "馬"
+      ],
+      "hits": [
+        "馬"
+      ],
+      "missed": [],
+      "hit_identity_count": 1,
+      "identity_count": 1,
+      "complete_column": true
+    },
+    "pair": {
+      "selection": [
+        "牛",
+        "狗"
+      ],
+      "hits": [],
+      "missed": [
+        "牛",
+        "狗"
+      ],
+      "hit_identity_count": 0,
+      "identity_count": 2,
+      "complete_column": false
+    },
+    "triple": {
+      "selection": [
+        "牛",
+        "龍",
+        "鷄"
+      ],
+      "hits": [
+        "龍"
+      ],
+      "missed": [
+        "牛",
+        "鷄"
+      ],
+      "hit_identity_count": 1,
+      "identity_count": 3,
+      "complete_column": false
+    },
+    "universe": {
+      "selection": [
+        "馬",
+        "牛",
+        "狗",
+        "龍",
+        "鷄",
+        "鼠"
+      ],
+      "hits": [
+        "馬",
+        "龍",
+        "鼠"
+      ],
+      "missed": [
+        "牛",
+        "狗",
+        "鷄"
+      ],
+      "hit_identity_count": 3,
+      "identity_count": 6,
+      "complete_column": false
+    },
+    "display": {
+      "selection": [
+        "馬",
+        "牛",
+        "狗",
+        "龍",
+        "鷄"
+      ],
+      "hits": [
+        "馬",
+        "龍"
+      ],
+      "missed": [
+        "牛",
+        "狗",
+        "鷄"
+      ],
+      "hit_identity_count": 2,
+      "identity_count": 5,
+      "complete_column": false
+    },
+    "reserve": {
+      "selection": [
+        "鼠"
+      ],
+      "hits": [
+        "鼠"
+      ],
+      "missed": [],
+      "hit_identity_count": 1,
+      "identity_count": 1,
+      "complete_column": true
+    },
+    "display_number_hits": [
+      15,
+      39,
+      37
+    ],
+    "display_number_hit_count": 3,
+    "display_number_count": 21,
+    "universe_number_hits": [
+      15,
+      39,
+      37,
+      7
+    ],
+    "universe_number_hit_count": 4,
+    "universe_number_count": 25,
+    "pair_complete": false,
+    "triple_complete": false
+  },
+  "transition_349_to_350": {
+    "previous_zodiacs": [
+      "鼠",
+      "牛",
+      "馬",
+      "羊",
+      "猴",
+      "狗"
+    ],
+    "current_zodiacs": [
+      "鼠",
+      "虎",
+      "龍",
+      "馬",
+      "猴",
+      "豬"
+    ],
+    "shared_identities": [
+      "鼠",
+      "馬",
+      "猴"
+    ],
+    "shared_identity_count": 3,
+    "same_number_overlap": [],
+    "repeated_current_identity_ball_positions": [
+      "龍",
+      "龍"
+    ]
+  },
+  "interpretation": "Retrospective settlement of the unchanged published 2026350 candidate; descriptive, not an accuracy guarantee."
+}

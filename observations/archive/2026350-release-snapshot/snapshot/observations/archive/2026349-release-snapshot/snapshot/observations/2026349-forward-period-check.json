@@ -1,0 +1,28 @@
+{
+  "schema_version": "two-endpoint-forward-period-freshness-v1",
+  "target_period": 2026349,
+  "checked_at_hong_kong": "2026-12-15T03:18:25+08:00",
+  "checked_at_utc": "2026-12-14T19:18:25Z",
+  "archive_replay": true,
+  "api": {
+    "url": "https://history.macaumarksix.com/history/macaujc2/expect/2026349",
+    "http_status": 200,
+    "result": true,
+    "result_count": 0,
+    "response_sha256": "b9eff80cd6b58eff554ee4333fc067a9c6d70afeab101456ade610e4640559b1",
+    "saved_path": "observations/archive/2026349-sources/api-2026349-before-lock.json"
+  },
+  "archive": {
+    "url": "https://kj.10260.net/kj/history/2033.html",
+    "http_status": 200,
+    "response_sha256_uncompressed": "de85464be1731c7f68f059518370e54935afaeb17960e3f1db6eda1d76122fa0",
+    "response_sha256_gzip": "7f694a70391863104b862b09438df1f5afbcfaa42918f5ff1a50cde89a104264",
+    "bytes_uncompressed": 3480444,
+    "bytes_gzip": 47894,
+    "period_text_2026349_present": false,
+    "period_heading_2026349_present": false,
+    "saved_path": "observations/archive/2026349-sources/kj-history-2033-before-349.html.gz"
+  },
+  "status": "PASS_BOTH_CAPTURED_ENDPOINTS_HAVE_NO_2026349_RESULT_AT_RETRIEVAL",
+  "caveat": "Third-party endpoint state only; not official/regulatory draw-time proof, not an independent trusted timestamp, and sources may share upstream data. The user selected archive_replay; the stored Hong Kong timestamp is also expressed in UTC for timezone clarity. This is not a claim of contemporaneous real-time pre-draw registration."
+}

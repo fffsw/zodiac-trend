@@ -1,0 +1,119 @@
+{
+  "target_period": 2026349,
+  "analysis_input_period": 2026348,
+  "input_kind": "user_provided_screenshot_transcription_crosschecked_two_third_party_sources",
+  "user_screenshot_path": "conversation_attachment:image-8.png",
+  "user_screenshot_sha256": "6204d3b8ae42c4c4ba705cc620f5f527bb7e6ee84967997eda1e161a3508f1a2",
+  "date_visible_in_image": false,
+  "screenshot_issue_visible_in_image": false,
+  "period_assigned_from": "The chart was displaying a 2026348 candidate and the user identified the submitted image as the latest draw; period 2026348 then matched both period-specific endpoints.",
+  "draw_date": "2026-12-14",
+  "draw_date_basis": "Matched API and archive record, not inferred from the screenshot.",
+  "transcribed_result": {
+    "main_six": [
+      {
+        "number": 43,
+        "zodiac": "鼠",
+        "wave": "綠"
+      },
+      {
+        "number": 12,
+        "zodiac": "羊",
+        "wave": "紅"
+      },
+      {
+        "number": 15,
+        "zodiac": "龍",
+        "wave": "藍"
+      },
+      {
+        "number": 31,
+        "zodiac": "鼠",
+        "wave": "藍"
+      },
+      {
+        "number": 17,
+        "zodiac": "虎",
+        "wave": "綠"
+      },
+      {
+        "number": 26,
+        "zodiac": "蛇",
+        "wave": "藍"
+      }
+    ],
+    "special": {
+      "number": 23,
+      "zodiac": "猴",
+      "wave": "紅"
+    }
+  },
+  "distinct_zodiac_count": 6,
+  "same_draw_repeat_identities": [
+    "鼠"
+  ],
+  "repeat_extra_balls": 1,
+  "crosscheck_path": "observations/archive/2026349-sources/2026348-source-verification.json",
+  "independent_or_official_certification": false,
+  "presentation_preference": "No new warning/banner on the chart; this structured source note preserves provenance and the image-visible-date fact.",
+  "screenshot_file_embedded_in_repository": false,
+  "previous_period_347_screenshot": {
+    "path": "conversation_attachment:image-7.png",
+    "sha256": "88ac6ff6708c16f5a4e7e9ee05db599f44f75c709d219607cc3231e1e52f92a9",
+    "issue_2026347_visible": true,
+    "draw_date_visible": false,
+    "independent_crosscheck": false,
+    "file_embedded_in_repository": false,
+    "transcribed_result": {
+      "main_six": [
+        {
+          "number": 46,
+          "zodiac": "鷄",
+          "wave_as_seen": "紅"
+        },
+        {
+          "number": 15,
+          "zodiac": "龍",
+          "wave_as_seen": "藍"
+        },
+        {
+          "number": 49,
+          "zodiac": "馬",
+          "wave_as_seen": "綠"
+        },
+        {
+          "number": 4,
+          "zodiac": "兔",
+          "wave_as_seen": "藍"
+        },
+        {
+          "number": 41,
+          "zodiac": "虎",
+          "wave_as_seen": "藍"
+        },
+        {
+          "number": 32,
+          "zodiac": "豬",
+          "wave_as_seen": "綠"
+        }
+      ],
+      "special": {
+        "number": 2,
+        "zodiac": "蛇",
+        "wave_as_seen": "紅"
+      }
+    }
+  },
+  "archive_replay_context": {
+    "user_selected": "archive_replay",
+    "repository_base_commit": "d2a4f17",
+    "repository_commit_time_utc": "2026-12-14T11:55:05Z",
+    "freshness_capture_time_hong_kong": "2026-12-15T03:18:25+08:00",
+    "freshness_capture_time_utc": "2026-12-14T19:18:25Z",
+    "timezone_interpretation": "A timestamp written as 2026-12-15 in Asia/Hong_Kong (+08:00) converts to 2026-12-14 UTC; this states the timezone conversion only and is not a trusted timestamp or proof of contemporaneous pre-draw registration.",
+    "meaning": "The user explicitly selected archive_replay. This package reconstructs the saved project state and must not be backdated or described as authenticated contemporaneous live pre-draw registration. Git time, file hashes and third-party endpoint snapshots are provenance/integrity records, not an independent trusted clock. The chart keeps its existing style without a new source/date banner."
+  },
+  "crosscheck_record_path": "observations/archive/2026349-sources/2026348-source-verification.json",
+  "freshness_check_path": "observations/2026349-forward-period-check.json",
+  "source_certification_status": "third-party cross-check only; not official/regulatory certification"
+}
