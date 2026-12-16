@@ -2,10 +2,12 @@
 
 这是GitHub Pages静态站点。**当前入口**：[走势图](https://fffsw.github.io/zodiac-trend/) · [观察索引](https://fffsw.github.io/zodiac-trend/observations/) · [351说明与复盘](https://fffsw.github.io/zodiac-trend/observations/2026351-index.html)。走势图保持原样式，不加来源/日期横幅；旧候选与原SHA按期冻结。
 
-## 当前351条件候选（v5.0人工审阅；非官方观察）
+## 351复核版（用户授权发布；时序提示未核实）
 
 - 截点350；目标351。六肖：馬、龍、狗、鷄、牛、鼠。Top馬；二龍＋狗；三龍＋鷄＋牛；展示馬、龍、狗、鷄、牛；鼠替补。coverage结构，二/三肖共享A=龍。展示21码：`01 03 06 09 10 13 15 18 21 22 25 27 30 33 34 37 39 42 45 46 49`；Universe 25码：`01 03 06 07 09 10 13 15 18 19 21 22 25 27 30 31 33 34 37 39 42 43 45 46 49`。
 - [351说明页](observations/2026351-index.html) · [失败复盘与全12肖分析](observations/2026351-analysis.md) · [候选JSON](observations/2026351-candidate.json) · [PREV与十二肖裁决](observations/2026351-manual-decisions.json) · [预注册](pre-registration/2026351.json) · [SHA-256](observations/2026351.sha256)。
+- **二次复核：**保留原v5.0候选；外部预测权重为0，开奖状态未能独立确认。见[复核全文](observations/2026351-reforecast.md)、[来源记录](observations/2026351-reforecast-evidence.json)、[复核决定](pre-registration/2026351-reforecast.json)及[初次351快照](observations/archive/2026351-initial-release/README.md)。
+- **时序提示：**350截图标示2026-12-16，晚于复核日2026-10-13；用户授权按此版本上线，但日期与开奖结果仍未独立核实。
 
 ## 350已发布候选结算（原候选不回写）
 

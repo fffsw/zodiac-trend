@@ -6,6 +6,8 @@
 
 - 截点350，目标351；六肖馬、龍、狗、鷄、牛、鼠；Top馬，二龍＋狗，三龍＋鷄＋牛，鼠为替补。
 - [候选记录](2026351.json) · [完整分析及350失败复盘](../observations/2026351-analysis.md) · [十二肖决定](../observations/2026351-manual-decisions.json) · [来源](../observations/2026351-source-note.json)。
+- [发布后的来源复核记录](2026351-reforecast.json) · [复核全文](../observations/2026351-reforecast.md) · [来源证据与限制](../observations/2026351-reforecast-evidence.json)。原始2026351预注册不覆盖。
+- 用户授权带时序/来源提示上线；350截图日期2026-12-16晚于复核日2026-10-13，日期与开奖状态仍未独立核实。
 
 ## 2026350 v5.0人工候选记录
 

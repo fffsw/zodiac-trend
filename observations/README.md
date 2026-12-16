@@ -1,9 +1,11 @@
 # 观察、结算与复盘档案
 
-## 351 v5.0人工候选
+## 351 v5.0候选复核版（用户授权发布；时序提示）
 
 - 六肖馬、龍、狗、鷄、牛、鼠；Top馬；二龍＋狗；三龍＋鷄＋牛；展示五肖；鼠替补。coverage，共享A=龍。
 - [说明页](2026351-index.html) · [失败复盘/全12肖分析](2026351-analysis.md) · [人工决定](2026351-manual-decisions.json) · [候选JSON](2026351-candidate.json) · [预注册](../pre-registration/2026351.json) · [SHA](2026351.sha256)。
+- [二次来源复核](2026351-reforecast.md) · [证据记录](2026351-reforecast-evidence.json) · [复核决定](../pre-registration/2026351-reforecast.json) · [初次发布快照](archive/2026351-initial-release/README.md)。外部预测权重为0；开奖状态未独立确认。
+- **时序提示：**复核日2026-10-13，350截图标示2026-12-16；用户授权带提示上线，但日期与开奖结果未独立核实。
 
 ## 350结算（原候选不回写）
 

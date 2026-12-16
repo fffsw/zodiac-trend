@@ -125,6 +125,40 @@ def main():
  check(set(manual['previous_draw_review']['distinct_identities'])==set(EXPECTED_ZODIACS),'manual PREV audit must cover the six deduplicated identities')
  check(manual['previous_draw_review']['ball_counts']['龍']==2,'manual PREV audit must preserve duplicate dragon ball count')
  check(manual['observed_350_failure_review']['original_shared_A']=='牛' and manual['observed_350_failure_review']['A_absent_in_350'] is True,'350 shared-A failure review missing')
+ # Verify that the initial 351 publication is preserved, and that the new source review is a separate record.
+ initial=OBS/'archive/2026351-initial-release';initial_index=load(initial/'snapshot-index.json')
+ check(initial_index['source_commit']=='732a5fd0bd0ac37baae6409ada847cc9bafa6a29','initial 351 release commit mismatch')
+ check(initial_index['entry_count']==16 and len(initial_index['entries'])==16,'initial 351 snapshot inventory mismatch')
+ for entry in initial_index['entries']:
+  frozen=initial/entry['path'];check(frozen.is_file() and sha(frozen)==entry['sha256'],f'initial 351 snapshot changed: {entry["path"]}')
+ snapshot_list=initial/'snapshot-files.sha256'
+ expected_snapshot_list='\n'.join(f"{entry['sha256']}  {entry['path']}" for entry in sorted(initial_index['entries'],key=lambda x:x['path']))+'\n'
+ check(snapshot_list.read_text(encoding='utf-8')==expected_snapshot_list,'initial 351 snapshot checksum list mismatch')
+ old_candidate=load(initial/'snapshot/observations/2026351-candidate.json')
+ check(sha(initial/'snapshot/observations/2026351.sha256')=='e1dcee2f3107986119256b40a33ea245b6c239975e68d62157ad390107813752','initial 351 manifest hash mismatch')
+ check((ROOT/'pre-registration/2026351.json').read_bytes()==(initial/'snapshot/pre-registration/2026351.json').read_bytes(),'original 351 pre-registration changed from initial release snapshot')
+ reforecast=load(ROOT/'pre-registration/2026351-reforecast.json');source_review=load(OBS/'2026351-reforecast-evidence.json')
+ check(reforecast['record_type']=='post-publication source reassessment' and reforecast['target_period']==2026351,'reforecast record type/target mismatch')
+ check(reforecast['is_original_preregistration'] is False and reforecast['is_official_draw_status_confirmation'] is False,'reforecast must remain separate from original pre-registration and official status')
+ check(reforecast['selection_unchanged'] is True and reforecast['candidate']==s==old_candidate['selection'],'reforecast candidate differs from original/current candidate')
+ check(reforecast['original_candidate_sha256']==sha(initial/'snapshot/observations/2026351-candidate.json'),'reforecast original candidate hash mismatch')
+ check('未核实' in reforecast['draw_status'] and source_review['decision']['external_forecast_weight']==0,'reforecast status/weight disclosure missing')
+ check(source_review['decision']['selection_unchanged'] is True and len(source_review['sources'])>=6,'external source review record incomplete')
+ check(len({item['url'] for item in source_review['sources']})==len(source_review['sources']),'duplicate source record in external source review')
+ check(any('bet.hkjc.com' in item['url'] for item in source_review['sources']),'official HKJC period-boundary source missing')
+ gate=source_review['release_gate'];timeline=source_review['project_target']['timeline_check']
+ check(gate['publication_allowed'] is True and gate['status']=='APPROVED_FOR_DEPLOYMENT_WITH_TEMPORAL_CAVEAT','user-authorized publication status missing')
+ check('用户明确授权' in gate['authorization_basis'] and not gate['blockers'] and len(gate['caveats'])>=2,'publication authorization/caveats not recorded')
+ check(timeline['project_review_date']=='2026-10-13' and timeline['screenshot_timestamp_is_future_relative_to_review_date'] is True,'timeline discrepancy not recorded')
+ check(src['displayed_draw_datetime']==timeline['user_screenshot_timestamp_for_2026350'],'timeline warning does not match the archived screenshot metadata')
+ check(reforecast['publication_status']==gate['status'] and reforecast['review_context_date']=='2026-10-13','reforecast record lacks the publication gate/context date')
+ check(reforecast['publication_authorization']==gate['authorization_basis'] and reforecast['publication_blockers']==[],'reforecast record does not carry through user authorization')
+ landing_review=(OBS/'2026351-index.html').read_text(encoding='utf-8')
+ public_review=(OBS/'2026351-reforecast.md').read_text(encoding='utf-8')
+ check('公开来源二次复核' in landing_review and '开奖状态未能独立确认' in landing_review,'351 landing page lacks source/status warning')
+ check('用户授权发布' in landing_review and '2026-12-16' in landing_review,'351 landing page lacks authorization/chronology caveat')
+ check('26/133' in public_review and '不宣称2026351仍待开奖' in public_review and '保留原v5.0候选' in public_review,'source-review report status or period-boundary wording missing')
+ check('APPROVED_FOR_DEPLOYMENT_WITH_TEMPORAL_CAVEAT' in public_review and '2026-12-16 21:32:32' in public_review and '日期仍只作为用户截图' in public_review,'source report lacks explicit user-authorized chronology caveat')
  # Exact structural distribution is internally exhaustive; do not treat it as an empirical forecast.
  audit=cand['probability_audit'];den=math.comb(49,7)
  check(audit['denominator']==den,'uniform structural baseline denominator mismatch')
@@ -148,7 +182,8 @@ def main():
  check('共享A仍有共同失手风险' in landing,'351 landing page must disclose common-anchor risk')
  # Validate local navigation links in every updated entry/report/dashboard surface.
  link_files=['README.md','observations/README.md','observations/index.html','observations/2026351-index.html',
-  'observations/2026351-analysis.md','observations/2026350-settlement.md','pre-registration/README.md','zodiac_trend.html']
+  'observations/2026351-analysis.md','observations/2026351-reforecast.md','observations/2026350-settlement.md',
+  'observations/archive/2026351-initial-release/README.md','pre-registration/README.md','zodiac_trend.html']
  checked_links=0
  for rel in link_files:
   page=ROOT/rel;text=page.read_text(encoding='utf-8')
@@ -160,22 +195,25 @@ def main():
    check(dest.exists(),f'broken local link in {rel}: {raw}')
    checked_links+=1
  # Report all reproducibility-critical facts for the release bundle.
- summary={'status':'PASS_2026350_SETTLEMENT_2026351_RELEASE','checks':[
+ summary={'status':'PASS_2026350_SETTLEMENT_2026351_REFORECAST_TECHNICAL_VALIDATION','publication_status':source_review['release_gate']['status'],'publication_allowed':source_review['release_gate']['publication_allowed'],'publication_blockers':source_review['release_gate']['blockers'],'review_context_date':source_review['review_context_date'],'checks':[
   '1081 source rows and seven-ball 2026350 screenshot transcription',
   '2026-map consistency for 2026048–2026350 and screenshot bytes SHA-256',
   'independent recomputation of all 8 windows, 45-period routes and code calibration',
   'immutable 87-file 2026350 freeze snapshot and original manifest',
   'independent settlement: Top 1/1, pair 0/2, triple 1/3, Universe 3/6, display 2/5, reserve 1/1, codes 3/21 and 4/25',
-  '351 candidate / manual decision / preregistration consistency and all-12/PREV review',
+  '351 candidate / original pre-registration / manual decision consistency and all-12/PREV review',
+  'external source reassessment recorded; conflicting/unverified sources excluded; local draw status not asserted',
+  '2026350 screenshot timestamp is future-dated relative to review date; user-authorized publication retains explicit provenance/date caveat and does not assert draw status',
+  'immutable initial 351 candidate snapshot, original preregistration, and original release manifest retained',
   'dashboard latest row/runtime mapping, no source/date banner, and landing-page review links',
-  f'{checked_links} relative links verified across 8 updated files'],
+  f'{checked_links} relative links verified across {len(link_files)} updated pages'],
   'latest_period':2026350,'target_period':2026351,'source_rows':len(base),
   'screenshot_sha256':src['screenshot_sha256'],'candidate_input_sha256':input_hash,
   'frozen_350_manifest_entries':old_hash['manifest_entries'],'frozen_350_manifest_sha256':sha(freeze/'2026350-original.sha256'),
   'local_links_verified':checked_links,
   'settlement':{'top':'1/1','pair':'0/2','triple':'1/3','universe':'3/6','display':'2/5','reserve':'1/1','display_numbers':'3/21','universe_numbers':'4/25'},
   'candidate':{'universe':s['universe_zodiacs'],'top':s['top_zodiac'],'pair':s['pair_zodiacs'],'triple':s['triple_zodiacs'],'display':s['display_zodiacs'],'reserve':s['reserve_zodiacs'],'display_codes':len(EXPECTED_CODES),'universe_codes':len(EXPECTED_UNIVERSE_CODES)},
-  'caveat':'Descriptive archive and conditional nonofficial candidate; no independent official result endpoint was queried; historical windows do not alter independent draw odds.'}
+  'caveat':'Nonofficial local-period candidate; draw status is unverified. Per user authorization, publication proceeds with the 2026350 screenshot timestamp (2026-12-16) disclosed as unverified source metadata relative to the 2026-10-13 review date. Do not assert pending/settled status or conflate with HKJC 26/133; historical windows do not alter independent draw odds.'}
  out=OBS/'2026351-verify-report.json';out.write_text(json.dumps(summary,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
  print(json.dumps(summary,ensure_ascii=False,indent=2))
 

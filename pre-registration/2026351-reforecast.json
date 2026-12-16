@@ -1,0 +1,189 @@
+{
+  "schema_version": "2026351-reforecast-review-v1",
+  "record_type": "post-publication source reassessment",
+  "review_context_date": "2026-10-13",
+  "review_timezone": "Asia/Hong_Kong",
+  "publication_status": "APPROVED_FOR_DEPLOYMENT_WITH_TEMPORAL_CAVEAT",
+  "publication_authorization": "用户明确授权本次复核记录上线；时序问题作为公开提示保留，不作为发布阻断项。",
+  "target_period": 2026351,
+  "analysis_cutoff_period": 2026350,
+  "is_original_preregistration": false,
+  "is_official_draw_status_confirmation": false,
+  "draw_status": "未核实；351页面说法冲突，且本地350截图标示2026-12-16晚于复核日2026-10-13；不声称开奖仍待进行或已经结算",
+  "original_release_commit": "732a5fd0bd0ac37baae6409ada847cc9bafa6a29",
+  "original_candidate_path": "observations/archive/2026351-initial-release/snapshot/observations/2026351-candidate.json",
+  "original_candidate_sha256": "b575d37ceec69f5ffe6474cc5e707bc769f39017592fbc4a105cf46f259efe4b",
+  "source_review_path": "observations/2026351-reforecast-evidence.json",
+  "source_report_path": "observations/2026351-reforecast.md",
+  "original_pre_registration_path": "pre-registration/2026351.json",
+  "selection_decision": "retain_existing_v5_candidate_after_reassessment",
+  "selection_unchanged": true,
+  "reason": "查阅的公开页面没有形成一份与本地期序一致、可核实的2026351预测。部分只是论坛通用生肖组、无法访问的搜索摘要，或已声称开奖结果的动态页面；香港赛马会官方页面使用另一套26/133期号。另发现本地350用户截图标示2026-12-16，晚于本次复核日2026-10-13；在时间线未澄清前，不把它包装为当前已验证结果，也不据此外部未来日期确认本地开奖状态。若据此改动截至350的候选，只会制造虚假的精确感。",
+  "candidate": {
+    "universe_zodiacs": [
+      "馬",
+      "龍",
+      "狗",
+      "鷄",
+      "牛",
+      "鼠"
+    ],
+    "top_zodiac": "馬",
+    "A_zodiac": "龍",
+    "B_zodiac": "狗",
+    "C_zodiac": "鷄",
+    "D_zodiac": "牛",
+    "pair_zodiacs": [
+      "龍",
+      "狗"
+    ],
+    "triple_zodiacs": [
+      "龍",
+      "鷄",
+      "牛"
+    ],
+    "display_zodiacs": [
+      "馬",
+      "龍",
+      "狗",
+      "鷄",
+      "牛"
+    ],
+    "reserve_zodiacs": [
+      "鼠"
+    ],
+    "display_identity_count": 5,
+    "display_previous_identity_count": 2,
+    "universe_previous_identity_count": 3,
+    "top_overlap_mode": "coverage",
+    "top_separate_from_A_to_D": true,
+    "shared_A_risk": "龍 is shared by pair and triple; if 龍 is absent, both combination columns are incomplete.",
+    "display_codes_sorted": [
+      1,
+      3,
+      6,
+      9,
+      10,
+      13,
+      15,
+      18,
+      21,
+      22,
+      25,
+      27,
+      30,
+      33,
+      34,
+      37,
+      39,
+      42,
+      45,
+      46,
+      49
+    ],
+    "display_code_count": 21,
+    "universe_codes_sorted": [
+      1,
+      3,
+      6,
+      7,
+      9,
+      10,
+      13,
+      15,
+      18,
+      19,
+      21,
+      22,
+      25,
+      27,
+      30,
+      31,
+      33,
+      34,
+      37,
+      39,
+      42,
+      43,
+      45,
+      46,
+      49
+    ],
+    "universe_code_count": 25,
+    "pool_zodiacs_v5": [
+      "龍",
+      "狗",
+      "鷄",
+      "牛",
+      "鼠"
+    ],
+    "pool_codes_sorted_v5": [
+      3,
+      6,
+      7,
+      9,
+      10,
+      15,
+      18,
+      19,
+      21,
+      22,
+      27,
+      30,
+      31,
+      33,
+      34,
+      39,
+      42,
+      43,
+      45,
+      46
+    ],
+    "number_codes_2026_map": {
+      "馬": [
+        1,
+        13,
+        25,
+        37,
+        49
+      ],
+      "龍": [
+        3,
+        15,
+        27,
+        39
+      ],
+      "狗": [
+        9,
+        21,
+        33,
+        45
+      ],
+      "鷄": [
+        10,
+        22,
+        34,
+        46
+      ],
+      "牛": [
+        6,
+        18,
+        30,
+        42
+      ],
+      "鼠": [
+        7,
+        19,
+        31,
+        43
+      ]
+    }
+  },
+  "caveat": "Nonofficial descriptive review only. The 2026350 screenshot timestamp (2026-12-16) is later than this review date (2026-10-13); preserve the archived record but do not publish it as a current verified result until chronology is reconciled. Do not treat local 2026351 as HKJC 26/133 or as proof that a draw is pending. Historical windows and forum material do not change independent draw odds.",
+  "publication_blockers": [],
+  "publication_caveats": [
+    "The user-supplied 2026350 screenshot timestamp (2026-12-16 21:32:32) is later than the review date 2026-10-13; it remains unverified source metadata, not a current verified draw claim.",
+    "External search results include future-dated 2026-11-10 and 2026-12-17 content; they do not establish current draw status.",
+    "Local 2026351 draw status remains unverified; do not assert that it is pending or settled, and do not conflate it with HKJC 26/133."
+  ]
+}

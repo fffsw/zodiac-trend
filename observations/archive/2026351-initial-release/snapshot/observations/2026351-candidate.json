@@ -1,0 +1,420 @@
+{
+  "schema_version": "2026351-v5-manual-candidate-v1",
+  "status": "conditional_manual_candidate_nonofficial",
+  "target_period": 2026351,
+  "analysis_cutoff_period": 2026350,
+  "input_commitment": {
+    "path": "observations/2026351-all7-draws.csv",
+    "rows": 1081,
+    "latest_period": 2026350,
+    "sha256": "2678dc61f3c5e252ee3157d3bd44f1564c8db1eac2a8020e600d4df424ee7a7d"
+  },
+  "source_status": {
+    "period_350": "User-provided screenshot with issue and displayed draw datetime; seven ordered numbers transcribed; no independent endpoint cross-check claimed.",
+    "historical_provenance": "Original 2026350 release and prior archives are preserved in their period-specific frozen snapshots."
+  },
+  "method": {
+    "policy": "website manual-selection v5.0; all twelve zodiac identities reviewed before six-member Universe and roles are fixed.",
+    "windows": [
+      10,
+      20,
+      35,
+      40,
+      45,
+      60,
+      100,
+      250
+    ],
+    "comparison": "Current N rows versus immediately preceding non-overlapping N rows, ordered by data rows.",
+    "counting": "All seven balls count; repeated balls count individually; zodiac appearances deduplicate within each draw.",
+    "calibration": {
+      "basis": "Normalize a 5-number zodiac to a four-number equivalent on the 2026 map.",
+      "balls": "delta_balls * 4/k, where k is zodiac number count.",
+      "appearance_periods": "delta_periods * q(4)/q(k), q(k)=1-C(49-k,7)/C(49,7), with seven draws from 49.",
+      "scope": "W35/W40/W45 primary; W10/W20 short end; W60/W100/W250 context; descriptive, not predictive."
+    },
+    "no_composite_score_or_lottery": true,
+    "prev_definition": "Distinct identities among all seven balls, including special; review marker only, no quota."
+  },
+  "previous_draw": {
+    "period": 2026350,
+    "date": "2026-12-16",
+    "datetime": "2026-12-16 21:32:32",
+    "numbers": [
+      15,
+      39,
+      37,
+      7,
+      23,
+      20,
+      17
+    ],
+    "zodiacs": [
+      "龍",
+      "龍",
+      "馬",
+      "鼠",
+      "猴",
+      "豬",
+      "虎"
+    ],
+    "distinct_identities": [
+      "鼠",
+      "虎",
+      "龍",
+      "馬",
+      "猴",
+      "豬"
+    ],
+    "ball_counts_by_zodiac": {
+      "鼠": 1,
+      "牛": 0,
+      "虎": 1,
+      "兔": 0,
+      "龍": 2,
+      "蛇": 0,
+      "馬": 1,
+      "羊": 0,
+      "猴": 1,
+      "鷄": 0,
+      "狗": 0,
+      "豬": 1
+    }
+  },
+  "selection": {
+    "universe_zodiacs": [
+      "馬",
+      "龍",
+      "狗",
+      "鷄",
+      "牛",
+      "鼠"
+    ],
+    "top_zodiac": "馬",
+    "A_zodiac": "龍",
+    "B_zodiac": "狗",
+    "C_zodiac": "鷄",
+    "D_zodiac": "牛",
+    "pair_zodiacs": [
+      "龍",
+      "狗"
+    ],
+    "triple_zodiacs": [
+      "龍",
+      "鷄",
+      "牛"
+    ],
+    "display_zodiacs": [
+      "馬",
+      "龍",
+      "狗",
+      "鷄",
+      "牛"
+    ],
+    "reserve_zodiacs": [
+      "鼠"
+    ],
+    "display_identity_count": 5,
+    "display_previous_identity_count": 2,
+    "universe_previous_identity_count": 3,
+    "top_overlap_mode": "coverage",
+    "top_separate_from_A_to_D": true,
+    "shared_A_risk": "龍 is shared by pair and triple; if 龍 is absent, both combination columns are incomplete.",
+    "display_codes_sorted": [
+      1,
+      3,
+      6,
+      9,
+      10,
+      13,
+      15,
+      18,
+      21,
+      22,
+      25,
+      27,
+      30,
+      33,
+      34,
+      37,
+      39,
+      42,
+      45,
+      46,
+      49
+    ],
+    "display_code_count": 21,
+    "universe_codes_sorted": [
+      1,
+      3,
+      6,
+      7,
+      9,
+      10,
+      13,
+      15,
+      18,
+      19,
+      21,
+      22,
+      25,
+      27,
+      30,
+      31,
+      33,
+      34,
+      37,
+      39,
+      42,
+      43,
+      45,
+      46,
+      49
+    ],
+    "universe_code_count": 25,
+    "pool_zodiacs_v5": [
+      "龍",
+      "狗",
+      "鷄",
+      "牛",
+      "鼠"
+    ],
+    "pool_codes_sorted_v5": [
+      3,
+      6,
+      7,
+      9,
+      10,
+      15,
+      18,
+      19,
+      21,
+      22,
+      27,
+      30,
+      31,
+      33,
+      34,
+      39,
+      42,
+      43,
+      45,
+      46
+    ],
+    "number_codes_2026_map": {
+      "馬": [
+        1,
+        13,
+        25,
+        37,
+        49
+      ],
+      "龍": [
+        3,
+        15,
+        27,
+        39
+      ],
+      "狗": [
+        9,
+        21,
+        33,
+        45
+      ],
+      "鷄": [
+        10,
+        22,
+        34,
+        46
+      ],
+      "牛": [
+        6,
+        18,
+        30,
+        42
+      ],
+      "鼠": [
+        7,
+        19,
+        31,
+        43
+      ]
+    }
+  },
+  "manual_architecture_comparison": {
+    "selected_coverage_top_馬": {
+      "denominator": 85900584,
+      "distribution_complete_columns_0_1_2_3": {
+        "0": {
+          "ways": 26425392,
+          "probability": 0.3076276175258599,
+          "percent": 30.76276175258599
+        },
+        "1": {
+          "ways": 47645892,
+          "probability": 0.5546631906483895,
+          "percent": 55.466319064838956
+        },
+        "2": {
+          "ways": 11018420,
+          "probability": 0.12826944226595713,
+          "percent": 12.826944226595712
+        },
+        "3": {
+          "ways": 810880,
+          "probability": 0.009439749559793447,
+          "percent": 0.9439749559793447
+        }
+      },
+      "individual_column_completion": {
+        "top": {
+          "ways": 47580016,
+          "probability": 0.5538963041275715,
+          "percent": 55.38963041275715
+        },
+        "pair": {
+          "ways": 17623284,
+          "probability": 0.2051590708626614,
+          "percent": 20.515907086266143
+        },
+        "triple": {
+          "ways": 6912072,
+          "probability": 0.08046594886945123,
+          "percent": 8.046594886945122
+        }
+      }
+    },
+    "concentrated_alternative_top_狗": {
+      "denominator": 85900584,
+      "distribution_complete_columns_0_1_2_3": {
+        "0": {
+          "ways": 40831452,
+          "probability": 0.47533381146745174,
+          "percent": 47.53338114674517
+        },
+        "1": {
+          "ways": 27445848,
+          "probability": 0.3195071176698869,
+          "percent": 31.950711766988686
+        },
+        "2": {
+          "ways": 15259380,
+          "probability": 0.17764000300626595,
+          "percent": 17.764000300626595
+        },
+        "3": {
+          "ways": 2363904,
+          "probability": 0.02751906785639548,
+          "percent": 2.751906785639548
+        }
+      },
+      "individual_column_completion": {
+        "top": {
+          "ways": 40520964,
+          "probability": 0.47171930751949254,
+          "percent": 47.171930751949255
+        },
+        "pair": {
+          "ways": 17623284,
+          "probability": 0.2051590708626614,
+          "percent": 20.515907086266143
+        },
+        "triple": {
+          "ways": 6912072,
+          "probability": 0.08046594886945123,
+          "percent": 8.046594886945122
+        }
+      }
+    },
+    "concentrated_alternative_display_zodiacs": [
+      "龍",
+      "狗",
+      "鷄",
+      "牛"
+    ],
+    "concentrated_alternative_reserves": [
+      "馬",
+      "鼠"
+    ],
+    "interpretation": "Coverage versus concentration changes overlap among columns; neither is an overall prediction advantage."
+  },
+  "probability_audit": {
+    "uniform_model": "Uniform 7-number subset from 49; exact structural baseline only.",
+    "denominator": 85900584,
+    "selected_distribution": {
+      "0": {
+        "ways": 26425392,
+        "probability": 0.3076276175258599,
+        "percent": 30.76276175258599
+      },
+      "1": {
+        "ways": 47645892,
+        "probability": 0.5546631906483895,
+        "percent": 55.466319064838956
+      },
+      "2": {
+        "ways": 11018420,
+        "probability": 0.12826944226595713,
+        "percent": 12.826944226595712
+      },
+      "3": {
+        "ways": 810880,
+        "probability": 0.009439749559793447,
+        "percent": 0.9439749559793447
+      }
+    },
+    "selected_individual_columns": {
+      "top": {
+        "ways": 47580016,
+        "probability": 0.5538963041275715,
+        "percent": 55.38963041275715
+      },
+      "pair": {
+        "ways": 17623284,
+        "probability": 0.2051590708626614,
+        "percent": 20.515907086266143
+      },
+      "triple": {
+        "ways": 6912072,
+        "probability": 0.08046594886945123,
+        "percent": 8.046594886945122
+      }
+    },
+    "concentrated_alternative_distribution": {
+      "0": {
+        "ways": 40831452,
+        "probability": 0.47533381146745174,
+        "percent": 47.53338114674517
+      },
+      "1": {
+        "ways": 27445848,
+        "probability": 0.3195071176698869,
+        "percent": 31.950711766988686
+      },
+      "2": {
+        "ways": 15259380,
+        "probability": 0.17764000300626595,
+        "percent": 17.764000300626595
+      },
+      "3": {
+        "ways": 2363904,
+        "probability": 0.02751906785639548,
+        "percent": 2.751906785639548
+      }
+    },
+    "display_code_count": 21,
+    "universe_code_count": 25,
+    "display_any_number_probability": 0.9862161589029477,
+    "universe_any_number_probability": 0.9959708772177847,
+    "reserve_incremental_ways": 837936,
+    "reserve_incremental_probability": 0.009754718314837069,
+    "shared_A_absence_ways": 45379620,
+    "shared_A_absence_probability": 0.5282806924805075,
+    "observed_350_failure_reassessment": "Pair and triple shared 牛 and both failed when 牛 was absent; for this manual review the shared A moves to 龍 based on W10–W45 support. Shared-A common-mode risk remains."
+  },
+  "limitations": [
+    "Historical windows are descriptive and overlapping, not independent evidence.",
+    "No past pattern changes fair independent draw odds.",
+    "The 2026350 result comes directly from the user-provided screenshot."
+  ]
+}

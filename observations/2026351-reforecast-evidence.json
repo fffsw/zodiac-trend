@@ -1,0 +1,113 @@
+{
+  "schema_version": "2026351-external-source-review-v1",
+  "project_target": {
+    "period": 2026351,
+    "sequence": "仓库本地期号序列（页面自称新澳门）",
+    "analysis_cutoff_period": 2026350,
+    "period_350_result_source": "用户提供截图，副本保存在observations/archive/2026351-sources/",
+    "official_period_match": "本轮查阅未匹配到该本地期号的官方编号",
+    "status_of_2026351_draw": "未核实；351页面说法冲突，且本地350截图标示2026-12-16晚于复核日2026-10-13；不声称开奖仍待进行或已经结算",
+    "timeline_check": {
+      "project_review_date": "2026-10-13",
+      "user_screenshot_timestamp_for_2026350": "2026-12-16 21:32:32",
+      "screenshot_timestamp_is_future_relative_to_review_date": true,
+      "external_search_results_with_future_dates": [
+        "2026-11-10",
+        "2026-12-17"
+      ],
+      "status": "unresolved; user authorized publication with explicit caveat",
+      "treatment": "publish only with an explicit date/provenance caveat; preserve the supplied record and do not describe it as a current independently verified draw"
+    }
+  },
+  "decision": {
+    "outcome": "retain_existing_v5_candidate_after_reassessment",
+    "external_forecast_weight": 0,
+    "reason": "查阅的公开页面没有形成一份与本地期序一致、可核实的2026351预测。部分只是论坛通用生肖组、无法访问的搜索摘要，或已声称开奖结果的动态页面；香港赛马会官方页面使用另一套26/133期号。另发现本地350用户截图标示2026-12-16，晚于本次复核日2026-10-13；在时间线未澄清前，不把它包装为当前已验证结果，也不据此外部未来日期确认本地开奖状态。若据此改动截至350的候选，只会制造虚假的精确感。",
+    "selection_unchanged": true,
+    "candidate_path": "observations/2026351-candidate.json",
+    "candidate_sha256": "b575d37ceec69f5ffe6474cc5e707bc769f39017592fbc4a105cf46f259efe4b"
+  },
+  "sources": [
+    {
+      "url": "https://909922.com/bbs.aspx?id=amsmh065",
+      "access": "此前已直接抓取；本轮搜索摘要复核一致",
+      "observed": "页面的350、351栏标注为“开奖日更新”；351栏给出“小肖”组鼠、兔、龍、蛇、猴、鷄。本轮搜索摘要再次显示这一页面定义。它只是论坛通用分类，预测记录与有效性未独立核验。",
+      "source_class": "第三方论坛",
+      "use": "只记录页面内容特征；不计入候选评分或选肖权重，不用于确定开奖状态"
+    },
+    {
+      "url": "https://www.523549.com/six/lottery_live?lt=Singapore",
+      "access": "此前已直接抓取；本次站点搜索未返回结果，当前无法刷新",
+      "observed": "此前页面显示350七球与用户截图一致，并将351列作后续期；但其页面/日期信息指向2026-12-17，晚于本次复核日2026-10-13，且URL参数为Singapore、页面文字称Macau。未能在本轮刷新，不能用作当前开奖日程或状态证明。",
+      "source_class": "第三方开奖/日程页面",
+      "use": "仅作为历史检索痕迹及期序背景；不作官方确认、不用于确认未来日程或开奖状态"
+    },
+    {
+      "url": "https://bet.hkjc.com/ch/marksix",
+      "access": "香港赛马会官方页面；本轮搜索摘要可见，但页面包含晚于复核日的未来日程",
+      "observed": "页面使用香港六合彩26/132、26/133等期号，不是仓库2026351。搜索摘要显示26/133日期为2026-12-17，晚于复核日2026-10-13；故只保留为期号体系示例，不把这段未来日程当作当前事实。",
+      "source_class": "香港赛马会官方六合彩页面，但属不同期号序列",
+      "use": "仅用于说明香港与项目本地期号体系不同；不得把其结果/日程并入本地2026351，也不以未来页面内容核验开奖状态"
+    },
+    {
+      "url": "https://www.hkmark6.net/zodiac",
+      "access": "本轮搜索摘要可见；含有晚于复核日的未来日期",
+      "observed": "第三方香港生肖统计页采用自身香港期序。搜索摘要包含2026-11-10等晚于复核日2026-10-13的记录，故该页数值不作为当前状态或预测证据。",
+      "source_class": "第三方香港六合彩统计页",
+      "use": "仅作期号体系/方法边界提示；不导入其动态统计或本地数据"
+    },
+    {
+      "url": "https://www.651175.com/pc/community",
+      "access": "网页已直接抓取",
+      "observed": "论坛列表使用132/133期号，刊有不同用户预测和自报近期成绩；与仓库2026351并非同一期号体系，成绩未独立核验。",
+      "source_class": "第三方香港论坛",
+      "use": "与本地期号不可比；不参与候选选择"
+    },
+    {
+      "url": "https://628822.qfly24.com/?page=6",
+      "access": "网页抓取失败（HTTP 500；仅可见搜索摘要）",
+      "observed": "搜索摘要给出另一组六肖说法，但页面内容抓取失败，无法核实。",
+      "source_class": "未核实论坛/搜索摘要",
+      "use": "不纳入；不计作已核实预测"
+    },
+    {
+      "url": "https://88869.xyz/k_zyj.aspx?id=1002",
+      "access": "仅有搜索结果摘要",
+      "observed": "搜索摘要把351资料与疑似已开奖结果或赛后命中说法并列，与另一些把351标为待开奖的页面相冲突。",
+      "source_class": "未核实、可能动态更新或SEO页面",
+      "use": "不纳入；来源冲突，不能作为开奖结果或预测证据"
+    },
+    {
+      "url": "https://859144n11186.890vl9gg5.cc/",
+      "access": "仅有搜索结果摘要",
+      "observed": "搜索摘要声称351已开奖，并附带数条所谓命中记录；该开奖状态与待开奖页面冲突，且无法独立核实。",
+      "source_class": "未核实、可能动态更新或SEO页面",
+      "use": "不纳入；不回填所谓结果，也不采信准确率宣传"
+    }
+  ],
+  "limitations": [
+    "本轮查阅未找到与仓库本地期号2026351匹配、可独立核验的官方开奖来源。",
+    "论坛推荐不是独立开奖数据；自报命中率未审计。",
+    "搜索摘要和动态页面可能过时、改写，或混入其他期次资料。",
+    "香港赛马会及第三方香港26/132–26/133记录，不等于仓库的2026350–2026351序列。",
+    "维持不变的人工候选仍属非官方描述性观察，不是可靠预测或保证；独立彩票开奖仍为随机事件。",
+    "本次复核日期为2026-10-13；存档中的用户350截图时间为2026-12-16 21:32:32，属于未来日期。记录与冻结快照按要求保留，但在时间线澄清前不得把它作为当前已验证的开奖记录对外发布。",
+    "本轮公开搜索结果还包含2026-11-10和2026-12-17等未来日期；动态页面的未来内容不用于确认当前日程、开奖结果或本地期号。",
+    "用户已明确授权本次复核记录上线，并同意将时序问题作为公开提示保留而非发布阻断项；该授权不等于验证截图日期、开奖结果或本地351开奖状态。"
+  ],
+  "review_context_date": "2026-10-13",
+  "review_timezone": "Asia/Hong_Kong",
+  "release_gate": {
+    "status": "APPROVED_FOR_DEPLOYMENT_WITH_TEMPORAL_CAVEAT",
+    "publication_allowed": true,
+    "authorization_basis": "用户明确授权本次复核记录上线；时序问题作为公开提示保留，不作为发布阻断项。",
+    "blockers": [],
+    "caveats": [
+      "The user-supplied 2026350 screenshot timestamp (2026-12-16 21:32:32) is later than the review date 2026-10-13; it remains unverified source metadata, not a current verified draw claim.",
+      "External search results include future-dated 2026-11-10 and 2026-12-17 content; they do not establish current draw status.",
+      "Local 2026351 draw status remains unverified; do not assert that it is pending or settled, and do not conflate it with HKJC 26/133."
+    ],
+    "preserve_existing_records": true,
+    "candidate_selection_change": false
+  }
+}

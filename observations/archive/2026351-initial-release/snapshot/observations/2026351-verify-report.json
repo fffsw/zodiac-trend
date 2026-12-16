@@ -1,0 +1,64 @@
+{
+  "status": "PASS_2026350_SETTLEMENT_2026351_RELEASE",
+  "checks": [
+    "1081 source rows and seven-ball 2026350 screenshot transcription",
+    "2026-map consistency for 2026048–2026350 and screenshot bytes SHA-256",
+    "independent recomputation of all 8 windows, 45-period routes and code calibration",
+    "immutable 87-file 2026350 freeze snapshot and original manifest",
+    "independent settlement: Top 1/1, pair 0/2, triple 1/3, Universe 3/6, display 2/5, reserve 1/1, codes 3/21 and 4/25",
+    "351 candidate / manual decision / preregistration consistency and all-12/PREV review",
+    "dashboard latest row/runtime mapping, no source/date banner, and landing-page review links",
+    "587 relative links verified across 8 updated files"
+  ],
+  "latest_period": 2026350,
+  "target_period": 2026351,
+  "source_rows": 1081,
+  "screenshot_sha256": "d71652da13d6672490b637b81d7233343733ac800d274f9f7dc541b7fd7a4c02",
+  "candidate_input_sha256": "2678dc61f3c5e252ee3157d3bd44f1564c8db1eac2a8020e600d4df424ee7a7d",
+  "frozen_350_manifest_entries": 87,
+  "frozen_350_manifest_sha256": "5aa2715f69761a4c635e15e57459f13e4987d4f80679a8cbe97d16aebcb436a8",
+  "local_links_verified": 587,
+  "settlement": {
+    "top": "1/1",
+    "pair": "0/2",
+    "triple": "1/3",
+    "universe": "3/6",
+    "display": "2/5",
+    "reserve": "1/1",
+    "display_numbers": "3/21",
+    "universe_numbers": "4/25"
+  },
+  "candidate": {
+    "universe": [
+      "馬",
+      "龍",
+      "狗",
+      "鷄",
+      "牛",
+      "鼠"
+    ],
+    "top": "馬",
+    "pair": [
+      "龍",
+      "狗"
+    ],
+    "triple": [
+      "龍",
+      "鷄",
+      "牛"
+    ],
+    "display": [
+      "馬",
+      "龍",
+      "狗",
+      "鷄",
+      "牛"
+    ],
+    "reserve": [
+      "鼠"
+    ],
+    "display_codes": 21,
+    "universe_codes": 25
+  },
+  "caveat": "Descriptive archive and conditional nonofficial candidate; no independent official result endpoint was queried; historical windows do not alter independent draw odds."
+}

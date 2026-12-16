@@ -1,14 +1,21 @@
 {
-  "status": "PASS_2026350_SETTLEMENT_2026351_RELEASE",
+  "status": "PASS_2026350_SETTLEMENT_2026351_REFORECAST_TECHNICAL_VALIDATION",
+  "publication_status": "APPROVED_FOR_DEPLOYMENT_WITH_TEMPORAL_CAVEAT",
+  "publication_allowed": true,
+  "publication_blockers": [],
+  "review_context_date": "2026-10-13",
   "checks": [
     "1081 source rows and seven-ball 2026350 screenshot transcription",
     "2026-map consistency for 2026048–2026350 and screenshot bytes SHA-256",
     "independent recomputation of all 8 windows, 45-period routes and code calibration",
     "immutable 87-file 2026350 freeze snapshot and original manifest",
     "independent settlement: Top 1/1, pair 0/2, triple 1/3, Universe 3/6, display 2/5, reserve 1/1, codes 3/21 and 4/25",
-    "351 candidate / manual decision / preregistration consistency and all-12/PREV review",
+    "351 candidate / original pre-registration / manual decision consistency and all-12/PREV review",
+    "external source reassessment recorded; conflicting/unverified sources excluded; local draw status not asserted",
+    "2026350 screenshot timestamp is future-dated relative to review date; user-authorized publication retains explicit provenance/date caveat and does not assert draw status",
+    "immutable initial 351 candidate snapshot, original preregistration, and original release manifest retained",
     "dashboard latest row/runtime mapping, no source/date banner, and landing-page review links",
-    "587 relative links verified across 8 updated files"
+    "615 relative links verified across 10 updated pages"
   ],
   "latest_period": 2026350,
   "target_period": 2026351,
@@ -17,7 +24,7 @@
   "candidate_input_sha256": "2678dc61f3c5e252ee3157d3bd44f1564c8db1eac2a8020e600d4df424ee7a7d",
   "frozen_350_manifest_entries": 87,
   "frozen_350_manifest_sha256": "5aa2715f69761a4c635e15e57459f13e4987d4f80679a8cbe97d16aebcb436a8",
-  "local_links_verified": 587,
+  "local_links_verified": 615,
   "settlement": {
     "top": "1/1",
     "pair": "0/2",
@@ -60,5 +67,5 @@
     "display_codes": 21,
     "universe_codes": 25
   },
-  "caveat": "Descriptive archive and conditional nonofficial candidate; no independent official result endpoint was queried; historical windows do not alter independent draw odds."
+  "caveat": "Nonofficial local-period candidate; draw status is unverified. Per user authorization, publication proceeds with the 2026350 screenshot timestamp (2026-12-16) disclosed as unverified source metadata relative to the 2026-10-13 review date. Do not assert pending/settled status or conflate with HKJC 26/133; historical windows do not alter independent draw odds."
 }
