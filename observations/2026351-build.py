@@ -369,8 +369,9 @@ def update_chart(candidate):
  text=text.replace('人工方案展示 · 350条件候选·六肖含替补·无摇号','人工方案展示 · 351条件候选·六肖含替补·无摇号')
  d=re.search(r'const MANUAL_SITE_DECISIONS_V50=(\{.*?\}); let COLS=',text,re.S);assert d
  configs=json.loads(d.group(1));item={'U':[6,4,10,9,1,0],'top':6,'A':4,'B':10,'C':9,'D':1,'top_overlap_mode':'coverage'}
- if '2026350' in configs:assert configs['2026350']==item
- else:configs['2026350']=item
+ revised={'U':[6,4,10,9,1,0],'top':6,'A':10,'B':4,'C':9,'D':1,'top_overlap_mode':'coverage'}
+ if '2026350' in configs:assert configs['2026350'] in (item,revised)
+ configs['2026350']=item
  text=text[:d.start()]+'const MANUAL_SITE_DECISIONS_V50='+json.dumps(configs,ensure_ascii=False,separators=(',',':'))+'; let COLS='+text[d.end():]
  comment='// 2026350键：350结算后按v5.0重审并锁定351；Top馬，A=龍，B=狗，C=鷄，D=牛，鼠替补；完整复盘与理由见observations/2026351-analysis.md。\n'
  if comment.strip() not in text:text=text.replace('function _manualDecisionV50(){',comment+'function _manualDecisionV50(){',1)
@@ -427,9 +428,11 @@ def write_manifest():
   'observations/2026351-metrics.json','observations/2026351-number-routes.csv','observations/2026351-source-note.json','observations/2026351-user-input-audit.csv',
   'observations/2026351-verify.py','observations/2026351-verify-report.json','observations/2026351-zodiac-ledger.csv',
   'observations/2026351-reforecast.py','observations/2026351-reforecast.md','observations/2026351-reforecast-evidence.json','pre-registration/2026351-reforecast.json',
+  'observations/2026351-reforecast-v2.py','observations/2026351-reforecast-v2.md','observations/2026351-reforecast-v2.json','observations/2026351-candidate-v2.json','pre-registration/2026351-reforecast-v2.json',
   'observations/2026349-settlement.json','observations/2026349-settlement.md',
   'observations/archive/2026350-release-snapshot/README.md','observations/archive/2026350-release-snapshot/2026350-original.sha256','observations/archive/2026350-release-snapshot/snapshot-index.json',
-  'observations/archive/2026351-initial-release/README.md','observations/archive/2026351-initial-release/snapshot-index.json','observations/archive/2026351-initial-release/snapshot-files.sha256']
+  'observations/archive/2026351-initial-release/README.md','observations/archive/2026351-initial-release/snapshot-index.json','observations/archive/2026351-initial-release/snapshot-files.sha256',
+  'observations/archive/2026351-reforecast-v2-release/README.md']
  paths=set(include)
  folders=[OBS/'archive/2026348-release-snapshot',OBS/'archive/2026349-release-snapshot',OBS/'archive/2026350-release-snapshot',OBS/'archive/2026351-sources',OBS/'archive/2026351-initial-release']
  for folder in folders:paths.update(x.relative_to(ROOT).as_posix() for x in folder.rglob('*') if x.is_file())
@@ -464,9 +467,10 @@ def build():
  update_chart(candidate);update_readmes(candidate,settlement);update_observations_index(candidate)
  print(json.dumps({'status':'PASS_2026351_V5_BUILD','rows':len(rows),'latest_period':rows[-1]['period'],
   'result':RESULT,'selection':candidate['selection'],'screenshot_sha256':source['period_350_result']['screenshot_sha256']},ensure_ascii=False,indent=2))
- # Re-apply the documented post-publication source review after the original v5 build.
- # This keeps the original pre-registration intact while making a normal rebuild reproducible.
+ # Re-apply the historical source review, then the append-only local-data v2 revision.
+ # The original pre-registration and initial candidate snapshot remain immutable.
  subprocess.run([sys.executable,str(OBS/'2026351-reforecast.py')],check=True,cwd=ROOT)
+ subprocess.run([sys.executable,str(OBS/'2026351-reforecast-v2.py')],check=True,cwd=ROOT)
 
 if __name__=='__main__':
  ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('--manifest-only',action='store_true')

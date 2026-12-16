@@ -1,5 +1,5 @@
 {
-  "status": "PASS_2026350_SETTLEMENT_2026351_REFORECAST_TECHNICAL_VALIDATION",
+  "status": "PASS_2026351_LOCAL_REFORECAST_V2_TECHNICAL_VALIDATION",
   "publication_status": "APPROVED_FOR_DEPLOYMENT_WITH_TEMPORAL_CAVEAT",
   "publication_allowed": true,
   "publication_blockers": [],
@@ -10,21 +10,26 @@
     "independent recomputation of all 8 windows, 45-period routes and code calibration",
     "immutable 87-file 2026350 freeze snapshot and original manifest",
     "independent settlement: Top 1/1, pair 0/2, triple 1/3, Universe 3/6, display 2/5, reserve 1/1, codes 3/21 and 4/25",
-    "351 candidate / original pre-registration / manual decision consistency and all-12/PREV review",
-    "external source reassessment recorded; conflicting/unverified sources excluded; local draw status not asserted",
-    "2026350 screenshot timestamp is future-dated relative to review date; user-authorized publication retains explicit provenance/date caveat and does not assert draw status",
-    "immutable initial 351 candidate snapshot, original preregistration, and original release manifest retained",
-    "dashboard latest row/runtime mapping, no source/date banner, and landing-page review links",
-    "615 relative links verified across 10 updated pages"
+    "initial 351 candidate and original pre-registration are byte-identical to the initial release snapshot",
+    "v2 append-only revision independently checked against all eight windows for all 12 zodiacs; A-D, pair/triple, display, reserve and 21/25-code sets cross-checked",
+    "exact uniform 7-of-49 column-structure distribution recomputed; it is not treated as predictive accuracy",
+    "forum 351 group overlap explicitly compared (3/6), but unverified same-issue forecast receives zero weight; other source period/status claims remain unverified",
+    "local 2026351 draw status not asserted; chronology caveat retained as screenshot metadata only",
+    "dashboard current v2 mapping, no source/date banner, and landing-page review links",
+    "655 relative links verified across 15 updated pages"
   ],
   "latest_period": 2026350,
   "target_period": 2026351,
   "source_rows": 1081,
   "screenshot_sha256": "d71652da13d6672490b637b81d7233343733ac800d274f9f7dc541b7fd7a4c02",
   "candidate_input_sha256": "2678dc61f3c5e252ee3157d3bd44f1564c8db1eac2a8020e600d4df424ee7a7d",
+  "initial_candidate_sha256": "b575d37ceec69f5ffe6474cc5e707bc769f39017592fbc4a105cf46f259efe4b",
+  "v2_candidate_sha256": "046fae700c69b2aaada879fc3a292eb6abbee5ce5c78942e6a79b16da6f8cee3",
+  "v2_revision_record_sha256": "089f16375f42c18718e9c7e3668c56257156feba3cdd53ccb42985b0980bf9ba",
+  "original_preregistration_sha256": "1206e24e5e9be856676337fc59a80fab30502c3dc3c140b2ad866060ca298861",
   "frozen_350_manifest_entries": 87,
   "frozen_350_manifest_sha256": "5aa2715f69761a4c635e15e57459f13e4987d4f80679a8cbe97d16aebcb436a8",
-  "local_links_verified": 615,
+  "local_links_verified": 655,
   "settlement": {
     "top": "1/1",
     "pair": "0/2",
@@ -35,7 +40,7 @@
     "display_numbers": "3/21",
     "universe_numbers": "4/25"
   },
-  "candidate": {
+  "initial_candidate": {
     "universe": [
       "馬",
       "龍",
@@ -63,9 +68,93 @@
     ],
     "reserve": [
       "鼠"
+    ]
+  },
+  "candidate": {
+    "universe": [
+      "馬",
+      "龍",
+      "狗",
+      "鷄",
+      "牛",
+      "鼠"
+    ],
+    "top": "馬",
+    "A": "狗",
+    "B": "龍",
+    "C": "鷄",
+    "D": "牛",
+    "pair": [
+      "狗",
+      "龍"
+    ],
+    "triple": [
+      "狗",
+      "鷄",
+      "牛"
+    ],
+    "display": [
+      "馬",
+      "狗",
+      "龍",
+      "鷄",
+      "牛"
+    ],
+    "reserve": [
+      "鼠"
     ],
     "display_codes": 21,
     "universe_codes": 25
   },
-  "caveat": "Nonofficial local-period candidate; draw status is unverified. Per user authorization, publication proceeds with the 2026350 screenshot timestamp (2026-12-16) disclosed as unverified source metadata relative to the 2026-10-13 review date. Do not assert pending/settled status or conflate with HKJC 26/133; historical windows do not alter independent draw odds."
+  "exact_column_structure": {
+    "0": {
+      "ways": 26425392,
+      "probability": 0.3076276175258599,
+      "percent": 30.76276175258599
+    },
+    "1": {
+      "ways": 47645892,
+      "probability": 0.5546631906483895,
+      "percent": 55.466319064838956
+    },
+    "2": {
+      "ways": 11018420,
+      "probability": 0.12826944226595713,
+      "percent": 12.826944226595712
+    },
+    "3": {
+      "ways": 810880,
+      "probability": 0.009439749559793447,
+      "percent": 0.9439749559793447
+    }
+  },
+  "external_forum_overlap": {
+    "source_url": "https://909922.com/bbs.aspx?id=amsmh065",
+    "page_claimed_group": [
+      "鼠",
+      "兔",
+      "龍",
+      "蛇",
+      "猴",
+      "鷄"
+    ],
+    "overlap_with_current_six": [
+      "鼠",
+      "龍",
+      "鷄"
+    ],
+    "overlap_count": 3,
+    "forum_only_zodiacs": [
+      "兔",
+      "蛇",
+      "猴"
+    ],
+    "current_only_zodiacs": [
+      "馬",
+      "狗",
+      "牛"
+    ],
+    "relevance": "The page labels a generic small-zodiac group for 351, not a verified same-local-issue forecast; record the overlap descriptively but do not change selection weight."
+  },
+  "caveat": "Nonofficial local-period candidate; draw status is unverified. Per user authorization, publish only with the 2026350 screenshot timestamp (2026-12-16) disclosed as unverified source metadata relative to the 2026-10-13 review date. Do not assert pending/settled status or conflate with HKJC 26/133; historical windows do not alter independent draw odds."
 }

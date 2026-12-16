@@ -1,0 +1,235 @@
+{
+  "schema_version": "2026351-post-publication-revision-register-v2",
+  "record_type": "post-publication candidate revision; not the original preregistration",
+  "target_period": 2026351,
+  "analysis_cutoff_period": 2026350,
+  "review_context_date": "2026-10-13",
+  "is_original_preregistration": false,
+  "is_official_draw_status_confirmation": false,
+  "original_preregistration_path": "pre-registration/2026351.json",
+  "original_candidate_path": "observations/archive/2026351-initial-release/snapshot/observations/2026351-candidate.json",
+  "prior_candidate_path": "observations/2026351-candidate.json",
+  "current_candidate_path": "observations/2026351-candidate-v2.json",
+  "revision_record_path": "observations/2026351-reforecast-v2.json",
+  "current_report_path": "observations/2026351-reforecast-v2.md",
+  "input_path": "observations/2026351-all7-draws.csv",
+  "prior_candidate_sha256": "b575d37ceec69f5ffe6474cc5e707bc769f39017592fbc4a105cf46f259efe4b",
+  "current_candidate_sha256": "046fae700c69b2aaada879fc3a292eb6abbee5ce5c78942e6a79b16da6f8cee3",
+  "input_sha256": "2678dc61f3c5e252ee3157d3bd44f1564c8db1eac2a8020e600d4df424ee7a7d",
+  "selection_unchanged": false,
+  "draw_status": "未核实；351页面说法冲突，且本地350截图标示2026-12-16晚于复核日2026-10-13；不声称开奖仍待进行或已经结算",
+  "selection_change": {
+    "changed": true,
+    "basis": "manual v5.0 role reassessment; the primary windows W35/W40/W45 retain their stated priority; no composite score or lottery claim.",
+    "roles": {
+      "A": {
+        "from": "龍",
+        "to": "狗"
+      },
+      "B": {
+        "from": "狗",
+        "to": "龍"
+      }
+    },
+    "pair": {
+      "before": [
+        "龍",
+        "狗"
+      ],
+      "after": [
+        "狗",
+        "龍"
+      ],
+      "membership_unchanged": true
+    },
+    "triple": {
+      "before": [
+        "龍",
+        "鷄",
+        "牛"
+      ],
+      "after": [
+        "狗",
+        "鷄",
+        "牛"
+      ]
+    },
+    "universe_unchanged": true,
+    "top_unchanged": true,
+    "display_membership_unchanged": true,
+    "display_order_changed": true,
+    "reserve_unchanged": true,
+    "number_sets_unchanged": true,
+    "reason": "狗 has the stronger shared-anchor case under the explicitly primary W35/W40/W45 windows: it leads 龍 on both calibrated ball and appearance deltas in all three windows, also leads W60/W100, and has a lower W45 top-two route share. 龍 leads on W10/W20 and W250; these remain explicit counterevidence."
+  },
+  "candidate": {
+    "universe_zodiacs": [
+      "馬",
+      "龍",
+      "狗",
+      "鷄",
+      "牛",
+      "鼠"
+    ],
+    "top_zodiac": "馬",
+    "A_zodiac": "狗",
+    "B_zodiac": "龍",
+    "C_zodiac": "鷄",
+    "D_zodiac": "牛",
+    "pair_zodiacs": [
+      "狗",
+      "龍"
+    ],
+    "triple_zodiacs": [
+      "狗",
+      "鷄",
+      "牛"
+    ],
+    "display_zodiacs": [
+      "馬",
+      "狗",
+      "龍",
+      "鷄",
+      "牛"
+    ],
+    "reserve_zodiacs": [
+      "鼠"
+    ],
+    "display_identity_count": 5,
+    "display_previous_identity_count": 2,
+    "universe_previous_identity_count": 3,
+    "top_overlap_mode": "coverage",
+    "top_separate_from_A_to_D": true,
+    "shared_A_risk": "狗 is shared by pair and triple; if 狗 is absent, both combination columns are incomplete.",
+    "display_codes_sorted": [
+      1,
+      3,
+      6,
+      9,
+      10,
+      13,
+      15,
+      18,
+      21,
+      22,
+      25,
+      27,
+      30,
+      33,
+      34,
+      37,
+      39,
+      42,
+      45,
+      46,
+      49
+    ],
+    "display_code_count": 21,
+    "universe_codes_sorted": [
+      1,
+      3,
+      6,
+      7,
+      9,
+      10,
+      13,
+      15,
+      18,
+      19,
+      21,
+      22,
+      25,
+      27,
+      30,
+      31,
+      33,
+      34,
+      37,
+      39,
+      42,
+      43,
+      45,
+      46,
+      49
+    ],
+    "universe_code_count": 25,
+    "pool_zodiacs_v5": [
+      "龍",
+      "狗",
+      "鷄",
+      "牛",
+      "鼠"
+    ],
+    "pool_codes_sorted_v5": [
+      3,
+      6,
+      7,
+      9,
+      10,
+      15,
+      18,
+      19,
+      21,
+      22,
+      27,
+      30,
+      31,
+      33,
+      34,
+      39,
+      42,
+      43,
+      45,
+      46
+    ],
+    "number_codes_2026_map": {
+      "馬": [
+        1,
+        13,
+        25,
+        37,
+        49
+      ],
+      "龍": [
+        3,
+        15,
+        27,
+        39
+      ],
+      "狗": [
+        9,
+        21,
+        33,
+        45
+      ],
+      "鷄": [
+        10,
+        22,
+        34,
+        46
+      ],
+      "牛": [
+        6,
+        18,
+        30,
+        42
+      ],
+      "鼠": [
+        7,
+        19,
+        31,
+        43
+      ]
+    }
+  },
+  "external_forecast_weight": 0,
+  "publication_status": "APPROVED_FOR_DEPLOYMENT_WITH_TEMPORAL_CAVEAT",
+  "publication_authorization": "用户明确授权重新审视并修改候选；沿用已给出的带日期/来源提示发布授权。",
+  "caveats": [
+    "Rolling windows overlap and are descriptive, not independent evidence.",
+    "No historical window changes fair-draw odds or establishes predictive advantage.",
+    "The 2026350 input is a user-provided screenshot transcription, not an independently authenticated draw result.",
+    "Local 2026351 status remains unverified; do not say it is pending or settled or conflate it with HKJC 26/133.",
+    "The screenshot timestamp 2026-12-16 21:32:32 is later than the review date 2026-10-13; retain it only as unverified source metadata."
+  ]
+}

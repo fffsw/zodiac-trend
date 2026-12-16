@@ -1,0 +1,190 @@
+{
+  "schema_version": "2026351-v5-candidate-revision-v2",
+  "status": "conditional_manual_candidate_nonofficial_postpublication_revision",
+  "record_type": "standalone revised candidate; not an original or prospective preregistration",
+  "target_period": 2026351,
+  "analysis_cutoff_period": 2026350,
+  "review_context_date": "2026-10-13",
+  "input_commitment": {
+    "path": "observations/2026351-all7-draws.csv",
+    "sha256": "2678dc61f3c5e252ee3157d3bd44f1564c8db1eac2a8020e600d4df424ee7a7d",
+    "rows": 1081,
+    "latest_period": 2026350
+  },
+  "prior_candidate_path": "observations/2026351-candidate.json",
+  "prior_candidate_sha256": "b575d37ceec69f5ffe6474cc5e707bc769f39017592fbc4a105cf46f259efe4b",
+  "original_preregistration_path": "pre-registration/2026351.json",
+  "original_preregistration_sha256": "1206e24e5e9be856676337fc59a80fab30502c3dc3c140b2ad866060ca298861",
+  "revision_record_path": "observations/2026351-reforecast-v2.json",
+  "analysis_path": "observations/2026351-reforecast-v2.md",
+  "is_original_preregistration": false,
+  "is_official_draw_status_confirmation": false,
+  "selection": {
+    "universe_zodiacs": [
+      "馬",
+      "龍",
+      "狗",
+      "鷄",
+      "牛",
+      "鼠"
+    ],
+    "top_zodiac": "馬",
+    "A_zodiac": "狗",
+    "B_zodiac": "龍",
+    "C_zodiac": "鷄",
+    "D_zodiac": "牛",
+    "pair_zodiacs": [
+      "狗",
+      "龍"
+    ],
+    "triple_zodiacs": [
+      "狗",
+      "鷄",
+      "牛"
+    ],
+    "display_zodiacs": [
+      "馬",
+      "狗",
+      "龍",
+      "鷄",
+      "牛"
+    ],
+    "reserve_zodiacs": [
+      "鼠"
+    ],
+    "display_identity_count": 5,
+    "display_previous_identity_count": 2,
+    "universe_previous_identity_count": 3,
+    "top_overlap_mode": "coverage",
+    "top_separate_from_A_to_D": true,
+    "shared_A_risk": "狗 is shared by pair and triple; if 狗 is absent, both combination columns are incomplete.",
+    "display_codes_sorted": [
+      1,
+      3,
+      6,
+      9,
+      10,
+      13,
+      15,
+      18,
+      21,
+      22,
+      25,
+      27,
+      30,
+      33,
+      34,
+      37,
+      39,
+      42,
+      45,
+      46,
+      49
+    ],
+    "display_code_count": 21,
+    "universe_codes_sorted": [
+      1,
+      3,
+      6,
+      7,
+      9,
+      10,
+      13,
+      15,
+      18,
+      19,
+      21,
+      22,
+      25,
+      27,
+      30,
+      31,
+      33,
+      34,
+      37,
+      39,
+      42,
+      43,
+      45,
+      46,
+      49
+    ],
+    "universe_code_count": 25,
+    "pool_zodiacs_v5": [
+      "龍",
+      "狗",
+      "鷄",
+      "牛",
+      "鼠"
+    ],
+    "pool_codes_sorted_v5": [
+      3,
+      6,
+      7,
+      9,
+      10,
+      15,
+      18,
+      19,
+      21,
+      22,
+      27,
+      30,
+      31,
+      33,
+      34,
+      39,
+      42,
+      43,
+      45,
+      46
+    ],
+    "number_codes_2026_map": {
+      "馬": [
+        1,
+        13,
+        25,
+        37,
+        49
+      ],
+      "龍": [
+        3,
+        15,
+        27,
+        39
+      ],
+      "狗": [
+        9,
+        21,
+        33,
+        45
+      ],
+      "鷄": [
+        10,
+        22,
+        34,
+        46
+      ],
+      "牛": [
+        6,
+        18,
+        30,
+        42
+      ],
+      "鼠": [
+        7,
+        19,
+        31,
+        43
+      ]
+    }
+  },
+  "draw_status": "未核实；351页面说法冲突，且本地350截图标示2026-12-16晚于复核日2026-10-13；不声称开奖仍待进行或已经结算",
+  "limitations": [
+    "Rolling windows overlap and are descriptive, not independent evidence.",
+    "No historical window changes fair-draw odds or establishes predictive advantage.",
+    "The 2026350 input is a user-provided screenshot transcription, not an independently authenticated draw result.",
+    "Local 2026351 status remains unverified; do not say it is pending or settled or conflate it with HKJC 26/133.",
+    "The screenshot timestamp 2026-12-16 21:32:32 is later than the review date 2026-10-13; retain it only as unverified source metadata."
+  ]
+}

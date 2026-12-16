@@ -1,11 +1,11 @@
 # 观察、结算与复盘档案
 
-## 351 v5.0候选复核版（用户授权发布；时序提示）
+## 351本地复核修订 v2（非官方条件候选）
 
-- 六肖馬、龍、狗、鷄、牛、鼠；Top馬；二龍＋狗；三龍＋鷄＋牛；展示五肖；鼠替补。coverage，共享A=龍。
-- [说明页](2026351-index.html) · [失败复盘/全12肖分析](2026351-analysis.md) · [人工决定](2026351-manual-decisions.json) · [候选JSON](2026351-candidate.json) · [预注册](../pre-registration/2026351.json) · [SHA](2026351.sha256)。
-- [二次来源复核](2026351-reforecast.md) · [证据记录](2026351-reforecast-evidence.json) · [复核决定](../pre-registration/2026351-reforecast.json) · [初次发布快照](archive/2026351-initial-release/README.md)。外部预测权重为0；开奖状态未独立确认。
-- **时序提示：**复核日2026-10-13，350截图标示2026-12-16；用户授权带提示上线，但日期与开奖结果未独立核实。
+- 六肖馬、龍、狗、鷄、牛、鼠；Top馬；A=狗、B=龍；二肖狗＋龍；三肖狗＋鷄＋牛；展示五肖馬、狗、龍、鷄、牛；鼠替补。共享A=狗。
+- [当前说明页](2026351-index.html) · [本地重审报告](2026351-reforecast-v2.md) · [当前候选JSON](2026351-candidate-v2.json) · [完整复核JSON](2026351-reforecast-v2.json) · [修订登记](../pre-registration/2026351-reforecast-v2.json) · [v2发布档案](archive/2026351-reforecast-v2-release/README.md) · [SHA](2026351.sha256)。
+- [初版v5候选](2026351-candidate.json)、[初版人工裁决](2026351-manual-decisions.json)、[原预注册](../pre-registration/2026351.json)不覆盖；[初次351冻结快照](archive/2026351-initial-release/README.md)保留。
+- 日期/来源提示：350截图时间仍未独立核验；本地351开奖状态未知，不宣称待开奖或已结算。
 
 ## 350结算（原候选不回写）
 

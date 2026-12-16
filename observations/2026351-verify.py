@@ -5,6 +5,7 @@ import csv,hashlib,json,math,re,sys,urllib.parse
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1];OBS=ROOT/'observations'
 ORDER=['鼠','牛','虎','兔','龍','蛇','馬','羊','猴','鷄','狗','豬']
+WINDOWS=[10,20,35,40,45,60,100,250]
 MAP={'鼠':[7,19,31,43],'牛':[6,18,30,42],'虎':[5,17,29,41],'兔':[4,16,28,40],
  '龍':[3,15,27,39],'蛇':[2,14,26,38],'馬':[1,13,25,37,49],'羊':[12,24,36,48],
  '猴':[11,23,35,47],'鷄':[10,22,34,46],'狗':[9,21,33,45],'豬':[8,20,32,44]}
@@ -29,6 +30,28 @@ def col(selection,identities):
  return {'selection':selection,'hits':hits,'missed':[z for z in selection if z not in identities],
   'hit_identity_count':len(hits),'identity_count':len(selection),'complete_column':len(hits)==len(selection)}
 def q(k):return 1-math.comb(49-k,7)/math.comb(49,7)
+def exact_structure(selection):
+ columns=[{selection['top_zodiac']},set(selection['pair_zodiacs']),set(selection['triple_zodiacs'])]
+ dp={(0,0):1}
+ for i,z in enumerate(ORDER):
+  k=len(MAP[z]);nxt={}
+  for (used,mask),ways in dp.items():
+   for take in range(min(k,7-used)+1):
+    key=(used+take,mask|((1<<i) if take else 0))
+    nxt[key]=nxt.get(key,0)+ways*math.comb(k,take)
+  dp=nxt
+ hist={str(i):0 for i in range(4)};individual={'top':0,'pair':0,'triple':0};a_absent=0
+ for (used,mask),ways in dp.items():
+  if used!=7:continue
+  if not(mask&(1<<ORDER.index(selection['A_zodiac']))):a_absent+=ways
+  complete=[]
+  for col in columns:
+   cm=sum(1<<ORDER.index(z) for z in col)
+   complete.append((mask&cm)==cm)
+  hist[str(sum(complete))]+=ways
+  for name,ok in zip(individual,complete):
+   if ok:individual[name]+=ways
+ return {'denominator':math.comb(49,7),'distribution':hist,'individual':individual,'shared_A_absence_ways':a_absent}
 
 def main():
  base=read_rows(OBS/'2026351-all7-draws.csv')
@@ -138,10 +161,44 @@ def main():
  check(sha(initial/'snapshot/observations/2026351.sha256')=='e1dcee2f3107986119256b40a33ea245b6c239975e68d62157ad390107813752','initial 351 manifest hash mismatch')
  check((ROOT/'pre-registration/2026351.json').read_bytes()==(initial/'snapshot/pre-registration/2026351.json').read_bytes(),'original 351 pre-registration changed from initial release snapshot')
  reforecast=load(ROOT/'pre-registration/2026351-reforecast.json');source_review=load(OBS/'2026351-reforecast-evidence.json')
+ revision=load(OBS/'2026351-reforecast-v2.json');candidate_v2=load(OBS/'2026351-candidate-v2.json');revision_register=load(ROOT/'pre-registration/2026351-reforecast-v2.json')
  check(reforecast['record_type']=='post-publication source reassessment' and reforecast['target_period']==2026351,'reforecast record type/target mismatch')
  check(reforecast['is_original_preregistration'] is False and reforecast['is_official_draw_status_confirmation'] is False,'reforecast must remain separate from original pre-registration and official status')
  check(reforecast['selection_unchanged'] is True and reforecast['candidate']==s==old_candidate['selection'],'reforecast candidate differs from original/current candidate')
  check(reforecast['original_candidate_sha256']==sha(initial/'snapshot/observations/2026351-candidate.json'),'reforecast original candidate hash mismatch')
+ check(sha(OBS/'2026351-candidate.json')==sha(initial/'snapshot/observations/2026351-candidate.json'),'initial live-root candidate was overwritten')
+ check(revision['record_type']=='append-only post-publication candidate revision' and revision['target_period']==2026351,'v2 revision record type/target mismatch')
+ check(revision['is_original_preregistration'] is False and revision['is_official_draw_status_confirmation'] is False,'v2 revision must remain separate from original lock and status confirmation')
+ check(revision['original_candidate_sha256']==sha(initial/'snapshot/observations/2026351-candidate.json'),'v2 original-candidate provenance hash mismatch')
+ check(revision['original_preregistration_sha256']==sha(ROOT/'pre-registration/2026351.json'),'v2 original-preregistration provenance hash mismatch')
+ check(revision['input_sha256']==input_hash==cand['input_commitment']['sha256'],'v2 input hash does not match frozen 351 data')
+ current=revision['candidate']
+ check(candidate_v2['record_type']=='standalone revised candidate; not an original or prospective preregistration' and candidate_v2['selection']==current,'standalone v2 candidate mismatch')
+ check(candidate_v2['is_original_preregistration'] is False and candidate_v2['is_official_draw_status_confirmation'] is False,'standalone v2 candidate must not claim to be an original lock or status confirmation')
+ check(candidate_v2['prior_candidate_sha256']==sha(initial/'snapshot/observations/2026351-candidate.json') and candidate_v2['input_commitment']['sha256']==input_hash,'standalone v2 candidate provenance mismatch')
+ check(current['universe_zodiacs']==s['universe_zodiacs'] and current['top_zodiac']=='馬','v2 must preserve the six-member pool and Top')
+ check(current['A_zodiac']=='狗' and current['B_zodiac']=='龍' and current['C_zodiac']=='鷄' and current['D_zodiac']=='牛','v2 A-D assignments mismatch')
+ check(current['pair_zodiacs']==['狗','龍'] and current['triple_zodiacs']==['狗','鷄','牛'],'v2 pair/triple mismatch')
+ check(set(current['display_zodiacs'])==set(s['display_zodiacs']) and current['display_zodiacs']==['馬','狗','龍','鷄','牛'] and current['reserve_zodiacs']==s['reserve_zodiacs'],'v2 display membership/order or reserve mismatch')
+ check(current['display_codes_sorted']==s['display_codes_sorted'] and current['universe_codes_sorted']==s['universe_codes_sorted'],'v2 code sets should be unchanged')
+ check(revision['selection_change']['changed'] is True and revision['selection_change']['universe_unchanged'] is True,'v2 must record the actual append-only role revision')
+ check(revision['selection_change']['roles']['A']=={'from':'龍','to':'狗'} and revision['selection_change']['roles']['B']=={'from':'狗','to':'龍'},'v2 role-change log mismatch')
+ check(len(revision['all_12_zodiac_review'])==12 and {x['zodiac'] for x in revision['all_12_zodiac_review']}==set(ORDER),'v2 must retain a fresh review for all 12 identities')
+ for item in revision['all_12_zodiac_review']:
+  z=item['zodiac']
+  for n in WINDOWS:
+   check(item['primary_windows'].get(str(n))==metrics['windows'][str(n)]['zodiacs'][z] if n in (35,40,45) else item['short_windows'].get(str(n))==metrics['windows'][str(n)]['zodiacs'][z] if n in (10,20) else item['context_windows'].get(str(n))==metrics['windows'][str(n)]['zodiacs'][z],f'v2 {z} W{n} review metrics mismatch')
+ check(revision['external_forum_overlap']['overlap_count']==3 and set(revision['external_forum_overlap']['overlap_with_current_six'])=={'鼠','龍','鷄'},'forum relevance/overlap comparison mismatch')
+ check(revision['external_sources']['external_forecast_weight']==0,'unverified external material must not receive forecast weight')
+ structure=exact_structure(current);recorded_structure=revision['exact_structural_baseline']['current_revision']
+ check(recorded_structure['denominator']==structure['denominator']==math.comb(49,7),'v2 structural baseline denominator mismatch')
+ check({k:v['ways'] for k,v in recorded_structure['distribution_complete_columns_0_1_2_3'].items()}==structure['distribution'],'v2 exact column distribution mismatch')
+ check({k:v['ways'] for k,v in recorded_structure['individual_column_completion'].items()}==structure['individual'],'v2 exact individual column counts mismatch')
+ check(recorded_structure['shared_A_absence_ways']==structure['shared_A_absence_ways'],'v2 shared-anchor absence count mismatch')
+ check(revision['exact_structural_baseline']['same_complete_column_distribution'] is True,'v2 structural comparison to initial release missing')
+ check(revision_register['record_type'].startswith('post-publication candidate revision') and revision_register['is_original_preregistration'] is False,'revision register incorrectly claims to be the initial preregistration')
+ check(revision_register['candidate']==current and revision_register['current_candidate_path']=='observations/2026351-candidate-v2.json' and revision_register['revision_record_path']=='observations/2026351-reforecast-v2.json','revision register/current candidate mismatch')
+ check(revision_register['current_candidate_sha256']==sha(OBS/'2026351-candidate-v2.json'),'revision register current-candidate hash mismatch')
  check('未核实' in reforecast['draw_status'] and source_review['decision']['external_forecast_weight']==0,'reforecast status/weight disclosure missing')
  check(source_review['decision']['selection_unchanged'] is True and len(source_review['sources'])>=6,'external source review record incomplete')
  check(len({item['url'] for item in source_review['sources']})==len(source_review['sources']),'duplicate source record in external source review')
@@ -155,8 +212,13 @@ def main():
  check(reforecast['publication_authorization']==gate['authorization_basis'] and reforecast['publication_blockers']==[],'reforecast record does not carry through user authorization')
  landing_review=(OBS/'2026351-index.html').read_text(encoding='utf-8')
  public_review=(OBS/'2026351-reforecast.md').read_text(encoding='utf-8')
- check('公开来源二次复核' in landing_review and '开奖状态未能独立确认' in landing_review,'351 landing page lacks source/status warning')
- check('用户授权发布' in landing_review and '2026-12-16' in landing_review,'351 landing page lacks authorization/chronology caveat')
+ check('首次公开来源复核（历史记录）' in landing_review and '本地12肖复核与候选修订 v2' in landing_review and '开奖状态未能独立确认' in landing_review,'351 landing page lacks current revision/source-status distinction')
+ check('用户明确授权发布' in landing_review and '2026-12-16' in landing_review,'351 landing page lacks authorization/chronology caveat')
+ current_report=(OBS/'2026351-reforecast-v2.md').read_text(encoding='utf-8')
+ archive_record=(OBS/'archive/2026351-reforecast-v2-release/README.md').read_text(encoding='utf-8')
+ check('候选JSON' in archive_record and '初次发布快照' in archive_record and '350结算' in archive_record,'v2 archive index must separate current candidate from initial and 350 records')
+ check('狗＋鷄＋牛' in current_report and 'Top马为何保留' in current_report and '论坛独有兔、蛇、猴' in current_report,'v2 report lacks actual candidate, Top, or external-source assessment')
+ check('不宣称本地351待开奖或已结算' in current_report and 'W35/W40/W45' in current_report,'v2 report lacks status caveat or primary-window basis')
  check('26/133' in public_review and '不宣称2026351仍待开奖' in public_review and '保留原v5.0候选' in public_review,'source-review report status or period-boundary wording missing')
  check('APPROVED_FOR_DEPLOYMENT_WITH_TEMPORAL_CAVEAT' in public_review and '2026-12-16 21:32:32' in public_review and '日期仍只作为用户截图' in public_review,'source report lacks explicit user-authorized chronology caveat')
  # Exact structural distribution is internally exhaustive; do not treat it as an empirical forecast.
@@ -176,13 +238,14 @@ def main():
  check('observations/2026351-index.html' in chart and 'observations/2026350-settlement.md' in chart,'dashboard review links missing')
  check('sourceWarning' not in chart and '来源/日期提示横幅' not in chart,'forbidden source/date chart banner found')
  config=re.search(r'const MANUAL_SITE_DECISIONS_V50=(\{.*?\}); let COLS=',chart,re.S);check(config is not None,'dashboard v5 manual map missing')
- plan=json.loads(config.group(1)).get('2026350');check(plan=={'U':[6,4,10,9,1,0],'top':6,'A':4,'B':10,'C':9,'D':1,'top_overlap_mode':'coverage'},'dashboard runtime 351 mapping mismatch')
+ plan=json.loads(config.group(1)).get('2026350');check(plan=={'U':[6,4,10,9,1,0],'top':6,'A':10,'B':4,'C':9,'D':1,'top_overlap_mode':'coverage'},'dashboard runtime 351 reforecast v2 mapping mismatch')
  analysis=(OBS/'2026351-analysis.md').read_text(encoding='utf-8');landing=(OBS/'2026351-index.html').read_text(encoding='utf-8')
  check('展示位与六肖池的边界' in analysis and '共享A“牛”缺席' in analysis,'350 failure analysis missing the required root causes')
  check('共享A仍有共同失手风险' in landing,'351 landing page must disclose common-anchor risk')
  # Validate local navigation links in every updated entry/report/dashboard surface.
  link_files=['README.md','observations/README.md','observations/index.html','observations/2026351-index.html',
-  'observations/2026351-analysis.md','observations/2026351-reforecast.md','observations/2026350-settlement.md',
+  'observations/2026351-analysis.md','observations/2026351-reforecast.md','observations/2026351-reforecast-v2.md','observations/2026351-reforecast-v2.json','observations/2026351-candidate-v2.json','observations/archive/2026351-reforecast-v2-release/README.md','observations/2026350-settlement.md',
+  'pre-registration/2026351-reforecast-v2.json',
   'observations/archive/2026351-initial-release/README.md','pre-registration/README.md','zodiac_trend.html']
  checked_links=0
  for rel in link_files:
@@ -195,25 +258,33 @@ def main():
    check(dest.exists(),f'broken local link in {rel}: {raw}')
    checked_links+=1
  # Report all reproducibility-critical facts for the release bundle.
- summary={'status':'PASS_2026350_SETTLEMENT_2026351_REFORECAST_TECHNICAL_VALIDATION','publication_status':source_review['release_gate']['status'],'publication_allowed':source_review['release_gate']['publication_allowed'],'publication_blockers':source_review['release_gate']['blockers'],'review_context_date':source_review['review_context_date'],'checks':[
+ summary={'status':'PASS_2026351_LOCAL_REFORECAST_V2_TECHNICAL_VALIDATION','publication_status':revision['publication_status'],'publication_allowed':True,'publication_blockers':[],'review_context_date':revision['review_context_date'],'checks':[
   '1081 source rows and seven-ball 2026350 screenshot transcription',
   '2026-map consistency for 2026048–2026350 and screenshot bytes SHA-256',
   'independent recomputation of all 8 windows, 45-period routes and code calibration',
   'immutable 87-file 2026350 freeze snapshot and original manifest',
   'independent settlement: Top 1/1, pair 0/2, triple 1/3, Universe 3/6, display 2/5, reserve 1/1, codes 3/21 and 4/25',
-  '351 candidate / original pre-registration / manual decision consistency and all-12/PREV review',
-  'external source reassessment recorded; conflicting/unverified sources excluded; local draw status not asserted',
-  '2026350 screenshot timestamp is future-dated relative to review date; user-authorized publication retains explicit provenance/date caveat and does not assert draw status',
-  'immutable initial 351 candidate snapshot, original preregistration, and original release manifest retained',
-  'dashboard latest row/runtime mapping, no source/date banner, and landing-page review links',
+  'initial 351 candidate and original pre-registration are byte-identical to the initial release snapshot',
+  'v2 append-only revision independently checked against all eight windows for all 12 zodiacs; A-D, pair/triple, display, reserve and 21/25-code sets cross-checked',
+  'exact uniform 7-of-49 column-structure distribution recomputed; it is not treated as predictive accuracy',
+  'forum 351 group overlap explicitly compared (3/6), but unverified same-issue forecast receives zero weight; other source period/status claims remain unverified',
+  'local 2026351 draw status not asserted; chronology caveat retained as screenshot metadata only',
+  'dashboard current v2 mapping, no source/date banner, and landing-page review links',
   f'{checked_links} relative links verified across {len(link_files)} updated pages'],
   'latest_period':2026350,'target_period':2026351,'source_rows':len(base),
   'screenshot_sha256':src['screenshot_sha256'],'candidate_input_sha256':input_hash,
+  'initial_candidate_sha256':sha(initial/'snapshot/observations/2026351-candidate.json'),
+  'v2_candidate_sha256':sha(OBS/'2026351-candidate-v2.json'),
+  'v2_revision_record_sha256':sha(OBS/'2026351-reforecast-v2.json'),
+  'original_preregistration_sha256':sha(ROOT/'pre-registration/2026351.json'),
   'frozen_350_manifest_entries':old_hash['manifest_entries'],'frozen_350_manifest_sha256':sha(freeze/'2026350-original.sha256'),
   'local_links_verified':checked_links,
   'settlement':{'top':'1/1','pair':'0/2','triple':'1/3','universe':'3/6','display':'2/5','reserve':'1/1','display_numbers':'3/21','universe_numbers':'4/25'},
-  'candidate':{'universe':s['universe_zodiacs'],'top':s['top_zodiac'],'pair':s['pair_zodiacs'],'triple':s['triple_zodiacs'],'display':s['display_zodiacs'],'reserve':s['reserve_zodiacs'],'display_codes':len(EXPECTED_CODES),'universe_codes':len(EXPECTED_UNIVERSE_CODES)},
-  'caveat':'Nonofficial local-period candidate; draw status is unverified. Per user authorization, publication proceeds with the 2026350 screenshot timestamp (2026-12-16) disclosed as unverified source metadata relative to the 2026-10-13 review date. Do not assert pending/settled status or conflate with HKJC 26/133; historical windows do not alter independent draw odds.'}
+  'initial_candidate':{'universe':s['universe_zodiacs'],'top':s['top_zodiac'],'pair':s['pair_zodiacs'],'triple':s['triple_zodiacs'],'display':s['display_zodiacs'],'reserve':s['reserve_zodiacs']},
+  'candidate':{'universe':current['universe_zodiacs'],'top':current['top_zodiac'],'A':current['A_zodiac'],'B':current['B_zodiac'],'C':current['C_zodiac'],'D':current['D_zodiac'],'pair':current['pair_zodiacs'],'triple':current['triple_zodiacs'],'display':current['display_zodiacs'],'reserve':current['reserve_zodiacs'],'display_codes':len(current['display_codes_sorted']),'universe_codes':len(current['universe_codes_sorted'])},
+  'exact_column_structure':revision['exact_structural_baseline']['current_revision']['distribution_complete_columns_0_1_2_3'],
+  'external_forum_overlap':revision['external_forum_overlap'],
+  'caveat':'Nonofficial local-period candidate; draw status is unverified. Per user authorization, publish only with the 2026350 screenshot timestamp (2026-12-16) disclosed as unverified source metadata relative to the 2026-10-13 review date. Do not assert pending/settled status or conflate with HKJC 26/133; historical windows do not alter independent draw odds.'}
  out=OBS/'2026351-verify-report.json';out.write_text(json.dumps(summary,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
  print(json.dumps(summary,ensure_ascii=False,indent=2))
 

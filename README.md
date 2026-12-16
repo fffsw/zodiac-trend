@@ -2,12 +2,13 @@
 
 这是GitHub Pages静态站点。**当前入口**：[走势图](https://fffsw.github.io/zodiac-trend/) · [观察索引](https://fffsw.github.io/zodiac-trend/observations/) · [351说明与复盘](https://fffsw.github.io/zodiac-trend/observations/2026351-index.html)。走势图保持原样式，不加来源/日期横幅；旧候选与原SHA按期冻结。
 
-## 351复核版（用户授权发布；时序提示未核实）
+## 351本地复核修订 v2（非官方条件候选）
 
-- 截点350；目标351。六肖：馬、龍、狗、鷄、牛、鼠。Top馬；二龍＋狗；三龍＋鷄＋牛；展示馬、龍、狗、鷄、牛；鼠替补。coverage结构，二/三肖共享A=龍。展示21码：`01 03 06 09 10 13 15 18 21 22 25 27 30 33 34 37 39 42 45 46 49`；Universe 25码：`01 03 06 07 09 10 13 15 18 19 21 22 25 27 30 31 33 34 37 39 42 43 45 46 49`。
-- [351说明页](observations/2026351-index.html) · [失败复盘与全12肖分析](observations/2026351-analysis.md) · [候选JSON](observations/2026351-candidate.json) · [PREV与十二肖裁决](observations/2026351-manual-decisions.json) · [预注册](pre-registration/2026351.json) · [SHA-256](observations/2026351.sha256)。
-- **二次复核：**保留原v5.0候选；外部预测权重为0，开奖状态未能独立确认。见[复核全文](observations/2026351-reforecast.md)、[来源记录](observations/2026351-reforecast-evidence.json)、[复核决定](pre-registration/2026351-reforecast.json)及[初次351快照](observations/archive/2026351-initial-release/README.md)。
-- **时序提示：**350截图标示2026-12-16，晚于复核日2026-10-13；用户授权按此版本上线，但日期与开奖结果仍未独立核实。
+- 截点350，目标351。六肖：馬、龍、狗、鷄、牛、鼠；Top馬；A=狗、B=龍；二肖狗＋龍；三肖狗＋鷄＋牛；展示馬、狗、龍、鷄、牛；鼠替补。二/三肖共享A=狗。
+- 展示21码：`01 03 06 09 10 13 15 18 21 22 25 27 30 33 34 37 39 42 45 46 49`；Universe25码：`01 03 06 07 09 10 13 15 18 19 21 22 25 27 30 31 33 34 37 39 42 43 45 46 49`。本次仅调整A/B角色及三肖；六肖、Top、展示五肖成员、替补与21/25码不变（显示顺序随A/B调整为馬、狗、龍、鷄、牛）。主窗证据与短窗反证见[完整复核报告](observations/2026351-reforecast-v2.md)。
+- [351说明页](observations/2026351-index.html) · [当前修订候选](observations/2026351-candidate-v2.json) · [复核记录JSON](observations/2026351-reforecast-v2.json) · [修订登记](pre-registration/2026351-reforecast-v2.json) · [初版v5候选](observations/2026351-candidate.json) · [初始预注册](pre-registration/2026351.json) · [v2发布档案](observations/archive/2026351-reforecast-v2-release/README.md) · [SHA-256](observations/2026351.sha256)。
+- 日期/来源提示：350用户截图标示时间为2026-12-16 21:32:32，晚于复核日期2026-10-13；该时间未独立核验。本地351开奖状态未核实，不称待开奖或已结算。
+- [首次公开来源复核档案](observations/2026351-reforecast.md)与[来源证据](observations/2026351-reforecast-evidence.json)仍保留；未核实论坛和非本期期号的外部预测权重为0。
 
 ## 350已发布候选结算（原候选不回写）
 

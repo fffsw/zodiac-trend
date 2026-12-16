@@ -1,0 +1,1972 @@
+{
+  "schema_version": "2026351-post-publication-reforecast-v2",
+  "record_type": "append-only post-publication candidate revision",
+  "target_period": 2026351,
+  "analysis_cutoff_period": 2026350,
+  "review_context_date": "2026-10-13",
+  "review_timezone": "Asia/Hong_Kong",
+  "original_release_commit": "732a5fd0bd0ac37baae6409ada847cc9bafa6a29",
+  "review_publication_commit": "013a35895c697fee91fade0bb1cfd34591038497",
+  "original_candidate_path": "observations/archive/2026351-initial-release/snapshot/observations/2026351-candidate.json",
+  "original_candidate_sha256": "b575d37ceec69f5ffe6474cc5e707bc769f39017592fbc4a105cf46f259efe4b",
+  "original_preregistration_path": "pre-registration/2026351.json",
+  "original_preregistration_sha256": "1206e24e5e9be856676337fc59a80fab30502c3dc3c140b2ad866060ca298861",
+  "input_path": "observations/2026351-all7-draws.csv",
+  "input_sha256": "2678dc61f3c5e252ee3157d3bd44f1564c8db1eac2a8020e600d4df424ee7a7d",
+  "is_original_preregistration": false,
+  "is_official_draw_status_confirmation": false,
+  "draw_status": "未核实；351页面说法冲突，且本地350截图标示2026-12-16晚于复核日2026-10-13；不声称开奖仍待进行或已经结算",
+  "publication_status": "APPROVED_FOR_DEPLOYMENT_WITH_TEMPORAL_CAVEAT",
+  "publication_authorization": "用户明确授权重新审视并修改候选；沿用已给出的带日期/来源提示发布授权。",
+  "selection_change": {
+    "changed": true,
+    "basis": "manual v5.0 role reassessment; the primary windows W35/W40/W45 retain their stated priority; no composite score or lottery claim.",
+    "roles": {
+      "A": {
+        "from": "龍",
+        "to": "狗"
+      },
+      "B": {
+        "from": "狗",
+        "to": "龍"
+      }
+    },
+    "pair": {
+      "before": [
+        "龍",
+        "狗"
+      ],
+      "after": [
+        "狗",
+        "龍"
+      ],
+      "membership_unchanged": true
+    },
+    "triple": {
+      "before": [
+        "龍",
+        "鷄",
+        "牛"
+      ],
+      "after": [
+        "狗",
+        "鷄",
+        "牛"
+      ]
+    },
+    "universe_unchanged": true,
+    "top_unchanged": true,
+    "display_membership_unchanged": true,
+    "display_order_changed": true,
+    "reserve_unchanged": true,
+    "number_sets_unchanged": true,
+    "reason": "狗 has the stronger shared-anchor case under the explicitly primary W35/W40/W45 windows: it leads 龍 on both calibrated ball and appearance deltas in all three windows, also leads W60/W100, and has a lower W45 top-two route share. 龍 leads on W10/W20 and W250; these remain explicit counterevidence."
+  },
+  "column_review": {
+    "Top": {
+      "before": "馬",
+      "after": "馬",
+      "decision": "retain as the independent coverage slot; 馬 has W60/W250 support and broader W45 routes, while 狗 is assigned shared A. Dog leads the primary windows and this is an explicit trade-off, not a claim that horse is hotter."
+    },
+    "A": {
+      "before": "龍",
+      "after": "狗",
+      "decision": "move the shared anchor to 狗 based on all three primary windows."
+    },
+    "B": {
+      "before": "狗",
+      "after": "龍",
+      "decision": "retain both pair members; 龍 becomes B because it remains positive in the primary windows and strong at W250, despite W100/route-concentration risk."
+    },
+    "C": {
+      "before": "鷄",
+      "after": "鷄",
+      "decision": "retain; W40/W45 and W100/W250 support, with W20/W35 counterevidence."
+    },
+    "D": {
+      "before": "牛",
+      "after": "牛",
+      "decision": "retain; all three primary windows are positive, while W60/W250 caution against elevating it to shared A."
+    },
+    "二肖": {
+      "before": [
+        "龍",
+        "狗"
+      ],
+      "after": [
+        "狗",
+        "龍"
+      ],
+      "membership_unchanged": true
+    },
+    "三肖": {
+      "before": [
+        "龍",
+        "鷄",
+        "牛"
+      ],
+      "after": [
+        "狗",
+        "鷄",
+        "牛"
+      ],
+      "reason": "replace the anchor identity with 狗; retain 鷄 and 牛."
+    },
+    "六肖": {
+      "before": [
+        "馬",
+        "龍",
+        "狗",
+        "鷄",
+        "牛",
+        "鼠"
+      ],
+      "after": [
+        "馬",
+        "龍",
+        "狗",
+        "鷄",
+        "牛",
+        "鼠"
+      ],
+      "unchanged": true
+    },
+    "展示/替补": {
+      "display_before": [
+        "馬",
+        "龍",
+        "狗",
+        "鷄",
+        "牛"
+      ],
+      "display_after": [
+        "馬",
+        "狗",
+        "龍",
+        "鷄",
+        "牛"
+      ],
+      "display_membership_unchanged": true,
+      "display_order_changed": true,
+      "reserve_before": [
+        "鼠"
+      ],
+      "reserve_after": [
+        "鼠"
+      ],
+      "reserve_unchanged": true
+    },
+    "码集": {
+      "display_21_unchanged": true,
+      "universe_25_unchanged": true
+    }
+  },
+  "primary_window_comparison_dog_vs_dragon": {
+    "10": {
+      "狗": {
+        "code_count_2026": 4,
+        "current_balls": 6,
+        "previous_balls": 8,
+        "delta_balls": -2,
+        "current_appearance_periods": 4,
+        "previous_appearance_periods": 8,
+        "delta_appearance_periods": -4,
+        "four_code_equivalent_delta_balls": -2.0,
+        "four_code_equivalent_delta_appearance_periods": -4.0
+      },
+      "龍": {
+        "code_count_2026": 4,
+        "current_balls": 7,
+        "previous_balls": 7,
+        "delta_balls": 0,
+        "current_appearance_periods": 6,
+        "previous_appearance_periods": 5,
+        "delta_appearance_periods": 1,
+        "four_code_equivalent_delta_balls": 0.0,
+        "four_code_equivalent_delta_appearance_periods": 1.0
+      }
+    },
+    "20": {
+      "狗": {
+        "code_count_2026": 4,
+        "current_balls": 14,
+        "previous_balls": 18,
+        "delta_balls": -4,
+        "current_appearance_periods": 12,
+        "previous_appearance_periods": 13,
+        "delta_appearance_periods": -1,
+        "four_code_equivalent_delta_balls": -4.0,
+        "four_code_equivalent_delta_appearance_periods": -1.0
+      },
+      "龍": {
+        "code_count_2026": 4,
+        "current_balls": 14,
+        "previous_balls": 12,
+        "delta_balls": 2,
+        "current_appearance_periods": 11,
+        "previous_appearance_periods": 9,
+        "delta_appearance_periods": 2,
+        "four_code_equivalent_delta_balls": 2.0,
+        "four_code_equivalent_delta_appearance_periods": 2.0
+      }
+    },
+    "35": {
+      "狗": {
+        "code_count_2026": 4,
+        "current_balls": 27,
+        "previous_balls": 19,
+        "delta_balls": 8,
+        "current_appearance_periods": 22,
+        "previous_appearance_periods": 16,
+        "delta_appearance_periods": 6,
+        "four_code_equivalent_delta_balls": 8.0,
+        "four_code_equivalent_delta_appearance_periods": 6.0
+      },
+      "龍": {
+        "code_count_2026": 4,
+        "current_balls": 22,
+        "previous_balls": 19,
+        "delta_balls": 3,
+        "current_appearance_periods": 17,
+        "previous_appearance_periods": 17,
+        "delta_appearance_periods": 0,
+        "four_code_equivalent_delta_balls": 3.0,
+        "four_code_equivalent_delta_appearance_periods": 0.0
+      }
+    },
+    "40": {
+      "狗": {
+        "code_count_2026": 4,
+        "current_balls": 32,
+        "previous_balls": 16,
+        "delta_balls": 16,
+        "current_appearance_periods": 25,
+        "previous_appearance_periods": 15,
+        "delta_appearance_periods": 10,
+        "four_code_equivalent_delta_balls": 16.0,
+        "four_code_equivalent_delta_appearance_periods": 10.0
+      },
+      "龍": {
+        "code_count_2026": 4,
+        "current_balls": 26,
+        "previous_balls": 20,
+        "delta_balls": 6,
+        "current_appearance_periods": 20,
+        "previous_appearance_periods": 18,
+        "delta_appearance_periods": 2,
+        "four_code_equivalent_delta_balls": 6.0,
+        "four_code_equivalent_delta_appearance_periods": 2.0
+      }
+    },
+    "45": {
+      "狗": {
+        "code_count_2026": 4,
+        "current_balls": 34,
+        "previous_balls": 20,
+        "delta_balls": 14,
+        "current_appearance_periods": 27,
+        "previous_appearance_periods": 19,
+        "delta_appearance_periods": 8,
+        "four_code_equivalent_delta_balls": 14.0,
+        "four_code_equivalent_delta_appearance_periods": 8.0
+      },
+      "龍": {
+        "code_count_2026": 4,
+        "current_balls": 30,
+        "previous_balls": 18,
+        "delta_balls": 12,
+        "current_appearance_periods": 23,
+        "previous_appearance_periods": 17,
+        "delta_appearance_periods": 6,
+        "four_code_equivalent_delta_balls": 12.0,
+        "four_code_equivalent_delta_appearance_periods": 6.0
+      }
+    },
+    "60": {
+      "狗": {
+        "code_count_2026": 4,
+        "current_balls": 41,
+        "previous_balls": 31,
+        "delta_balls": 10,
+        "current_appearance_periods": 33,
+        "previous_appearance_periods": 27,
+        "delta_appearance_periods": 6,
+        "four_code_equivalent_delta_balls": 10.0,
+        "four_code_equivalent_delta_appearance_periods": 6.0
+      },
+      "龍": {
+        "code_count_2026": 4,
+        "current_balls": 36,
+        "previous_balls": 29,
+        "delta_balls": 7,
+        "current_appearance_periods": 29,
+        "previous_appearance_periods": 25,
+        "delta_appearance_periods": 4,
+        "four_code_equivalent_delta_balls": 7.0,
+        "four_code_equivalent_delta_appearance_periods": 4.0
+      }
+    },
+    "100": {
+      "狗": {
+        "code_count_2026": 4,
+        "current_balls": 61,
+        "previous_balls": 49,
+        "delta_balls": 12,
+        "current_appearance_periods": 52,
+        "previous_appearance_periods": 42,
+        "delta_appearance_periods": 10,
+        "four_code_equivalent_delta_balls": 12.0,
+        "four_code_equivalent_delta_appearance_periods": 10.0
+      },
+      "龍": {
+        "code_count_2026": 4,
+        "current_balls": 55,
+        "previous_balls": 59,
+        "delta_balls": -4,
+        "current_appearance_periods": 45,
+        "previous_appearance_periods": 49,
+        "delta_appearance_periods": -4,
+        "four_code_equivalent_delta_balls": -4.0,
+        "four_code_equivalent_delta_appearance_periods": -4.0
+      }
+    },
+    "250": {
+      "狗": {
+        "code_count_2026": 4,
+        "current_balls": 139,
+        "previous_balls": 138,
+        "delta_balls": 1,
+        "current_appearance_periods": 119,
+        "previous_appearance_periods": 112,
+        "delta_appearance_periods": 7,
+        "four_code_equivalent_delta_balls": 1.0,
+        "four_code_equivalent_delta_appearance_periods": 7.0
+      },
+      "龍": {
+        "code_count_2026": 4,
+        "current_balls": 138,
+        "previous_balls": 111,
+        "delta_balls": 27,
+        "current_appearance_periods": 113,
+        "previous_appearance_periods": 92,
+        "delta_appearance_periods": 21,
+        "four_code_equivalent_delta_balls": 27.0,
+        "four_code_equivalent_delta_appearance_periods": 21.0
+      }
+    },
+    "route_concentration_w45": {
+      "狗": 0.617647,
+      "龍": 0.666667
+    }
+  },
+  "exact_structural_baseline": {
+    "current_revision": {
+      "model": "uniform seven-number subset from 49; exact combinatorial structure only",
+      "denominator": 85900584,
+      "distribution_complete_columns_0_1_2_3": {
+        "0": {
+          "ways": 26425392,
+          "probability": 0.3076276175258599,
+          "percent": 30.76276175258599
+        },
+        "1": {
+          "ways": 47645892,
+          "probability": 0.5546631906483895,
+          "percent": 55.466319064838956
+        },
+        "2": {
+          "ways": 11018420,
+          "probability": 0.12826944226595713,
+          "percent": 12.826944226595712
+        },
+        "3": {
+          "ways": 810880,
+          "probability": 0.009439749559793447,
+          "percent": 0.9439749559793447
+        }
+      },
+      "individual_column_completion": {
+        "top": {
+          "ways": 47580016,
+          "probability": 0.5538963041275715,
+          "percent": 55.38963041275715
+        },
+        "pair": {
+          "ways": 17623284,
+          "probability": 0.2051590708626614,
+          "percent": 20.515907086266143
+        },
+        "triple": {
+          "ways": 6912072,
+          "probability": 0.08046594886945123,
+          "percent": 8.046594886945122
+        }
+      },
+      "shared_A_absence_ways": 45379620,
+      "interpretation": "Structural baseline only; it neither estimates historical forecast accuracy nor changes any independent draw probability."
+    },
+    "initial_candidate": {
+      "model": "uniform seven-number subset from 49; exact combinatorial structure only",
+      "denominator": 85900584,
+      "distribution_complete_columns_0_1_2_3": {
+        "0": {
+          "ways": 26425392,
+          "probability": 0.3076276175258599,
+          "percent": 30.76276175258599
+        },
+        "1": {
+          "ways": 47645892,
+          "probability": 0.5546631906483895,
+          "percent": 55.466319064838956
+        },
+        "2": {
+          "ways": 11018420,
+          "probability": 0.12826944226595713,
+          "percent": 12.826944226595712
+        },
+        "3": {
+          "ways": 810880,
+          "probability": 0.009439749559793447,
+          "percent": 0.9439749559793447
+        }
+      },
+      "individual_column_completion": {
+        "top": {
+          "ways": 47580016,
+          "probability": 0.5538963041275715,
+          "percent": 55.38963041275715
+        },
+        "pair": {
+          "ways": 17623284,
+          "probability": 0.2051590708626614,
+          "percent": 20.515907086266143
+        },
+        "triple": {
+          "ways": 6912072,
+          "probability": 0.08046594886945123,
+          "percent": 8.046594886945122
+        }
+      },
+      "shared_A_absence_ways": 45379620,
+      "interpretation": "Structural baseline only; it neither estimates historical forecast accuracy nor changes any independent draw probability."
+    },
+    "same_complete_column_distribution": true,
+    "interpretation": "The identity of the shared four-code anchor changes, but the exact aggregate distribution is unchanged; this is a descriptive uniform-draw combinatorial baseline, not an accuracy forecast."
+  },
+  "external_forum_overlap": {
+    "source_url": "https://909922.com/bbs.aspx?id=amsmh065",
+    "page_claimed_group": [
+      "鼠",
+      "兔",
+      "龍",
+      "蛇",
+      "猴",
+      "鷄"
+    ],
+    "overlap_with_current_six": [
+      "鼠",
+      "龍",
+      "鷄"
+    ],
+    "overlap_count": 3,
+    "forum_only_zodiacs": [
+      "兔",
+      "蛇",
+      "猴"
+    ],
+    "current_only_zodiacs": [
+      "馬",
+      "狗",
+      "牛"
+    ],
+    "relevance": "The page labels a generic small-zodiac group for 351, not a verified same-local-issue forecast; record the overlap descriptively but do not change selection weight."
+  },
+  "strict_primary_window_dominance_tests": {
+    "definition": "An excluded zodiac dominates a selected-universe zodiac only if its four-code-equivalent ball and appearance deltas are at least as high in each of W35, W40, W45 and strictly higher in at least one.",
+    "excluded_over_selected_pairs": [],
+    "count": 0
+  },
+  "all_12_zodiac_review": [
+    {
+      "zodiac": "鼠",
+      "status": "universe reserve",
+      "role": "reserve",
+      "primary_windows": {
+        "35": {
+          "code_count_2026": 4,
+          "current_balls": 24,
+          "previous_balls": 21,
+          "delta_balls": 3,
+          "current_appearance_periods": 16,
+          "previous_appearance_periods": 16,
+          "delta_appearance_periods": 0,
+          "four_code_equivalent_delta_balls": 3.0,
+          "four_code_equivalent_delta_appearance_periods": 0.0
+        },
+        "40": {
+          "code_count_2026": 4,
+          "current_balls": 30,
+          "previous_balls": 19,
+          "delta_balls": 11,
+          "current_appearance_periods": 20,
+          "previous_appearance_periods": 16,
+          "delta_appearance_periods": 4,
+          "four_code_equivalent_delta_balls": 11.0,
+          "four_code_equivalent_delta_appearance_periods": 4.0
+        },
+        "45": {
+          "code_count_2026": 4,
+          "current_balls": 30,
+          "previous_balls": 25,
+          "delta_balls": 5,
+          "current_appearance_periods": 20,
+          "previous_appearance_periods": 22,
+          "delta_appearance_periods": -2,
+          "four_code_equivalent_delta_balls": 5.0,
+          "four_code_equivalent_delta_appearance_periods": -2.0
+        }
+      },
+      "short_windows": {
+        "10": {
+          "code_count_2026": 4,
+          "current_balls": 8,
+          "previous_balls": 6,
+          "delta_balls": 2,
+          "current_appearance_periods": 5,
+          "previous_appearance_periods": 5,
+          "delta_appearance_periods": 0,
+          "four_code_equivalent_delta_balls": 2.0,
+          "four_code_equivalent_delta_appearance_periods": 0.0
+        },
+        "20": {
+          "code_count_2026": 4,
+          "current_balls": 14,
+          "previous_balls": 16,
+          "delta_balls": -2,
+          "current_appearance_periods": 10,
+          "previous_appearance_periods": 10,
+          "delta_appearance_periods": 0,
+          "four_code_equivalent_delta_balls": -2.0,
+          "four_code_equivalent_delta_appearance_periods": 0.0
+        }
+      },
+      "context_windows": {
+        "60": {
+          "code_count_2026": 4,
+          "current_balls": 39,
+          "previous_balls": 32,
+          "delta_balls": 7,
+          "current_appearance_periods": 27,
+          "previous_appearance_periods": 28,
+          "delta_appearance_periods": -1,
+          "four_code_equivalent_delta_balls": 7.0,
+          "four_code_equivalent_delta_appearance_periods": -1.0
+        },
+        "100": {
+          "code_count_2026": 4,
+          "current_balls": 61,
+          "previous_balls": 65,
+          "delta_balls": -4,
+          "current_appearance_periods": 47,
+          "previous_appearance_periods": 51,
+          "delta_appearance_periods": -4,
+          "four_code_equivalent_delta_balls": -4.0,
+          "four_code_equivalent_delta_appearance_periods": -4.0
+        },
+        "250": {
+          "code_count_2026": 4,
+          "current_balls": 158,
+          "previous_balls": 139,
+          "delta_balls": 19,
+          "current_appearance_periods": 121,
+          "previous_appearance_periods": 112,
+          "delta_appearance_periods": 9,
+          "four_code_equivalent_delta_balls": 19.0,
+          "four_code_equivalent_delta_appearance_periods": 9.0
+        }
+      },
+      "w45_routes": {
+        "window_45_ball_counts_by_number": {
+          "7": 7,
+          "19": 5,
+          "31": 10,
+          "43": 8
+        },
+        "top_two_route_share": 0.6
+      },
+      "review_note": "保留六肖内唯一替补，不展示：W35为+3/0、W40为+11/+4，但W45出镜期差−2，W100为−4/−4；W250转正(+19/+9)，反证并存。W45前二路线占60.0%，故不升入展示位。"
+    },
+    {
+      "zodiac": "牛",
+      "status": "displayed",
+      "role": "D · triple",
+      "primary_windows": {
+        "35": {
+          "code_count_2026": 4,
+          "current_balls": 19,
+          "previous_balls": 13,
+          "delta_balls": 6,
+          "current_appearance_periods": 18,
+          "previous_appearance_periods": 11,
+          "delta_appearance_periods": 7,
+          "four_code_equivalent_delta_balls": 6.0,
+          "four_code_equivalent_delta_appearance_periods": 7.0
+        },
+        "40": {
+          "code_count_2026": 4,
+          "current_balls": 20,
+          "previous_balls": 18,
+          "delta_balls": 2,
+          "current_appearance_periods": 19,
+          "previous_appearance_periods": 15,
+          "delta_appearance_periods": 4,
+          "four_code_equivalent_delta_balls": 2.0,
+          "four_code_equivalent_delta_appearance_periods": 4.0
+        },
+        "45": {
+          "code_count_2026": 4,
+          "current_balls": 23,
+          "previous_balls": 21,
+          "delta_balls": 2,
+          "current_appearance_periods": 22,
+          "previous_appearance_periods": 17,
+          "delta_appearance_periods": 5,
+          "four_code_equivalent_delta_balls": 2.0,
+          "four_code_equivalent_delta_appearance_periods": 5.0
+        }
+      },
+      "short_windows": {
+        "10": {
+          "code_count_2026": 4,
+          "current_balls": 6,
+          "previous_balls": 7,
+          "delta_balls": -1,
+          "current_appearance_periods": 5,
+          "previous_appearance_periods": 7,
+          "delta_appearance_periods": -2,
+          "four_code_equivalent_delta_balls": -1.0,
+          "four_code_equivalent_delta_appearance_periods": -2.0
+        },
+        "20": {
+          "code_count_2026": 4,
+          "current_balls": 13,
+          "previous_balls": 7,
+          "delta_balls": 6,
+          "current_appearance_periods": 12,
+          "previous_appearance_periods": 7,
+          "delta_appearance_periods": 5,
+          "four_code_equivalent_delta_balls": 6.0,
+          "four_code_equivalent_delta_appearance_periods": 5.0
+        }
+      },
+      "context_windows": {
+        "60": {
+          "code_count_2026": 4,
+          "current_balls": 28,
+          "previous_balls": 33,
+          "delta_balls": -5,
+          "current_appearance_periods": 26,
+          "previous_appearance_periods": 29,
+          "delta_appearance_periods": -3,
+          "four_code_equivalent_delta_balls": -5.0,
+          "four_code_equivalent_delta_appearance_periods": -3.0
+        },
+        "100": {
+          "code_count_2026": 4,
+          "current_balls": 51,
+          "previous_balls": 47,
+          "delta_balls": 4,
+          "current_appearance_periods": 45,
+          "previous_appearance_periods": 44,
+          "delta_appearance_periods": 1,
+          "four_code_equivalent_delta_balls": 4.0,
+          "four_code_equivalent_delta_appearance_periods": 1.0
+        },
+        "250": {
+          "code_count_2026": 4,
+          "current_balls": 130,
+          "previous_balls": 133,
+          "delta_balls": -3,
+          "current_appearance_periods": 114,
+          "previous_appearance_periods": 111,
+          "delta_appearance_periods": 3,
+          "four_code_equivalent_delta_balls": -3.0,
+          "four_code_equivalent_delta_appearance_periods": 3.0
+        }
+      },
+      "w45_routes": {
+        "window_45_ball_counts_by_number": {
+          "6": 7,
+          "18": 4,
+          "30": 7,
+          "42": 5
+        },
+        "top_two_route_share": 0.608696
+      },
+      "review_note": "保留D、保留在六肖：W35/W40/W45为+6/+7、+2/+4、+2/+5，主窗均正；但W60为−5/−3、W250球差−3，信号弱于共享A狗，且不能据此提升为共享锚点。"
+    },
+    {
+      "zodiac": "虎",
+      "status": "not selected",
+      "role": null,
+      "primary_windows": {
+        "35": {
+          "code_count_2026": 4,
+          "current_balls": 19,
+          "previous_balls": 19,
+          "delta_balls": 0,
+          "current_appearance_periods": 17,
+          "previous_appearance_periods": 15,
+          "delta_appearance_periods": 2,
+          "four_code_equivalent_delta_balls": 0.0,
+          "four_code_equivalent_delta_appearance_periods": 2.0
+        },
+        "40": {
+          "code_count_2026": 4,
+          "current_balls": 19,
+          "previous_balls": 30,
+          "delta_balls": -11,
+          "current_appearance_periods": 17,
+          "previous_appearance_periods": 24,
+          "delta_appearance_periods": -7,
+          "four_code_equivalent_delta_balls": -11.0,
+          "four_code_equivalent_delta_appearance_periods": -7.0
+        },
+        "45": {
+          "code_count_2026": 4,
+          "current_balls": 19,
+          "previous_balls": 36,
+          "delta_balls": -17,
+          "current_appearance_periods": 17,
+          "previous_appearance_periods": 30,
+          "delta_appearance_periods": -13,
+          "four_code_equivalent_delta_balls": -17.0,
+          "four_code_equivalent_delta_appearance_periods": -13.0
+        }
+      },
+      "short_windows": {
+        "10": {
+          "code_count_2026": 4,
+          "current_balls": 5,
+          "previous_balls": 4,
+          "delta_balls": 1,
+          "current_appearance_periods": 5,
+          "previous_appearance_periods": 3,
+          "delta_appearance_periods": 2,
+          "four_code_equivalent_delta_balls": 1.0,
+          "four_code_equivalent_delta_appearance_periods": 2.0
+        },
+        "20": {
+          "code_count_2026": 4,
+          "current_balls": 9,
+          "previous_balls": 10,
+          "delta_balls": -1,
+          "current_appearance_periods": 8,
+          "previous_appearance_periods": 9,
+          "delta_appearance_periods": -1,
+          "four_code_equivalent_delta_balls": -1.0,
+          "four_code_equivalent_delta_appearance_periods": -1.0
+        }
+      },
+      "context_windows": {
+        "60": {
+          "code_count_2026": 4,
+          "current_balls": 31,
+          "previous_balls": 47,
+          "delta_balls": -16,
+          "current_appearance_periods": 26,
+          "previous_appearance_periods": 39,
+          "delta_appearance_periods": -13,
+          "four_code_equivalent_delta_balls": -16.0,
+          "four_code_equivalent_delta_appearance_periods": -13.0
+        },
+        "100": {
+          "code_count_2026": 4,
+          "current_balls": 58,
+          "previous_balls": 66,
+          "delta_balls": -8,
+          "current_appearance_periods": 50,
+          "previous_appearance_periods": 52,
+          "delta_appearance_periods": -2,
+          "four_code_equivalent_delta_balls": -8.0,
+          "four_code_equivalent_delta_appearance_periods": -2.0
+        },
+        "250": {
+          "code_count_2026": 4,
+          "current_balls": 150,
+          "previous_balls": 148,
+          "delta_balls": 2,
+          "current_appearance_periods": 124,
+          "previous_appearance_periods": 120,
+          "delta_appearance_periods": 4,
+          "four_code_equivalent_delta_balls": 2.0,
+          "four_code_equivalent_delta_appearance_periods": 4.0
+        }
+      },
+      "w45_routes": {
+        "window_45_ball_counts_by_number": {
+          "5": 6,
+          "17": 6,
+          "29": 1,
+          "41": 6
+        },
+        "top_two_route_share": 0.631579
+      },
+      "review_note": "未入选：W35为0/+2，但W40/W45转为−11/−7、−17/−13，W60也−16/−13；W250略正(+2/+4)不足以抵消连续主窗走弱。"
+    },
+    {
+      "zodiac": "兔",
+      "status": "not selected",
+      "role": null,
+      "primary_windows": {
+        "35": {
+          "code_count_2026": 4,
+          "current_balls": 14,
+          "previous_balls": 24,
+          "delta_balls": -10,
+          "current_appearance_periods": 13,
+          "previous_appearance_periods": 19,
+          "delta_appearance_periods": -6,
+          "four_code_equivalent_delta_balls": -10.0,
+          "four_code_equivalent_delta_appearance_periods": -6.0
+        },
+        "40": {
+          "code_count_2026": 4,
+          "current_balls": 17,
+          "previous_balls": 28,
+          "delta_balls": -11,
+          "current_appearance_periods": 15,
+          "previous_appearance_periods": 24,
+          "delta_appearance_periods": -9,
+          "four_code_equivalent_delta_balls": -11.0,
+          "four_code_equivalent_delta_appearance_periods": -9.0
+        },
+        "45": {
+          "code_count_2026": 4,
+          "current_balls": 23,
+          "previous_balls": 29,
+          "delta_balls": -6,
+          "current_appearance_periods": 19,
+          "previous_appearance_periods": 25,
+          "delta_appearance_periods": -6,
+          "four_code_equivalent_delta_balls": -6.0,
+          "four_code_equivalent_delta_appearance_periods": -6.0
+        }
+      },
+      "short_windows": {
+        "10": {
+          "code_count_2026": 4,
+          "current_balls": 5,
+          "previous_balls": 5,
+          "delta_balls": 0,
+          "current_appearance_periods": 4,
+          "previous_appearance_periods": 5,
+          "delta_appearance_periods": -1,
+          "four_code_equivalent_delta_balls": 0.0,
+          "four_code_equivalent_delta_appearance_periods": -1.0
+        },
+        "20": {
+          "code_count_2026": 4,
+          "current_balls": 10,
+          "previous_balls": 7,
+          "delta_balls": 3,
+          "current_appearance_periods": 9,
+          "previous_appearance_periods": 6,
+          "delta_appearance_periods": 3,
+          "four_code_equivalent_delta_balls": 3.0,
+          "four_code_equivalent_delta_appearance_periods": 3.0
+        }
+      },
+      "context_windows": {
+        "60": {
+          "code_count_2026": 4,
+          "current_balls": 33,
+          "previous_balls": 30,
+          "delta_balls": 3,
+          "current_appearance_periods": 27,
+          "previous_appearance_periods": 26,
+          "delta_appearance_periods": 1,
+          "four_code_equivalent_delta_balls": 3.0,
+          "four_code_equivalent_delta_appearance_periods": 1.0
+        },
+        "100": {
+          "code_count_2026": 4,
+          "current_balls": 56,
+          "previous_balls": 56,
+          "delta_balls": 0,
+          "current_appearance_periods": 47,
+          "previous_appearance_periods": 47,
+          "delta_appearance_periods": 0,
+          "four_code_equivalent_delta_balls": 0.0,
+          "four_code_equivalent_delta_appearance_periods": 0.0
+        },
+        "250": {
+          "code_count_2026": 4,
+          "current_balls": 137,
+          "previous_balls": 139,
+          "delta_balls": -2,
+          "current_appearance_periods": 115,
+          "previous_appearance_periods": 112,
+          "delta_appearance_periods": 3,
+          "four_code_equivalent_delta_balls": -2.0,
+          "four_code_equivalent_delta_appearance_periods": 3.0
+        }
+      },
+      "w45_routes": {
+        "window_45_ball_counts_by_number": {
+          "4": 6,
+          "16": 6,
+          "28": 5,
+          "40": 6
+        },
+        "top_two_route_share": 0.521739
+      },
+      "review_note": "未入选：W20短端+3/+3，但W35/W40/W45分别−10/−6、−11/−9、−6/−6；W60/W100近中性、W250混合，主窗未修复。"
+    },
+    {
+      "zodiac": "龍",
+      "status": "displayed",
+      "role": "B · pair complement",
+      "primary_windows": {
+        "35": {
+          "code_count_2026": 4,
+          "current_balls": 22,
+          "previous_balls": 19,
+          "delta_balls": 3,
+          "current_appearance_periods": 17,
+          "previous_appearance_periods": 17,
+          "delta_appearance_periods": 0,
+          "four_code_equivalent_delta_balls": 3.0,
+          "four_code_equivalent_delta_appearance_periods": 0.0
+        },
+        "40": {
+          "code_count_2026": 4,
+          "current_balls": 26,
+          "previous_balls": 20,
+          "delta_balls": 6,
+          "current_appearance_periods": 20,
+          "previous_appearance_periods": 18,
+          "delta_appearance_periods": 2,
+          "four_code_equivalent_delta_balls": 6.0,
+          "four_code_equivalent_delta_appearance_periods": 2.0
+        },
+        "45": {
+          "code_count_2026": 4,
+          "current_balls": 30,
+          "previous_balls": 18,
+          "delta_balls": 12,
+          "current_appearance_periods": 23,
+          "previous_appearance_periods": 17,
+          "delta_appearance_periods": 6,
+          "four_code_equivalent_delta_balls": 12.0,
+          "four_code_equivalent_delta_appearance_periods": 6.0
+        }
+      },
+      "short_windows": {
+        "10": {
+          "code_count_2026": 4,
+          "current_balls": 7,
+          "previous_balls": 7,
+          "delta_balls": 0,
+          "current_appearance_periods": 6,
+          "previous_appearance_periods": 5,
+          "delta_appearance_periods": 1,
+          "four_code_equivalent_delta_balls": 0.0,
+          "four_code_equivalent_delta_appearance_periods": 1.0
+        },
+        "20": {
+          "code_count_2026": 4,
+          "current_balls": 14,
+          "previous_balls": 12,
+          "delta_balls": 2,
+          "current_appearance_periods": 11,
+          "previous_appearance_periods": 9,
+          "delta_appearance_periods": 2,
+          "four_code_equivalent_delta_balls": 2.0,
+          "four_code_equivalent_delta_appearance_periods": 2.0
+        }
+      },
+      "context_windows": {
+        "60": {
+          "code_count_2026": 4,
+          "current_balls": 36,
+          "previous_balls": 29,
+          "delta_balls": 7,
+          "current_appearance_periods": 29,
+          "previous_appearance_periods": 25,
+          "delta_appearance_periods": 4,
+          "four_code_equivalent_delta_balls": 7.0,
+          "four_code_equivalent_delta_appearance_periods": 4.0
+        },
+        "100": {
+          "code_count_2026": 4,
+          "current_balls": 55,
+          "previous_balls": 59,
+          "delta_balls": -4,
+          "current_appearance_periods": 45,
+          "previous_appearance_periods": 49,
+          "delta_appearance_periods": -4,
+          "four_code_equivalent_delta_balls": -4.0,
+          "four_code_equivalent_delta_appearance_periods": -4.0
+        },
+        "250": {
+          "code_count_2026": 4,
+          "current_balls": 138,
+          "previous_balls": 111,
+          "delta_balls": 27,
+          "current_appearance_periods": 113,
+          "previous_appearance_periods": 92,
+          "delta_appearance_periods": 21,
+          "four_code_equivalent_delta_balls": 27.0,
+          "four_code_equivalent_delta_appearance_periods": 21.0
+        }
+      },
+      "w45_routes": {
+        "window_45_ball_counts_by_number": {
+          "3": 8,
+          "15": 12,
+          "27": 4,
+          "39": 6
+        },
+        "top_two_route_share": 0.666667
+      },
+      "review_note": "保留为B并留在二肖：W35/W40/W45为+3/0、+6/+2、+12/+6，W10/W20和W250也正向；W100为−4/−4且W45前二路线占66.7%，故仍是有支持但更集中的配对补位，不再作共享A。"
+    },
+    {
+      "zodiac": "蛇",
+      "status": "not selected",
+      "role": null,
+      "primary_windows": {
+        "35": {
+          "code_count_2026": 4,
+          "current_balls": 22,
+          "previous_balls": 25,
+          "delta_balls": -3,
+          "current_appearance_periods": 18,
+          "previous_appearance_periods": 22,
+          "delta_appearance_periods": -4,
+          "four_code_equivalent_delta_balls": -3.0,
+          "four_code_equivalent_delta_appearance_periods": -4.0
+        },
+        "40": {
+          "code_count_2026": 4,
+          "current_balls": 25,
+          "previous_balls": 32,
+          "delta_balls": -7,
+          "current_appearance_periods": 21,
+          "previous_appearance_periods": 27,
+          "delta_appearance_periods": -6,
+          "four_code_equivalent_delta_balls": -7.0,
+          "four_code_equivalent_delta_appearance_periods": -6.0
+        },
+        "45": {
+          "code_count_2026": 4,
+          "current_balls": 29,
+          "previous_balls": 33,
+          "delta_balls": -4,
+          "current_appearance_periods": 25,
+          "previous_appearance_periods": 28,
+          "delta_appearance_periods": -3,
+          "four_code_equivalent_delta_balls": -4.0,
+          "four_code_equivalent_delta_appearance_periods": -3.0
+        }
+      },
+      "short_windows": {
+        "10": {
+          "code_count_2026": 4,
+          "current_balls": 4,
+          "previous_balls": 9,
+          "delta_balls": -5,
+          "current_appearance_periods": 4,
+          "previous_appearance_periods": 7,
+          "delta_appearance_periods": -3,
+          "four_code_equivalent_delta_balls": -5.0,
+          "four_code_equivalent_delta_appearance_periods": -3.0
+        },
+        "20": {
+          "code_count_2026": 4,
+          "current_balls": 13,
+          "previous_balls": 12,
+          "delta_balls": 1,
+          "current_appearance_periods": 11,
+          "previous_appearance_periods": 10,
+          "delta_appearance_periods": 1,
+          "four_code_equivalent_delta_balls": 1.0,
+          "four_code_equivalent_delta_appearance_periods": 1.0
+        }
+      },
+      "context_windows": {
+        "60": {
+          "code_count_2026": 4,
+          "current_balls": 42,
+          "previous_balls": 37,
+          "delta_balls": 5,
+          "current_appearance_periods": 35,
+          "previous_appearance_periods": 29,
+          "delta_appearance_periods": 6,
+          "four_code_equivalent_delta_balls": 5.0,
+          "four_code_equivalent_delta_appearance_periods": 6.0
+        },
+        "100": {
+          "code_count_2026": 4,
+          "current_balls": 65,
+          "previous_balls": 66,
+          "delta_balls": -1,
+          "current_appearance_periods": 55,
+          "previous_appearance_periods": 50,
+          "delta_appearance_periods": 5,
+          "four_code_equivalent_delta_balls": -1.0,
+          "four_code_equivalent_delta_appearance_periods": 5.0
+        },
+        "250": {
+          "code_count_2026": 4,
+          "current_balls": 155,
+          "previous_balls": 185,
+          "delta_balls": -30,
+          "current_appearance_periods": 125,
+          "previous_appearance_periods": 149,
+          "delta_appearance_periods": -24,
+          "four_code_equivalent_delta_balls": -30.0,
+          "four_code_equivalent_delta_appearance_periods": -24.0
+        }
+      },
+      "w45_routes": {
+        "window_45_ball_counts_by_number": {
+          "2": 7,
+          "14": 9,
+          "26": 7,
+          "38": 6
+        },
+        "top_two_route_share": 0.551724
+      },
+      "review_note": "未入选：W20+1/+1、W60+5/+6短背景有改善，但W35/W40/W45均负(−3/−4、−7/−6、−4/−3)，W250为−30/−24，时间尺度背离。"
+    },
+    {
+      "zodiac": "馬",
+      "status": "displayed",
+      "role": "Top",
+      "primary_windows": {
+        "35": {
+          "code_count_2026": 5,
+          "current_balls": 25,
+          "previous_balls": 28,
+          "delta_balls": -3,
+          "current_appearance_periods": 22,
+          "previous_appearance_periods": 21,
+          "delta_appearance_periods": 1,
+          "four_code_equivalent_delta_balls": -2.4,
+          "four_code_equivalent_delta_appearance_periods": 0.851638
+        },
+        "40": {
+          "code_count_2026": 5,
+          "current_balls": 29,
+          "previous_balls": 30,
+          "delta_balls": -1,
+          "current_appearance_periods": 25,
+          "previous_appearance_periods": 24,
+          "delta_appearance_periods": 1,
+          "four_code_equivalent_delta_balls": -0.8,
+          "four_code_equivalent_delta_appearance_periods": 0.851638
+        },
+        "45": {
+          "code_count_2026": 5,
+          "current_balls": 35,
+          "previous_balls": 29,
+          "delta_balls": 6,
+          "current_appearance_periods": 30,
+          "previous_appearance_periods": 24,
+          "delta_appearance_periods": 6,
+          "four_code_equivalent_delta_balls": 4.8,
+          "four_code_equivalent_delta_appearance_periods": 5.10983
+        }
+      },
+      "short_windows": {
+        "10": {
+          "code_count_2026": 5,
+          "current_balls": 8,
+          "previous_balls": 7,
+          "delta_balls": 1,
+          "current_appearance_periods": 7,
+          "previous_appearance_periods": 7,
+          "delta_appearance_periods": 0,
+          "four_code_equivalent_delta_balls": 0.8,
+          "four_code_equivalent_delta_appearance_periods": 0.0
+        },
+        "20": {
+          "code_count_2026": 5,
+          "current_balls": 15,
+          "previous_balls": 14,
+          "delta_balls": 1,
+          "current_appearance_periods": 14,
+          "previous_appearance_periods": 11,
+          "delta_appearance_periods": 3,
+          "four_code_equivalent_delta_balls": 0.8,
+          "four_code_equivalent_delta_appearance_periods": 2.554915
+        }
+      },
+      "context_windows": {
+        "60": {
+          "code_count_2026": 5,
+          "current_balls": 47,
+          "previous_balls": 38,
+          "delta_balls": 9,
+          "current_appearance_periods": 39,
+          "previous_appearance_periods": 33,
+          "delta_appearance_periods": 6,
+          "four_code_equivalent_delta_balls": 7.2,
+          "four_code_equivalent_delta_appearance_periods": 5.10983
+        },
+        "100": {
+          "code_count_2026": 5,
+          "current_balls": 72,
+          "previous_balls": 79,
+          "delta_balls": -7,
+          "current_appearance_periods": 60,
+          "previous_appearance_periods": 62,
+          "delta_appearance_periods": -2,
+          "four_code_equivalent_delta_balls": -5.6,
+          "four_code_equivalent_delta_appearance_periods": -1.703277
+        },
+        "250": {
+          "code_count_2026": 5,
+          "current_balls": 185,
+          "previous_balls": 145,
+          "delta_balls": 40,
+          "current_appearance_periods": 147,
+          "previous_appearance_periods": 119,
+          "delta_appearance_periods": 28,
+          "four_code_equivalent_delta_balls": 32.0,
+          "four_code_equivalent_delta_appearance_periods": 23.845872
+        }
+      },
+      "w45_routes": {
+        "window_45_ball_counts_by_number": {
+          "1": 5,
+          "13": 8,
+          "25": 7,
+          "37": 7,
+          "49": 8
+        },
+        "top_two_route_share": 0.457143
+      },
+      "review_note": "保留Top并展示：按五码等效后W35/W40球差轻负、出镜差各约+0.85，W45转为+4.80/+5.11；W60/W250等效差为+7.20/+5.11、+32.00/+23.85，W100为−5.60/−1.70。W45前二路线占45.7%，较分散。狗在主窗、W60/W100均更强，但狗已承接共享A；Top马是覆盖/分散角色，不宣称近期强于狗。"
+    },
+    {
+      "zodiac": "羊",
+      "status": "not selected",
+      "role": null,
+      "primary_windows": {
+        "35": {
+          "code_count_2026": 4,
+          "current_balls": 17,
+          "previous_balls": 14,
+          "delta_balls": 3,
+          "current_appearance_periods": 17,
+          "previous_appearance_periods": 13,
+          "delta_appearance_periods": 4,
+          "four_code_equivalent_delta_balls": 3.0,
+          "four_code_equivalent_delta_appearance_periods": 4.0
+        },
+        "40": {
+          "code_count_2026": 4,
+          "current_balls": 18,
+          "previous_balls": 18,
+          "delta_balls": 0,
+          "current_appearance_periods": 18,
+          "previous_appearance_periods": 16,
+          "delta_appearance_periods": 2,
+          "four_code_equivalent_delta_balls": 0.0,
+          "four_code_equivalent_delta_appearance_periods": 2.0
+        },
+        "45": {
+          "code_count_2026": 4,
+          "current_balls": 19,
+          "previous_balls": 25,
+          "delta_balls": -6,
+          "current_appearance_periods": 19,
+          "previous_appearance_periods": 22,
+          "delta_appearance_periods": -3,
+          "four_code_equivalent_delta_balls": -6.0,
+          "four_code_equivalent_delta_appearance_periods": -3.0
+        }
+      },
+      "short_windows": {
+        "10": {
+          "code_count_2026": 4,
+          "current_balls": 5,
+          "previous_balls": 5,
+          "delta_balls": 0,
+          "current_appearance_periods": 5,
+          "previous_appearance_periods": 5,
+          "delta_appearance_periods": 0,
+          "four_code_equivalent_delta_balls": 0.0,
+          "four_code_equivalent_delta_appearance_periods": 0.0
+        },
+        "20": {
+          "code_count_2026": 4,
+          "current_balls": 10,
+          "previous_balls": 8,
+          "delta_balls": 2,
+          "current_appearance_periods": 10,
+          "previous_appearance_periods": 8,
+          "delta_appearance_periods": 2,
+          "four_code_equivalent_delta_balls": 2.0,
+          "four_code_equivalent_delta_appearance_periods": 2.0
+        }
+      },
+      "context_windows": {
+        "60": {
+          "code_count_2026": 4,
+          "current_balls": 26,
+          "previous_balls": 28,
+          "delta_balls": -2,
+          "current_appearance_periods": 25,
+          "previous_appearance_periods": 24,
+          "delta_appearance_periods": 1,
+          "four_code_equivalent_delta_balls": -2.0,
+          "four_code_equivalent_delta_appearance_periods": 1.0
+        },
+        "100": {
+          "code_count_2026": 4,
+          "current_balls": 48,
+          "previous_balls": 50,
+          "delta_balls": -2,
+          "current_appearance_periods": 45,
+          "previous_appearance_periods": 40,
+          "delta_appearance_periods": 5,
+          "four_code_equivalent_delta_balls": -2.0,
+          "four_code_equivalent_delta_appearance_periods": 5.0
+        },
+        "250": {
+          "code_count_2026": 4,
+          "current_balls": 126,
+          "previous_balls": 164,
+          "delta_balls": -38,
+          "current_appearance_periods": 107,
+          "previous_appearance_periods": 124,
+          "delta_appearance_periods": -17,
+          "four_code_equivalent_delta_balls": -38.0,
+          "four_code_equivalent_delta_appearance_periods": -17.0
+        }
+      },
+      "w45_routes": {
+        "window_45_ball_counts_by_number": {
+          "12": 5,
+          "24": 5,
+          "36": 5,
+          "48": 4
+        },
+        "top_two_route_share": 0.526316
+      },
+      "review_note": "未入选：W35 +3/+4、W40 0/+2之后，W45转为−6/−3；W60/W100混合，W250−38/−17，缺少持续主窗支持。"
+    },
+    {
+      "zodiac": "猴",
+      "status": "not selected",
+      "role": null,
+      "primary_windows": {
+        "35": {
+          "code_count_2026": 4,
+          "current_balls": 17,
+          "previous_balls": 16,
+          "delta_balls": 1,
+          "current_appearance_periods": 15,
+          "previous_appearance_periods": 14,
+          "delta_appearance_periods": 1,
+          "four_code_equivalent_delta_balls": 1.0,
+          "four_code_equivalent_delta_appearance_periods": 1.0
+        },
+        "40": {
+          "code_count_2026": 4,
+          "current_balls": 17,
+          "previous_balls": 22,
+          "delta_balls": -5,
+          "current_appearance_periods": 15,
+          "previous_appearance_periods": 19,
+          "delta_appearance_periods": -4,
+          "four_code_equivalent_delta_balls": -5.0,
+          "four_code_equivalent_delta_appearance_periods": -4.0
+        },
+        "45": {
+          "code_count_2026": 4,
+          "current_balls": 18,
+          "previous_balls": 25,
+          "delta_balls": -7,
+          "current_appearance_periods": 16,
+          "previous_appearance_periods": 22,
+          "delta_appearance_periods": -6,
+          "four_code_equivalent_delta_balls": -7.0,
+          "four_code_equivalent_delta_appearance_periods": -6.0
+        }
+      },
+      "short_windows": {
+        "10": {
+          "code_count_2026": 4,
+          "current_balls": 6,
+          "previous_balls": 3,
+          "delta_balls": 3,
+          "current_appearance_periods": 6,
+          "previous_appearance_periods": 3,
+          "delta_appearance_periods": 3,
+          "four_code_equivalent_delta_balls": 3.0,
+          "four_code_equivalent_delta_appearance_periods": 3.0
+        },
+        "20": {
+          "code_count_2026": 4,
+          "current_balls": 9,
+          "previous_balls": 8,
+          "delta_balls": 1,
+          "current_appearance_periods": 9,
+          "previous_appearance_periods": 6,
+          "delta_appearance_periods": 3,
+          "four_code_equivalent_delta_balls": 1.0,
+          "four_code_equivalent_delta_appearance_periods": 3.0
+        }
+      },
+      "context_windows": {
+        "60": {
+          "code_count_2026": 4,
+          "current_balls": 27,
+          "previous_balls": 37,
+          "delta_balls": -10,
+          "current_appearance_periods": 24,
+          "previous_appearance_periods": 30,
+          "delta_appearance_periods": -6,
+          "four_code_equivalent_delta_balls": -10.0,
+          "four_code_equivalent_delta_appearance_periods": -6.0
+        },
+        "100": {
+          "code_count_2026": 4,
+          "current_balls": 51,
+          "previous_balls": 58,
+          "delta_balls": -7,
+          "current_appearance_periods": 44,
+          "previous_appearance_periods": 50,
+          "delta_appearance_periods": -6,
+          "four_code_equivalent_delta_balls": -7.0,
+          "four_code_equivalent_delta_appearance_periods": -6.0
+        },
+        "250": {
+          "code_count_2026": 4,
+          "current_balls": 131,
+          "previous_balls": 158,
+          "delta_balls": -27,
+          "current_appearance_periods": 113,
+          "previous_appearance_periods": 129,
+          "delta_appearance_periods": -16,
+          "four_code_equivalent_delta_balls": -27.0,
+          "four_code_equivalent_delta_appearance_periods": -16.0
+        }
+      },
+      "w45_routes": {
+        "window_45_ball_counts_by_number": {
+          "11": 2,
+          "23": 6,
+          "35": 2,
+          "47": 8
+        },
+        "top_two_route_share": 0.777778
+      },
+      "review_note": "未入选：W10/W20分别+3/+3、+1/+3，但W40/W45为−5/−4、−7/−6，W60/W100/W250持续负；W45前二路线占77.8%，短端改善不足以改池。"
+    },
+    {
+      "zodiac": "鷄",
+      "status": "displayed",
+      "role": "C · triple",
+      "primary_windows": {
+        "35": {
+          "code_count_2026": 4,
+          "current_balls": 25,
+          "previous_balls": 26,
+          "delta_balls": -1,
+          "current_appearance_periods": 20,
+          "previous_appearance_periods": 21,
+          "delta_appearance_periods": -1,
+          "four_code_equivalent_delta_balls": -1.0,
+          "four_code_equivalent_delta_appearance_periods": -1.0
+        },
+        "40": {
+          "code_count_2026": 4,
+          "current_balls": 29,
+          "previous_balls": 24,
+          "delta_balls": 5,
+          "current_appearance_periods": 24,
+          "previous_appearance_periods": 19,
+          "delta_appearance_periods": 5,
+          "four_code_equivalent_delta_balls": 5.0,
+          "four_code_equivalent_delta_appearance_periods": 5.0
+        },
+        "45": {
+          "code_count_2026": 4,
+          "current_balls": 34,
+          "previous_balls": 28,
+          "delta_balls": 6,
+          "current_appearance_periods": 27,
+          "previous_appearance_periods": 24,
+          "delta_appearance_periods": 3,
+          "four_code_equivalent_delta_balls": 6.0,
+          "four_code_equivalent_delta_appearance_periods": 3.0
+        }
+      },
+      "short_windows": {
+        "10": {
+          "code_count_2026": 4,
+          "current_balls": 6,
+          "previous_balls": 7,
+          "delta_balls": -1,
+          "current_appearance_periods": 6,
+          "previous_appearance_periods": 4,
+          "delta_appearance_periods": 2,
+          "four_code_equivalent_delta_balls": -1.0,
+          "four_code_equivalent_delta_appearance_periods": 2.0
+        },
+        "20": {
+          "code_count_2026": 4,
+          "current_balls": 13,
+          "previous_balls": 16,
+          "delta_balls": -3,
+          "current_appearance_periods": 10,
+          "previous_appearance_periods": 14,
+          "delta_appearance_periods": -4,
+          "four_code_equivalent_delta_balls": -3.0,
+          "four_code_equivalent_delta_appearance_periods": -4.0
+        }
+      },
+      "context_windows": {
+        "60": {
+          "code_count_2026": 4,
+          "current_balls": 44,
+          "previous_balls": 41,
+          "delta_balls": 3,
+          "current_appearance_periods": 35,
+          "previous_appearance_periods": 35,
+          "delta_appearance_periods": 0,
+          "four_code_equivalent_delta_balls": 3.0,
+          "four_code_equivalent_delta_appearance_periods": 0.0
+        },
+        "100": {
+          "code_count_2026": 4,
+          "current_balls": 68,
+          "previous_balls": 60,
+          "delta_balls": 8,
+          "current_appearance_periods": 57,
+          "previous_appearance_periods": 50,
+          "delta_appearance_periods": 7,
+          "four_code_equivalent_delta_balls": 8.0,
+          "four_code_equivalent_delta_appearance_periods": 7.0
+        },
+        "250": {
+          "code_count_2026": 4,
+          "current_balls": 165,
+          "previous_balls": 144,
+          "delta_balls": 21,
+          "current_appearance_periods": 132,
+          "previous_appearance_periods": 118,
+          "delta_appearance_periods": 14,
+          "four_code_equivalent_delta_balls": 21.0,
+          "four_code_equivalent_delta_appearance_periods": 14.0
+        }
+      },
+      "w45_routes": {
+        "window_45_ball_counts_by_number": {
+          "10": 7,
+          "22": 7,
+          "34": 7,
+          "46": 13
+        },
+        "top_two_route_share": 0.588235
+      },
+      "review_note": "保留C并展示：W35−1/−1是反证，W40/W45转正(+5/+5、+6/+3)，W100/W250为+8/+7、+21/+14；W20−3/−4，且46号路线集中风险保留。"
+    },
+    {
+      "zodiac": "狗",
+      "status": "displayed",
+      "role": "A · shared anchor",
+      "primary_windows": {
+        "35": {
+          "code_count_2026": 4,
+          "current_balls": 27,
+          "previous_balls": 19,
+          "delta_balls": 8,
+          "current_appearance_periods": 22,
+          "previous_appearance_periods": 16,
+          "delta_appearance_periods": 6,
+          "four_code_equivalent_delta_balls": 8.0,
+          "four_code_equivalent_delta_appearance_periods": 6.0
+        },
+        "40": {
+          "code_count_2026": 4,
+          "current_balls": 32,
+          "previous_balls": 16,
+          "delta_balls": 16,
+          "current_appearance_periods": 25,
+          "previous_appearance_periods": 15,
+          "delta_appearance_periods": 10,
+          "four_code_equivalent_delta_balls": 16.0,
+          "four_code_equivalent_delta_appearance_periods": 10.0
+        },
+        "45": {
+          "code_count_2026": 4,
+          "current_balls": 34,
+          "previous_balls": 20,
+          "delta_balls": 14,
+          "current_appearance_periods": 27,
+          "previous_appearance_periods": 19,
+          "delta_appearance_periods": 8,
+          "four_code_equivalent_delta_balls": 14.0,
+          "four_code_equivalent_delta_appearance_periods": 8.0
+        }
+      },
+      "short_windows": {
+        "10": {
+          "code_count_2026": 4,
+          "current_balls": 6,
+          "previous_balls": 8,
+          "delta_balls": -2,
+          "current_appearance_periods": 4,
+          "previous_appearance_periods": 8,
+          "delta_appearance_periods": -4,
+          "four_code_equivalent_delta_balls": -2.0,
+          "four_code_equivalent_delta_appearance_periods": -4.0
+        },
+        "20": {
+          "code_count_2026": 4,
+          "current_balls": 14,
+          "previous_balls": 18,
+          "delta_balls": -4,
+          "current_appearance_periods": 12,
+          "previous_appearance_periods": 13,
+          "delta_appearance_periods": -1,
+          "four_code_equivalent_delta_balls": -4.0,
+          "four_code_equivalent_delta_appearance_periods": -1.0
+        }
+      },
+      "context_windows": {
+        "60": {
+          "code_count_2026": 4,
+          "current_balls": 41,
+          "previous_balls": 31,
+          "delta_balls": 10,
+          "current_appearance_periods": 33,
+          "previous_appearance_periods": 27,
+          "delta_appearance_periods": 6,
+          "four_code_equivalent_delta_balls": 10.0,
+          "four_code_equivalent_delta_appearance_periods": 6.0
+        },
+        "100": {
+          "code_count_2026": 4,
+          "current_balls": 61,
+          "previous_balls": 49,
+          "delta_balls": 12,
+          "current_appearance_periods": 52,
+          "previous_appearance_periods": 42,
+          "delta_appearance_periods": 10,
+          "four_code_equivalent_delta_balls": 12.0,
+          "four_code_equivalent_delta_appearance_periods": 10.0
+        },
+        "250": {
+          "code_count_2026": 4,
+          "current_balls": 139,
+          "previous_balls": 138,
+          "delta_balls": 1,
+          "current_appearance_periods": 119,
+          "previous_appearance_periods": 112,
+          "delta_appearance_periods": 7,
+          "four_code_equivalent_delta_balls": 1.0,
+          "four_code_equivalent_delta_appearance_periods": 7.0
+        }
+      },
+      "w45_routes": {
+        "window_45_ball_counts_by_number": {
+          "9": 12,
+          "21": 5,
+          "33": 8,
+          "45": 9
+        },
+        "top_two_route_share": 0.617647
+      },
+      "review_note": "升为共享A并展示：W35/W40/W45为+8/+6、+16/+10、+14/+8，三窗球差与出镜差均高于龍；W60/W100也强正。反证是W10/W20为−2/−4、−4/−1，W250球差仅+1，故这是按主窗优先级作的角色调整而非无条件排序。"
+    },
+    {
+      "zodiac": "豬",
+      "status": "not selected",
+      "role": null,
+      "primary_windows": {
+        "35": {
+          "code_count_2026": 4,
+          "current_balls": 14,
+          "previous_balls": 21,
+          "delta_balls": -7,
+          "current_appearance_periods": 12,
+          "previous_appearance_periods": 20,
+          "delta_appearance_periods": -8,
+          "four_code_equivalent_delta_balls": -7.0,
+          "four_code_equivalent_delta_appearance_periods": -8.0
+        },
+        "40": {
+          "code_count_2026": 4,
+          "current_balls": 18,
+          "previous_balls": 23,
+          "delta_balls": -5,
+          "current_appearance_periods": 16,
+          "previous_appearance_periods": 22,
+          "delta_appearance_periods": -6,
+          "four_code_equivalent_delta_balls": -5.0,
+          "four_code_equivalent_delta_appearance_periods": -6.0
+        },
+        "45": {
+          "code_count_2026": 4,
+          "current_balls": 21,
+          "previous_balls": 26,
+          "delta_balls": -5,
+          "current_appearance_periods": 19,
+          "previous_appearance_periods": 25,
+          "delta_appearance_periods": -6,
+          "four_code_equivalent_delta_balls": -5.0,
+          "four_code_equivalent_delta_appearance_periods": -6.0
+        }
+      },
+      "short_windows": {
+        "10": {
+          "code_count_2026": 4,
+          "current_balls": 4,
+          "previous_balls": 2,
+          "delta_balls": 2,
+          "current_appearance_periods": 4,
+          "previous_appearance_periods": 2,
+          "delta_appearance_periods": 2,
+          "four_code_equivalent_delta_balls": 2.0,
+          "four_code_equivalent_delta_appearance_periods": 2.0
+        },
+        "20": {
+          "code_count_2026": 4,
+          "current_balls": 6,
+          "previous_balls": 12,
+          "delta_balls": -6,
+          "current_appearance_periods": 6,
+          "previous_appearance_periods": 10,
+          "delta_appearance_periods": -4,
+          "four_code_equivalent_delta_balls": -6.0,
+          "four_code_equivalent_delta_appearance_periods": -4.0
+        }
+      },
+      "context_windows": {
+        "60": {
+          "code_count_2026": 4,
+          "current_balls": 26,
+          "previous_balls": 37,
+          "delta_balls": -11,
+          "current_appearance_periods": 24,
+          "previous_appearance_periods": 32,
+          "delta_appearance_periods": -8,
+          "four_code_equivalent_delta_balls": -11.0,
+          "four_code_equivalent_delta_appearance_periods": -8.0
+        },
+        "100": {
+          "code_count_2026": 4,
+          "current_balls": 54,
+          "previous_balls": 45,
+          "delta_balls": 9,
+          "current_appearance_periods": 49,
+          "previous_appearance_periods": 37,
+          "delta_appearance_periods": 12,
+          "four_code_equivalent_delta_balls": 9.0,
+          "four_code_equivalent_delta_appearance_periods": 12.0
+        },
+        "250": {
+          "code_count_2026": 4,
+          "current_balls": 136,
+          "previous_balls": 146,
+          "delta_balls": -10,
+          "current_appearance_periods": 113,
+          "previous_appearance_periods": 118,
+          "delta_appearance_periods": -5,
+          "four_code_equivalent_delta_balls": -10.0,
+          "four_code_equivalent_delta_appearance_periods": -5.0
+        }
+      },
+      "w45_routes": {
+        "window_45_ball_counts_by_number": {
+          "8": 6,
+          "20": 7,
+          "32": 5,
+          "44": 3
+        },
+        "top_two_route_share": 0.619048
+      },
+      "review_note": "未入选：W35/W40/W45均负(−7/−8、−5/−6、−5/−6)，W60−11/−8；虽然W100+9/+12，W250−10/−5，尚无连续主窗修复。"
+    }
+  ],
+  "external_sources": {
+    "prior_review_path": "observations/2026351-reforecast-evidence.json",
+    "external_forecast_weight": 0,
+    "reason": "The 909922 forum page lists 鼠、兔、龍、蛇、猴、鷄 as a generic 351 small-zodiac group: 3 overlap the current six (鼠、龍、鷄), while 兔、蛇、猴 are forum-only and 馬、狗、牛 are current-only. The page does not establish a verified same-local-issue forecast or audited skill; this overlap is considered descriptively, not as candidate weight. Other third-party status/after-result claims conflict and the HKJC sequence is different."
+  },
+  "candidate": {
+    "universe_zodiacs": [
+      "馬",
+      "龍",
+      "狗",
+      "鷄",
+      "牛",
+      "鼠"
+    ],
+    "top_zodiac": "馬",
+    "A_zodiac": "狗",
+    "B_zodiac": "龍",
+    "C_zodiac": "鷄",
+    "D_zodiac": "牛",
+    "pair_zodiacs": [
+      "狗",
+      "龍"
+    ],
+    "triple_zodiacs": [
+      "狗",
+      "鷄",
+      "牛"
+    ],
+    "display_zodiacs": [
+      "馬",
+      "狗",
+      "龍",
+      "鷄",
+      "牛"
+    ],
+    "reserve_zodiacs": [
+      "鼠"
+    ],
+    "display_identity_count": 5,
+    "display_previous_identity_count": 2,
+    "universe_previous_identity_count": 3,
+    "top_overlap_mode": "coverage",
+    "top_separate_from_A_to_D": true,
+    "shared_A_risk": "狗 is shared by pair and triple; if 狗 is absent, both combination columns are incomplete.",
+    "display_codes_sorted": [
+      1,
+      3,
+      6,
+      9,
+      10,
+      13,
+      15,
+      18,
+      21,
+      22,
+      25,
+      27,
+      30,
+      33,
+      34,
+      37,
+      39,
+      42,
+      45,
+      46,
+      49
+    ],
+    "display_code_count": 21,
+    "universe_codes_sorted": [
+      1,
+      3,
+      6,
+      7,
+      9,
+      10,
+      13,
+      15,
+      18,
+      19,
+      21,
+      22,
+      25,
+      27,
+      30,
+      31,
+      33,
+      34,
+      37,
+      39,
+      42,
+      43,
+      45,
+      46,
+      49
+    ],
+    "universe_code_count": 25,
+    "pool_zodiacs_v5": [
+      "龍",
+      "狗",
+      "鷄",
+      "牛",
+      "鼠"
+    ],
+    "pool_codes_sorted_v5": [
+      3,
+      6,
+      7,
+      9,
+      10,
+      15,
+      18,
+      19,
+      21,
+      22,
+      27,
+      30,
+      31,
+      33,
+      34,
+      39,
+      42,
+      43,
+      45,
+      46
+    ],
+    "number_codes_2026_map": {
+      "馬": [
+        1,
+        13,
+        25,
+        37,
+        49
+      ],
+      "龍": [
+        3,
+        15,
+        27,
+        39
+      ],
+      "狗": [
+        9,
+        21,
+        33,
+        45
+      ],
+      "鷄": [
+        10,
+        22,
+        34,
+        46
+      ],
+      "牛": [
+        6,
+        18,
+        30,
+        42
+      ],
+      "鼠": [
+        7,
+        19,
+        31,
+        43
+      ]
+    }
+  },
+  "limitations": [
+    "Rolling windows overlap and are descriptive, not independent evidence.",
+    "No historical window changes fair-draw odds or establishes predictive advantage.",
+    "The 2026350 input is a user-provided screenshot transcription, not an independently authenticated draw result.",
+    "Local 2026351 status remains unverified; do not say it is pending or settled or conflate it with HKJC 26/133.",
+    "The screenshot timestamp 2026-12-16 21:32:32 is later than the review date 2026-10-13; retain it only as unverified source metadata."
+  ]
+}
