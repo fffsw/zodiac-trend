@@ -8,7 +8,7 @@ const settlement=json('observations/2026351-settlement.json'),v5=json('observati
 const dm=html.match(/const DATA=(\{.*?\}), ZN=DATA\.order, ALL=DATA\.rows;/s);assert(dm,'chart DATA declaration missing');
 const data=JSON.parse(dm[1]);assert.equal(data.rows.length,256);assert.deepEqual(data.rows.at(-1),[2026351,'--/--',[13,5,7,22,6,18],[6,2,0,9,1,1],42,1]);
 assert.match(html,/新澳门 2026096–2026351 · 256期数据/);assert.match(html,/observations\/2026352-index\.html/);assert.match(html,/observations\/2026351-settlement\.md/);
-assert.match(html,/r\[0\]===2026351/);assert.match(html,/手工未核验/);
+assert.match(html,/r\[0\]===2026351/);assert.match(html,/手工未核验/);assert.match(html,/352条件候选（依据351）/);
 const mapm=html.match(/const MANUAL_SITE_DECISIONS_V50=(\{.*?\}); let COLS/s);assert(mapm,'manual candidate map missing');
 const decisions=JSON.parse(mapm[1]);assert.deepEqual(decisions['2026351'],{U:[10,1,0,9,4,6],top:10,A:1,B:0,C:4,D:6,top_overlap_mode:'coverage'});
 assert.equal(cand.target_period,2026352);assert.equal(audit.input.derived_csv_rows,1082);assert.deepEqual(audit.input.integrity,{invalid_rows:[],duplicate_number_rows:[],distinct_mismatch_rows:[]});
