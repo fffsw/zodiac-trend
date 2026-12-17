@@ -1,13 +1,19 @@
 # 生肖开奖走势与非官方观察档案
 
-这是GitHub Pages静态站点。**当前入口**：[走势图](https://fffsw.github.io/zodiac-trend/) · [观察索引](https://fffsw.github.io/zodiac-trend/observations/) · [351说明与复盘](https://fffsw.github.io/zodiac-trend/observations/2026351-index.html)。走势图保持原样式，不加来源/日期横幅；旧候选与原SHA按期冻结。
+这是GitHub Pages静态站点。**入口**：[走势图](https://fffsw.github.io/zodiac-trend/) · [观察与复盘索引](https://fffsw.github.io/zodiac-trend/observations/) · [2026352候选与351复盘](https://fffsw.github.io/zodiac-trend/observations/2026352-index.html)。走势图已追加用户截图转录的351结果，日期留空并标作手工未核验；原始CSV不覆盖。2026352为用户授权发布的探索性人工候选，不保证命中；该期开奖状态未独立核实，也不是可信赛前时间戳。
 
-## 351本地复核修订 v2（非官方条件候选）
+## 2026352公开探索候选
+
+- 六肖狗、牛、鼠、鷄、龍、馬；Top狗；A牛/B鼠/C龍/D馬；二牛＋鼠；三牛＋龍＋馬；展示狗、牛、鼠、龍、馬；鷄替补。展示五肖中的牛、鼠、馬正好是351的3个身份；这是名单结构约束，不是预测实际重复数。
+- 展示21码：`01 03 06 07 09 13 15 18 19 21 25 27 30 31 33 37 39 42 43 45 49`；六肖池25码：`01 03 06 07 09 10 13 15 18 19 21 22 25 27 30 31 33 34 37 39 42 43 45 46 49`。
+- [候选页](observations/2026352-index.html) · [完整分析](observations/2026352-analysis.md) · [候选JSON](observations/2026352-candidate.json) · [审计JSON](observations/2026352-analysis-audit.json) · [351复盘](observations/2026351-settlement.md) · [来源与SHA清单](observations/2026352.sha256)。主窗排序属事后探索；不证明预测优势。候选记录不是方法的预注册或验证。
+
+## 351本地复核修订 v2（历史候选；已按用户截图结算）
 
 - 截点350，目标351。六肖：馬、龍、狗、鷄、牛、鼠；Top馬；A=狗、B=龍；二肖狗＋龍；三肖狗＋鷄＋牛；展示馬、狗、龍、鷄、牛；鼠替补。二/三肖共享A=狗。
 - 展示21码：`01 03 06 09 10 13 15 18 21 22 25 27 30 33 34 37 39 42 45 46 49`；Universe25码：`01 03 06 07 09 10 13 15 18 19 21 22 25 27 30 31 33 34 37 39 42 43 45 46 49`。本次仅调整A/B角色及三肖；六肖、Top、展示五肖成员、替补与21/25码不变（显示顺序随A/B调整为馬、狗、龍、鷄、牛）。主窗证据与短窗反证见[完整复核报告](observations/2026351-reforecast-v2.md)。
 - [351说明页](observations/2026351-index.html) · [当前修订候选](observations/2026351-candidate-v2.json) · [复核记录JSON](observations/2026351-reforecast-v2.json) · [修订登记](pre-registration/2026351-reforecast-v2.json) · [初版v5候选](observations/2026351-candidate.json) · [初始预注册](pre-registration/2026351.json) · [v2发布档案](observations/archive/2026351-reforecast-v2-release/README.md) · [SHA-256](observations/2026351.sha256)。
-- 日期/来源提示：350用户截图标示时间为2026-12-16 21:32:32，晚于复核日期2026-10-13；该时间未独立核验。本地351开奖状态未核实，不称待开奖或已结算。
+- 351结果现按用户提供截图追加赛后结算（日期不可见、未独立认证），见[结算复盘](observations/2026351-settlement.md)；此记录不回写351原预注册、v5冻结候选或v2候选。
 - [首次公开来源复核档案](observations/2026351-reforecast.md)与[来源证据](observations/2026351-reforecast-evidence.json)仍保留；未核实论坛和非本期期号的外部预测权重为0。
 
 ## 350已发布候选结算（原候选不回写）

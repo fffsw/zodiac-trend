@@ -1,0 +1,201 @@
+{
+  "schema_version": "2026352-candidate-exploratory-v1",
+  "record_type": "conditional_manual_candidate_nonofficial",
+  "target_period": 2026352,
+  "analysis_cutoff_period": 2026351,
+  "status": "conditional_manual_candidate_nonofficial",
+  "is_original_preregistration": false,
+  "input_commitment": {
+    "base_path": "observations/2026351-all7-draws.csv",
+    "base_sha256": "2678dc61f3c5e252ee3157d3bd44f1564c8db1eac2a8020e600d4df424ee7a7d",
+    "derived_path": "observations/2026352-all7-draws.csv",
+    "derived_sha256": "8cf9d85e7e997adc7efd54c89363ce49556cec9fcdba782957f4e994f48495fc",
+    "source_record_path": "observations/2026352-source-351.json",
+    "screenshot_sha256": "b42f63eb2445d3ebb432f2f9863adaca5116413e31d7fbbe13cd45ca217543c4",
+    "rows": 1082,
+    "latest_period": 2026351
+  },
+  "source_status": {
+    "latest_draw": "user-provided screenshot; issue and numbers visible, calendar date not shown; no authoritative cross-check established",
+    "forecast_scope": "Conditional next-issue proposal assuming screenshot is the correct 2026351 result"
+  },
+  "selection": {
+    "universe_zodiacs": [
+      "狗",
+      "牛",
+      "鼠",
+      "鷄",
+      "龍",
+      "馬"
+    ],
+    "top_zodiac": "狗",
+    "A_zodiac": "牛",
+    "B_zodiac": "鼠",
+    "C_zodiac": "龍",
+    "D_zodiac": "馬",
+    "pair_zodiacs": [
+      "牛",
+      "鼠"
+    ],
+    "triple_zodiacs": [
+      "牛",
+      "龍",
+      "馬"
+    ],
+    "display_zodiacs": [
+      "狗",
+      "牛",
+      "鼠",
+      "龍",
+      "馬"
+    ],
+    "reserve_zodiacs": [
+      "鷄"
+    ],
+    "display_previous_identity_overlap": [
+      "牛",
+      "馬",
+      "鼠"
+    ],
+    "display_previous_identity_count": 3,
+    "display_codes_sorted": [
+      1,
+      3,
+      6,
+      7,
+      9,
+      13,
+      15,
+      18,
+      19,
+      21,
+      25,
+      27,
+      30,
+      31,
+      33,
+      37,
+      39,
+      42,
+      43,
+      45,
+      49
+    ],
+    "display_code_count": 21,
+    "universe_codes_sorted": [
+      1,
+      3,
+      6,
+      7,
+      9,
+      10,
+      13,
+      15,
+      18,
+      19,
+      21,
+      22,
+      25,
+      27,
+      30,
+      31,
+      33,
+      34,
+      37,
+      39,
+      42,
+      43,
+      45,
+      46,
+      49
+    ],
+    "universe_code_count": 25,
+    "top_overlap_mode": "coverage",
+    "selection_rule": "Average ranks over six W35/W40/W45 deltas, with ball-count and appearance-period changes scaled to four-code equivalents; exploratory and not preregistered.",
+    "constraint_note": "Exactly three of the displayed five are previous-draw identities. Horse is forced into the displayed five to preserve the existing 21-code / 25-code output size; this is a formatting constraint, not a statistical edge.",
+    "previous_candidate_overlap_note": "The resulting six-sign set happens to equal the 2026351 v2 pool, but was rebuilt from a new all-12 ranking: dog, ox, rat, rooster, dragon, goat were the raw top six; horse (rank 7) replaces goat (rank 6) for the 21-code display format. The match is not evidence of predictive skill."
+  },
+  "universe_number_map_2026": {
+    "鼠": [
+      7,
+      19,
+      31,
+      43
+    ],
+    "牛": [
+      6,
+      18,
+      30,
+      42
+    ],
+    "虎": [
+      5,
+      17,
+      29,
+      41
+    ],
+    "兔": [
+      4,
+      16,
+      28,
+      40
+    ],
+    "龍": [
+      3,
+      15,
+      27,
+      39
+    ],
+    "蛇": [
+      2,
+      14,
+      26,
+      38
+    ],
+    "馬": [
+      1,
+      13,
+      25,
+      37,
+      49
+    ],
+    "羊": [
+      12,
+      24,
+      36,
+      48
+    ],
+    "猴": [
+      11,
+      23,
+      35,
+      47
+    ],
+    "鷄": [
+      10,
+      22,
+      34,
+      46
+    ],
+    "狗": [
+      9,
+      21,
+      33,
+      45
+    ],
+    "豬": [
+      8,
+      20,
+      32,
+      44
+    ]
+  },
+  "draw_status": "Target period numbering is assumed; the 2026351 screenshot has no calendar date, and it is not independently verified whether 2026352 had drawn at publication.",
+  "limitations": [
+    "The 2026351 screenshot is user-provided, shows issue and numbers but no date; exact source is not independently authenticated.",
+    "Search results did not independently corroborate the screenshot; at least one page surfaced a 2026351 cutoff but still showed the 2026350 result.",
+    "Recent frequency and overlap diagnostics are descriptive and do not establish future predictive advantage.",
+    "The composite rank is newly specified for this exploratory reselection; do not present it as preregistered or validated.",
+    "For the next draw, exactly three prior identities is a user-requested list constraint, not a guarantee that three will repeat."
+  ]
+}

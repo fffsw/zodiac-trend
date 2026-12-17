@@ -1,0 +1,113 @@
+{
+  "schema_version": "2026352-forecast-record-v1",
+  "target_period": 2026352,
+  "record_type": "forecast-time candidate freeze after exploratory analysis; not a method preregistration",
+  "status": "conditional_manual_candidate_nonofficial_public_release",
+  "analysis_cutoff_period": 2026351,
+  "created_from_user_instruction": "Re-review 2026351, explain misses, and reselect for the next issue.",
+  "is_original_preregistration": false,
+  "is_frozen_for_target_before_result": null,
+  "target_draw_status": "Not independently verified whether 2026352 had drawn at publication; the user-provided 2026351 screenshot has no calendar date and this record is not a trusted timestamp.",
+  "publication_status": "User explicitly authorized public release of this exploratory candidate; this record is not proof of deployment.",
+  "publication_note": "The six-metric ranking was specified after reviewing historical data. This candidate is frozen for subsequent scoring, but the method was not preregistered or validated; publication does not imply predictive advantage.",
+  "candidate_path": "2026352-candidate.json",
+  "analysis_path": "2026352-analysis.md",
+  "input_sha256": "8cf9d85e7e997adc7efd54c89363ce49556cec9fcdba782957f4e994f48495fc",
+  "source_screenshot_sha256": "b42f63eb2445d3ebb432f2f9863adaca5116413e31d7fbbe13cd45ca217543c4",
+  "selection": {
+    "universe_zodiacs": [
+      "狗",
+      "牛",
+      "鼠",
+      "鷄",
+      "龍",
+      "馬"
+    ],
+    "top_zodiac": "狗",
+    "A_zodiac": "牛",
+    "B_zodiac": "鼠",
+    "C_zodiac": "龍",
+    "D_zodiac": "馬",
+    "pair_zodiacs": [
+      "牛",
+      "鼠"
+    ],
+    "triple_zodiacs": [
+      "牛",
+      "龍",
+      "馬"
+    ],
+    "display_zodiacs": [
+      "狗",
+      "牛",
+      "鼠",
+      "龍",
+      "馬"
+    ],
+    "reserve_zodiacs": [
+      "鷄"
+    ],
+    "display_previous_identity_overlap": [
+      "牛",
+      "馬",
+      "鼠"
+    ],
+    "display_previous_identity_count": 3,
+    "display_codes_sorted": [
+      1,
+      3,
+      6,
+      7,
+      9,
+      13,
+      15,
+      18,
+      19,
+      21,
+      25,
+      27,
+      30,
+      31,
+      33,
+      37,
+      39,
+      42,
+      43,
+      45,
+      49
+    ],
+    "display_code_count": 21,
+    "universe_codes_sorted": [
+      1,
+      3,
+      6,
+      7,
+      9,
+      10,
+      13,
+      15,
+      18,
+      19,
+      21,
+      22,
+      25,
+      27,
+      30,
+      31,
+      33,
+      34,
+      37,
+      39,
+      42,
+      43,
+      45,
+      46,
+      49
+    ],
+    "universe_code_count": 25,
+    "selection_rule": "Average ranks over six W35/W40/W45 deltas, with ball-count and appearance-period changes scaled to four-code equivalents; exploratory, post hoc, and not preregistered.",
+    "constraint_note": "Exactly three of the displayed five are previous-draw identities. Horse is forced into the displayed five to preserve the existing 21-code / 25-code output size; this is a formatting constraint, not a statistical edge.",
+    "previous_candidate_overlap_note": "The resulting six-sign set happens to equal the 2026351 v2 pool, but was rebuilt from a new all-12 ranking: dog, ox, rat, rooster, dragon, goat were the raw top six; horse (rank 7) replaces goat (rank 6) for the 21-code display format. The match is not evidence of predictive skill."
+  },
+  "draw_status": "Assumed target because the user requested a candidate after 2026351; next-issue numbering was not independently verified."
+}

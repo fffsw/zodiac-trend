@@ -1,0 +1,122 @@
+{
+  "schema_version": "2026351-postdraw-settlement-v1",
+  "target_period": 2026351,
+  "record_type": "append-only screenshot-transcribed-settlement",
+  "source_record_path": "observations/2026352-source-351.json",
+  "numbers_ordered": [
+    13,
+    5,
+    7,
+    22,
+    6,
+    18,
+    42
+  ],
+  "zodiacs_ordered": [
+    "馬",
+    "虎",
+    "鼠",
+    "鷄",
+    "牛",
+    "牛",
+    "牛"
+  ],
+  "distinct_identities": [
+    "牛",
+    "虎",
+    "馬",
+    "鷄",
+    "鼠"
+  ],
+  "distinct_identity_count": 5,
+  "previous_350_distinct_identities": [
+    "猴",
+    "虎",
+    "豬",
+    "馬",
+    "鼠",
+    "龍"
+  ],
+  "actual_repeated_identities_from350": [
+    "虎",
+    "馬",
+    "鼠"
+  ],
+  "actual_repeated_identity_count_from350": 3,
+  "candidate_version_scored": "observations/2026351-candidate-v2.json",
+  "v2_settlement": {
+    "top_hit": true,
+    "top_ball_hits": 1,
+    "pair_identity_hits": [],
+    "pair_identity_hit_count": 0,
+    "triple_identity_hits": [
+      "牛",
+      "鷄"
+    ],
+    "triple_identity_hit_count": 2,
+    "display_identity_hits": [
+      "牛",
+      "馬",
+      "鷄"
+    ],
+    "display_identity_hit_count": 3,
+    "display_previous_identities": [
+      "馬",
+      "龍"
+    ],
+    "display_previous_identity_count": 2,
+    "display_number_hits": [
+      6,
+      13,
+      18,
+      22,
+      42
+    ],
+    "display_number_hit_count": 5,
+    "pool_identity_hits": [
+      "牛",
+      "馬",
+      "鷄",
+      "鼠"
+    ],
+    "pool_identity_hit_count": 4,
+    "pool_number_hits": [
+      6,
+      7,
+      13,
+      18,
+      22,
+      42
+    ],
+    "pool_number_hit_count": 6,
+    "reserve_identity_hit": true,
+    "reserve_number_hits": [
+      7
+    ],
+    "pair_ball_hits": 0,
+    "triple_ball_hits": 4
+  },
+  "number_hit_expectations_if_uniform_7_of_49": {
+    "display21_expected_hits": 3.0,
+    "display21_observed_hits": 5,
+    "pool25_expected_hits": 3.5714285714285716,
+    "pool25_observed_hits": 6
+  },
+  "interpretation": "Mixed result. Top hit, display 3/5 identities and 5/21 codes; pair 0/2; triple 2/3 identities. Single-draw result does not validate predictive skill.",
+  "source_caveat": "User-supplied screenshot; date not visible; no official independent verification established.",
+  "version_boundary": {
+    "candidate_version_scored": "observations/2026351-candidate-v2.json",
+    "frozen_original_v5_path": "observations/2026351-candidate.json",
+    "v5_triple": [
+      "龍",
+      "鷄",
+      "牛"
+    ],
+    "published_v2_triple": [
+      "狗",
+      "鷄",
+      "牛"
+    ],
+    "note": "All tabulated v2 results belong only to v2. The frozen original v5 record remains separate and is not overwritten."
+  }
+}
