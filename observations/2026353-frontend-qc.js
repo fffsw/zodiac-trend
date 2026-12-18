@@ -20,9 +20,9 @@ assert.deepEqual(data.rows.at(-1),[2026352,'12/18',[31,2,23,12,44,17],[0,5,8,7,1
 // the 352 row's zodiac indices must match the 2026 number->zodiac map shipped in the page
 for(const n of [...data.rows.at(-1)[2],data.rows.at(-1)[4]]){ assert.equal(typeof data.n2z[String(n)],'number'); }
 assert.match(html,/新澳门 2026096–2026352 · 257期数据/);
-assert.match(html,/observations\/2026353-index\.html/);
-assert.match(html,/observations\/2026352-settlement\.md/);
-assert.match(html,/observations\/2026352-index\.html/);
+// header review/forecast link row removed on user request (2026-12-19): page stays clean
+assert.ok(!html.includes('review-link'),'header review-link row should be removed');
+assert.ok(!html.includes('href="observations/'),'chart page must not link to observations review pages');
 assert.match(html,/r\[0\]===2026351/);
 assert.match(html,/手工未核验/);
 assert.match(html,/353条件候选（依据352）/);
