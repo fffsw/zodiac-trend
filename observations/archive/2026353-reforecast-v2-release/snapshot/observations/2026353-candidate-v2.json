@@ -1,0 +1,293 @@
+{
+  "schema_version": "2026353-candidate-exploratory-v2",
+  "record_type": "append-only post-publication manual candidate revision (exploratory, non-official)",
+  "target_period": 2026353,
+  "analysis_cutoff_period": 2026352,
+  "status": "conditional_manual_candidate_nonofficial_v2",
+  "is_original_preregistration": false,
+  "supersedes_for_display": "observations/2026353-candidate.json (v1, kept unchanged)",
+  "input_commitment": {
+    "derived_path": "observations/2026353-all7-draws.csv",
+    "derived_sha256": "338691332b2b1ec9923f804e9b77de6679dd650740500a28c14a4e4611f93693",
+    "derived_rows": 1083,
+    "latest_period": 2026352,
+    "v1_candidate_path": "observations/2026353-candidate.json",
+    "v1_candidate_sha256": "1c72f194214df89567e3f4cbf4b299a0640e589e915165d1fe8d17f1422e3f74",
+    "v1_freeze_record_path": "observations/2026353-freeze-record.json",
+    "v1_freeze_record_sha256": "8b70959249b500d1051b7645cd341a8d7ef02a05ecb5b482cc94b68cb4601b1b"
+  },
+  "source_status": {
+    "latest_draw": "user-provided screenshot with visible issue and draw datetime (2026-12-18 21:32:32); two third-party result pages agreed on the ordered numbers",
+    "forecast_scope": "Conditional next-issue proposal; no official/regulatory certification of any draw result",
+    "target_draw_status_at_publication": "assumed not yet drawn; third-party pages listed the next issue as 2026353"
+  },
+  "selection": {
+    "universe_zodiacs": [
+      "馬",
+      "鼠",
+      "虎",
+      "蛇",
+      "鷄",
+      "牛"
+    ],
+    "top_zodiac": "馬",
+    "A_zodiac": "鼠",
+    "B_zodiac": "虎",
+    "C_zodiac": "蛇",
+    "D_zodiac": "鷄",
+    "pair_zodiacs": [
+      "鼠",
+      "虎"
+    ],
+    "triple_zodiacs": [
+      "鼠",
+      "蛇",
+      "鷄"
+    ],
+    "display_zodiacs": [
+      "馬",
+      "鼠",
+      "虎",
+      "蛇",
+      "鷄"
+    ],
+    "reserve_zodiacs": [
+      "牛"
+    ],
+    "display_previous_identity_overlap": [
+      "虎",
+      "蛇",
+      "鼠"
+    ],
+    "display_previous_identity_count": 3,
+    "display_new_identities": [
+      "馬",
+      "鷄"
+    ],
+    "display_new_identity_count": 2,
+    "pool_previous_identity_count": 3,
+    "pool_new_identity_count": 3,
+    "display_codes_sorted": [
+      1,
+      2,
+      5,
+      7,
+      10,
+      13,
+      14,
+      17,
+      19,
+      22,
+      25,
+      26,
+      29,
+      31,
+      34,
+      37,
+      38,
+      41,
+      43,
+      46,
+      49
+    ],
+    "display_code_count": 21,
+    "universe_codes_sorted": [
+      1,
+      2,
+      5,
+      6,
+      7,
+      10,
+      13,
+      14,
+      17,
+      18,
+      19,
+      22,
+      25,
+      26,
+      29,
+      30,
+      31,
+      34,
+      37,
+      38,
+      41,
+      42,
+      43,
+      46,
+      49
+    ],
+    "universe_code_count": 25,
+    "top_overlap_mode": "coverage",
+    "top_separate_from_A_to_D": true,
+    "shared_A_risk": "鼠 is shared by pair and triple; if 鼠 is absent both combination columns are incomplete.",
+    "selection_rule": "Old side: the three 2026352 identities with the strongest repeat support (streak, then 30-draw appearance rate, then 50-draw rate). New side: the five-code sign 馬 is mandatory (single-sign appearance probability 55.4% vs 47.2% for a four-code sign); the other two are the newly absent four-code signs with the shortest absence (gap 1) and highest 30-draw rate. Exploratory, post hoc, not preregistered.",
+    "structure_note": "Display five = 3 previous-draw identities (鼠, 虎, 蛇) + 馬 (five-code) + 鷄; reserve 牛. Pool six = 3 previous + 3 new. The 3-old/2-new display split is the same list-structure convention as the earlier releases; it is not a forecast that exactly three identities repeat.",
+    "change_vs_v1": {
+      "v1_display": [
+        "狗",
+        "牛",
+        "鼠",
+        "羊",
+        "猴"
+      ],
+      "v2_display": [
+        "馬",
+        "鼠",
+        "虎",
+        "蛇",
+        "鷄"
+      ],
+      "v1_pool": [
+        "狗",
+        "牛",
+        "鼠",
+        "鷄",
+        "羊",
+        "猴"
+      ],
+      "v2_pool": [
+        "馬",
+        "鼠",
+        "虎",
+        "蛇",
+        "鷄",
+        "牛"
+      ],
+      "v1_top": "狗",
+      "v2_top": "馬",
+      "v1_pair": [
+        "牛",
+        "鼠"
+      ],
+      "v2_pair": [
+        "鼠",
+        "虎"
+      ],
+      "v1_triple": [
+        "牛",
+        "羊",
+        "猴"
+      ],
+      "v2_triple": [
+        "鼠",
+        "蛇",
+        "鷄"
+      ],
+      "v1_reserve": [
+        "鷄"
+      ],
+      "v2_reserve": [
+        "牛"
+      ],
+      "v1_code_counts": [
+        20,
+        24
+      ],
+      "v2_code_counts": [
+        21,
+        25
+      ],
+      "kept_from_v1": [
+        "鼠"
+      ],
+      "dropped_from_v1_display": [
+        "牛",
+        "狗",
+        "猴",
+        "羊"
+      ],
+      "added_to_v2_display": [
+        "虎",
+        "蛇",
+        "馬",
+        "鷄"
+      ]
+    }
+  },
+  "universe_number_map_2026": {
+    "鼠": [
+      7,
+      19,
+      31,
+      43
+    ],
+    "牛": [
+      6,
+      18,
+      30,
+      42
+    ],
+    "虎": [
+      5,
+      17,
+      29,
+      41
+    ],
+    "兔": [
+      4,
+      16,
+      28,
+      40
+    ],
+    "龍": [
+      3,
+      15,
+      27,
+      39
+    ],
+    "蛇": [
+      2,
+      14,
+      26,
+      38
+    ],
+    "馬": [
+      1,
+      13,
+      25,
+      37,
+      49
+    ],
+    "羊": [
+      12,
+      24,
+      36,
+      48
+    ],
+    "猴": [
+      11,
+      23,
+      35,
+      47
+    ],
+    "鷄": [
+      10,
+      22,
+      34,
+      46
+    ],
+    "狗": [
+      9,
+      21,
+      33,
+      45
+    ],
+    "豬": [
+      8,
+      20,
+      32,
+      44
+    ]
+  },
+  "limitations": [
+    "Exploratory post-publication revision, not a probability claim, not a guarantee, and not a preregistered model.",
+    "The revision rule was fixed after seeing the 2026352 result; it therefore has no out-of-sample standing.",
+    "The present-vs-absent gap (+3.2pp, z=3.5) is a property of this API-derived dataset; if the dataset mislabels any draw it is void.",
+    "Streak and recent-rate differences inside the old side are not statistically significant in this dataset (z<=0.7).",
+    "Exactly three previous-draw identities inside the displayed five is a list-structure convention.",
+    "Third-party agreement on the 2026352 result is not official or regulatory certification.",
+    "A single period result cannot validate or refute the selection rule."
+  ]
+}

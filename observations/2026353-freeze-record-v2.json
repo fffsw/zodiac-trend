@@ -1,0 +1,200 @@
+{
+  "schema_version": "2026353-forecast-record-v2",
+  "target_period": 2026353,
+  "analysis_cutoff_period": 2026352,
+  "record_type": "post-publication candidate revision freeze; not a method preregistration",
+  "status": "conditional_manual_candidate_nonofficial_v2",
+  "is_original_preregistration": false,
+  "is_frozen_for_target_before_result": null,
+  "created_from_user_instruction": "User: \"预测的没有更改啊\" (2026-12-19) after the v1 353 list was found unchanged vs the 353 target; revise the 353 candidate.",
+  "target_draw_status": "Assumed not yet drawn at revision time (2026-12-19 Asia/Shanghai); this record is not a trusted timestamp.",
+  "supersedes_for_display": "observations/2026353-candidate.json (v1, kept unchanged)",
+  "candidate_path": "observations/2026353-candidate-v2.json",
+  "record_path": "observations/2026353-reforecast-v2.json",
+  "input_sha256": "338691332b2b1ec9923f804e9b77de6679dd650740500a28c14a4e4611f93693",
+  "selection": {
+    "universe_zodiacs": [
+      "馬",
+      "鼠",
+      "虎",
+      "蛇",
+      "鷄",
+      "牛"
+    ],
+    "top_zodiac": "馬",
+    "A_zodiac": "鼠",
+    "B_zodiac": "虎",
+    "C_zodiac": "蛇",
+    "D_zodiac": "鷄",
+    "pair_zodiacs": [
+      "鼠",
+      "虎"
+    ],
+    "triple_zodiacs": [
+      "鼠",
+      "蛇",
+      "鷄"
+    ],
+    "display_zodiacs": [
+      "馬",
+      "鼠",
+      "虎",
+      "蛇",
+      "鷄"
+    ],
+    "reserve_zodiacs": [
+      "牛"
+    ],
+    "display_previous_identity_overlap": [
+      "虎",
+      "蛇",
+      "鼠"
+    ],
+    "display_previous_identity_count": 3,
+    "display_new_identities": [
+      "馬",
+      "鷄"
+    ],
+    "display_new_identity_count": 2,
+    "pool_previous_identity_count": 3,
+    "pool_new_identity_count": 3,
+    "display_codes_sorted": [
+      1,
+      2,
+      5,
+      7,
+      10,
+      13,
+      14,
+      17,
+      19,
+      22,
+      25,
+      26,
+      29,
+      31,
+      34,
+      37,
+      38,
+      41,
+      43,
+      46,
+      49
+    ],
+    "display_code_count": 21,
+    "universe_codes_sorted": [
+      1,
+      2,
+      5,
+      6,
+      7,
+      10,
+      13,
+      14,
+      17,
+      18,
+      19,
+      22,
+      25,
+      26,
+      29,
+      30,
+      31,
+      34,
+      37,
+      38,
+      41,
+      42,
+      43,
+      46,
+      49
+    ],
+    "universe_code_count": 25,
+    "top_overlap_mode": "coverage",
+    "top_separate_from_A_to_D": true,
+    "shared_A_risk": "鼠 is shared by pair and triple; if 鼠 is absent both combination columns are incomplete.",
+    "selection_rule": "Old side: the three 2026352 identities with the strongest repeat support (streak, then 30-draw appearance rate, then 50-draw rate). New side: the five-code sign 馬 is mandatory (single-sign appearance probability 55.4% vs 47.2% for a four-code sign); the other two are the newly absent four-code signs with the shortest absence (gap 1) and highest 30-draw rate. Exploratory, post hoc, not preregistered.",
+    "structure_note": "Display five = 3 previous-draw identities (鼠, 虎, 蛇) + 馬 (five-code) + 鷄; reserve 牛. Pool six = 3 previous + 3 new. The 3-old/2-new display split is the same list-structure convention as the earlier releases; it is not a forecast that exactly three identities repeat.",
+    "change_vs_v1": {
+      "v1_display": [
+        "狗",
+        "牛",
+        "鼠",
+        "羊",
+        "猴"
+      ],
+      "v2_display": [
+        "馬",
+        "鼠",
+        "虎",
+        "蛇",
+        "鷄"
+      ],
+      "v1_pool": [
+        "狗",
+        "牛",
+        "鼠",
+        "鷄",
+        "羊",
+        "猴"
+      ],
+      "v2_pool": [
+        "馬",
+        "鼠",
+        "虎",
+        "蛇",
+        "鷄",
+        "牛"
+      ],
+      "v1_top": "狗",
+      "v2_top": "馬",
+      "v1_pair": [
+        "牛",
+        "鼠"
+      ],
+      "v2_pair": [
+        "鼠",
+        "虎"
+      ],
+      "v1_triple": [
+        "牛",
+        "羊",
+        "猴"
+      ],
+      "v2_triple": [
+        "鼠",
+        "蛇",
+        "鷄"
+      ],
+      "v1_reserve": [
+        "鷄"
+      ],
+      "v2_reserve": [
+        "牛"
+      ],
+      "v1_code_counts": [
+        20,
+        24
+      ],
+      "v2_code_counts": [
+        21,
+        25
+      ],
+      "kept_from_v1": [
+        "鼠"
+      ],
+      "dropped_from_v1_display": [
+        "牛",
+        "狗",
+        "猴",
+        "羊"
+      ],
+      "added_to_v2_display": [
+        "虎",
+        "蛇",
+        "馬",
+        "鷄"
+      ]
+    }
+  }
+}

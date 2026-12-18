@@ -1,0 +1,837 @@
+{
+  "schema_version": "2026353-post-publication-reforecast-v2",
+  "record_type": "append-only post-publication candidate revision",
+  "target_period": 2026353,
+  "analysis_cutoff_period": 2026352,
+  "revision_date_local": "2026-12-19",
+  "revision_timezone": "Asia/Shanghai",
+  "is_original_preregistration": false,
+  "publication_status": "APPROVED_FOR_DEPLOYMENT (user instruction to change the 353 candidate)",
+  "original_candidate_path": "observations/2026353-candidate.json",
+  "original_candidate_sha256": "1c72f194214df89567e3f4cbf4b299a0640e589e915165d1fe8d17f1422e3f74",
+  "original_freeze_record_path": "observations/2026353-freeze-record.json",
+  "original_freeze_record_sha256": "8b70959249b500d1051b7645cd341a8d7ef02a05ecb5b482cc94b68cb4601b1b",
+  "original_preregistration": null,
+  "original_preregistration_note": "No original 2026353 method preregistration exists; the v1 list was itself exploratory and post hoc.",
+  "supersedes_for_display": "observations/2026353-candidate.json (v1, kept unchanged)",
+  "input_path": "observations/2026353-all7-draws.csv",
+  "input_sha256": "338691332b2b1ec9923f804e9b77de6679dd650740500a28c14a4e4611f93693",
+  "selection_change": {
+    "changed": true,
+    "basis": "User found the published 353 candidate unchanged; v2 re-derives the list from the stated rule on the same 1083-row cutoff and fixes the two structural defects of v1: no five-code sign in the pool, and a streak-led old side that did not match the dataset.",
+    "roles_before": {
+      "Top": "狗",
+      "A": "牛",
+      "B": "鼠",
+      "C": "羊",
+      "D": "猴"
+    },
+    "roles_after": {
+      "Top": "馬",
+      "A": "鼠",
+      "B": "虎",
+      "C": "蛇",
+      "D": "鷄"
+    },
+    "code_counts_before": [
+      20,
+      24
+    ],
+    "code_counts_after": [
+      21,
+      25
+    ]
+  },
+  "candidate": {
+    "universe_zodiacs": [
+      "馬",
+      "鼠",
+      "虎",
+      "蛇",
+      "鷄",
+      "牛"
+    ],
+    "top_zodiac": "馬",
+    "A_zodiac": "鼠",
+    "B_zodiac": "虎",
+    "C_zodiac": "蛇",
+    "D_zodiac": "鷄",
+    "pair_zodiacs": [
+      "鼠",
+      "虎"
+    ],
+    "triple_zodiacs": [
+      "鼠",
+      "蛇",
+      "鷄"
+    ],
+    "display_zodiacs": [
+      "馬",
+      "鼠",
+      "虎",
+      "蛇",
+      "鷄"
+    ],
+    "reserve_zodiacs": [
+      "牛"
+    ],
+    "display_previous_identity_overlap": [
+      "虎",
+      "蛇",
+      "鼠"
+    ],
+    "display_previous_identity_count": 3,
+    "display_new_identities": [
+      "馬",
+      "鷄"
+    ],
+    "display_new_identity_count": 2,
+    "pool_previous_identity_count": 3,
+    "pool_new_identity_count": 3,
+    "display_codes_sorted": [
+      1,
+      2,
+      5,
+      7,
+      10,
+      13,
+      14,
+      17,
+      19,
+      22,
+      25,
+      26,
+      29,
+      31,
+      34,
+      37,
+      38,
+      41,
+      43,
+      46,
+      49
+    ],
+    "display_code_count": 21,
+    "universe_codes_sorted": [
+      1,
+      2,
+      5,
+      6,
+      7,
+      10,
+      13,
+      14,
+      17,
+      18,
+      19,
+      22,
+      25,
+      26,
+      29,
+      30,
+      31,
+      34,
+      37,
+      38,
+      41,
+      42,
+      43,
+      46,
+      49
+    ],
+    "universe_code_count": 25,
+    "top_overlap_mode": "coverage",
+    "top_separate_from_A_to_D": true,
+    "shared_A_risk": "鼠 is shared by pair and triple; if 鼠 is absent both combination columns are incomplete.",
+    "selection_rule": "Old side: the three 2026352 identities with the strongest repeat support (streak, then 30-draw appearance rate, then 50-draw rate). New side: the five-code sign 馬 is mandatory (single-sign appearance probability 55.4% vs 47.2% for a four-code sign); the other two are the newly absent four-code signs with the shortest absence (gap 1) and highest 30-draw rate. Exploratory, post hoc, not preregistered.",
+    "structure_note": "Display five = 3 previous-draw identities (鼠, 虎, 蛇) + 馬 (five-code) + 鷄; reserve 牛. Pool six = 3 previous + 3 new. The 3-old/2-new display split is the same list-structure convention as the earlier releases; it is not a forecast that exactly three identities repeat.",
+    "change_vs_v1": {
+      "v1_display": [
+        "狗",
+        "牛",
+        "鼠",
+        "羊",
+        "猴"
+      ],
+      "v2_display": [
+        "馬",
+        "鼠",
+        "虎",
+        "蛇",
+        "鷄"
+      ],
+      "v1_pool": [
+        "狗",
+        "牛",
+        "鼠",
+        "鷄",
+        "羊",
+        "猴"
+      ],
+      "v2_pool": [
+        "馬",
+        "鼠",
+        "虎",
+        "蛇",
+        "鷄",
+        "牛"
+      ],
+      "v1_top": "狗",
+      "v2_top": "馬",
+      "v1_pair": [
+        "牛",
+        "鼠"
+      ],
+      "v2_pair": [
+        "鼠",
+        "虎"
+      ],
+      "v1_triple": [
+        "牛",
+        "羊",
+        "猴"
+      ],
+      "v2_triple": [
+        "鼠",
+        "蛇",
+        "鷄"
+      ],
+      "v1_reserve": [
+        "鷄"
+      ],
+      "v2_reserve": [
+        "牛"
+      ],
+      "v1_code_counts": [
+        20,
+        24
+      ],
+      "v2_code_counts": [
+        21,
+        25
+      ],
+      "kept_from_v1": [
+        "鼠"
+      ],
+      "dropped_from_v1_display": [
+        "牛",
+        "狗",
+        "猴",
+        "羊"
+      ],
+      "added_to_v2_display": [
+        "虎",
+        "蛇",
+        "馬",
+        "鷄"
+      ]
+    }
+  },
+  "statistics": {
+    "dataset": {
+      "path": "observations/2026353-all7-draws.csv",
+      "sha256": "338691332b2b1ec9923f804e9b77de6679dd650740500a28c14a4e4611f93693",
+      "rows": 1083,
+      "first_period": 2024001,
+      "last_period": 2026352,
+      "transitions": 1082,
+      "note": "Derived CSV of the published 353 release (1082 rows through 2026351 plus the user-transcribed 2026352 row); unchanged by this revision."
+    },
+    "distinct_identities_per_draw_K": {
+      "distribution": {
+        "3": 1,
+        "4": 68,
+        "5": 385,
+        "6": 491,
+        "7": 138
+      },
+      "mean": 5.643582640812558
+    },
+    "overlap_between_consecutive_draws": {
+      "distribution": {
+        "0": 14,
+        "1": 101,
+        "2": 307,
+        "3": 429,
+        "4": 191,
+        "5": 36,
+        "6": 4
+      },
+      "mean": 2.744916820702403,
+      "exactly_three": 429,
+      "exactly_three_rate": 0.39648798521256934
+    },
+    "old_new_joint_top": [
+      {
+        "old": 3,
+        "new": 3,
+        "count": 224
+      },
+      {
+        "old": 2,
+        "new": 3,
+        "count": 142
+      },
+      {
+        "old": 3,
+        "new": 2,
+        "count": 141
+      },
+      {
+        "old": 2,
+        "new": 4,
+        "count": 112
+      },
+      {
+        "old": 4,
+        "new": 2,
+        "count": 107
+      },
+      {
+        "old": 1,
+        "new": 4,
+        "count": 54
+      },
+      {
+        "old": 3,
+        "new": 4,
+        "count": 45
+      },
+      {
+        "old": 4,
+        "new": 3,
+        "count": 44
+      },
+      {
+        "old": 4,
+        "new": 1,
+        "count": 38
+      },
+      {
+        "old": 2,
+        "new": 2,
+        "count": 28
+      }
+    ],
+    "old_new_joint_rates": {
+      "P_old_equals_3": 0.39648798521256934,
+      "P_old_3_and_new_3": 0.20702402957486138,
+      "P_old_ge3_and_new_ge3": 0.28927911275415896
+    },
+    "after_previous_K7": {
+      "n": 137,
+      "overlap_mean": 3.372262773722628,
+      "overlap_distribution": {
+        "1": 7,
+        "2": 14,
+        "3": 57,
+        "4": 42,
+        "5": 14,
+        "6": 3
+      },
+      "P_overlap_equals_3": 0.41605839416058393,
+      "P_overlap_ge3": 0.8467153284671532,
+      "P_old_ge3_and_new_ge3": 0.3284671532846715,
+      "joint_top": [
+        {
+          "old": 3,
+          "new": 3,
+          "count": 29
+        },
+        {
+          "old": 4,
+          "new": 2,
+          "count": 22
+        },
+        {
+          "old": 3,
+          "new": 2,
+          "count": 17
+        },
+        {
+          "old": 4,
+          "new": 1,
+          "count": 10
+        },
+        {
+          "old": 4,
+          "new": 3,
+          "count": 10
+        },
+        {
+          "old": 2,
+          "new": 3,
+          "count": 10
+        }
+      ]
+    },
+    "identity_class_rates": {
+      "present_4": {
+        "hits": 2650,
+        "trials": 5514,
+        "rate": 0.480594849474066
+      },
+      "absent_4": {
+        "hits": 2864,
+        "trials": 6388,
+        "rate": 0.4483406386975579
+      },
+      "absent_5": {
+        "hits": 272,
+        "trials": 491,
+        "rate": 0.5539714867617108
+      },
+      "present_5": {
+        "hits": 320,
+        "trials": 591,
+        "rate": 0.5414551607445008
+      }
+    },
+    "uniform_identity_probability": {
+      "four_codes": 0.47171930751949254,
+      "five_codes": 0.5538963041275715
+    },
+    "present_vs_absent_four_code": {
+      "diff": 0.032254210776508085,
+      "z": 3.5188146599002645
+    },
+    "present_vs_absent_five_code": {
+      "diff": -0.012516326017209978,
+      "z": -0.4117807974799818
+    },
+    "repeat_rate_by_streak_four_code_present": {
+      "all": {
+        "1": {
+          "hits": 1354,
+          "trials": 2859,
+          "rate": 0.47359216509268975
+        },
+        "2": {
+          "hits": 668,
+          "trials": 1357,
+          "rate": 0.4922623434045689
+        },
+        "3": {
+          "hits": 317,
+          "trials": 667,
+          "rate": 0.4752623688155922
+        },
+        "4": {
+          "hits": 308,
+          "trials": 625,
+          "rate": 0.4928
+        }
+      },
+      "first_half": {
+        "1": {
+          "hits": 676,
+          "trials": 1428,
+          "rate": 0.4733893557422969
+        },
+        "2": {
+          "hits": 337,
+          "trials": 678,
+          "rate": 0.4970501474926254
+        },
+        "3": {
+          "hits": 152,
+          "trials": 336,
+          "rate": 0.4523809523809524
+        },
+        "4": {
+          "hits": 148,
+          "trials": 301,
+          "rate": 0.49169435215946844
+        }
+      },
+      "second_half": {
+        "1": {
+          "hits": 678,
+          "trials": 1431,
+          "rate": 0.47379454926624737
+        },
+        "2": {
+          "hits": 331,
+          "trials": 679,
+          "rate": 0.48748159057437407
+        },
+        "3": {
+          "hits": 165,
+          "trials": 331,
+          "rate": 0.4984894259818731
+        },
+        "4": {
+          "hits": 160,
+          "trials": 324,
+          "rate": 0.49382716049382713
+        }
+      },
+      "last_600_transitions": {
+        "1": {
+          "hits": 749,
+          "trials": 1589,
+          "rate": 0.4713656387665198
+        },
+        "2": {
+          "hits": 371,
+          "trials": 750,
+          "rate": 0.49466666666666664
+        },
+        "3": {
+          "hits": 181,
+          "trials": 371,
+          "rate": 0.48787061994609165
+        },
+        "4": {
+          "hits": 170,
+          "trials": 351,
+          "rate": 0.4843304843304843
+        }
+      }
+    },
+    "streak_ge3_vs_streak_1": {
+      "all": {
+        "streak_ge3": [
+          625,
+          1292,
+          0.48374613003095973
+        ],
+        "streak_1": [
+          1354,
+          2859,
+          0.47359216509268975
+        ],
+        "diff": 0.010153964938269977,
+        "z": 0.6064535646012269
+      },
+      "first_half": {
+        "streak_ge3": [
+          300,
+          637,
+          0.47095761381475665
+        ],
+        "streak_1": [
+          676,
+          1428,
+          0.4733893557422969
+        ],
+        "diff": -0.002431741927540254,
+        "z": -0.10222861618770597
+      },
+      "second_half": {
+        "streak_ge3": [
+          325,
+          655,
+          0.4961832061068702
+        ],
+        "streak_1": [
+          678,
+          1431,
+          0.47379454926624737
+        ],
+        "diff": 0.022388656840622856,
+        "z": 0.9498629845969646
+      },
+      "last_600": {
+        "streak_ge3": [
+          351,
+          722,
+          0.48614958448753465
+        ],
+        "streak_1": [
+          749,
+          1589,
+          0.4713656387665198
+        ],
+        "diff": 0.014783945721014824,
+        "z": 0.6595571995628952
+      }
+    },
+    "absent_appear_rate_by_gap_four_code": {
+      "all": {
+        "1": {
+          "hits": 1312,
+          "trials": 2862,
+          "rate": 0.4584206848357792
+        },
+        "2-3": {
+          "hits": 1079,
+          "trials": 2403,
+          "rate": 0.4490220557636288
+        },
+        "4-7": {
+          "hits": 421,
+          "trials": 973,
+          "rate": 0.43268242548818087
+        },
+        "8+": {
+          "hits": 50,
+          "trials": 145,
+          "rate": 0.3448275862068966
+        }
+      },
+      "last_600_transitions": {
+        "1": {
+          "hits": 731,
+          "trials": 1591,
+          "rate": 0.4594594594594595
+        },
+        "2-3": {
+          "hits": 593,
+          "trials": 1341,
+          "rate": 0.44220730797912006
+        },
+        "4-7": {
+          "hits": 242,
+          "trials": 536,
+          "rate": 0.45149253731343286
+        },
+        "8+": {
+          "hits": 26,
+          "trials": 71,
+          "rate": 0.36619718309859156
+        }
+      }
+    },
+    "number_level_repeat": {
+      "transitions": 1082,
+      "mean_previous_numbers_reappearing": 1.0471349353049908,
+      "uniform_expectation": 1.0,
+      "standard_error": 0.0260315179345515
+    },
+    "five_code_sign_by_year": {
+      "2024": {
+        "five_code_sign": "龍",
+        "appear_rate": 0.5327868852459017,
+        "draws": 366
+      },
+      "2025": {
+        "five_code_sign": "蛇",
+        "appear_rate": 0.536986301369863,
+        "draws": 365
+      },
+      "2026": {
+        "five_code_sign": "馬",
+        "appear_rate": 0.5681818181818182,
+        "draws": 352
+      }
+    },
+    "state_after_2026352": {
+      "鼠": {
+        "in_2026352": true,
+        "code_count_2026": 4,
+        "streak": 5,
+        "gap": 0,
+        "rate30": 0.5333333333333333,
+        "rate50": 0.48,
+        "rate100": 0.48
+      },
+      "牛": {
+        "in_2026352": false,
+        "code_count_2026": 4,
+        "streak": 0,
+        "gap": 1,
+        "rate30": 0.5333333333333333,
+        "rate50": 0.48,
+        "rate100": 0.44
+      },
+      "虎": {
+        "in_2026352": true,
+        "code_count_2026": 4,
+        "streak": 3,
+        "gap": 0,
+        "rate30": 0.5,
+        "rate50": 0.42,
+        "rate100": 0.51
+      },
+      "兔": {
+        "in_2026352": true,
+        "code_count_2026": 4,
+        "streak": 1,
+        "gap": 0,
+        "rate30": 0.43333333333333335,
+        "rate50": 0.44,
+        "rate100": 0.48
+      },
+      "龍": {
+        "in_2026352": false,
+        "code_count_2026": 4,
+        "streak": 0,
+        "gap": 2,
+        "rate30": 0.4666666666666667,
+        "rate50": 0.48,
+        "rate100": 0.45
+      },
+      "蛇": {
+        "in_2026352": true,
+        "code_count_2026": 4,
+        "streak": 1,
+        "gap": 0,
+        "rate30": 0.5,
+        "rate50": 0.56,
+        "rate100": 0.56
+      },
+      "馬": {
+        "in_2026352": false,
+        "code_count_2026": 5,
+        "streak": 0,
+        "gap": 1,
+        "rate30": 0.6,
+        "rate50": 0.68,
+        "rate100": 0.59
+      },
+      "羊": {
+        "in_2026352": true,
+        "code_count_2026": 4,
+        "streak": 1,
+        "gap": 0,
+        "rate30": 0.5,
+        "rate50": 0.42,
+        "rate100": 0.45
+      },
+      "猴": {
+        "in_2026352": true,
+        "code_count_2026": 4,
+        "streak": 1,
+        "gap": 0,
+        "rate30": 0.4666666666666667,
+        "rate50": 0.36,
+        "rate100": 0.44
+      },
+      "鷄": {
+        "in_2026352": false,
+        "code_count_2026": 4,
+        "streak": 0,
+        "gap": 1,
+        "rate30": 0.5666666666666667,
+        "rate50": 0.58,
+        "rate100": 0.57
+      },
+      "狗": {
+        "in_2026352": false,
+        "code_count_2026": 4,
+        "streak": 0,
+        "gap": 3,
+        "rate30": 0.6,
+        "rate50": 0.56,
+        "rate100": 0.5
+      },
+      "豬": {
+        "in_2026352": true,
+        "code_count_2026": 4,
+        "streak": 1,
+        "gap": 0,
+        "rate30": 0.3333333333333333,
+        "rate50": 0.44,
+        "rate100": 0.49
+      }
+    }
+  },
+  "exact_uniform_structural_baseline": {
+    "v1": {
+      "model": "uniform seven-number subset of 49; exact combinatorial structure only",
+      "denominator": 85900584,
+      "complete_columns_distribution": {
+        "0": {
+          "ways": 31817520,
+          "probability": 0.37039934443286204
+        },
+        "1": {
+          "ways": 43776432,
+          "probability": 0.5096173967804456
+        },
+        "2": {
+          "ways": 9640008,
+          "probability": 0.11222284588891736
+        },
+        "3": {
+          "ways": 666624,
+          "probability": 0.007760412897774944
+        }
+      },
+      "individual_column_completion": {
+        "top": {
+          "ways": 40520964,
+          "probability": 0.47171930751949254
+        },
+        "pair": {
+          "ways": 17623284,
+          "probability": 0.2051590708626614
+        },
+        "triple": {
+          "ways": 6912072,
+          "probability": 0.08046594886945123
+        }
+      },
+      "expected_complete_columns": 0.7573443272516052
+    },
+    "v2": {
+      "model": "uniform seven-number subset of 49; exact combinatorial structure only",
+      "denominator": 85900584,
+      "complete_columns_distribution": {
+        "0": {
+          "ways": 26425392,
+          "probability": 0.3076276175258599
+        },
+        "1": {
+          "ways": 47645892,
+          "probability": 0.5546631906483895
+        },
+        "2": {
+          "ways": 11018420,
+          "probability": 0.12826944226595713
+        },
+        "3": {
+          "ways": 810880,
+          "probability": 0.009439749559793447
+        }
+      },
+      "individual_column_completion": {
+        "top": {
+          "ways": 47580016,
+          "probability": 0.5538963041275715
+        },
+        "pair": {
+          "ways": 17623284,
+          "probability": 0.2051590708626614
+        },
+        "triple": {
+          "ways": 6912072,
+          "probability": 0.08046594886945123
+        }
+      },
+      "expected_complete_columns": 0.8395213238596841
+    },
+    "delta_expected_complete_columns": 0.08217699660807898,
+    "interpretation": "Under a uniform 7-of-49 draw the v2 layout completes more columns only because Top is a five-code sign (馬); the pair/triple pattern is unchanged."
+  },
+  "expected_identities_hit": {
+    "empirical": {
+      "old_four_code_x3": 1.441784548422198,
+      "five_code_absent_x1": 0.5539714867617108,
+      "new_four_code_x2": 0.8966812773951158,
+      "display_total_empirical": 2.4440966738814667,
+      "pool_total_empirical": 2.8924373125790246
+    },
+    "uniform": {
+      "display_total_uniform": 2.4407735342055417,
+      "pool_total_uniform": 2.912492841725034,
+      "random_six_uniform": 2.830315845116955
+    },
+    "note": "Expected distinct identities hit; the empirical column uses this dataset's class rates, the uniform column assumes 7 of 49 drawn uniformly. The two differ by ~0.02, i.e. no exploitable edge."
+  },
+  "rule_backtest_in_sample": {
+    "transitions": 1082,
+    "mean_identities_hit": 2.922365988909427,
+    "note": "In-sample replay of the stated rule over the 1082 transitions of the derived CSV; it is not out-of-sample evidence."
+  },
+  "limitations": [
+    "Exploratory post-publication revision, not a probability claim, not a guarantee, and not a preregistered model.",
+    "The revision rule was fixed after seeing the 2026352 result; it therefore has no out-of-sample standing.",
+    "The present-vs-absent gap (+3.2pp, z=3.5) is a property of this API-derived dataset; if the dataset mislabels any draw it is void.",
+    "Streak and recent-rate differences inside the old side are not statistically significant in this dataset (z<=0.7).",
+    "Exactly three previous-draw identities inside the displayed five is a list-structure convention.",
+    "Third-party agreement on the 2026352 result is not official or regulatory certification.",
+    "A single period result cannot validate or refute the selection rule."
+  ]
+}
