@@ -1,0 +1,128 @@
+{
+  "schema_version": "2026352-postdraw-settlement-v1",
+  "target_period": 2026352,
+  "record_type": "append-only screenshot-transcribed-settlement",
+  "source_record_path": "observations/2026353-source-352.json",
+  "numbers_ordered": [
+    31,
+    2,
+    23,
+    12,
+    44,
+    17,
+    16
+  ],
+  "zodiacs_ordered": [
+    "鼠",
+    "蛇",
+    "猴",
+    "羊",
+    "豬",
+    "虎",
+    "兔"
+  ],
+  "draw_datetime": "2026-12-18 21:32:32",
+  "distinct_identities": [
+    "兔",
+    "猴",
+    "羊",
+    "虎",
+    "蛇",
+    "豬",
+    "鼠"
+  ],
+  "distinct_identity_count": 7,
+  "previous_351_distinct_identities": [
+    "牛",
+    "虎",
+    "馬",
+    "鷄",
+    "鼠"
+  ],
+  "actual_repeated_identities_from351": [
+    "虎",
+    "鼠"
+  ],
+  "actual_repeated_identity_count_from351": 2,
+  "candidate_version_scored": "observations/2026352-candidate.json",
+  "v352_settlement": {
+    "top_zodiac": "狗",
+    "top_hit": false,
+    "top_ball_hits": 0,
+    "pair_zodiacs": [
+      "牛",
+      "鼠"
+    ],
+    "pair_identity_hits": [
+      "鼠"
+    ],
+    "pair_identity_hit_count": 1,
+    "pair_ball_hits": 1,
+    "triple_zodiacs": [
+      "牛",
+      "龍",
+      "馬"
+    ],
+    "triple_identity_hits": [],
+    "triple_identity_hit_count": 0,
+    "triple_ball_hits": 0,
+    "display_zodiacs": [
+      "狗",
+      "牛",
+      "鼠",
+      "龍",
+      "馬"
+    ],
+    "display_identity_hits": [
+      "鼠"
+    ],
+    "display_identity_hit_count": 1,
+    "display_previous_identities_in_list": [
+      "牛",
+      "馬",
+      "鼠"
+    ],
+    "display_previous_identity_count_in_list": 3,
+    "actual_repeated_identities_from351": [
+      "虎",
+      "鼠"
+    ],
+    "actual_repeated_identity_count_from351": 2,
+    "display_number_hits": [
+      31
+    ],
+    "display_number_hit_count": 1,
+    "pool_zodiacs": [
+      "狗",
+      "牛",
+      "鼠",
+      "鷄",
+      "龍",
+      "馬"
+    ],
+    "pool_identity_hits": [
+      "鼠"
+    ],
+    "pool_identity_hit_count": 1,
+    "pool_number_hits": [
+      31
+    ],
+    "pool_number_hit_count": 1,
+    "reserve_zodiac": "鷄",
+    "reserve_identity_hit": false,
+    "reserve_number_hits": []
+  },
+  "number_hit_expectations_if_uniform_7_of_49": {
+    "display21_expected_ball_hits": 3.0,
+    "pool25_expected_ball_hits": 3.5714285714285716,
+    "display21_observed_352": 1,
+    "pool25_observed_352": 1
+  },
+  "interpretation": "Miss on almost every column: top 狗 absent, display 1/5 identities and 1/21 codes, pair 1/2, triple 0/3, pool 1/6 identities and 1/25 codes, reserve absent. 351->352 repeated only 虎 and 鼠, i.e. 2 identities, so the demanded 3-old display structure was impossible to satisfy in this period. Single-draw misses do not refute a rule any more than single hits validate it.",
+  "source_caveat": "User-supplied screenshot with visible issue and datetime; two third-party pages agreed on the ordered numbers; no official certification.",
+  "version_boundary": {
+    "candidate_version_scored": "observations/2026352-candidate.json",
+    "original_preregistration_for_352": "none created; the 352 list was itself an exploratory, post hoc candidate",
+    "note": "All tabulated columns belong only to the 2026352 candidate as published. No 352 file, preregistration, frozen record or SHA list is rewritten by this settlement."
+  }
+}

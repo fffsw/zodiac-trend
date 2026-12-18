@@ -1,0 +1,234 @@
+{
+  "schema_version": "2026353-candidate-exploratory-v1",
+  "record_type": "conditional_manual_candidate_nonofficial",
+  "target_period": 2026353,
+  "analysis_cutoff_period": 2026352,
+  "status": "conditional_manual_candidate_nonofficial",
+  "is_original_preregistration": false,
+  "input_commitment": {
+    "base_path": "observations/2026352-all7-draws.csv",
+    "base_sha256": "8cf9d85e7e997adc7efd54c89363ce49556cec9fcdba782957f4e994f48495fc",
+    "base_rows": 1082,
+    "derived_path": "observations/2026353-all7-draws.csv",
+    "derived_sha256": "338691332b2b1ec9923f804e9b77de6679dd650740500a28c14a4e4611f93693",
+    "derived_rows": 1083,
+    "latest_period": 2026352,
+    "source_record_path": "observations/2026353-source-352.json",
+    "source_screenshot_sha256": "c28b429f69627c15822ad0b926e6c6ca73ad78b42ae9c8a467704e0e693e9f8c",
+    "prior_candidate_path": "observations/2026352-candidate.json",
+    "prior_candidate_sha256": "dec98b2ddb69dcb1930475442957fe25db4e799d63fdb4caa209a44feb18e0db"
+  },
+  "source_status": {
+    "latest_draw": "user-provided screenshot with visible issue and draw datetime (2026-12-18 21:32:32); two third-party result pages agreed on the ordered numbers",
+    "forecast_scope": "Conditional next-issue proposal; no official/regulatory certification of any draw result",
+    "target_draw_status_at_publication": "assumed not yet drawn; third-party pages listed the next issue as 2026353"
+  },
+  "selection": {
+    "universe_zodiacs": [
+      "狗",
+      "牛",
+      "鼠",
+      "鷄",
+      "羊",
+      "猴"
+    ],
+    "top_zodiac": "狗",
+    "A_zodiac": "牛",
+    "B_zodiac": "鼠",
+    "C_zodiac": "羊",
+    "D_zodiac": "猴",
+    "pair_zodiacs": [
+      "牛",
+      "鼠"
+    ],
+    "triple_zodiacs": [
+      "牛",
+      "羊",
+      "猴"
+    ],
+    "display_zodiacs": [
+      "狗",
+      "牛",
+      "鼠",
+      "羊",
+      "猴"
+    ],
+    "reserve_zodiacs": [
+      "鷄"
+    ],
+    "display_zodiac_ranks": {
+      "狗": 1,
+      "牛": 2,
+      "鼠": 3,
+      "羊": 5,
+      "猴": 7
+    },
+    "pool_zodiac_ranks": {
+      "狗": 1,
+      "牛": 2,
+      "鼠": 3,
+      "鷄": 4,
+      "羊": 5,
+      "猴": 7
+    },
+    "raw_top6_before_constraint": [
+      "狗",
+      "牛",
+      "鼠",
+      "鷄",
+      "羊",
+      "龍"
+    ],
+    "display_previous_identity_overlap": [
+      "猴",
+      "羊",
+      "鼠"
+    ],
+    "display_previous_identity_count": 3,
+    "display_new_identities": [
+      "牛",
+      "狗"
+    ],
+    "display_new_identity_count": 2,
+    "display_codes_sorted": [
+      6,
+      7,
+      9,
+      11,
+      12,
+      18,
+      19,
+      21,
+      23,
+      24,
+      30,
+      31,
+      33,
+      35,
+      36,
+      42,
+      43,
+      45,
+      47,
+      48
+    ],
+    "display_code_count": 20,
+    "universe_codes_sorted": [
+      6,
+      7,
+      9,
+      10,
+      11,
+      12,
+      18,
+      19,
+      21,
+      22,
+      23,
+      24,
+      30,
+      31,
+      33,
+      34,
+      35,
+      36,
+      42,
+      43,
+      45,
+      46,
+      47,
+      48
+    ],
+    "universe_code_count": 24,
+    "top_overlap_mode": "coverage",
+    "top_separate_from_A_to_D": true,
+    "shared_A_risk": "牛 is shared by pair and triple; if 牛 is absent both combination columns are incomplete.",
+    "selection_rule": "Average ranks over six W35/W40/W45 deltas, with ball-count and appearance-period changes scaled to four-code equivalents; exploratory, post hoc and not preregistered.",
+    "constraint_note": "Displayed five = the three best-ranked 352 identities (鼠, 羊, 猴) + the two best-ranked identities that were not in 352 (狗, 牛). Pool adds reserve 鷄. NOTE the shortfall: the third \"old\" pick 猴 ranks 7th overall, while 鷄 (4th) and 龍 (6th) rank higher; the 3-old/2-new split is a list-structure convention carried over from the 352 release, so it was kept, but it costs ranking quality this period and is not a forecast that exactly three identities will repeat. All 12 signs were re-ranked; no sign was forced in or out to hit a code count, so 20/24 codes result instead of 21/25.",
+    "slot_note": "狗 is the top single pick and is separate from A-D. Pool (6) = 狗 + A-D + reserve 鷄, i.e. the displayed five (狗 A-D) plus the reserve. This \"coverage\" arrangement matches the 352 candidate structure: top outside A-D, reserve outside the displayed five.",
+    "old_slot_note": "The three \"old\" slots go to the best-ranked 352 identities: 鼠 (rank 3), 羊 (5), 猴 (7). 猴 is the weak link: 鷄 (4) and 龍 (6) rank higher overall but were not in 352, so under the 3-old/2-new list convention they are passed over for display."
+  },
+  "universe_number_map_2026": {
+    "鼠": [
+      7,
+      19,
+      31,
+      43
+    ],
+    "牛": [
+      6,
+      18,
+      30,
+      42
+    ],
+    "虎": [
+      5,
+      17,
+      29,
+      41
+    ],
+    "兔": [
+      4,
+      16,
+      28,
+      40
+    ],
+    "龍": [
+      3,
+      15,
+      27,
+      39
+    ],
+    "蛇": [
+      2,
+      14,
+      26,
+      38
+    ],
+    "馬": [
+      1,
+      13,
+      25,
+      37,
+      49
+    ],
+    "羊": [
+      12,
+      24,
+      36,
+      48
+    ],
+    "猴": [
+      11,
+      23,
+      35,
+      47
+    ],
+    "鷄": [
+      10,
+      22,
+      34,
+      46
+    ],
+    "狗": [
+      9,
+      21,
+      33,
+      45
+    ],
+    "豬": [
+      8,
+      20,
+      32,
+      44
+    ]
+  },
+  "limitations": [
+    "Combinations are an exploratory list, not a probability claim and not a guarantee.",
+    "The composite rank was fixed after reviewing historical data; it is not a preregistered or validated model.",
+    "Recent frequency differences are descriptive; historical hot/cold counts do not change future draw probabilities.",
+    "Exactly three previous-draw identities inside the displayed five is a list-structure requirement, not a forecast of the real repeat count.",
+    "Third-party agreement on the 2026352 result is not official or regulatory certification, and endpoints may share an upstream.",
+    "A single period result (hit or miss) cannot validate or refute the selection rule."
+  ]
+}

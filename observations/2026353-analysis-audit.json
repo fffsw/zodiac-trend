@@ -1,0 +1,977 @@
+{
+  "target_period": 2026353,
+  "conditioning_note": "Conditional forecast using the user-supplied 2026352 screenshot as the latest outcome; two third-party result pages agreed on the ordered numbers, which is not an official certification.",
+  "input": {
+    "base_csv_path": "observations/2026352-all7-draws.csv",
+    "base_csv_sha256": "8cf9d85e7e997adc7efd54c89363ce49556cec9fcdba782957f4e994f48495fc",
+    "base_csv_rows": 1082,
+    "base_csv_latest_period": "2026351",
+    "derived_csv_path": "observations/2026353-all7-draws.csv",
+    "derived_csv_sha256": "338691332b2b1ec9923f804e9b77de6679dd650740500a28c14a4e4611f93693",
+    "derived_csv_rows": 1083,
+    "source_record_path": "observations/2026353-source-352.json",
+    "source_screenshot_sha256": "c28b429f69627c15822ad0b926e6c6ca73ad78b42ae9c8a467704e0e693e9f8c",
+    "screenshot_row": {
+      "period": "2026352",
+      "date": "2026-12-18",
+      "source": "user_provided_screenshot_issue_and_datetime_visible",
+      "ball_1": "31",
+      "ball_2": "2",
+      "ball_3": "23",
+      "ball_4": "12",
+      "ball_5": "44",
+      "ball_6": "17",
+      "ball_7": "16",
+      "zodiac_1": "鼠",
+      "zodiac_2": "蛇",
+      "zodiac_3": "猴",
+      "zodiac_4": "羊",
+      "zodiac_5": "豬",
+      "zodiac_6": "虎",
+      "zodiac_7": "兔",
+      "distinct_zodiacs": "7",
+      "repeat_extra_balls": "0"
+    },
+    "integrity": {
+      "invalid_rows": [],
+      "duplicate_number_rows": [],
+      "distinct_mismatch_rows": []
+    }
+  },
+  "retrospective_2026352": {
+    "actual_numbers_ordered": [
+      31,
+      2,
+      23,
+      12,
+      44,
+      17,
+      16
+    ],
+    "actual_zodiacs_ordered": [
+      "鼠",
+      "蛇",
+      "猴",
+      "羊",
+      "豬",
+      "虎",
+      "兔"
+    ],
+    "top_zodiac": "狗",
+    "top_hit": false,
+    "top_ball_hits": 0,
+    "pair_zodiacs": [
+      "牛",
+      "鼠"
+    ],
+    "pair_identity_hits": [
+      "鼠"
+    ],
+    "pair_identity_hit_count": 1,
+    "pair_ball_hits": 1,
+    "triple_zodiacs": [
+      "牛",
+      "龍",
+      "馬"
+    ],
+    "triple_identity_hits": [],
+    "triple_identity_hit_count": 0,
+    "triple_ball_hits": 0,
+    "display_zodiacs": [
+      "狗",
+      "牛",
+      "鼠",
+      "龍",
+      "馬"
+    ],
+    "display_identity_hits": [
+      "鼠"
+    ],
+    "display_identity_hit_count": 1,
+    "display_previous_identities_in_list": [
+      "牛",
+      "馬",
+      "鼠"
+    ],
+    "display_previous_identity_count_in_list": 3,
+    "actual_repeated_identities_from351": [
+      "虎",
+      "鼠"
+    ],
+    "actual_repeated_identity_count_from351": 2,
+    "display_number_hits": [
+      31
+    ],
+    "display_number_hit_count": 1,
+    "pool_zodiacs": [
+      "狗",
+      "牛",
+      "鼠",
+      "鷄",
+      "龍",
+      "馬"
+    ],
+    "pool_identity_hits": [
+      "鼠"
+    ],
+    "pool_identity_hit_count": 1,
+    "pool_number_hits": [
+      31
+    ],
+    "pool_number_hit_count": 1,
+    "reserve_zodiac": "鷄",
+    "reserve_identity_hit": false,
+    "reserve_number_hits": []
+  },
+  "repeat_analysis_through_352": {
+    "empirical": {
+      "transitions": 1082,
+      "exactly_three": 429,
+      "exactly_three_rate": 0.39648798521256934,
+      "mean": 2.744916820702403,
+      "distribution": {
+        "0": 14,
+        "1": 101,
+        "2": 307,
+        "3": 429,
+        "4": 191,
+        "5": 36,
+        "6": 4
+      },
+      "latest_100_exactly_three": 36,
+      "latest_100_mean": 2.99,
+      "last_transition_overlap_352_from_351": 2
+    },
+    "exact_uniform_baseline_for_353": {
+      "previous_distinct_identities": [
+        "兔",
+        "猴",
+        "羊",
+        "虎",
+        "蛇",
+        "豬",
+        "鼠"
+      ],
+      "previous_identity_count": 7,
+      "denominator": 85900584,
+      "distribution": {
+        "0": {
+          "ways": 116280,
+          "probability": 0.0013536578517324167
+        },
+        "1": {
+          "ways": 2550940,
+          "probability": 0.029696422087188604
+        },
+        "2": {
+          "ways": 15028860,
+          "probability": 0.17495643568616484
+        },
+        "3": {
+          "ways": 32043480,
+          "probability": 0.3730298271313266
+        },
+        "4": {
+          "ways": 26790400,
+          "probability": 0.3118768086605791
+        },
+        "5": {
+          "ways": 8494080,
+          "probability": 0.09888268047164848
+        },
+        "6": {
+          "ways": 860160,
+          "probability": 0.01001343599712896
+        },
+        "7": {
+          "ways": 16384,
+          "probability": 0.0001907321142310278
+        }
+      },
+      "expected_overlap": 3.3020351526364475,
+      "exactly_three_probability": 0.3730298271313266,
+      "most_likely_overlap": 3
+    }
+  },
+  "latest_12_zodiac_primary_ranking": [
+    {
+      "rank": 1,
+      "zodiac": "狗",
+      "average_primary_rank": 1.667,
+      "previous_draw_identity": false,
+      "W35": {
+        "delta_balls_4eq": 7.0,
+        "delta_appearance_4eq": 5.0
+      },
+      "W40": {
+        "delta_balls_4eq": 16.0,
+        "delta_appearance_4eq": 10.0
+      },
+      "W45": {
+        "delta_balls_4eq": 11.0,
+        "delta_appearance_4eq": 5.0
+      },
+      "context": {
+        "10": [
+          -3.0,
+          -5.0
+        ],
+        "20": [
+          -6.0,
+          -3.0
+        ],
+        "60": [
+          10.0,
+          6.0
+        ],
+        "100": [
+          7.0,
+          7.0
+        ],
+        "250": [
+          3.0,
+          9.0
+        ]
+      },
+      "positive_primary_both": 3
+    },
+    {
+      "rank": 2,
+      "zodiac": "牛",
+      "average_primary_rank": 2.333,
+      "previous_draw_identity": false,
+      "W35": {
+        "delta_balls_4eq": 7.0,
+        "delta_appearance_4eq": 6.0
+      },
+      "W40": {
+        "delta_balls_4eq": 6.0,
+        "delta_appearance_4eq": 6.0
+      },
+      "W45": {
+        "delta_balls_4eq": 5.0,
+        "delta_appearance_4eq": 6.0
+      },
+      "context": {
+        "10": [
+          0.0,
+          -3.0
+        ],
+        "20": [
+          5.0,
+          2.0
+        ],
+        "60": [
+          -3.0,
+          -3.0
+        ],
+        "100": [
+          2.0,
+          -1.0
+        ],
+        "250": [
+          1.0,
+          5.0
+        ]
+      },
+      "positive_primary_both": 3
+    },
+    {
+      "rank": 3,
+      "zodiac": "鼠",
+      "average_primary_rank": 4.333,
+      "previous_draw_identity": true,
+      "W35": {
+        "delta_balls_4eq": 2.0,
+        "delta_appearance_4eq": 1.0
+      },
+      "W40": {
+        "delta_balls_4eq": 9.0,
+        "delta_appearance_4eq": 4.0
+      },
+      "W45": {
+        "delta_balls_4eq": 9.0,
+        "delta_appearance_4eq": 2.0
+      },
+      "context": {
+        "10": [
+          1.0,
+          1.0
+        ],
+        "20": [
+          1.0,
+          2.0
+        ],
+        "60": [
+          9.0,
+          1.0
+        ],
+        "100": [
+          -3.0,
+          -3.0
+        ],
+        "250": [
+          22.0,
+          12.0
+        ]
+      },
+      "positive_primary_both": 3
+    },
+    {
+      "rank": 4,
+      "zodiac": "鷄",
+      "average_primary_rank": 5.25,
+      "previous_draw_identity": false,
+      "W35": {
+        "delta_balls_4eq": -3.0,
+        "delta_appearance_4eq": -2.0
+      },
+      "W40": {
+        "delta_balls_4eq": 3.0,
+        "delta_appearance_4eq": 3.0
+      },
+      "W45": {
+        "delta_balls_4eq": 9.0,
+        "delta_appearance_4eq": 6.0
+      },
+      "context": {
+        "10": [
+          -3.0,
+          0.0
+        ],
+        "20": [
+          -2.0,
+          -3.0
+        ],
+        "60": [
+          1.0,
+          -1.0
+        ],
+        "100": [
+          8.0,
+          7.0
+        ],
+        "250": [
+          16.0,
+          11.0
+        ]
+      },
+      "positive_primary_both": 2
+    },
+    {
+      "rank": 5,
+      "zodiac": "羊",
+      "average_primary_rank": 5.417,
+      "previous_draw_identity": true,
+      "W35": {
+        "delta_balls_4eq": 3.0,
+        "delta_appearance_4eq": 4.0
+      },
+      "W40": {
+        "delta_balls_4eq": 2.0,
+        "delta_appearance_4eq": 4.0
+      },
+      "W45": {
+        "delta_balls_4eq": -5.0,
+        "delta_appearance_4eq": -2.0
+      },
+      "context": {
+        "10": [
+          -1.0,
+          -1.0
+        ],
+        "20": [
+          3.0,
+          3.0
+        ],
+        "60": [
+          -3.0,
+          0.0
+        ],
+        "100": [
+          -2.0,
+          5.0
+        ],
+        "250": [
+          -39.0,
+          -18.0
+        ]
+      },
+      "positive_primary_both": 2
+    },
+    {
+      "rank": 6,
+      "zodiac": "龍",
+      "average_primary_rank": 5.667,
+      "previous_draw_identity": false,
+      "W35": {
+        "delta_balls_4eq": 2.0,
+        "delta_appearance_4eq": -1.0
+      },
+      "W40": {
+        "delta_balls_4eq": 5.0,
+        "delta_appearance_4eq": 1.0
+      },
+      "W45": {
+        "delta_balls_4eq": 6.0,
+        "delta_appearance_4eq": 2.0
+      },
+      "context": {
+        "10": [
+          2.0,
+          2.0
+        ],
+        "20": [
+          -1.0,
+          1.0
+        ],
+        "60": [
+          6.0,
+          3.0
+        ],
+        "100": [
+          -2.0,
+          -3.0
+        ],
+        "250": [
+          21.0,
+          17.0
+        ]
+      },
+      "positive_primary_both": 2
+    },
+    {
+      "rank": 7,
+      "zodiac": "猴",
+      "average_primary_rank": 6.667,
+      "previous_draw_identity": true,
+      "W35": {
+        "delta_balls_4eq": 3.0,
+        "delta_appearance_4eq": 3.0
+      },
+      "W40": {
+        "delta_balls_4eq": -3.0,
+        "delta_appearance_4eq": -2.0
+      },
+      "W45": {
+        "delta_balls_4eq": -4.0,
+        "delta_appearance_4eq": -3.0
+      },
+      "context": {
+        "10": [
+          6.0,
+          6.0
+        ],
+        "20": [
+          -2.0,
+          0.0
+        ],
+        "60": [
+          -9.0,
+          -6.0
+        ],
+        "100": [
+          -7.0,
+          -6.0
+        ],
+        "250": [
+          -26.0,
+          -15.0
+        ]
+      },
+      "positive_primary_both": 1
+    },
+    {
+      "rank": 8,
+      "zodiac": "馬",
+      "average_primary_rank": 6.833,
+      "previous_draw_identity": false,
+      "W35": {
+        "delta_balls_4eq": -4.0,
+        "delta_appearance_4eq": -0.852
+      },
+      "W40": {
+        "delta_balls_4eq": -0.8,
+        "delta_appearance_4eq": 0.852
+      },
+      "W45": {
+        "delta_balls_4eq": 1.6,
+        "delta_appearance_4eq": 3.407
+      },
+      "context": {
+        "10": [
+          1.6,
+          0.852
+        ],
+        "20": [
+          -0.8,
+          0.852
+        ],
+        "60": [
+          8.8,
+          6.813
+        ],
+        "100": [
+          -7.2,
+          -3.407
+        ],
+        "250": [
+          34.4,
+          25.549
+        ]
+      },
+      "positive_primary_both": 1
+    },
+    {
+      "rank": 9,
+      "zodiac": "虎",
+      "average_primary_rank": 8.333,
+      "previous_draw_identity": true,
+      "W35": {
+        "delta_balls_4eq": 3.0,
+        "delta_appearance_4eq": 5.0
+      },
+      "W40": {
+        "delta_balls_4eq": -8.0,
+        "delta_appearance_4eq": -4.0
+      },
+      "W45": {
+        "delta_balls_4eq": -14.0,
+        "delta_appearance_4eq": -10.0
+      },
+      "context": {
+        "10": [
+          1.0,
+          2.0
+        ],
+        "20": [
+          1.0,
+          1.0
+        ],
+        "60": [
+          -16.0,
+          -12.0
+        ],
+        "100": [
+          -6.0,
+          -1.0
+        ],
+        "250": [
+          4.0,
+          6.0
+        ]
+      },
+      "positive_primary_both": 1
+    },
+    {
+      "rank": 10,
+      "zodiac": "豬",
+      "average_primary_rank": 9.667,
+      "previous_draw_identity": true,
+      "W35": {
+        "delta_balls_4eq": -3.0,
+        "delta_appearance_4eq": -5.0
+      },
+      "W40": {
+        "delta_balls_4eq": -6.0,
+        "delta_appearance_4eq": -7.0
+      },
+      "W45": {
+        "delta_balls_4eq": -6.0,
+        "delta_appearance_4eq": -7.0
+      },
+      "context": {
+        "10": [
+          3.0,
+          3.0
+        ],
+        "20": [
+          -3.0,
+          -1.0
+        ],
+        "60": [
+          -9.0,
+          -7.0
+        ],
+        "100": [
+          10.0,
+          13.0
+        ],
+        "250": [
+          -16.0,
+          -7.0
+        ]
+      },
+      "positive_primary_both": 0
+    },
+    {
+      "rank": 11,
+      "zodiac": "蛇",
+      "average_primary_rank": 10.25,
+      "previous_draw_identity": true,
+      "W35": {
+        "delta_balls_4eq": -5.0,
+        "delta_appearance_4eq": -6.0
+      },
+      "W40": {
+        "delta_balls_4eq": -8.0,
+        "delta_appearance_4eq": -7.0
+      },
+      "W45": {
+        "delta_balls_4eq": -6.0,
+        "delta_appearance_4eq": -5.0
+      },
+      "context": {
+        "10": [
+          -5.0,
+          -3.0
+        ],
+        "20": [
+          2.0,
+          2.0
+        ],
+        "60": [
+          2.0,
+          5.0
+        ],
+        "100": [
+          0.0,
+          6.0
+        ],
+        "250": [
+          -30.0,
+          -24.0
+        ]
+      },
+      "positive_primary_both": 0
+    },
+    {
+      "rank": 12,
+      "zodiac": "兔",
+      "average_primary_rank": 11.583,
+      "previous_draw_identity": true,
+      "W35": {
+        "delta_balls_4eq": -11.0,
+        "delta_appearance_4eq": -7.0
+      },
+      "W40": {
+        "delta_balls_4eq": -15.0,
+        "delta_appearance_4eq": -11.0
+      },
+      "W45": {
+        "delta_balls_4eq": -7.0,
+        "delta_appearance_4eq": -7.0
+      },
+      "context": {
+        "10": [
+          -3.0,
+          -2.0
+        ],
+        "20": [
+          3.0,
+          2.0
+        ],
+        "60": [
+          1.0,
+          1.0
+        ],
+        "100": [
+          2.0,
+          2.0
+        ],
+        "250": [
+          1.0,
+          5.0
+        ]
+      },
+      "positive_primary_both": 0
+    }
+  ],
+  "selection_sensitivity": {
+    "W10": {
+      "top6": [
+        "猴",
+        "豬",
+        "龍",
+        "虎",
+        "馬",
+        "鼠"
+      ],
+      "old3": [
+        "猴",
+        "豬",
+        "虎"
+      ],
+      "new2": [
+        "龍",
+        "馬"
+      ]
+    },
+    "W20": {
+      "top6": [
+        "羊",
+        "牛",
+        "兔",
+        "蛇",
+        "鼠",
+        "虎"
+      ],
+      "old3": [
+        "羊",
+        "兔",
+        "蛇"
+      ],
+      "new2": [
+        "牛",
+        "龍"
+      ]
+    },
+    "W35": {
+      "top6": [
+        "牛",
+        "狗",
+        "虎",
+        "羊",
+        "猴",
+        "鼠"
+      ],
+      "old3": [
+        "虎",
+        "羊",
+        "猴"
+      ],
+      "new2": [
+        "牛",
+        "狗"
+      ]
+    },
+    "W40": {
+      "top6": [
+        "狗",
+        "牛",
+        "鼠",
+        "羊",
+        "龍",
+        "鷄"
+      ],
+      "old3": [
+        "鼠",
+        "羊",
+        "猴"
+      ],
+      "new2": [
+        "狗",
+        "牛"
+      ]
+    },
+    "W45": {
+      "top6": [
+        "鷄",
+        "狗",
+        "牛",
+        "鼠",
+        "龍",
+        "馬"
+      ],
+      "old3": [
+        "鼠",
+        "羊",
+        "猴"
+      ],
+      "new2": [
+        "鷄",
+        "狗"
+      ]
+    },
+    "W60": {
+      "top6": [
+        "狗",
+        "馬",
+        "鼠",
+        "龍",
+        "蛇",
+        "兔"
+      ],
+      "old3": [
+        "鼠",
+        "蛇",
+        "兔"
+      ],
+      "new2": [
+        "狗",
+        "馬"
+      ]
+    },
+    "W100": {
+      "top6": [
+        "豬",
+        "鷄",
+        "狗",
+        "蛇",
+        "兔",
+        "牛"
+      ],
+      "old3": [
+        "豬",
+        "蛇",
+        "兔"
+      ],
+      "new2": [
+        "鷄",
+        "狗"
+      ]
+    },
+    "W250": {
+      "top6": [
+        "馬",
+        "鼠",
+        "龍",
+        "鷄",
+        "虎",
+        "狗"
+      ],
+      "old3": [
+        "鼠",
+        "虎",
+        "兔"
+      ],
+      "new2": [
+        "馬",
+        "龍"
+      ]
+    }
+  },
+  "proposed_2026353_candidate": {
+    "universe_zodiacs": [
+      "狗",
+      "牛",
+      "鼠",
+      "鷄",
+      "羊",
+      "猴"
+    ],
+    "top_zodiac": "狗",
+    "A_zodiac": "牛",
+    "B_zodiac": "鼠",
+    "C_zodiac": "羊",
+    "D_zodiac": "猴",
+    "pair_zodiacs": [
+      "牛",
+      "鼠"
+    ],
+    "triple_zodiacs": [
+      "牛",
+      "羊",
+      "猴"
+    ],
+    "display_zodiacs": [
+      "狗",
+      "牛",
+      "鼠",
+      "羊",
+      "猴"
+    ],
+    "reserve_zodiacs": [
+      "鷄"
+    ],
+    "display_zodiac_ranks": {
+      "狗": 1,
+      "牛": 2,
+      "鼠": 3,
+      "羊": 5,
+      "猴": 7
+    },
+    "pool_zodiac_ranks": {
+      "狗": 1,
+      "牛": 2,
+      "鼠": 3,
+      "鷄": 4,
+      "羊": 5,
+      "猴": 7
+    },
+    "raw_top6_before_constraint": [
+      "狗",
+      "牛",
+      "鼠",
+      "鷄",
+      "羊",
+      "龍"
+    ],
+    "display_previous_identity_overlap": [
+      "猴",
+      "羊",
+      "鼠"
+    ],
+    "display_previous_identity_count": 3,
+    "display_new_identities": [
+      "牛",
+      "狗"
+    ],
+    "display_new_identity_count": 2,
+    "display_codes_sorted": [
+      6,
+      7,
+      9,
+      11,
+      12,
+      18,
+      19,
+      21,
+      23,
+      24,
+      30,
+      31,
+      33,
+      35,
+      36,
+      42,
+      43,
+      45,
+      47,
+      48
+    ],
+    "display_code_count": 20,
+    "universe_codes_sorted": [
+      6,
+      7,
+      9,
+      10,
+      11,
+      12,
+      18,
+      19,
+      21,
+      22,
+      23,
+      24,
+      30,
+      31,
+      33,
+      34,
+      35,
+      36,
+      42,
+      43,
+      45,
+      46,
+      47,
+      48
+    ],
+    "universe_code_count": 24,
+    "top_overlap_mode": "coverage",
+    "top_separate_from_A_to_D": true,
+    "shared_A_risk": "牛 is shared by pair and triple; if 牛 is absent both combination columns are incomplete.",
+    "selection_rule": "Average ranks over six W35/W40/W45 deltas, with ball-count and appearance-period changes scaled to four-code equivalents; exploratory, post hoc and not preregistered.",
+    "constraint_note": "Displayed five = the three best-ranked 352 identities (鼠, 羊, 猴) + the two best-ranked identities that were not in 352 (狗, 牛). Pool adds reserve 鷄. NOTE the shortfall: the third \"old\" pick 猴 ranks 7th overall, while 鷄 (4th) and 龍 (6th) rank higher; the 3-old/2-new split is a list-structure convention carried over from the 352 release, so it was kept, but it costs ranking quality this period and is not a forecast that exactly three identities will repeat. All 12 signs were re-ranked; no sign was forced in or out to hit a code count, so 20/24 codes result instead of 21/25.",
+    "slot_note": "狗 is the top single pick and is separate from A-D. Pool (6) = 狗 + A-D + reserve 鷄, i.e. the displayed five (狗 A-D) plus the reserve. This \"coverage\" arrangement matches the 352 candidate structure: top outside A-D, reserve outside the displayed five.",
+    "old_slot_note": "The three \"old\" slots go to the best-ranked 352 identities: 鼠 (rank 3), 羊 (5), 猴 (7). 猴 is the weak link: 鷄 (4) and 龍 (6) rank higher overall but were not in 352, so under the 3-old/2-new list convention they are passed over for display."
+  },
+  "limitations": [
+    "Combinations are an exploratory list, not a probability claim and not a guarantee.",
+    "The composite rank was fixed after reviewing historical data; it is not a preregistered or validated model.",
+    "Recent frequency differences are descriptive; historical hot/cold counts do not change future draw probabilities.",
+    "Exactly three previous-draw identities inside the displayed five is a list-structure requirement, not a forecast of the real repeat count.",
+    "Third-party agreement on the 2026352 result is not official or regulatory certification, and endpoints may share an upstream.",
+    "A single period result (hit or miss) cannot validate or refute the selection rule."
+  ]
+}

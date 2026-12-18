@@ -1,0 +1,143 @@
+{
+  "schema_version": "2026353-forecast-record-v1",
+  "target_period": 2026353,
+  "analysis_cutoff_period": 2026352,
+  "record_type": "forecast-time candidate freeze after exploratory analysis; not a method preregistration",
+  "status": "conditional_manual_candidate_nonofficial_public_release",
+  "created_from_user_instruction": "Append the user-supplied 2026352 screenshot, update the site, settle 2026352 and give a next-issue zodiac candidate.",
+  "is_original_preregistration": false,
+  "is_frozen_for_target_before_result": null,
+  "target_draw_status": "Assumed not yet drawn when this record was written (2026-12-18 UTC); third-party pages listed 2026353 as the next issue. This record is not a trusted timestamp.",
+  "publication_status": "Prepared for public release at the user request; Git commit/Pages deployment status is verified separately and this JSON is not proof of deployment.",
+  "publication_note": "The six-metric ranking was specified after reviewing historical data. The candidate is frozen here for later scoring; the method is neither preregistered nor validated.",
+  "candidate_path": "observations/2026353-candidate.json",
+  "analysis_path": "observations/2026353-analysis.md",
+  "input_sha256": "338691332b2b1ec9923f804e9b77de6679dd650740500a28c14a4e4611f93693",
+  "source_screenshot_sha256": "c28b429f69627c15822ad0b926e6c6ca73ad78b42ae9c8a467704e0e693e9f8c",
+  "selection": {
+    "universe_zodiacs": [
+      "狗",
+      "牛",
+      "鼠",
+      "鷄",
+      "羊",
+      "猴"
+    ],
+    "top_zodiac": "狗",
+    "A_zodiac": "牛",
+    "B_zodiac": "鼠",
+    "C_zodiac": "羊",
+    "D_zodiac": "猴",
+    "pair_zodiacs": [
+      "牛",
+      "鼠"
+    ],
+    "triple_zodiacs": [
+      "牛",
+      "羊",
+      "猴"
+    ],
+    "display_zodiacs": [
+      "狗",
+      "牛",
+      "鼠",
+      "羊",
+      "猴"
+    ],
+    "reserve_zodiacs": [
+      "鷄"
+    ],
+    "display_zodiac_ranks": {
+      "狗": 1,
+      "牛": 2,
+      "鼠": 3,
+      "羊": 5,
+      "猴": 7
+    },
+    "pool_zodiac_ranks": {
+      "狗": 1,
+      "牛": 2,
+      "鼠": 3,
+      "鷄": 4,
+      "羊": 5,
+      "猴": 7
+    },
+    "raw_top6_before_constraint": [
+      "狗",
+      "牛",
+      "鼠",
+      "鷄",
+      "羊",
+      "龍"
+    ],
+    "display_previous_identity_overlap": [
+      "猴",
+      "羊",
+      "鼠"
+    ],
+    "display_previous_identity_count": 3,
+    "display_new_identities": [
+      "牛",
+      "狗"
+    ],
+    "display_new_identity_count": 2,
+    "display_codes_sorted": [
+      6,
+      7,
+      9,
+      11,
+      12,
+      18,
+      19,
+      21,
+      23,
+      24,
+      30,
+      31,
+      33,
+      35,
+      36,
+      42,
+      43,
+      45,
+      47,
+      48
+    ],
+    "display_code_count": 20,
+    "universe_codes_sorted": [
+      6,
+      7,
+      9,
+      10,
+      11,
+      12,
+      18,
+      19,
+      21,
+      22,
+      23,
+      24,
+      30,
+      31,
+      33,
+      34,
+      35,
+      36,
+      42,
+      43,
+      45,
+      46,
+      47,
+      48
+    ],
+    "universe_code_count": 24,
+    "top_overlap_mode": "coverage",
+    "top_separate_from_A_to_D": true,
+    "shared_A_risk": "牛 is shared by pair and triple; if 牛 is absent both combination columns are incomplete.",
+    "selection_rule": "Average ranks over six W35/W40/W45 deltas, with ball-count and appearance-period changes scaled to four-code equivalents; exploratory, post hoc and not preregistered.",
+    "constraint_note": "Displayed five = the three best-ranked 352 identities (鼠, 羊, 猴) + the two best-ranked identities that were not in 352 (狗, 牛). Pool adds reserve 鷄. NOTE the shortfall: the third \"old\" pick 猴 ranks 7th overall, while 鷄 (4th) and 龍 (6th) rank higher; the 3-old/2-new split is a list-structure convention carried over from the 352 release, so it was kept, but it costs ranking quality this period and is not a forecast that exactly three identities will repeat. All 12 signs were re-ranked; no sign was forced in or out to hit a code count, so 20/24 codes result instead of 21/25.",
+    "slot_note": "狗 is the top single pick and is separate from A-D. Pool (6) = 狗 + A-D + reserve 鷄, i.e. the displayed five (狗 A-D) plus the reserve. This \"coverage\" arrangement matches the 352 candidate structure: top outside A-D, reserve outside the displayed five.",
+    "old_slot_note": "The three \"old\" slots go to the best-ranked 352 identities: 鼠 (rank 3), 羊 (5), 猴 (7). 猴 is the weak link: 鷄 (4) and 龍 (6) rank higher overall but were not in 352, so under the 3-old/2-new list convention they are passed over for display."
+  },
+  "draw_status": "Assumed target because the user asked for the next issue after 2026352."
+}
