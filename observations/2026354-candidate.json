@@ -1,0 +1,218 @@
+{
+  "schema_version": "2026354-candidate-exploratory-v1",
+  "record_type": "conditional_manual_candidate_nonofficial",
+  "target_period": 2026354,
+  "analysis_cutoff_period": 2026353,
+  "status": "conditional_manual_candidate_nonofficial",
+  "is_original_preregistration": false,
+  "input_commitment": {
+    "base_path": "observations/2026353-all7-draws.csv",
+    "base_sha256": "338691332b2b1ec9923f804e9b77de6679dd650740500a28c14a4e4611f93693",
+    "base_rows": 1083,
+    "derived_path": "observations/2026354-all7-draws.csv",
+    "derived_sha256": "a200e449899e4499e23f300121376e65be7bf94c2f0d7fcabb5bcd099ca7e541",
+    "derived_rows": 1084,
+    "long_history_path": "observations/macaujc2-history-2020130-2026353.csv",
+    "long_history_sha256": "9d4875aec9abbb8e6497c0b470253ab656b8f7608c9ced1608f6f2ca75be81ac",
+    "long_history_rows": 2404,
+    "latest_period": 2026353,
+    "source_record_path": "observations/2026354-source-353.json",
+    "prior_candidate_path": "observations/2026353-candidate-v2.json",
+    "prior_candidate_sha256": "96a4d1da3f5830f37db986aeea3bdf570457c9156017a8bbf0439bfbbe8eeb06",
+    "prior_candidate_v1_path": "observations/2026353-candidate.json",
+    "prior_candidate_v1_sha256": "1c72f194214df89567e3f4cbf4b299a0640e589e915165d1fe8d17f1422e3f74"
+  },
+  "source_status": {
+    "latest_draw": "user text message (34 46 43 16 42 31 21 / 雞雞鼠兔牛鼠狗) cross-checked against one third-party yearly history endpoint that agrees on issue, order, zodiac labels and time 2026-12-19 21:32:32; same third-party lineage as the repository history file",
+    "forecast_scope": "Conditional next-issue proposal; no official/regulatory certification of any draw result",
+    "target_draw_status_at_publication": "assumed not yet drawn (2026-12-19 Asia/Shanghai)"
+  },
+  "selection": {
+    "universe_zodiacs": [
+      "馬",
+      "鷄",
+      "鼠",
+      "羊",
+      "兔",
+      "蛇"
+    ],
+    "top_zodiac": "馬",
+    "A_zodiac": "鷄",
+    "B_zodiac": "鼠",
+    "C_zodiac": "羊",
+    "D_zodiac": "兔",
+    "pair_zodiacs": [
+      "鷄",
+      "鼠"
+    ],
+    "triple_zodiacs": [
+      "鷄",
+      "羊",
+      "兔"
+    ],
+    "display_zodiacs": [
+      "馬",
+      "鷄",
+      "鼠",
+      "羊",
+      "兔"
+    ],
+    "reserve_zodiacs": [
+      "蛇"
+    ],
+    "display_previous_identity_overlap": [
+      "兔",
+      "鷄",
+      "鼠"
+    ],
+    "display_previous_identity_count": 3,
+    "display_new_identities": [
+      "羊",
+      "馬"
+    ],
+    "display_new_identity_count": 2,
+    "pool_previous_identity_count": 3,
+    "pool_new_identity_count": 3,
+    "display_codes_sorted": [
+      1,
+      4,
+      7,
+      10,
+      12,
+      13,
+      16,
+      19,
+      22,
+      24,
+      25,
+      28,
+      31,
+      34,
+      36,
+      37,
+      40,
+      43,
+      46,
+      48,
+      49
+    ],
+    "display_code_count": 21,
+    "universe_codes_sorted": [
+      1,
+      2,
+      4,
+      7,
+      10,
+      12,
+      13,
+      14,
+      16,
+      19,
+      22,
+      24,
+      25,
+      26,
+      28,
+      31,
+      34,
+      36,
+      37,
+      38,
+      40,
+      43,
+      46,
+      48,
+      49
+    ],
+    "universe_code_count": 25,
+    "top_overlap_mode": "coverage",
+    "top_separate_from_A_to_D": true,
+    "shared_A_risk": "鷄 is A and sits in both pair and triple; if 鷄 is absent both combination columns stay incomplete.",
+    "selection_rule": "Same tie-break as the 353 v2 revision, re-run on the 2403-period history plus the 2026353 row. Old side: the three 2026353 identities with the strongest repeat support (streak, then 30-draw appearance rate, then 50-draw rate) = 鼠, 兔, 鷄. New side: the five-code sign 馬 is mandatory when absent (single-sign appearance probability 55.4% for five codes vs 47.2% for four; in this history 54.6% absent-five, 56.8% after a gap of 2); the other slots take the newly absent four-code signs with gap 1 and the highest 30/50-draw rates (羊, then 蛇 as reserve). Roles: A-D ordered by 30-draw appearance rate. Exploratory, post hoc, not preregistered.",
+    "structure_note": "Display five = 3 identities from 2026353 (鼠, 兔, 鷄) + 馬 (five-code, absent in 353, gap 2) + 羊 (new); reserve 蛇. Pool six = 3 old + 3 new. The 3-old/2-new display split is the same list-structure convention as earlier releases; it is not a forecast that exactly three identities repeat. 353 actually repeated two identities from 352 (兔, 鼠), and 352 repeated two from 351.",
+    "slot_note": "Top 馬 is separate from A-D. A=鷄, B=鼠, C=羊, D=兔; pair = A+B = 鷄＋鼠; triple = A+C+D = 鷄＋羊＋兔. The pair is a subset of the triple, so a missing 鷄 or 鼠 breaks the pair even when the triple holds."
+  },
+  "universe_number_map_2026": {
+    "鼠": [
+      7,
+      19,
+      31,
+      43
+    ],
+    "牛": [
+      6,
+      18,
+      30,
+      42
+    ],
+    "虎": [
+      5,
+      17,
+      29,
+      41
+    ],
+    "兔": [
+      4,
+      16,
+      28,
+      40
+    ],
+    "龍": [
+      3,
+      15,
+      27,
+      39
+    ],
+    "蛇": [
+      2,
+      14,
+      26,
+      38
+    ],
+    "馬": [
+      1,
+      13,
+      25,
+      37,
+      49
+    ],
+    "羊": [
+      12,
+      24,
+      36,
+      48
+    ],
+    "猴": [
+      11,
+      23,
+      35,
+      47
+    ],
+    "鷄": [
+      10,
+      22,
+      34,
+      46
+    ],
+    "狗": [
+      9,
+      21,
+      33,
+      45
+    ],
+    "豬": [
+      8,
+      20,
+      32,
+      44
+    ]
+  },
+  "limitations": [
+    "Exploratory list, not a probability claim, not a guarantee, and not a preregistered model.",
+    "The rule was fixed after seeing the 2026353 result; it has no out-of-sample standing.",
+    "Streak and recent-rate differences between candidate identities are statistically weak (see report); the only sizeable and repeated signal is the five-code sign appearance probability, which is a structural property of a 5-code zodiac.",
+    "Exactly three previous-draw identities inside the displayed five is a list-structure convention.",
+    "The 2026353 result comes from a user text message and one third-party endpoint of the same lineage as the repository history file; neither is official or regulatory certification.",
+    "A single period result cannot validate or refute the selection rule."
+  ]
+}

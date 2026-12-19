@@ -1,0 +1,118 @@
+{
+  "schema_version": "2026354-forecast-record-v1",
+  "target_period": 2026354,
+  "analysis_cutoff_period": 2026353,
+  "record_type": "pre-result candidate freeze; not a method preregistration",
+  "status": "conditional_manual_candidate_nonofficial",
+  "is_original_preregistration": false,
+  "is_frozen_for_target_before_result": null,
+  "created_from_user_instruction": "User: \"最新开奖：34 46 43 16 42 31 21 鸡鸡鼠兔牛鼠狗，分析失败原因，并预测下期，然后更新网站\" (2026-12-19)",
+  "target_draw_status": "Assumed not yet drawn at publication time (2026-12-19 Asia/Shanghai); this record is not a trusted timestamp.",
+  "candidate_path": "observations/2026354-candidate.json",
+  "input_sha256": "a200e449899e4499e23f300121376e65be7bf94c2f0d7fcabb5bcd099ca7e541",
+  "selection": {
+    "universe_zodiacs": [
+      "馬",
+      "鷄",
+      "鼠",
+      "羊",
+      "兔",
+      "蛇"
+    ],
+    "top_zodiac": "馬",
+    "A_zodiac": "鷄",
+    "B_zodiac": "鼠",
+    "C_zodiac": "羊",
+    "D_zodiac": "兔",
+    "pair_zodiacs": [
+      "鷄",
+      "鼠"
+    ],
+    "triple_zodiacs": [
+      "鷄",
+      "羊",
+      "兔"
+    ],
+    "display_zodiacs": [
+      "馬",
+      "鷄",
+      "鼠",
+      "羊",
+      "兔"
+    ],
+    "reserve_zodiacs": [
+      "蛇"
+    ],
+    "display_previous_identity_overlap": [
+      "兔",
+      "鷄",
+      "鼠"
+    ],
+    "display_previous_identity_count": 3,
+    "display_new_identities": [
+      "羊",
+      "馬"
+    ],
+    "display_new_identity_count": 2,
+    "pool_previous_identity_count": 3,
+    "pool_new_identity_count": 3,
+    "display_codes_sorted": [
+      1,
+      4,
+      7,
+      10,
+      12,
+      13,
+      16,
+      19,
+      22,
+      24,
+      25,
+      28,
+      31,
+      34,
+      36,
+      37,
+      40,
+      43,
+      46,
+      48,
+      49
+    ],
+    "display_code_count": 21,
+    "universe_codes_sorted": [
+      1,
+      2,
+      4,
+      7,
+      10,
+      12,
+      13,
+      14,
+      16,
+      19,
+      22,
+      24,
+      25,
+      26,
+      28,
+      31,
+      34,
+      36,
+      37,
+      38,
+      40,
+      43,
+      46,
+      48,
+      49
+    ],
+    "universe_code_count": 25,
+    "top_overlap_mode": "coverage",
+    "top_separate_from_A_to_D": true,
+    "shared_A_risk": "鷄 is A and sits in both pair and triple; if 鷄 is absent both combination columns stay incomplete.",
+    "selection_rule": "Same tie-break as the 353 v2 revision, re-run on the 2403-period history plus the 2026353 row. Old side: the three 2026353 identities with the strongest repeat support (streak, then 30-draw appearance rate, then 50-draw rate) = 鼠, 兔, 鷄. New side: the five-code sign 馬 is mandatory when absent (single-sign appearance probability 55.4% for five codes vs 47.2% for four; in this history 54.6% absent-five, 56.8% after a gap of 2); the other slots take the newly absent four-code signs with gap 1 and the highest 30/50-draw rates (羊, then 蛇 as reserve). Roles: A-D ordered by 30-draw appearance rate. Exploratory, post hoc, not preregistered.",
+    "structure_note": "Display five = 3 identities from 2026353 (鼠, 兔, 鷄) + 馬 (five-code, absent in 353, gap 2) + 羊 (new); reserve 蛇. Pool six = 3 old + 3 new. The 3-old/2-new display split is the same list-structure convention as earlier releases; it is not a forecast that exactly three identities repeat. 353 actually repeated two identities from 352 (兔, 鼠), and 352 repeated two from 351.",
+    "slot_note": "Top 馬 is separate from A-D. A=鷄, B=鼠, C=羊, D=兔; pair = A+B = 鷄＋鼠; triple = A+C+D = 鷄＋羊＋兔. The pair is a subset of the triple, so a missing 鷄 or 鼠 breaks the pair even when the triple holds."
+  }
+}

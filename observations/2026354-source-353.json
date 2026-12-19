@@ -1,0 +1,51 @@
+{
+  "schema_version": "2026354-user-source-record-v1",
+  "record_type": "user_provided_text_message_transcription_with_third_party_history_crosscheck",
+  "period": 2026353,
+  "date": "2026-12-19",
+  "date_basis": "issue date from the draw sequence (353 follows 2026-12-18); the user message itself contained no date",
+  "numbers_ordered": [
+    34,
+    46,
+    43,
+    16,
+    42,
+    31,
+    21
+  ],
+  "zodiacs_ordered": [
+    "鷄",
+    "鷄",
+    "鼠",
+    "兔",
+    "牛",
+    "鼠",
+    "狗"
+  ],
+  "six_main_numbers": [
+    34,
+    46,
+    43,
+    16,
+    42,
+    31
+  ],
+  "special_number": 21,
+  "distinct_zodiacs": [
+    "兔",
+    "牛",
+    "狗",
+    "鷄",
+    "鼠"
+  ],
+  "distinct_zodiac_count": 5,
+  "ball_duplicates": {
+    "鷄": 2,
+    "鼠": 2
+  },
+  "number_zodiac_consistency": "all seven number-zodiac pairs match the project 2026 map (鷄 10/22/34/46, 鼠 7/19/31/43, 兔 4/16/28/40, 牛 6/18/30/42, 狗 9/21/33/45)",
+  "user_message_text": "最新开奖：34 46 43 16 42 31 21 鸡鸡鼠兔牛鼠狗",
+  "independent_verification": "not an official or regulatory certification. A third-party history endpoint (history.macaumarksix.com/history/macaujc2/y/2026, fetched 2026-12-19 UTC) lists issue 2026353 with openTime 2026-12-19 21:32:32 and openCode 34,46,43,16,42,31,21; see observations/2026354-source-crosscheck.json. That endpoint was the source of the 2403-period history file in this repository, so this is agreement within the same third-party lineage, not two independent confirmations.",
+  "screenshot": null,
+  "notes": "User sent a text message (no image). Zodiac labels in the message are transcribed; the third-party history file uses 雞 for 鷄. The user message order 34 46 43 16 42 31 21 matches the endpoint order."
+}
