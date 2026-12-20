@@ -1,0 +1,893 @@
+{
+  "schema_version": "2026355-analysis-audit-v1",
+  "target_period": 2026355,
+  "analysis_cutoff_period": 2026354,
+  "is_original_preregistration": false,
+  "conditioning_note": "All rates are conditional descriptions of the same history that produced the selection; they are not out-of-sample evidence.",
+  "datasets": {
+    "short_2026": {
+      "path": "observations/2026355-all7-draws.csv",
+      "rows": 1085,
+      "sha256": "ebf4185ab5723d7f012a57b516526633c054ad1019490053f0038465584ebf54"
+    },
+    "long_history": {
+      "path": "observations/macaujc2-history-2020130-2026354.csv",
+      "rows": 2405,
+      "sha256": "59f065f9a7db136969a18b934a967a53737ce32d06abdad1e287a2b019f31394",
+      "same_year_transitions": 2398
+    }
+  },
+  "class_table_same_year_long_history": {
+    "five_present": {
+      "rate": 0.573,
+      "hits": 769,
+      "trials": 1342,
+      "first_half": 0.6006,
+      "second_half": 0.5438,
+      "last100_rate": 0.5345,
+      "last100_trials": 58
+    },
+    "five_absent": {
+      "rate": 0.5464,
+      "hits": 577,
+      "trials": 1056,
+      "first_half": 0.5453,
+      "second_half": 0.5474,
+      "last100_rate": 0.6667,
+      "last100_trials": 42
+    },
+    "old4_streak2p_single": {
+      "rate": 0.4944,
+      "hits": 2238,
+      "trials": 4527,
+      "first_half": 0.492,
+      "second_half": 0.4967,
+      "last100_rate": 0.5242,
+      "last100_trials": 227
+    },
+    "old4_streak2p_multi": {
+      "rate": 0.4723,
+      "hits": 613,
+      "trials": 1298,
+      "first_half": 0.49,
+      "second_half": 0.4545,
+      "last100_rate": 0.4878,
+      "last100_trials": 41
+    },
+    "new4_gap1": {
+      "rate": 0.4696,
+      "hits": 3022,
+      "trials": 6435,
+      "first_half": 0.475,
+      "second_half": 0.4641,
+      "last100_rate": 0.5204,
+      "last100_trials": 269
+    },
+    "old4_streak1_single": {
+      "rate": 0.4678,
+      "hits": 2384,
+      "trials": 5096,
+      "first_half": 0.4571,
+      "second_half": 0.4791,
+      "last100_rate": 0.4866,
+      "last100_trials": 224
+    },
+    "new4_gap2_3": {
+      "rate": 0.4518,
+      "hits": 2387,
+      "trials": 5283,
+      "first_half": 0.455,
+      "second_half": 0.4486,
+      "last100_rate": 0.4577,
+      "last100_trials": 201
+    },
+    "old4_streak1_multi": {
+      "rate": 0.4441,
+      "hits": 596,
+      "trials": 1342,
+      "first_half": 0.4517,
+      "second_half": 0.4371,
+      "last100_rate": 0.4348,
+      "last100_trials": 46
+    },
+    "new4_gap4p": {
+      "rate": 0.4234,
+      "hits": 1015,
+      "trials": 2397,
+      "first_half": 0.4303,
+      "second_half": 0.4171,
+      "last100_rate": 0.413,
+      "last100_trials": 92
+    }
+  },
+  "state_after_2026354": {
+    "鼠": {
+      "class": "new4_gap1",
+      "class_rate": 0.4696,
+      "streak": 0,
+      "gap": 1,
+      "rate30": 0.5333,
+      "rate50": 0.48,
+      "rate100": 0.49,
+      "code_count_2026": 4,
+      "in_2026354": false
+    },
+    "牛": {
+      "class": "old4_streak2p_single",
+      "class_rate": 0.4944,
+      "streak": 2,
+      "gap": 0,
+      "rate30": 0.6,
+      "rate50": 0.52,
+      "rate100": 0.45,
+      "code_count_2026": 4,
+      "in_2026354": true
+    },
+    "虎": {
+      "class": "old4_streak1_single",
+      "class_rate": 0.4678,
+      "streak": 1,
+      "gap": 0,
+      "rate30": 0.5,
+      "rate50": 0.42,
+      "rate100": 0.51,
+      "code_count_2026": 4,
+      "in_2026354": true
+    },
+    "兔": {
+      "class": "new4_gap1",
+      "class_rate": 0.4696,
+      "streak": 0,
+      "gap": 1,
+      "rate30": 0.4333,
+      "rate50": 0.44,
+      "rate100": 0.47,
+      "code_count_2026": 4,
+      "in_2026354": false
+    },
+    "龍": {
+      "class": "new4_gap4p",
+      "class_rate": 0.4234,
+      "streak": 0,
+      "gap": 4,
+      "rate30": 0.4333,
+      "rate50": 0.46,
+      "rate100": 0.44,
+      "code_count_2026": 4,
+      "in_2026354": false
+    },
+    "蛇": {
+      "class": "old4_streak1_single",
+      "class_rate": 0.4678,
+      "streak": 1,
+      "gap": 0,
+      "rate30": 0.4667,
+      "rate50": 0.56,
+      "rate100": 0.56,
+      "code_count_2026": 4,
+      "in_2026354": true
+    },
+    "馬": {
+      "class": "five_present",
+      "class_rate": 0.573,
+      "streak": 1,
+      "gap": 0,
+      "rate30": 0.6333,
+      "rate50": 0.66,
+      "rate100": 0.59,
+      "code_count_2026": 5,
+      "in_2026354": true
+    },
+    "羊": {
+      "class": "old4_streak1_single",
+      "class_rate": 0.4678,
+      "streak": 1,
+      "gap": 0,
+      "rate30": 0.5,
+      "rate50": 0.42,
+      "rate100": 0.46,
+      "code_count_2026": 4,
+      "in_2026354": true
+    },
+    "猴": {
+      "class": "old4_streak1_single",
+      "class_rate": 0.4678,
+      "streak": 1,
+      "gap": 0,
+      "rate30": 0.4667,
+      "rate50": 0.36,
+      "rate100": 0.43,
+      "code_count_2026": 4,
+      "in_2026354": true
+    },
+    "鷄": {
+      "class": "new4_gap1",
+      "class_rate": 0.4696,
+      "streak": 0,
+      "gap": 1,
+      "rate30": 0.5667,
+      "rate50": 0.58,
+      "rate100": 0.57,
+      "code_count_2026": 4,
+      "in_2026354": false
+    },
+    "狗": {
+      "class": "old4_streak2p_single",
+      "class_rate": 0.4944,
+      "streak": 2,
+      "gap": 0,
+      "rate30": 0.6,
+      "rate50": 0.58,
+      "rate100": 0.52,
+      "code_count_2026": 4,
+      "in_2026354": true
+    },
+    "豬": {
+      "class": "new4_gap2_3",
+      "class_rate": 0.4518,
+      "streak": 0,
+      "gap": 2,
+      "rate30": 0.3,
+      "rate50": 0.42,
+      "rate100": 0.48,
+      "code_count_2026": 4,
+      "in_2026354": false
+    }
+  },
+  "ranking_at_2026355": [
+    {
+      "rank": 1,
+      "zodiac": "馬",
+      "class": "five_present",
+      "class_rate": 0.573,
+      "rate30": 0.633,
+      "rate50": 0.66,
+      "code_count_2026": 5
+    },
+    {
+      "rank": 2,
+      "zodiac": "狗",
+      "class": "old4_streak2p_single",
+      "class_rate": 0.4944,
+      "rate30": 0.6,
+      "rate50": 0.58,
+      "code_count_2026": 4
+    },
+    {
+      "rank": 3,
+      "zodiac": "牛",
+      "class": "old4_streak2p_single",
+      "class_rate": 0.4944,
+      "rate30": 0.6,
+      "rate50": 0.52,
+      "code_count_2026": 4
+    },
+    {
+      "rank": 4,
+      "zodiac": "鷄",
+      "class": "new4_gap1",
+      "class_rate": 0.4696,
+      "rate30": 0.567,
+      "rate50": 0.58,
+      "code_count_2026": 4
+    },
+    {
+      "rank": 5,
+      "zodiac": "鼠",
+      "class": "new4_gap1",
+      "class_rate": 0.4696,
+      "rate30": 0.533,
+      "rate50": 0.48,
+      "code_count_2026": 4
+    },
+    {
+      "rank": 6,
+      "zodiac": "兔",
+      "class": "new4_gap1",
+      "class_rate": 0.4696,
+      "rate30": 0.433,
+      "rate50": 0.44,
+      "code_count_2026": 4
+    },
+    {
+      "rank": 7,
+      "zodiac": "虎",
+      "class": "old4_streak1_single",
+      "class_rate": 0.4678,
+      "rate30": 0.5,
+      "rate50": 0.42,
+      "code_count_2026": 4
+    },
+    {
+      "rank": 8,
+      "zodiac": "羊",
+      "class": "old4_streak1_single",
+      "class_rate": 0.4678,
+      "rate30": 0.5,
+      "rate50": 0.42,
+      "code_count_2026": 4
+    },
+    {
+      "rank": 9,
+      "zodiac": "蛇",
+      "class": "old4_streak1_single",
+      "class_rate": 0.4678,
+      "rate30": 0.467,
+      "rate50": 0.56,
+      "code_count_2026": 4
+    },
+    {
+      "rank": 10,
+      "zodiac": "猴",
+      "class": "old4_streak1_single",
+      "class_rate": 0.4678,
+      "rate30": 0.467,
+      "rate50": 0.36,
+      "code_count_2026": 4
+    },
+    {
+      "rank": 11,
+      "zodiac": "豬",
+      "class": "new4_gap2_3",
+      "class_rate": 0.4518,
+      "rate30": 0.3,
+      "rate50": 0.42,
+      "code_count_2026": 4
+    },
+    {
+      "rank": 12,
+      "zodiac": "龍",
+      "class": "new4_gap4p",
+      "class_rate": 0.4234,
+      "rate30": 0.433,
+      "rate50": 0.46,
+      "code_count_2026": 4
+    }
+  ],
+  "K_and_repeat_history": {
+    "mean_distinct_identities_K_long": 5.674,
+    "share_K7_long": 0.136,
+    "share_K7_last60_long": 0.1667,
+    "last10_K_short": [
+      6,
+      6,
+      7,
+      6,
+      6,
+      6,
+      5,
+      7,
+      5,
+      7
+    ],
+    "repeat_count_mean_same_year": 2.752,
+    "repeat_count_distribution": {
+      "0": 24,
+      "1": 225,
+      "2": 704,
+      "3": 908,
+      "4": 447,
+      "5": 85,
+      "6": 5
+    },
+    "repeat_count_mean_when_K7": 3.417,
+    "repeat_count_mean_when_K_le_6": 2.649,
+    "repeat_count_n_K7": 324,
+    "convention_3_old_exact_rate": 0.3786,
+    "convention_3_old_within_1_rate": 0.8586
+  },
+  "track_record_published_lists": {
+    "periods": [
+      2026309,
+      2026354
+    ],
+    "n": 40,
+    "display_identity_hits_mean": 2.7,
+    "display_identity_hits_sd": 0.823,
+    "uniform_null_mean": 2.458,
+    "mean_K": 5.9,
+    "distribution_display_hits": {
+      "1": 2,
+      "2": 15,
+      "3": 16,
+      "4": 7
+    },
+    "top_hit_rate": 0.6,
+    "top_hit_rate_last10": 0.5,
+    "pair_full_rate": 0.25,
+    "triple_full_rate": 0.05,
+    "triple_zero_rate": 0.025,
+    "pair_expected_full_uniform": 0.2052,
+    "triple_expected_full_uniform": 0.0805,
+    "pool_identity_hits_mean": 3.15,
+    "pool_uniform_mean": 2.95,
+    "display_number_hits_mean": 3.175,
+    "display_number_uniform_mean": 3.004,
+    "blocks": [
+      {
+        "from": 2026309,
+        "to": 2026316,
+        "n": 8,
+        "published_display_hits_mean": 3.125,
+        "uniform_null_mean": 2.396,
+        "published_minus_null": 0.729,
+        "published_pool_hits_mean": 3.875,
+        "top_hits": 6,
+        "pair_full": 3,
+        "triple_full": 0,
+        "triple_zero": 0
+      },
+      {
+        "from": 2026317,
+        "to": 2026327,
+        "n": 8,
+        "published_display_hits_mean": 2.375,
+        "uniform_null_mean": 2.292,
+        "published_minus_null": 0.083,
+        "published_pool_hits_mean": 2.625,
+        "top_hits": 5,
+        "pair_full": 2,
+        "triple_full": 1,
+        "triple_zero": 0
+      },
+      {
+        "from": 2026328,
+        "to": 2026335,
+        "n": 8,
+        "published_display_hits_mean": 2.75,
+        "uniform_null_mean": 2.552,
+        "published_minus_null": 0.198,
+        "published_pool_hits_mean": 3.125,
+        "top_hits": 4,
+        "pair_full": 2,
+        "triple_full": 0,
+        "triple_zero": 0
+      },
+      {
+        "from": 2026336,
+        "to": 2026346,
+        "n": 8,
+        "published_display_hits_mean": 3,
+        "uniform_null_mean": 2.5,
+        "published_minus_null": 0.5,
+        "published_pool_hits_mean": 3.25,
+        "top_hits": 5,
+        "pair_full": 2,
+        "triple_full": 1,
+        "triple_zero": 0
+      },
+      {
+        "from": 2026347,
+        "to": 2026354,
+        "n": 8,
+        "published_display_hits_mean": 2.25,
+        "uniform_null_mean": 2.552,
+        "published_minus_null": -0.302,
+        "published_pool_hits_mean": 2.875,
+        "top_hits": 4,
+        "pair_full": 1,
+        "triple_full": 0,
+        "triple_zero": 1
+      }
+    ],
+    "paired_diff_vs_null_all40": {
+      "n": 40,
+      "obs_mean": 2.7,
+      "null_mean": 2.458,
+      "diff": 0.242,
+      "se": 0.139,
+      "t": 1.74
+    },
+    "paired_diff_vs_null_last10": {
+      "n": 10,
+      "obs_mean": 2.4,
+      "null_mean": 2.542,
+      "diff": -0.142,
+      "se": 0.306,
+      "t": -0.46
+    },
+    "paired_diff_vs_null_last8": {
+      "n": 8,
+      "obs_mean": 2.25,
+      "null_mean": 2.552,
+      "diff": -0.302,
+      "se": 0.31,
+      "t": -0.97
+    },
+    "paired_diff_vs_null_last6": {
+      "n": 6,
+      "obs_mean": 2.167,
+      "null_mean": 2.5,
+      "diff": -0.333,
+      "se": 0.416,
+      "t": -0.8
+    },
+    "windows": {
+      "last6": {
+        "class_rates_at_prev_draw": {
+          "observed": 13,
+          "expected": 14.487,
+          "P_at_most_observed": 0.35976,
+          "P_at_least_observed": 0.76625
+        },
+        "uniform_K_over_12": {
+          "observed": 13,
+          "expected": 15.0,
+          "P_at_most_observed": 0.29049,
+          "P_at_least_observed": 0.82154
+        }
+      },
+      "last8": {
+        "class_rates_at_prev_draw": {
+          "observed": 18,
+          "expected": 19.4,
+          "P_at_most_observed": 0.38832,
+          "P_at_least_observed": 0.7262
+        },
+        "uniform_K_over_12": {
+          "observed": 18,
+          "expected": 20.417,
+          "P_at_most_observed": 0.27045,
+          "P_at_least_observed": 0.82394
+        }
+      },
+      "last10": {
+        "class_rates_at_prev_draw": {
+          "observed": 24,
+          "expected": 24.107,
+          "P_at_most_observed": 0.54497,
+          "P_at_least_observed": 0.56767
+        },
+        "uniform_K_over_12": {
+          "observed": 24,
+          "expected": 25.417,
+          "P_at_most_observed": 0.39687,
+          "P_at_least_observed": 0.70743
+        }
+      },
+      "all40": {
+        "class_rates_at_prev_draw": {
+          "observed": 108,
+          "expected": 97.497,
+          "P_at_most_observed": 0.93994,
+          "P_at_least_observed": 0.07883
+        },
+        "uniform_K_over_12": {
+          "observed": 108,
+          "expected": 99.25,
+          "P_at_most_observed": 0.90506,
+          "P_at_least_observed": 0.12117
+        }
+      }
+    },
+    "per_period": [
+      {
+        "target": 2026345,
+        "display": [
+          "狗",
+          "牛",
+          "鼠",
+          "鷄",
+          "龍"
+        ],
+        "hits": 4,
+        "K": 6,
+        "null": 2.5,
+        "top_hit": true,
+        "pair_hits": 1,
+        "triple_hits": 3
+      },
+      {
+        "target": 2026346,
+        "display": [
+          "狗",
+          "鷄",
+          "牛",
+          "龍",
+          "鼠"
+        ],
+        "hits": 2,
+        "K": 6,
+        "null": 2.5,
+        "top_hit": false,
+        "pair_hits": 1,
+        "triple_hits": 1
+      },
+      {
+        "target": 2026347,
+        "display": [
+          "狗",
+          "牛",
+          "鷄",
+          "龍",
+          "馬"
+        ],
+        "hits": 3,
+        "K": 7,
+        "null": 2.92,
+        "top_hit": false,
+        "pair_hits": 1,
+        "triple_hits": 2
+      },
+      {
+        "target": 2026348,
+        "display": [
+          "龍",
+          "虎",
+          "豬",
+          "馬",
+          "牛"
+        ],
+        "hits": 2,
+        "K": 6,
+        "null": 2.5,
+        "top_hit": true,
+        "pair_hits": 1,
+        "triple_hits": 1
+      },
+      {
+        "target": 2026349,
+        "display": [
+          "龍",
+          "牛",
+          "狗",
+          "鷄",
+          "馬"
+        ],
+        "hits": 3,
+        "K": 6,
+        "null": 2.5,
+        "top_hit": false,
+        "pair_hits": 2,
+        "triple_hits": 2
+      },
+      {
+        "target": 2026350,
+        "display": [
+          "馬",
+          "牛",
+          "狗",
+          "龍",
+          "鷄"
+        ],
+        "hits": 2,
+        "K": 6,
+        "null": 2.5,
+        "top_hit": true,
+        "pair_hits": 0,
+        "triple_hits": 1
+      },
+      {
+        "target": 2026351,
+        "display": [
+          "馬",
+          "狗",
+          "龍",
+          "鷄",
+          "牛"
+        ],
+        "hits": 3,
+        "K": 5,
+        "null": 2.08,
+        "top_hit": true,
+        "pair_hits": 0,
+        "triple_hits": 2
+      },
+      {
+        "target": 2026352,
+        "display": [
+          "狗",
+          "牛",
+          "鼠",
+          "龍",
+          "馬"
+        ],
+        "hits": 1,
+        "K": 7,
+        "null": 2.92,
+        "top_hit": false,
+        "pair_hits": 1,
+        "triple_hits": 0
+      },
+      {
+        "target": 2026353,
+        "display": [
+          "馬",
+          "鼠",
+          "虎",
+          "蛇",
+          "鷄"
+        ],
+        "hits": 2,
+        "K": 5,
+        "null": 2.08,
+        "top_hit": false,
+        "pair_hits": 1,
+        "triple_hits": 2
+      },
+      {
+        "target": 2026354,
+        "display": [
+          "馬",
+          "鷄",
+          "鼠",
+          "羊",
+          "兔"
+        ],
+        "hits": 2,
+        "K": 7,
+        "null": 2.92,
+        "top_hit": true,
+        "pair_hits": 0,
+        "triple_hits": 1
+      }
+    ]
+  },
+  "class_rule_vs_354_convention": {
+    "in_sample_class_rule": {
+      "transitions": 2398,
+      "mean": 2.4862,
+      "last300": 2.5667,
+      "last100": 2.71
+    },
+    "walk_forward_expanding": {
+      "class": {
+        "transitions": 2398,
+        "mean": 2.4541,
+        "last300": 2.5533,
+        "first_half": 2.4654,
+        "second_half": 2.4429
+      },
+      "conv_354": {
+        "transitions": 2398,
+        "mean": 2.4666,
+        "last300": 2.5633,
+        "first_half": 2.4896,
+        "second_half": 2.4437
+      },
+      "uniform_null": 2.3633,
+      "paired_last300": {
+        "last300_class": 2.5533,
+        "last300_conv": 2.5633,
+        "last300_diff": -0.01,
+        "last300_diff_t": -0.2,
+        "all_class": 2.4541,
+        "all_conv": 2.4666
+      }
+    },
+    "conclusion": "No rule clearly beats another. Both sit about +0.1 identities above the uniform null on 5 slots; the difference between them is inside noise (paired t -0.2 on the last 300). An independent workspace replay with a Laplace-smoothed expanding estimate and a slightly different 354-convention implementation gave class 2.474 / conv 2.493 / null 2.365; the ordering flips inside noise, which is the point: there is no robust gain to tune for.",
+    "estimate_sensitivity": {
+      "this_script": {
+        "class": 2.4541,
+        "conv_354": 2.4666,
+        "null": 2.3633
+      },
+      "workspace_variant": {
+        "class": 2.4736,
+        "conv_354": 2.4931,
+        "null": 2.3648
+      }
+    }
+  },
+  "expected_identities_hit_2026355": {
+    "display_class_model": 2.501,
+    "pool_class_model": 2.9706,
+    "display_uniform_7_of_49_with_class_rates_prior_draw_K": 2.9167,
+    "pool_uniform_K_over_12": 3.5,
+    "note": "Class model = sum of the state-class rates at the 354 cutoff: 馬 0.5730 + 狗 0.4944 + 牛 0.4944 + 鷄 0.4696 + 鼠 0.4696 = 2.5010. It is in-sample and therefore optimistic. Uniform K/12 is 5*7/12 = 2.9167 because K=7 makes each identity more likely to appear. The gap is about +0.08 of 5 identities, inside noise."
+  },
+  "layout_baselines": [
+    {
+      "label": "coverage: Top 馬 separate; pair 狗＋牛; triple 狗＋鷄＋鼠",
+      "top": "馬",
+      "pair": [
+        "狗",
+        "牛"
+      ],
+      "triple": [
+        "狗",
+        "鷄",
+        "鼠"
+      ],
+      "uniform_complete_columns_distribution": {
+        "0": 0.307628,
+        "1": 0.554663,
+        "2": 0.128269,
+        "3": 0.00944
+      },
+      "uniform_expected_columns": 0.8395,
+      "uniform_P_any_column": 0.6924,
+      "uniform_P_all_three": 0.0094,
+      "empirical_P_top": 0.4708,
+      "empirical_P_pair": 0.2006,
+      "empirical_P_triple": 0.0813,
+      "empirical_expected_columns": 0.7527,
+      "uniform_P_top": 0.5539,
+      "uniform_P_pair": 0.2052,
+      "uniform_P_triple": 0.0805
+    },
+    {
+      "label": "concentrated: Top = A = 馬; pair 馬＋狗; triple 馬＋狗＋牛",
+      "top": "馬",
+      "pair": [
+        "馬",
+        "狗"
+      ],
+      "triple": [
+        "馬",
+        "狗",
+        "牛"
+      ],
+      "uniform_complete_columns_distribution": {
+        "0": 0.446104,
+        "1": 0.311244,
+        "2": 0.146702,
+        "3": 0.09595
+      },
+      "uniform_expected_columns": 0.8925,
+      "uniform_P_any_column": 0.5539,
+      "uniform_P_all_three": 0.0959,
+      "empirical_P_top": 0.4708,
+      "empirical_P_pair": 0.2081,
+      "empirical_P_triple": 0.0826,
+      "empirical_expected_columns": 0.7615,
+      "uniform_P_top": 0.5539,
+      "uniform_P_pair": 0.2427,
+      "uniform_P_triple": 0.0959
+    },
+    {
+      "label": "concentrated: Top = A = 馬; pair 馬＋狗; triple 馬＋鷄＋鼠",
+      "top": "馬",
+      "pair": [
+        "馬",
+        "狗"
+      ],
+      "triple": [
+        "馬",
+        "鷄",
+        "鼠"
+      ],
+      "uniform_complete_columns_distribution": {
+        "0": 0.446104,
+        "1": 0.248414,
+        "2": 0.272363,
+        "3": 0.03312
+      },
+      "uniform_expected_columns": 0.8925,
+      "uniform_P_any_column": 0.5539,
+      "uniform_P_all_three": 0.0331,
+      "empirical_P_top": 0.4708,
+      "empirical_P_pair": 0.2081,
+      "empirical_P_triple": 0.083,
+      "empirical_expected_columns": 0.7619,
+      "uniform_P_top": 0.5539,
+      "uniform_P_pair": 0.2427,
+      "uniform_P_triple": 0.0959
+    }
+  ],
+  "persistence_of_the_five_identities": {
+    "empirical_P_identity_reappears": {
+      "馬": 0.4708,
+      "狗": 0.4658,
+      "牛": 0.4762,
+      "鷄": 0.455,
+      "鼠": 0.4908,
+      "兔": 0.4942
+    },
+    "uniform_P_identity_appears": {
+      "馬": 0.5539,
+      "狗": 0.4717,
+      "牛": 0.4717,
+      "鷄": 0.4717,
+      "鼠": 0.4717,
+      "兔": 0.4717
+    },
+    "note": "Empirical P(single identity appears next draw) is the same-year long-history frequency; the uniform column is 1 - C(49-k,7)/C(49,7). 馬 has 5 codes so it is structurally more likely."
+  },
+  "limitations": [
+    "In-sample rates; the walk-forward replay is the only partially honest check and shows no edge for the class rule over the 354 convention.",
+    "The estimated edge of any ordering rule over uniform is about +0.1 identity of 5, far below the sampling noise of a few periods.",
+    "P(display hits <= the observed last-8 total) under the class model is 0.37: the recent dip is compatible with ordinary variance.",
+    "Class rate differences (42-57 points) are small and partly structural (five-code sign)."
+  ]
+}

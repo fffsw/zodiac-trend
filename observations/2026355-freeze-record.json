@@ -1,0 +1,152 @@
+{
+  "schema_version": "2026355-forecast-record-v1",
+  "target_period": 2026355,
+  "analysis_cutoff_period": 2026354,
+  "record_type": "pre-result candidate freeze; not a method preregistration",
+  "status": "conditional_manual_candidate_nonofficial",
+  "is_original_preregistration": false,
+  "is_frozen_for_target_before_result": null,
+  "created_from_user_instruction": "User asked for a multi-period failure audit and the next candidate before publishing (2026354 result supplied by screenshot)",
+  "target_draw_status": "Assumed not yet drawn at publication time; not a trusted timestamp.",
+  "candidate_path": "observations/2026355-candidate.json",
+  "input_sha256": "ebf4185ab5723d7f012a57b516526633c054ad1019490053f0038465584ebf54",
+  "selection": {
+    "universe_zodiacs": [
+      "馬",
+      "狗",
+      "牛",
+      "鷄",
+      "鼠",
+      "兔"
+    ],
+    "top_zodiac": "馬",
+    "A_zodiac": "狗",
+    "B_zodiac": "牛",
+    "C_zodiac": "鷄",
+    "D_zodiac": "鼠",
+    "pair_zodiacs": [
+      "狗",
+      "牛"
+    ],
+    "triple_zodiacs": [
+      "狗",
+      "鷄",
+      "鼠"
+    ],
+    "display_zodiacs": [
+      "馬",
+      "狗",
+      "牛",
+      "鷄",
+      "鼠"
+    ],
+    "reserve_zodiacs": [
+      "兔"
+    ],
+    "display_previous_identity_overlap": [
+      "牛",
+      "狗",
+      "馬"
+    ],
+    "display_previous_identity_count": 3,
+    "display_new_identities": [
+      "鷄",
+      "鼠"
+    ],
+    "display_new_identity_count": 2,
+    "pool_previous_identity_count": 3,
+    "pool_new_identity_count": 3,
+    "display_codes_sorted": [
+      1,
+      6,
+      7,
+      9,
+      10,
+      13,
+      18,
+      19,
+      21,
+      22,
+      25,
+      30,
+      31,
+      33,
+      34,
+      37,
+      42,
+      43,
+      45,
+      46,
+      49
+    ],
+    "display_code_count": 21,
+    "universe_codes_sorted": [
+      1,
+      4,
+      6,
+      7,
+      9,
+      10,
+      13,
+      16,
+      18,
+      19,
+      21,
+      22,
+      25,
+      28,
+      30,
+      31,
+      33,
+      34,
+      37,
+      40,
+      42,
+      43,
+      45,
+      46,
+      49
+    ],
+    "universe_code_count": 25,
+    "top_overlap_mode": "coverage",
+    "top_separate_from_A_to_D": true,
+    "shared_A_risk": "狗 is A and sits in both pair and triple: if 狗 is absent, both combination columns stay incomplete. 馬 is Top only, so it can only complete the Top column.",
+    "selection_rule": "Class-rate ranking on the 2405-row history (2398 same-year transitions). Every identity is put in one state class at the 2026354 cutoff and the five highest class rates are displayed: five_present 57.3% > old4_streak2p_single 49.4% > old4_streak1_single / new4_gap1 46.8-47.0% > new4_gap2_3 45.2% > old4_streak1_multi 44.4% > new4_gap4p 42.3%; ties broken by 30-draw rate, then 50-draw rate, then page order. No fixed 3-old/2-new split, no separate \"new side\", no separate five-code rule. Exploratory, post hoc, not preregistered.",
+    "structure_note": "Display = 馬 (five-code, present in 354, streak 1), 狗 and 牛 (present, streak 2, single ball in 354), 鷄 and 鼠 (absent, gap 1); reserve 兔 (absent, gap 1). The list happens to contain 3 of the 7 previous-draw identities, but that split is now an outcome of the ranking, not a rule — 353->354 repeated only 2 identities.",
+    "slot_note": "Top 馬 is separate from A-D. A=狗, B=牛, C=鷄, D=鼠; pair = A+B = 狗＋牛; triple = A+C+D = 狗＋鷄＋鼠. 馬 stays Top because its class rate is highest (57.3%), not because it is the five-code sign.",
+    "changes_vs_2026354": {
+      "basis": "Class-rate ranking replaces the 3-old/2-new convention.",
+      "kept_in_display": [
+        "馬",
+        "鷄",
+        "鼠"
+      ],
+      "dropped_from_display": [
+        "兔",
+        "羊"
+      ],
+      "added_to_display": [
+        "牛",
+        "狗"
+      ],
+      "pair_changed_from": [
+        "鷄",
+        "鼠"
+      ],
+      "pair_changed_to": [
+        "狗",
+        "牛"
+      ],
+      "triple_changed_from": [
+        "鷄",
+        "羊",
+        "兔"
+      ],
+      "triple_changed_to": [
+        "狗",
+        "鷄",
+        "鼠"
+      ]
+    }
+  }
+}

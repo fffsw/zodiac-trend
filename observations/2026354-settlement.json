@@ -1,0 +1,126 @@
+{
+  "schema_version": "2026354-postdraw-settlement-v1",
+  "target_period": 2026354,
+  "record_type": "append-only settlement of the published 2026354 candidate",
+  "source_record_path": "observations/2026355-source-354.json",
+  "numbers_ordered": [
+    6,
+    41,
+    2,
+    49,
+    23,
+    45,
+    24
+  ],
+  "zodiacs_ordered": [
+    "牛",
+    "虎",
+    "蛇",
+    "馬",
+    "猴",
+    "狗",
+    "羊"
+  ],
+  "distinct_identities": [
+    "牛",
+    "狗",
+    "猴",
+    "羊",
+    "虎",
+    "蛇",
+    "馬"
+  ],
+  "distinct_identity_count": 7,
+  "previous_2026353_distinct_identities": [
+    "兔",
+    "牛",
+    "狗",
+    "鷄",
+    "鼠"
+  ],
+  "actual_repeated_identities_from_353": [
+    "牛",
+    "狗"
+  ],
+  "actual_repeated_identity_count_from_353": 2,
+  "candidate_version_scored": "observations/2026354-candidate.json",
+  "settlement": {
+    "top_zodiac": "馬",
+    "top_hit": true,
+    "top_ball_hits": 1,
+    "pair_zodiacs": [
+      "鷄",
+      "鼠"
+    ],
+    "pair_identity_hits": [],
+    "pair_identity_hit_count": 0,
+    "pair_ball_hits": 0,
+    "triple_zodiacs": [
+      "鷄",
+      "羊",
+      "兔"
+    ],
+    "triple_identity_hits": [
+      "羊"
+    ],
+    "triple_identity_hit_count": 1,
+    "triple_ball_hits": 1,
+    "display_zodiacs": [
+      "馬",
+      "鷄",
+      "鼠",
+      "羊",
+      "兔"
+    ],
+    "display_identity_hits": [
+      "馬",
+      "羊"
+    ],
+    "display_identity_hit_count": 2,
+    "display_number_hits": [
+      24,
+      49
+    ],
+    "display_number_hit_count": 2,
+    "display_code_count": 21,
+    "display_number_hit_expectation_uniform": 3.0,
+    "pool_zodiacs": [
+      "馬",
+      "鷄",
+      "鼠",
+      "羊",
+      "兔",
+      "蛇"
+    ],
+    "pool_identity_hits": [
+      "馬",
+      "羊",
+      "蛇"
+    ],
+    "pool_identity_hit_count": 3,
+    "pool_number_hits": [
+      2,
+      24,
+      49
+    ],
+    "pool_number_hit_count": 3,
+    "pool_code_count": 25,
+    "pool_number_hit_expectation_uniform": 3.5714,
+    "reserve_zodiacs": [
+      "蛇"
+    ],
+    "reserve_identity_hits": [
+      "蛇"
+    ],
+    "reserve_number_hits": [
+      2
+    ]
+  },
+  "version_boundary": {
+    "candidate_version_scored": "observations/2026354-candidate.json",
+    "original_preregistration_for_354": "none created; the 354 list was exploratory and post hoc",
+    "note": "No 354 candidate, freeze record, audit, report or SHA list is rewritten by this settlement."
+  },
+  "interpretation": "Top 馬 hit (1 ball, 49). Pair 鷄＋鼠 missed both. Triple 鷄＋羊＋兔 got only 羊. Display 2/5 identities (馬, 羊) and 2/21 codes (24, 49) against a uniform expectation of 3.00; pool 3/6 identities (馬, 羊, 蛇) and 3/25 codes against 3.57. 354 was K=7 with no repeated ball and repeated only 牛 and 狗 from 353, so the 3-old/2-new display convention again did not match the actual repeat count (third consecutive period at 2).",
+  "source_caveat": "User screenshot with visible issue and datetime, plus one third-party yearly history endpoint of the same lineage as the repository history file; neither is official certification."
+}
