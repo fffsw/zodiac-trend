@@ -1,0 +1,1129 @@
+{
+  "schema_version": "2026355-strategy-correction-v1",
+  "target_period": 2026355,
+  "analysis_cutoff_period": 2026354,
+  "record_type": "non-official exploratory strategy correction; not a preregistration",
+  "is_original_preregistration": false,
+  "input_path": "observations/macaujc2-history-2020130-2026354.csv",
+  "rows": 2405,
+  "bug": {
+    "what": "The five-code signing zodiac was taken from the calendar year of the period number (period//1000).",
+    "why_wrong": "The number->zodiac code map rotates at Chinese New Year. The 2026 map only starts at 2026048 (2026-02-19); 2026001-2026047 still belonged to the 蛇 era.",
+    "rows_mislabeled": 1971,
+    "share_mislabeled": 0.8195426195426195
+  },
+  "era_map_from_data": [
+    {
+      "era": 0,
+      "first_period": 2020130,
+      "last_period": 2021042,
+      "rows": 268,
+      "five_code_zodiac": "鼠",
+      "code_map": {
+        "兔": [
+          10,
+          22,
+          34,
+          46
+        ],
+        "牛": [
+          12,
+          24,
+          36,
+          48
+        ],
+        "狗": [
+          3,
+          15,
+          27,
+          39
+        ],
+        "猴": [
+          5,
+          17,
+          29,
+          41
+        ],
+        "羊": [
+          6,
+          18,
+          30,
+          42
+        ],
+        "虎": [
+          11,
+          23,
+          35,
+          47
+        ],
+        "蛇": [
+          8,
+          20,
+          32,
+          44
+        ],
+        "豬": [
+          2,
+          14,
+          26,
+          38
+        ],
+        "馬": [
+          7,
+          19,
+          31,
+          43
+        ],
+        "鷄": [
+          4,
+          16,
+          28,
+          40
+        ],
+        "鼠": [
+          1,
+          13,
+          25,
+          37,
+          49
+        ],
+        "龍": [
+          9,
+          21,
+          33,
+          45
+        ]
+      }
+    },
+    {
+      "era": 1,
+      "first_period": 2021043,
+      "last_period": 2022031,
+      "rows": 354,
+      "five_code_zodiac": "牛",
+      "code_map": {
+        "兔": [
+          11,
+          23,
+          35,
+          47
+        ],
+        "牛": [
+          1,
+          13,
+          25,
+          37,
+          49
+        ],
+        "狗": [
+          4,
+          16,
+          28,
+          40
+        ],
+        "猴": [
+          6,
+          18,
+          30,
+          42
+        ],
+        "羊": [
+          7,
+          19,
+          31,
+          43
+        ],
+        "虎": [
+          12,
+          24,
+          36,
+          48
+        ],
+        "蛇": [
+          9,
+          21,
+          33,
+          45
+        ],
+        "豬": [
+          3,
+          15,
+          27,
+          39
+        ],
+        "馬": [
+          8,
+          20,
+          32,
+          44
+        ],
+        "鷄": [
+          5,
+          17,
+          29,
+          41
+        ],
+        "鼠": [
+          2,
+          14,
+          26,
+          38
+        ],
+        "龍": [
+          10,
+          22,
+          34,
+          46
+        ]
+      }
+    },
+    {
+      "era": 2,
+      "first_period": 2022032,
+      "last_period": 2023021,
+      "rows": 354,
+      "five_code_zodiac": "虎",
+      "code_map": {
+        "兔": [
+          12,
+          24,
+          36,
+          48
+        ],
+        "牛": [
+          2,
+          14,
+          26,
+          38
+        ],
+        "狗": [
+          5,
+          17,
+          29,
+          41
+        ],
+        "猴": [
+          7,
+          19,
+          31,
+          43
+        ],
+        "羊": [
+          8,
+          20,
+          32,
+          44
+        ],
+        "虎": [
+          1,
+          13,
+          25,
+          37,
+          49
+        ],
+        "蛇": [
+          10,
+          22,
+          34,
+          46
+        ],
+        "豬": [
+          4,
+          16,
+          28,
+          40
+        ],
+        "馬": [
+          9,
+          21,
+          33,
+          45
+        ],
+        "鷄": [
+          6,
+          18,
+          30,
+          42
+        ],
+        "鼠": [
+          3,
+          15,
+          27,
+          39
+        ],
+        "龍": [
+          11,
+          23,
+          35,
+          47
+        ]
+      }
+    },
+    {
+      "era": 3,
+      "first_period": 2023022,
+      "last_period": 2024040,
+      "rows": 384,
+      "five_code_zodiac": "兔",
+      "code_map": {
+        "兔": [
+          1,
+          13,
+          25,
+          37,
+          49
+        ],
+        "牛": [
+          3,
+          15,
+          27,
+          39
+        ],
+        "狗": [
+          6,
+          18,
+          30,
+          42
+        ],
+        "猴": [
+          8,
+          20,
+          32,
+          44
+        ],
+        "羊": [
+          9,
+          21,
+          33,
+          45
+        ],
+        "虎": [
+          2,
+          14,
+          26,
+          38
+        ],
+        "蛇": [
+          11,
+          23,
+          35,
+          47
+        ],
+        "豬": [
+          5,
+          17,
+          29,
+          41
+        ],
+        "馬": [
+          10,
+          22,
+          34,
+          46
+        ],
+        "鷄": [
+          7,
+          19,
+          31,
+          43
+        ],
+        "鼠": [
+          4,
+          16,
+          28,
+          40
+        ],
+        "龍": [
+          12,
+          24,
+          36,
+          48
+        ]
+      }
+    },
+    {
+      "era": 4,
+      "first_period": 2024041,
+      "last_period": 2025028,
+      "rows": 354,
+      "five_code_zodiac": "龍",
+      "code_map": {
+        "兔": [
+          2,
+          14,
+          26,
+          38
+        ],
+        "牛": [
+          4,
+          16,
+          28,
+          40
+        ],
+        "狗": [
+          7,
+          19,
+          31,
+          43
+        ],
+        "猴": [
+          9,
+          21,
+          33,
+          45
+        ],
+        "羊": [
+          10,
+          22,
+          34,
+          46
+        ],
+        "虎": [
+          3,
+          15,
+          27,
+          39
+        ],
+        "蛇": [
+          12,
+          24,
+          36,
+          48
+        ],
+        "豬": [
+          6,
+          18,
+          30,
+          42
+        ],
+        "馬": [
+          11,
+          23,
+          35,
+          47
+        ],
+        "鷄": [
+          8,
+          20,
+          32,
+          44
+        ],
+        "鼠": [
+          5,
+          17,
+          29,
+          41
+        ],
+        "龍": [
+          1,
+          13,
+          25,
+          37,
+          49
+        ]
+      }
+    },
+    {
+      "era": 5,
+      "first_period": 2025029,
+      "last_period": 2026047,
+      "rows": 384,
+      "five_code_zodiac": "蛇",
+      "code_map": {
+        "兔": [
+          3,
+          15,
+          27,
+          39
+        ],
+        "牛": [
+          5,
+          17,
+          29,
+          41
+        ],
+        "狗": [
+          8,
+          20,
+          32,
+          44
+        ],
+        "猴": [
+          10,
+          22,
+          34,
+          46
+        ],
+        "羊": [
+          11,
+          23,
+          35,
+          47
+        ],
+        "虎": [
+          4,
+          16,
+          28,
+          40
+        ],
+        "蛇": [
+          1,
+          13,
+          25,
+          37,
+          49
+        ],
+        "豬": [
+          7,
+          19,
+          31,
+          43
+        ],
+        "馬": [
+          12,
+          24,
+          36,
+          48
+        ],
+        "鷄": [
+          9,
+          21,
+          33,
+          45
+        ],
+        "鼠": [
+          6,
+          18,
+          30,
+          42
+        ],
+        "龍": [
+          2,
+          14,
+          26,
+          38
+        ]
+      }
+    },
+    {
+      "era": 6,
+      "first_period": 2026048,
+      "last_period": 2026354,
+      "rows": 307,
+      "five_code_zodiac": "馬",
+      "code_map": {
+        "兔": [
+          4,
+          16,
+          28,
+          40
+        ],
+        "牛": [
+          6,
+          18,
+          30,
+          42
+        ],
+        "狗": [
+          9,
+          21,
+          33,
+          45
+        ],
+        "猴": [
+          11,
+          23,
+          35,
+          47
+        ],
+        "羊": [
+          12,
+          24,
+          36,
+          48
+        ],
+        "虎": [
+          5,
+          17,
+          29,
+          41
+        ],
+        "蛇": [
+          2,
+          14,
+          26,
+          38
+        ],
+        "豬": [
+          8,
+          20,
+          32,
+          44
+        ],
+        "馬": [
+          1,
+          13,
+          25,
+          37,
+          49
+        ],
+        "鷄": [
+          10,
+          22,
+          34,
+          46
+        ],
+        "鼠": [
+          7,
+          19,
+          31,
+          43
+        ],
+        "龍": [
+          3,
+          15,
+          27,
+          39
+        ]
+      }
+    }
+  ],
+  "calendar_year_five_code_zodiac": {
+    "2020": "鼠",
+    "2021": "鼠",
+    "2022": "牛",
+    "2023": "虎",
+    "2024": "兔",
+    "2025": "龍",
+    "2026": "蛇"
+  },
+  "same_era_transitions": 2398,
+  "class_table_era_corrected": {
+    "five_present": {
+      "rate": 0.5770925110132159,
+      "hits": 786,
+      "trials": 1362,
+      "structural_uniform": 0.5538963041275715,
+      "excess_pp": 2.319620688564439,
+      "clustered_t_vs_structural": 1.7324852579740262
+    },
+    "five_absent": {
+      "rate": 0.5588803088803089,
+      "hits": 579,
+      "trials": 1036,
+      "structural_uniform": 0.5538963041275715,
+      "excess_pp": 0.49840047527374143,
+      "clustered_t_vs_structural": 0.32302053094593436
+    },
+    "4present_streak2p_single": {
+      "rate": 0.4938875305623472,
+      "hits": 2222,
+      "trials": 4499,
+      "structural_uniform": 0.47171930751949254,
+      "excess_pp": 2.216822304285465,
+      "clustered_t_vs_structural": 3.2120264475236144
+    },
+    "4present_other": {
+      "rate": 0.4631184601472678,
+      "hits": 3585,
+      "trials": 7741,
+      "structural_uniform": 0.47171930751949254,
+      "excess_pp": -0.8600847372224718,
+      "clustered_t_vs_structural": -1.6764098696105867
+    },
+    "4absent_gap1": {
+      "rate": 0.4691472868217054,
+      "hits": 3026,
+      "trials": 6450,
+      "structural_uniform": 0.47171930751949254,
+      "excess_pp": -0.2572020697787114,
+      "clustered_t_vs_structural": -0.44291451064176873
+    },
+    "4absent_gap2-3": {
+      "rate": 0.4515214515214515,
+      "hits": 2389,
+      "trials": 5291,
+      "structural_uniform": 0.47171930751949254,
+      "excess_pp": -2.0197855998041025,
+      "clustered_t_vs_structural": -3.125943637210142
+    },
+    "4absent_gap4p": {
+      "rate": 0.42428035043804757,
+      "hits": 1017,
+      "trials": 2397,
+      "structural_uniform": 0.47171930751949254,
+      "excess_pp": -4.743895708144496,
+      "clustered_t_vs_structural": -4.840640880152594
+    }
+  },
+  "five_code_pooled": {
+    "rate": 0.5692243536280234,
+    "hits": 1365,
+    "trials": 2398,
+    "structural_uniform": 0.5538963041275715,
+    "excess_pp": 1.5328049500451857,
+    "clustered_t_vs_structural": 1.5154918444713679
+  },
+  "class_vs_own_baseline": {
+    "4present_streak2p_single": {
+      "mean_excess_pp": 2.868518895494229,
+      "clustered_t": 4.154970119356461,
+      "trials": 4499
+    },
+    "4present_other": {
+      "mean_excess_pp": -0.12164445363046889,
+      "clustered_t": -0.23716916670687813,
+      "trials": 7741
+    },
+    "4absent_gap1": {
+      "mean_excess_pp": 0.4997541876949275,
+      "clustered_t": 0.8603737609464767,
+      "trials": 6450
+    },
+    "4absent_gap2-3": {
+      "mean_excess_pp": -1.2195306078660328,
+      "clustered_t": -1.884946259571911,
+      "trials": 5291
+    },
+    "4absent_gap4p": {
+      "mean_excess_pp": -3.8218305383212496,
+      "clustered_t": -3.8789259089419432,
+      "trials": 2397
+    }
+  },
+  "own_4code_base_rate": {
+    "鼠": {
+      "rate": 0.47964436125409454,
+      "rows": 2137
+    },
+    "牛": {
+      "rate": 0.45490004875670403,
+      "rows": 2051
+    },
+    "虎": {
+      "rate": 0.4709897610921502,
+      "rows": 2051
+    },
+    "兔": {
+      "rate": 0.4863928748144483,
+      "rows": 2021
+    },
+    "龍": {
+      "rate": 0.42467089224768406,
+      "rows": 2051
+    },
+    "蛇": {
+      "rate": 0.45719940623453736,
+      "rows": 2021
+    },
+    "馬": {
+      "rate": 0.4523355576739752,
+      "rows": 2098
+    },
+    "羊": {
+      "rate": 0.46611226611226614,
+      "rows": 2405
+    },
+    "猴": {
+      "rate": 0.47692307692307695,
+      "rows": 2405
+    },
+    "鷄": {
+      "rate": 0.4553014553014553,
+      "rows": 2405
+    },
+    "狗": {
+      "rate": 0.46611226611226614,
+      "rows": 2405
+    },
+    "豬": {
+      "rate": 0.4756756756756757,
+      "rows": 2405
+    }
+  },
+  "walk_forward": {
+    "transitions": 2398,
+    "rev1_published_mean": 2.477064220183486,
+    "rev2_corrected_mean": 2.4837364470391994,
+    "uniform_null_mean": 2.3637753683625244,
+    "rev2_minus_rev1": {
+      "mean_diff": 0.006672226855713094,
+      "paired_t": 0.4183806407477338
+    },
+    "rev2_last300": 2.5233333333333334,
+    "rev1_last300": 2.533333333333333,
+    "last500_diff": 0.01599999999999957,
+    "per_era_rev2": [
+      {
+        "era": 0,
+        "five_code_zodiac": "鼠",
+        "rev2": 2.3707865168539324,
+        "null": 2.350187265917603,
+        "n": 267
+      },
+      {
+        "era": 1,
+        "five_code_zodiac": "牛",
+        "rev2": 2.5325779036827196,
+        "null": 2.3453729933899905,
+        "n": 353
+      },
+      {
+        "era": 2,
+        "five_code_zodiac": "虎",
+        "rev2": 2.5977337110481584,
+        "null": 2.4102927289896128,
+        "n": 353
+      },
+      {
+        "era": 3,
+        "five_code_zodiac": "兔",
+        "rev2": 2.425587467362924,
+        "null": 2.3890339425587466,
+        "n": 383
+      },
+      {
+        "era": 4,
+        "five_code_zodiac": "龍",
+        "rev2": 2.453257790368272,
+        "null": 2.326487252124646,
+        "n": 353
+      },
+      {
+        "era": 5,
+        "five_code_zodiac": "蛇",
+        "rev2": 2.464751958224543,
+        "null": 2.3291993037423846,
+        "n": 383
+      },
+      {
+        "era": 6,
+        "five_code_zodiac": "馬",
+        "rev2": 2.526143790849673,
+        "null": 2.397875816993464,
+        "n": 306
+      }
+    ]
+  },
+  "state_after_2026354": [
+    {
+      "zodiac": "鼠",
+      "class": "4absent_gap1",
+      "tier": 2,
+      "tier_name": "并列档（缺席1期 / 上期出现但不在前两档）",
+      "own_4code_base_rate": 0.47964436125409454,
+      "own_4code_rows": 2137,
+      "in_2026354": false,
+      "streak": 0,
+      "gap": 1,
+      "balls_in_2026354": 0,
+      "code_count": 4,
+      "rate30": 0.5333333333333333
+    },
+    {
+      "zodiac": "牛",
+      "class": "4present_streak2p_single",
+      "tier": 1,
+      "tier_name": "连≥2·单球档",
+      "own_4code_base_rate": 0.45490004875670403,
+      "own_4code_rows": 2051,
+      "in_2026354": true,
+      "streak": 2,
+      "gap": 0,
+      "balls_in_2026354": 1,
+      "code_count": 4,
+      "rate30": 0.6
+    },
+    {
+      "zodiac": "虎",
+      "class": "4present_other",
+      "tier": 2,
+      "tier_name": "并列档（缺席1期 / 上期出现但不在前两档）",
+      "own_4code_base_rate": 0.4709897610921502,
+      "own_4code_rows": 2051,
+      "in_2026354": true,
+      "streak": 1,
+      "gap": 0,
+      "balls_in_2026354": 1,
+      "code_count": 4,
+      "rate30": 0.5
+    },
+    {
+      "zodiac": "兔",
+      "class": "4absent_gap1",
+      "tier": 2,
+      "tier_name": "并列档（缺席1期 / 上期出现但不在前两档）",
+      "own_4code_base_rate": 0.4863928748144483,
+      "own_4code_rows": 2021,
+      "in_2026354": false,
+      "streak": 0,
+      "gap": 1,
+      "balls_in_2026354": 0,
+      "code_count": 4,
+      "rate30": 0.43333333333333335
+    },
+    {
+      "zodiac": "龍",
+      "class": "4absent_gap4p",
+      "tier": 4,
+      "tier_name": "缺席≥4期档",
+      "own_4code_base_rate": 0.42467089224768406,
+      "own_4code_rows": 2051,
+      "in_2026354": false,
+      "streak": 0,
+      "gap": 4,
+      "balls_in_2026354": 0,
+      "code_count": 4,
+      "rate30": 0.43333333333333335
+    },
+    {
+      "zodiac": "蛇",
+      "class": "4present_other",
+      "tier": 2,
+      "tier_name": "并列档（缺席1期 / 上期出现但不在前两档）",
+      "own_4code_base_rate": 0.45719940623453736,
+      "own_4code_rows": 2021,
+      "in_2026354": true,
+      "streak": 1,
+      "gap": 0,
+      "balls_in_2026354": 1,
+      "code_count": 4,
+      "rate30": 0.4666666666666667
+    },
+    {
+      "zodiac": "馬",
+      "class": "five_present",
+      "tier": 0,
+      "tier_name": "五码肖档",
+      "own_4code_base_rate": 0.4523355576739752,
+      "own_4code_rows": 2098,
+      "in_2026354": true,
+      "streak": 1,
+      "gap": 0,
+      "balls_in_2026354": 1,
+      "code_count": 5,
+      "rate30": 0.6333333333333333
+    },
+    {
+      "zodiac": "羊",
+      "class": "4present_other",
+      "tier": 2,
+      "tier_name": "并列档（缺席1期 / 上期出现但不在前两档）",
+      "own_4code_base_rate": 0.46611226611226614,
+      "own_4code_rows": 2405,
+      "in_2026354": true,
+      "streak": 1,
+      "gap": 0,
+      "balls_in_2026354": 1,
+      "code_count": 4,
+      "rate30": 0.5
+    },
+    {
+      "zodiac": "猴",
+      "class": "4present_other",
+      "tier": 2,
+      "tier_name": "并列档（缺席1期 / 上期出现但不在前两档）",
+      "own_4code_base_rate": 0.47692307692307695,
+      "own_4code_rows": 2405,
+      "in_2026354": true,
+      "streak": 1,
+      "gap": 0,
+      "balls_in_2026354": 1,
+      "code_count": 4,
+      "rate30": 0.4666666666666667
+    },
+    {
+      "zodiac": "鷄",
+      "class": "4absent_gap1",
+      "tier": 2,
+      "tier_name": "并列档（缺席1期 / 上期出现但不在前两档）",
+      "own_4code_base_rate": 0.4553014553014553,
+      "own_4code_rows": 2405,
+      "in_2026354": false,
+      "streak": 0,
+      "gap": 1,
+      "balls_in_2026354": 0,
+      "code_count": 4,
+      "rate30": 0.5666666666666667
+    },
+    {
+      "zodiac": "狗",
+      "class": "4present_streak2p_single",
+      "tier": 1,
+      "tier_name": "连≥2·单球档",
+      "own_4code_base_rate": 0.46611226611226614,
+      "own_4code_rows": 2405,
+      "in_2026354": true,
+      "streak": 2,
+      "gap": 0,
+      "balls_in_2026354": 1,
+      "code_count": 4,
+      "rate30": 0.6
+    },
+    {
+      "zodiac": "豬",
+      "class": "4absent_gap2-3",
+      "tier": 3,
+      "tier_name": "缺席2–3期档",
+      "own_4code_base_rate": 0.4756756756756757,
+      "own_4code_rows": 2405,
+      "in_2026354": false,
+      "streak": 0,
+      "gap": 2,
+      "balls_in_2026354": 0,
+      "code_count": 4,
+      "rate30": 0.3
+    }
+  ],
+  "ranking_2026355": [
+    "馬",
+    "狗",
+    "牛",
+    "兔",
+    "鼠",
+    "猴",
+    "虎",
+    "羊",
+    "蛇",
+    "鷄",
+    "豬",
+    "龍"
+  ],
+  "picks_2026355": {
+    "universe_zodiacs": [
+      "馬",
+      "狗",
+      "牛",
+      "兔",
+      "鼠",
+      "猴"
+    ],
+    "display_zodiacs": [
+      "馬",
+      "狗",
+      "牛",
+      "兔",
+      "鼠"
+    ],
+    "reserve_zodiacs": [
+      "猴"
+    ],
+    "top_zodiac": "馬",
+    "A_zodiac": "狗",
+    "B_zodiac": "牛",
+    "C_zodiac": "兔",
+    "D_zodiac": "鼠",
+    "pair_zodiacs": [
+      "狗",
+      "牛"
+    ],
+    "triple_zodiacs": [
+      "狗",
+      "兔",
+      "鼠"
+    ],
+    "display_codes_sorted": [
+      1,
+      4,
+      6,
+      7,
+      9,
+      13,
+      16,
+      18,
+      19,
+      21,
+      25,
+      28,
+      30,
+      31,
+      33,
+      37,
+      40,
+      42,
+      43,
+      45,
+      49
+    ],
+    "display_code_count": 21,
+    "universe_codes_sorted": [
+      1,
+      4,
+      6,
+      7,
+      9,
+      11,
+      13,
+      16,
+      18,
+      19,
+      21,
+      23,
+      25,
+      28,
+      30,
+      31,
+      33,
+      35,
+      37,
+      40,
+      42,
+      43,
+      45,
+      47,
+      49
+    ],
+    "universe_code_count": 25,
+    "top_overlap_mode": "coverage",
+    "display_previous_identity_overlap": [
+      "牛",
+      "馬",
+      "狗"
+    ],
+    "display_previous_identity_count": 3,
+    "display_new_identities": [
+      "兔",
+      "鼠"
+    ],
+    "pool_previous_identity_count": 4
+  },
+  "layout_uniform": {
+    "P_top": 0.5538963041275715,
+    "P_pair": 0.20515907086266144,
+    "P_triple": 0.08046594886945127,
+    "expected_complete_columns": 0.8395213238596841,
+    "P_any_column": 0.6923723824741401,
+    "P_all_three": 0.009439749559793278
+  },
+  "expected_identity_hits_uniform": {
+    "display": 2.4407735342055417,
+    "pool": 2.912492841725034
+  },
+  "notes": [
+    "Class rates are estimated in-sample on the same history that ranks the identities; they carry no out-of-sample status.",
+    "Draw-clustered t statistics treat the 12 identities within one transition as dependent.",
+    "The corrected rule and the previously published rule replay within 0.007 identities of five; neither beats the other significantly.",
+    "The 兔 / 鼠 ordering inside the tie tier rests on own-base rates that are only weakly persistent (early-vs-late correlation about 0.5); treat it as a deterministic tie-break, not a forecast."
+  ],
+  "tiebreak_variants": {
+    "ownbase": {
+      "mean": 2.4837364470391994,
+      "last300": 2.5233333333333334,
+      "last500": 2.514
+    },
+    "r30": {
+      "mean": 2.477064220183486,
+      "last300": 2.56,
+      "last500": 2.534
+    },
+    "page": {
+      "mean": 2.487489574645538,
+      "last300": 2.51,
+      "last500": 2.486
+    },
+    "ownbase_minus_page": {
+      "mean_diff": -0.0037531276063386154,
+      "paired_t": -0.22673382524173918
+    }
+  }
+}

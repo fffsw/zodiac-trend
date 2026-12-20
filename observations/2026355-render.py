@@ -27,11 +27,15 @@ def codes(lst):
 
 cand = json.loads(rd(OBS / '2026355-candidate.json'))
 audit = json.loads(rd(OBS / '2026355-analysis-audit.json'))
+corr = json.loads(rd(OBS / '2026355-strategy-correction.json'))
 settle = json.loads(rd(OBS / '2026354-settlement.json'))
 source = json.loads(rd(OBS / '2026355-source-354.json'))
 sel = cand['selection']
 st = audit['statistics'] if 'statistics' in audit else audit
 s = settle['settlement']
+ct = corr['class_table_era_corrected']
+fivep = corr['five_code_pooled']
+wlk = corr['walk_forward']
 
 # ---------------------------------------------------------------- chart patch
 html = rd(CHART)
@@ -55,8 +59,8 @@ if '[2026354,' not in html:
     i = html.index(ca)
     j = html.index('\n', i)
     html = html[:j + 1] + (
-        '// 2026354键：355条件候选（2026-12-20）；改为按状态类命中率排序（不再用3旧2新约定）。'
-        'Top馬(五码)，A狗，B牛，C鷄，D鼠，兔替补；二肖狗＋牛，三肖狗＋鷄＋鼠；'
+        '// 2026354键：355条件候选·修订2（2026-12-20）；选肖策略已纠正：五码肖改按码表纪元（春节换表）识别，'
+        '状态类按期聚类后只保留站得住的档。Top馬，A狗，B牛，C兔，D鼠，猴替补；二肖狗＋牛，三肖狗＋兔＋鼠；'
         '依据见observations/2026354-settlement.md（354复盘与355分析同文）。354结果由用户截图提供、非官方认证。\n') + html[j + 1:]
     old_u = "const userProvidedManual = (r[0]>=2026334 && r[0]<=2026340) || r[0]===2026351;"
     assert html.count(old_u) == 1
@@ -77,6 +81,17 @@ cls = audit['class_table_same_year_long_history']
 stt = audit['state_after_2026354']
 rng = audit['ranking_at_2026355']
 
+rows_era = '\n'.join(
+    f"| {e['era']} | {e['first_period']}–{e['last_period']} | {e['rows']} | **{e['five_code_zodiac']}** |"
+    for e in corr['era_map_from_data'])
+rows_tier = '\n'.join(
+    f"| {r['zodiac']} | {r['tier_name']} | {r['class']} | {100*ct[r['class']]['rate']:.2f}% | "
+    f"{100*r['own_4code_base_rate']:.2f}% | {r['balls_in_2026354']} 球 | "
+    f"{'出现' if r['in_2026354'] else '缺席'} | {r['streak'] or '—'} | {r['gap'] or '—'} | {100*r['rate30']:.1f}% |"
+    for r in sorted(corr['state_after_2026354'], key=lambda x: (x['tier'], -x['own_4code_base_rate'], ZI[x['zodiac']])))
+rows_cls2 = '\n'.join(
+    f"| {c} | {100*ct[c]['rate']:.2f}% | {ct[c]['hits']}/{ct[c]['trials']} | {100*ct[c]['structural_uniform']:.2f}% | "
+    f"{ct[c]['excess_pp']:+.2f}pp | {ct[c]['clustered_t_vs_structural']:+.2f} |" for c in ct)
 rows_cls = '\n'.join(
     f"| {k} | {100*v['rate']:.1f}% | {v['hits']}/{v['trials']} | {100*v['first_half']:.1f}% / {100*v['second_half']:.1f}% | "
     f"{100*v['last100_rate']:.1f}% ({v['last100_trials']}) |" for k, v in cls.items())
@@ -89,7 +104,7 @@ rows_lay = '\n'.join(
     f"| {l['label']} | {l['uniform_expected_columns']:.4f} | {100*l['uniform_P_any_column']:.1f}% | "
     f"{100*l['uniform_P_all_three']:.2f}% | {l['empirical_expected_columns']:.4f} | "
     f"{100*l['empirical_P_top']:.1f}% / {100*l['empirical_P_pair']:.1f}% / {100*l['empirical_P_triple']:.1f}% |"
-    for l in audit['layout_baselines'])
+    for l in audit['layout_baselines'][:2])
 rows_blk = '\n'.join(
     f"| {b['from']}–{b['to']} | {b['n']} | {b['published_display_hits_mean']:.2f} | {b['uniform_null_mean']:.2f} | "
     f"{b['published_minus_null']:+.2f} | {b['top_hits']}/{b['n']} | {b['pair_full']}/{b['n']} | "
@@ -99,6 +114,9 @@ rows_pp = '\n'.join(
     f"{'✔' if r['top_hit'] else '✘'} | {r['pair_hits']}/2 | {r['triple_hits']}/3 |" for r in tr['per_period'])
 w = tr['windows']
 wcl = audit['class_rule_vs_354_convention']
+ct = corr['class_table_era_corrected']
+fivep = corr['five_code_pooled']
+wlk = corr['walk_forward']
 
 md = f"""# 2026354开奖复盘（用户截图转录，第三方年度历史接口相符）
 
@@ -138,49 +156,75 @@ md = f"""# 2026354开奖复盘（用户截图转录，第三方年度历史接�
 
 > 探索性人工方案，**非官方、非预注册、不保证命中**。目标期 2026355，数据截点 2026354（短表 1085 行 / 长历史 2405 行，同年相邻期对 2398 个）。
 
-## 一、355 名单
+## 一、355 名单（修订2；策略已纠正）
 
 | 项目 | 内容 |
 |---|---|
-| 六肖池 | **馬 · 狗 · 牛 · 鷄 · 鼠 · 兔** |
-| Top | **馬**（2026354 开出 1 球，状态类 = five_present，类命中率 57.3%）|
-| A / B / C / D | 狗 / 牛 / 鷄 / 鼠 |
+| 六肖池 | **馬 · 狗 · 牛 · 兔 · 鼠 · 猴** |
+| Top | **馬**（2026码表五码肖，5 个码：1/13/25/37/49，均匀出现概率 55.39%）|
+| A / B / C / D | 狗 / 牛 / 兔 / 鼠 |
 | 二肖 | 狗 ＋ 牛 |
-| 三肖 | 狗 ＋ 鷄 ＋ 鼠（A=狗 为共因位）|
-| 展示五肖 | 馬 · 狗 · 牛 · 鷄 · 鼠 |
-| 未展示替补 | 兔 |
+| 三肖 | 狗 ＋ 兔 ＋ 鼠（A=狗 为共因位）|
+| 展示五肖 | 馬 · 狗 · 牛 · 兔 · 鼠 |
+| 未展示替补 | 猴 |
 
 - 展示 21 码：`{codes(sel['display_codes_sorted'])}`
 - 六肖池 25 码：`{codes(sel['universe_codes_sorted'])}`
-- 与 354 相比：**二肖 鷄＋鼠 → 狗＋牛，三肖 鷄＋羊＋兔 → 狗＋鷄＋鼠**；展示里 羊、兔 退出，狗、牛 进入；Top 仍是 馬（它的类命中率最高，见下文）。
+- 与上一条已发布版本（修订1：馬狗牛鷄鼠／替补兔／三肖狗鷄鼠）相比：**鷄 退出、兔 由替补进 C 位、猴 进替补**；二肖仍是 狗＋牛，Top 仍是 馬，布局与 21 码个数不变，但号码全部随成员变化。
 
-## 二、本版改了什么规则，为什么
+## 二、纠正了什么，为什么
 
-**旧规则（353 v2 起沿用两期）的两个固定约定：**
-1. 展示五肖必须含“上期 3 个身份” + “缺席的五码肖（若缺席）” + 1 个新肖。354 用这条规则，展示 = 鷄、鼠、兔（旧）+ 馬 + 羊。
-2. 旧肖一侧按“连开期数 → 近30期 → 近50期”排序，Top 固定给五码肖。
+**错误一：五码肖被按公历年赋值。** 号码→生肖的码表在**春节**换，不在 1 月 1 日换。2026 码表从 **2026048**（2026-02-19）才开始，2026001–2026047 仍是**蛇**码表。此前的两版（354、355修订1）用 `期号//1000` 判断年份，把 2026001–2026047 这一批记成了 2026 码表，导致 2405 行里 **{corr['bug']['rows_mislabeled']} 行（{100*corr['bug']['share_mislabeled']:.1f}%）** 的五码肖标签错误。本版改为**从数据本身识别码表纪元**：逐行比对，如果一行 7 个球里有 ≥4 个与当前码表冲突就开新纪元，然后在每个纪元内数出占 5 个号码的生肖。得到 7 个纪元：
 
-**这两条在本数据里都没有显著预测力：** 连开≥3 对连开 1 的次期再现率差 0.5–1.5 个百分点（z≈0.6）；近 30 期出场率的分组差也在噪声内；而“3 旧 2 新”只是名单结构约定——2398 个同年相邻期对里，实际刚好重复 3 个身份的只占 {100*kt['convention_3_old_exact_rate']:.1f}%（重复数均值 {kt['repeat_count_mean_same_year']:.2f}），K=7 时均值是 {kt['repeat_count_mean_when_K7']:.2f}，所以该约定在 K=7 的期后面必然失配。
+| 纪元 | 期号范围 | 行数 | 五码肖 |
+|---|---|---|---|
+{rows_era}
 
-**355 改用的规则（状态类命中率排序）：** 把每个生肖在 354 之后归入一个状态类，按该类在 2405 行历史、2398 个同年相邻期对里的**次期出现率**排序，取前 5 展示、第 6 替补；并列按近 30 期 → 近 50 期 → 页面顺序。**不设 3 旧 2 新约定、不设独立的新肖一侧、不单独给五码肖留位。**
+修正后，只有 **馬**（2026048 起）和 **蛇**（2025029–2026047）的标签与旧写法不同层面地被改写；对“五码 vs 四码”的类别命中率影响很小（例如 five_present 57.30%→57.71%），但**逐行的五码肖归属变了**，这直接影响选肖结论的可靠性判断。
 
-## 三、状态类命中率表（2405 行，2398 个同年相邻期对）
+**错误二：把“状态类命中率”的差异当成排序依据，其中一半是噪声。** 按 2398 个同年（同码表纪元）相邻期对、并以“期”为单位做聚类标准误（同一期内 12 个生肖互相相关，不能按 12 个生肖独立计数），真实可分辨的只有三件事：
 
-| 状态类 | 次期出现率 | 命中/次数 | 前半 / 后半 | 最近 100 期 |
-|---|---|---|---|---|
-{rows_cls}
+| 状态类 | 次期出现率 | 命中/次数 | 结构均匀 | 超出 | 聚类 t |
+|---|---|---|---|---|---|
+{rows_cls2}
+| 五码肖合计（出现+缺席） | {100*fivep['rate']:.2f}% | {fivep['hits']}/{fivep['trials']} | {100*fivep['structural_uniform']:.2f}% | {fivep['excess_pp']:+.2f}pp | {fivep['clustered_t_vs_structural']:+.2f} |
 
-- 前后半稳定（±1–3pp），但最高类 57.3% 与最低类 42.3% 之间只有 15 个百分点，**而且 57.3% 那位大部分来自“五码肖本身就更容易出现”（均匀 55.4%）**。
-- 五码肖缺席时次期出现率 54.6%，与均匀 55.4% 基本一致——**所谓“五码肖优势”是码数结构，不是信号**。
+- **五码肖的优势是码数结构，不是信号**：5 个码 vs 4 个码，均匀概率本身 55.39% vs 47.17%，观测 {100*fivep['rate']:.2f}% 只比结构多 {fivep['excess_pp']:+.2f}pp（t {fivep['clustered_t_vs_structural']:+.2f}）；五码肖“缺席”后的次期出现率 {100*ct['five_absent']['rate']:.2f}% 与 55.39% 几乎相同（{ct['five_absent']['excess_pp']:+.2f}pp，t {ct['five_absent']['clustered_t_vs_structural']:+.2f}）——“缺席后回补”是错觉。
+- **连≥2 且上期只出 1 球** 是真信号：{100*ct['4present_streak2p_single']['rate']:.2f}%（{ct['4present_streak2p_single']['excess_pp']:+.2f}pp，t {ct['4present_streak2p_single']['clustered_t_vs_structural']:+.2f}），且相对各生肖自身基线（扣除“哪个肖”这一层）仍有 +2.87pp、t +4.15。
+- **缺席 ≥4 期** 是真负信号：{100*ct['4absent_gap4p']['rate']:.2f}%（{ct['4absent_gap4p']['excess_pp']:+.2f}pp，t {ct['4absent_gap4p']['clustered_t_vs_structural']:+.2f}）；缺席 2–3 期 {100*ct['4absent_gap2-3']['rate']:.2f}%（t {ct['4absent_gap2-3']['clustered_t_vs_structural']:+.2f}）略低。
+- **“上期出现 vs 缺席”更广的对比是噪声**：四码出现 {100*ct['4present_other']['rate']:.2f}% vs 缺席1期 {100*ct['4absent_gap1']['rate']:.2f}%，差 {100*(ct['4absent_gap1']['rate']-ct['4present_other']['rate']):+.2f}pp，t +0.32 —— 这两类**不能排序**，本版把它们合并成同一档。
+- 旧版用“近 30 期 → 近 50 期”打破并列：近 30 期出场率是近期频率，与次期出现率无稳定关系（走前向回放里与随机顺序无差，t −0.23），本版不再使用。
 
-## 四、355 截点的 12 肖状态与排序
+**因此在修订2 中，规则简化为 5 个档（档内不排序，只按并列规则定位）：**
 
-| 肖 | 状态类 | 类命中率 | 码数 | 与354关系 | 连开 | 缺席 | 近30 | 近50 |
-|---|---|---|---|---|---|---|---|---|
-{rows_state}
+1. **T1 五码肖档** —— 2026 码表的五码肖是 馬；它排第一的理由是**码数结构（5/49）**，不是“预测它会开”。若五码肖在上期缺席，仍属此档但只按 55.89% 看待，不再宣称“回补”。
+2. **T2 连≥2·单球档** —— 狗、牛（354 各出 1 球，且连续出现）。
+3. **T3 并列档** —— 缺席 1 期（兔、鼠、鷄）与“上期出现但不属 T1/T2”（虎、蛇、羊、猴）；两类实测差 0.60pp、t 0.32，**不排序**，只按各生肖自身四码长期基线（兔 48.66 > 鼠 47.99 > 猴 47.67 > 虎 47.07 > 羊 46.59 > 鷄 45.55 > 蛇 45.69）作确定性并列规则取位：展示 **兔、鼠**，池内第 6 位 **猴**。
+4. **T4 缺席 2–3 期档** —— 豬，出局。
+5. **T5 缺席 ≥4 期档** —— 龍，出局。
 
-排序（前 6）：{' > '.join(r['zodiac'] + ' ' + format(r['class_rate'], '.3f') for r in rng[:6])}。
-狗 与 牛 并列 49.4%，按近 30 期都是 60.0%，再按近 50 期 狗 58% > 牛 52%，所以狗 在前、当 A 位；鷄、鼠、兔 同为 new4_gap1（47.0%），按近 30 期 鷄 56.7% > 鼠 53.3% > 兔 43.3%，所以第 4–6 位依次是 鷄、鼠、兔（兔 为替补）。
+**这不是“更准”的规则，而是“把没有支撑的说法删掉”的规则**：走前向回放 2398 个期对，修订2 {wlk['rev2_corrected_mean']:.4f} / 修订1 {wlk['rev1_published_mean']:.4f} / 均匀基线 {wlk['uniform_null_mean']:.4f}，修订2−修订1 {wlk['rev2_minus_rev1']['mean_diff']:+.4f}（t {wlk['rev2_minus_rev1']['paired_t']:+.2f}）；最近 300 期 修订2 {wlk['rev2_last300']:.3f} / 修订1 {wlk['rev1_last300']:.3f}。**两者没有统计差别。**
+
+## 三、状态类命中率表（已按码表纪元修正，含聚类 t）
+
+| 状态类 | 次期出现率 | 命中/次数 | 结构均匀 | 超出 | 聚类 t |
+|---|---|---|---|---|---|
+{rows_cls2}
+
+- 上表以“期”为聚类单位：同一期里 12 个生肖的出现与否互相相关，不能当作 12 个独立样本。旧版按生肖独立算出的 z 值（例如“出现 vs 缺席 z≈3.3”）在聚类后缩到 t 0.74，属于噪声。
+- 可分辨的只有：五码肖码数结构（+1.53pp，t 1.52，本身不显著）、连≥2·单球（+2.22pp，t 3.21）、缺席≥4期（−4.74pp，t −4.84）、缺席2–3期（−2.02pp，t −3.13）。
+- 相对的，五码肖“出现”与“缺席”两类（57.71% / 55.89%）与 5 码结构的 55.39% 距离都在 2pp 上下，**不构成“热/冷”信号**；四码“出现”与“缺席1期”（46.31% / 46.91%）差 0.60pp、t 0.32，**不构成排序依据**。
+- 分纪元看，连≥2·单球相对基线的超出：−2.85 / +4.94 / +5.19 / +4.07 / +2.72 / +0.95 / +4.95pp——方向一致但幅度不稳，说明这个信号也不是铁律。
+
+## 四、355 截点的 12 肖分档（修订2）
+
+| 肖 | 档位 | 状态类 | 类命中率 | 自身四码基线 | 354出球 | 354 | 连开 | 缺席 | 近30期 |
+|---|---|---|---|---|---|---|---|---|---|
+{rows_tier}
+
+- **T1** 馬（five_present）；**T2** 狗、牛（连2·单球）；**T3 并列档 7 个**：兔、鼠、猴、虎、羊、鷄、蛇（缺席1期或上期出现但非 T2）；**T4** 豬；**T5** 龍。
+- 从 T3 取 2 个展示位 + 1 个替补位，只按各生肖自身四码长期基线：兔 48.66 > 鼠 47.99 > 猴 47.67 > 虎 47.07 > 羊 46.59 > 鷄 45.55 > 蛇 45.69 → 取 **兔、鼠** 展示、**猴** 替补。这项并列规则在回放里与随机顺序无差（−0.004 个身份，t −0.23），所以它是“确定性”，不是“预测力”。
+- 因此 355 = Top **馬**；A **狗**、B **牛**、C **兔**、D **鼠**；二肖 **狗＋牛**；三肖 **狗＋兔＋鼠**；替补 **猴**。
 
 ## 五、近 40 期为什么命中率低（定量，不只一句“运气差”）
 
@@ -228,9 +272,9 @@ md = f"""# 2026354开奖复盘（用户截图转录，第三方年度历史接�
 1. **5 个身份的格式上限，而不是“规则坏了”。** 显示五个身份，均匀基线就是 5·E[K]/12 ≈ {tr['uniform_null_mean']:.2f}，即**每期本来就只该命中 2–3 个**。40 期实测 {tr['display_identity_hits_mean']:.2f}，比基线高 {tr['display_identity_hits_mean']-tr['uniform_null_mean']:+.2f} 个；最近 8 期 {w['last8']['class_rates_at_prev_draw']['observed']} 个命中对期望 {w['last8']['class_rates_at_prev_draw']['expected']:.2f}（P(这么低或更低)≈{w['last8']['class_rates_at_prev_draw']['P_at_most_observed']:.2f}），逐期配对差 {tr['paired_diff_vs_null_last8']['diff']:+.2f}（t={tr['paired_diff_vs_null_last8']['t']:+.2f}）——**“最近命中率低”在统计上是普通波动，不是规则崩坏。**
 2. **二肖/三肖栏位几乎不可能完整。** 40 期里二肖完整只有 {tr['pair_full_rate']*100:.0f}% 的次数（均匀 {100*tr['pair_expected_full_uniform']:.1f}%），三肖完整只有 {tr['triple_full_rate']*100:.0f}%（均匀 {100*tr['triple_expected_full_uniform']:.2f}% 级别），三肖 0 命中 {tr['triple_zero_rate']*100:.0f}%。这两栏的低完工率是**布局问题**（下表），不是选肖质量问题；而 354 的布局（Top 与二肖/三肖完全分开）覆盖率是所有布局中最高的，依然只有 P(至少一栏完整)≈69%、P(三栏全完整)≈0.94%。
 3. **“3 旧 2 新 + 五码肖必取 + 连开排序”的旧约定在数据里没有支撑。** 实际重复 3 个身份只占 {100*kt['convention_3_old_exact_rate']:.1f}%，K=7 时均值 {kt['repeat_count_mean_when_K7']:.2f}——而 354 之后 12 肖里可用的“旧身份”有 7 个，旧约定只留 3 个位，另外两个位被“缺席的五码肖 + 最优新肖”占掉，结果连开排序挑出的三个连续三期都不对。
-4. **把注意力放在“上期出现/缺席”上本身收益很薄。** 同类历史检验：上期出现·四码次期再现 vs 缺席·四码次期出现差 +2pp（z≈3.3，样本 1.2 万次，但经济意义≈0.05 个身份）；连开期数、近 30 期出场率、上期出多球等都在噪声内。**任何“按状态排序”的规则相对均匀基线的期望优势只有约 +0.1 个身份（5 个位里）**，不足以把命中率抬到“看起来高”的水平。
+4. **把注意力放在“上期出现/缺席”上本身收益很薄。** 旧版引用的是按生肖独立的 z≈3.3；按期聚类后同一对比只有 **t +0.74**（四码出现 {100*ct['4present_other']['rate']:.2f}% vs 缺席1期 {100*ct['4absent_gap1']['rate']:.2f}%），属于噪声。真正站得住的只有连≥2·单球与缺席档；**任何“按状态排序”的规则相对均匀基线的期望优势也只有约 +0.1 个身份（5 个位里）**，不足以把命中率抬到“看起来高”的水平。
 5. **K 值上升反而压低了显示命中率。** K=7 的期（历史占 {100*kt['share_K7_long']:.1f}%，最近 60 期 {100*kt['share_K7_last60_long']:.1f}%）里，重复数均值 {kt['repeat_count_mean_when_K7']:.2f}、均匀基线 5×7/12=2.92，命中数被“摊薄”到更多身份上；K≤6 时基线只有 5×6/12 左右。近期 K=7 的期变多，观感上就是命中率下降。
-6. **换规则也换不来可验证的增益。** 走前向回放（扩张窗口、Laplace 平滑，2398 个期对）：状态类排序 **{wcl['walk_forward_expanding']['class']['mean']:.3f}**、354 旧约定 **{wcl['walk_forward_expanding']['conv_354']['mean']:.3f}**、均匀基线 **{wcl['walk_forward_expanding']['uniform_null']:.3f}**；最近 300 期配对差 {wcl['walk_forward_expanding']['paired_last300']['last300_diff']:+.3f}（t={wcl['walk_forward_expanding']['paired_last300']['last300_diff_t']:.1f}）。**两条规则都没有明确优势**，我选择状态类排序，是因为它把两条没有支撑的人为约定去掉了，而不是因为它被证明更准。
+6. **换规则也换不来可验证的增益。** 走前向回放（2398 个期对）：修订2 分档规则 **{wlk['rev2_corrected_mean']:.4f}**、修订1 状态类按类率全排序 **{wlk['rev1_published_mean']:.4f}**、353 v2 的 354 旧约定 **{wcl['walk_forward_expanding']['conv_354']['mean']:.3f}**、均匀基线 **{wlk['uniform_null_mean']:.3f}**；修订2−修订1 {wlk['rev2_minus_rev1']['mean_diff']:+.4f}（t {wlk['rev2_minus_rev1']['paired_t']:+.2f}）。**三条规则之间没有统计差别**；修订2 之所以采用，是因为它删掉了按公历年赋值五码肖、按生肖独立算显著、按近30/50期破并列这三处没有支撑的做法，而不是因为它被证明更准。
 
 ## 六、355 的结构风险（均匀 7/49，精确组合）
 
@@ -238,18 +282,19 @@ md = f"""# 2026354开奖复盘（用户截图转录，第三方年度历史接�
 |---|---|---|---|---|---|
 {rows_lay}
 
-- 355 用的是第一行（Top 馬 与二肖 狗＋牛、三肖 狗＋鷄＋鼠 完全分开）：均匀下平均完整栏位 {audit['layout_baselines'][0]['uniform_expected_columns']:.4f}、P(三栏全完整) 仅 {100*audit['layout_baselines'][0]['uniform_P_all_three']:.2f}%。
-- **狗 是 A 位，同时在二肖和三肖里**：若 狗 不开，二肖与三肖两栏同时不完整。
-- **馬 是 Top 单点**：五码肖每期约 45% 不开。
-- 期望命中身份数：展示五肖 {exc['display_class_model']:.2f}（状态类模型）/ {exc['display_uniform_7_of_49_with_class_rates_prior_draw_K']:.2f}（均匀 K/12）；六肖池 {exc['pool_class_model']:.2f} / {exc['pool_uniform_K_over_12']:.2f}。类模型只有 +0.08 个身份的优势，而且它是样本内估计，偏乐观。
+- 修订2 的布局（Top 馬 与二肖 狗＋牛、三肖 狗＋兔＋鼠 完全分开）与修订1 同型：均匀下平均完整栏位 {corr['layout_uniform']['expected_complete_columns']:.4f}、P(至少一栏完整) {100*corr['layout_uniform']['P_any_column']:.1f}%、P(三栏全完整) 仅 {100*corr['layout_uniform']['P_all_three']:.2f}%。
+- **狗 是 A 位，同时在二肖和三肖里**：若 狗 不开，二肖与三肖两栏同时不完整；**兔 同时在 C 位与三肖、鼠 在 D 位与三肖**，同理。
+- **馬 是 Top 单点**：五码肖每期约 44.6% 不开（均匀 1 − 55.39%）。
+- 期望命中身份数（均匀 7/49，按各自身份码数精确计算）：展示五肖 {corr['expected_identity_hits_uniform']['display']:.4f}、六肖池 {corr['expected_identity_hits_uniform']['pool']:.4f}。旧版的“类模型期望 {exc['display_class_model']:.2f}”是样本内估计，且建立在按公历年赋值的五码肖标签上，本版不再引用。
 
 ## 七、边界
 
 - 本候选是**探索性人工方案**，不是概率承诺、不是模型验证、不是预注册；不构成任何投注建议。
-- 状态类命中率在同一份历史上估计、又用来排序，**没有样本外地位**；走前向回放显示它不比旧约定好。
+- 状态类命中率在同一份历史上估计、又用来排序，**没有样本外地位**；走前向回放显示修订2、修订1、旧约定三者没有统计差别。
+- 修订2 的 355 名单在 2026355 开奖前写下（2026-12-20，第三方历史接口当时最新一期仍为 2026354），但它是对同一天已发布修订1 的修改，**不是预注册**。
 - 2026354 结果来自用户截图（可见期号与 2026-12-20 21:32:32）与同源第三方年度历史接口，**非官方认证**；若录入有误，全部统计需重算。
 - 2026 码表：鼠 7/19/31/43、牛 6/18/30/42、虎 5/17/29/41、兔 4/16/28/40、龍 3/15/27/39、蛇 2/14/26/38、馬 1/13/25/37/49、羊 12/24/36/48、猴 11/23/35/47、鷄 10/22/34/46、狗 9/21/33/45、豬 8/20/32/44。
-- 相关文件：`2026355-candidate.json`、`2026355-freeze-record.json`、`2026355-analysis-audit.json`、`2026354-settlement.json`、`2026355-source-354.json`、`2026355-source-crosscheck.json`、`2026355-user-input-audit.csv`。
+- 相关文件：`2026355-candidate.json`、`2026355-strategy-correction.json`、`2026355-strategy-correction.py`、`2026355-freeze-record.json`、`2026355-analysis-audit.json`、`2026354-settlement.json`、`2026355-source-354.json`、`2026355-source-crosscheck.json`、`2026355-user-input-audit.csv`。
 """
 (OBS / '2026354-settlement.md').write_text(md, encoding='utf-8')
 print('combined settlement+analysis md written')
@@ -271,6 +316,10 @@ CSS = ('<style>:root{font-family:system-ui,-apple-system,"PingFang SC","Microsof
        '.ok{border-left:4px solid #2e7d32;padding-left:11px}'
        '@media(max-width:620px){body{padding:10px}.card{padding:14px;overflow-x:auto}header{padding:20px 16px}table{min-width:700px}}</style>')
 
+rows_cls2_h = '\n'.join(
+    f"<tr><td>{c}</td><td>{100*ct[c]['rate']:.2f}%</td><td>{ct[c]['hits']}/{ct[c]['trials']}</td>"
+    f"<td>{100*ct[c]['structural_uniform']:.2f}%</td><td>{ct[c]['excess_pp']:+.2f}pp</td>"
+    f"<td>{ct[c]['clustered_t_vs_structural']:+.2f}</td></tr>" for c in ct)
 rows_cls_h = '\n'.join(
     f"<tr><td>{k}</td><td>{100*v['rate']:.1f}%</td><td>{v['hits']}/{v['trials']}</td>"
     f"<td>{100*v['last100_rate']:.1f}%</td></tr>" for k, v in cls.items())
@@ -282,7 +331,7 @@ rows_blk_h = '\n'.join(
 rows_lay_h = '\n'.join(
     f"<tr><td>{l['label']}</td><td>{l['uniform_expected_columns']:.4f}</td>"
     f"<td>{100*l['uniform_P_any_column']:.1f}%</td><td>{100*l['uniform_P_all_three']:.2f}%</td></tr>"
-    for l in audit['layout_baselines'])
+    for l in audit['layout_baselines'][:2])
 
 page = f"""<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="按用户截图结算2026354，并对近40期低命中做定量审计，给出2026355探索性人工候选。">
@@ -291,21 +340,24 @@ page = f"""<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta n
 <p class="sub">2026354 结果由用户截图提供（<code>06牛 41虎 02蛇 49馬 23猴 45狗 + 24羊</code>，截图可见期号与 2026-12-20 21:32:32），第三方年度历史接口（与仓库历史文件同源）在期号、顺序、生肖与时间上一致，非官方认证。本页还包含近 40 期低命中的定量审计。</p>
 <a class="back" href="../zodiac_trend.html">← 返回走势图</a></header>
 
-<section class="card"><h2>2026355 候选（规则已改：按状态类命中率排序）</h2><div class="grid">
-<div class="item"><b>六肖池</b><strong>馬 · 狗 · 牛 · 鷄 · 鼠 · 兔</strong></div>
+<section class="card"><h2>2026355 候选（修订2：选肖策略已纠正）</h2><div class="grid">
+<div class="item"><b>六肖池</b><strong>馬 · 狗 · 牛 · 兔 · 鼠 · 猴</strong></div>
 <div class="item"><b>Top</b><strong>馬</strong></div>
 <div class="item"><b>A / B</b><strong>狗 / 牛</strong></div>
-<div class="item"><b>C / D</b><strong>鷄 / 鼠</strong></div>
+<div class="item"><b>C / D</b><strong>兔 / 鼠</strong></div>
 <div class="item"><b>二肖</b><strong>狗 ＋ 牛</strong></div>
-<div class="item"><b>三肖</b><strong>狗 ＋ 鷄 ＋ 鼠</strong></div>
-<div class="item"><b>展示五肖</b><strong>馬 · 狗 · 牛 · 鷄 · 鼠</strong></div>
-<div class="item"><b>未展示替补</b><strong>兔</strong></div></div>
+<div class="item"><b>三肖</b><strong>狗 ＋ 兔 ＋ 鼠</strong></div>
+<div class="item"><b>展示五肖</b><strong>馬 · 狗 · 牛 · 兔 · 鼠</strong></div>
+<div class="item"><b>未展示替补</b><strong>猴</strong></div></div>
 <h3>展示 21 码</h3><div class="codes">{codes(sel['display_codes_sorted'])}</div>
 <h3>六肖池 25 码</h3><div class="codes">{codes(sel['universe_codes_sorted'])}</div>
-<p class="ok"><strong>与 354 相比改动明显：</strong>二肖 鷄＋鼠 → <strong>狗＋牛</strong>；三肖 鷄＋羊＋兔 → <strong>狗＋鷄＋鼠</strong>；展示五肖 羊、兔 退出，狗、牛 进入。Top 仍是 馬，但理由换了——不再因为“它是五码肖”，而是因为它当前状态类 five_present 的次期出现率最高（57.3%）。</p>
-<p><strong>新规则：</strong>把 354 之后的每个生肖归入一个状态类（五码/四码 × 出现/缺席 × 连开期数、单球/多球、缺席期数），按该类在 2405 行历史、2398 个同年相邻期对里的次期出现率排序，前 5 展示、第 6 替补；并列按近 30 期 → 近 50 期 → 页面顺序。<strong>不再设“3 旧 2 新”约定，不再单设新肖一侧，也不单独给五码肖留位。</strong></p>
-<p class="warn"><strong>结构风险：</strong>狗 是 A 位，同时在二肖与三肖里——狗 不开则两栏同时不完整；馬 是 Top 单点，五码肖每期约 45% 不开。均匀 7/49 下三栏平均完整 {audit['layout_baselines'][0]['uniform_expected_columns']:.4f} 栏，P(三栏全完整) 仅 {100*audit['layout_baselines'][0]['uniform_P_all_three']:.2f}%。</p>
-<p class="muted">期望命中身份数：展示五肖 {exc['display_class_model']:.2f}（状态类模型，样本内偏乐观）/ {exc['display_uniform_7_of_49_with_class_rates_prior_draw_K']:.2f}（均匀 K/12）；六肖池 {exc['pool_class_model']:.2f} / {exc['pool_uniform_K_over_12']:.2f}。差约 +0.08 个身份，在噪声内。</p>
+<p class="ok"><strong>与修订1相比：</strong>鷄 退出展示、兔 从替补升入 C 位、猴 进替补；三肖 狗＋鷄＋鼠 → <strong>狗＋兔＋鼠</strong>。Top 仍为 馬、二肖仍为 狗＋牛。</p>
+<p><strong>纠正一：</strong>旧版把五码肖按<strong>公历年</strong>（期号//1000）赋值。号码→生肖的码表在<strong>春节</strong>换：2026 码表从 2026048 才开始，2026001–2026047 仍是蛇码表，2405 行里有 {corr['bug']['rows_mislabeled']} 行（{100*corr['bug']['share_mislabeled']:.1f}%）标签被写错。本版从数据本身识别码表纪元（一行 7 球中 ≥4 个与当前码表冲突即开新纪元），得到 7 个纪元：鼠（2020130–2021042）、牛（2021043–2022031）、虎（2022032–2023021）、兔（2023022–2024040）、龍（2024041–2025028）、蛇（2025029–2026047）、馬（2026048–2026354）。</p>
+<p><strong>纠正二：</strong>旧版把状态类命中率的高低都当排序依据。按期聚类（同一期 12 个生肖相关）后，只有三处站得住：五码肖的<strong>码数结构</strong>（5/49=55.39% vs 4/49=47.17%，观测五码肖合计 {100*fivep['rate']:.2f}%、超出 {fivep['excess_pp']:+.2f}pp、t {fivep['clustered_t_vs_structural']:+.2f}，本身不显著）、<strong>连≥2 且上期单球</strong> {100*ct['4present_streak2p_single']['rate']:.2f}%（t {ct['4present_streak2p_single']['clustered_t_vs_structural']:+.2f}）、<strong>缺席≥4 期</strong> {100*ct['4absent_gap4p']['rate']:.2f}%（t {ct['4absent_gap4p']['clustered_t_vs_structural']:+.2f}）与<strong>缺席 2–3 期</strong> {100*ct['4absent_gap2-3']['rate']:.2f}%（t {ct['4absent_gap2-3']['clustered_t_vs_structural']:+.2f}）。而“四码出现 vs 缺席1期”只差 {100*(ct['4absent_gap1']['rate']-ct['4present_other']['rate']):+.2f}pp（t +0.32），是噪声——旧版正是用“近30期高频”在噪声里挑人（挑走了鷄、留下了鼠），本版不用。</p>
+<p><strong>修订2 规则（5 档）：</strong>T1 五码肖（馬，码数结构）→ T2 连≥2·单球（狗、牛）→ T3 并列档（缺席1期 与 上期出现但非 T2 的 7 个肖，<strong>不排序</strong>，只用自身长期基线取位：兔、鼠 展示、猴 替补）→ T4 缺席 2–3 期（豬）→ T5 缺席 ≥4 期（龍）。不再有“3旧2新”约定，不再用近30/50期破并列。</p>
+<p class="warn"><strong>结构风险：</strong>狗 是 A 位，同时在二肖与三肖里——狗 不开则两栏同时不完整；兔、鼠 也同时在 C/D 位与三肖；馬 是 Top 单点，五码肖每期约 44.6% 不开。均匀 7/49 下三栏平均完整 {corr['layout_uniform']['expected_complete_columns']:.4f} 栏、P(至少一栏完整) {100*corr['layout_uniform']['P_any_column']:.1f}%、P(三栏全完整) 仅 {100*corr['layout_uniform']['P_all_three']:.2f}%。</p>
+<p class="muted">期望命中身份数（按各自身份码数精确）：展示五肖 {corr['expected_identity_hits_uniform']['display']:.2f}、六肖池 {corr['expected_identity_hits_uniform']['pool']:.2f}。走前向回放 2398 个期对：修订2 {wlk['rev2_corrected_mean']:.4f} / 修订1 {wlk['rev1_published_mean']:.4f} / 均匀基线 {wlk['uniform_null_mean']:.4f}，修订2−修订1 {wlk['rev2_minus_rev1']['mean_diff']:+.4f}（t {wlk['rev2_minus_rev1']['paired_t']:+.2f}）——纠正的是说法与方法，<strong>不是</strong>“命中率更高”。</p>
+<p class="muted">修订1（已发布、同日被本版取代）为：馬狗牛鷄鼠、替补兔、三肖狗鷄鼠，仍可在该版历史提交中看到。</p>
 </section>
 
 <section class="card"><h2>2026354 结果与结算</h2>
@@ -343,11 +395,11 @@ page = f"""<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta n
 <li><strong>K 上升摊薄命中率：</strong>K=7 期均匀基线 2.92，K≤6 约 2.4–2.5；近期 K=7 占比升高（历史 13.6%，最近 60 期 16.7%）。</li>
 <li><strong>换规则换不来可验证增益：</strong>走前向回放 状态类 {wcl['walk_forward_expanding']['class']['mean']:.3f} / 旧约定 {wcl['walk_forward_expanding']['conv_354']['mean']:.3f} / 均匀 {wcl['walk_forward_expanding']['uniform_null']:.3f}，最近 300 期配对差 {wcl['walk_forward_expanding']['paired_last300']['last300_diff']:+.3f}（t={wcl['walk_forward_expanding']['paired_last300']['last300_diff_t']:.1f}）。改规则的理由是去掉没有支撑的人为约定，不是被证明更准。</li>
 </ol>
-<h3>状态类命中率（2405 行，2398 个同年相邻期对）</h3>
-<table><thead><tr><th>状态类</th><th>次期出现率</th><th>命中/次数</th><th>最近 100 期</th></tr></thead><tbody>
-{rows_cls_h}
+<h3>状态类命中率（已按码表纪元修正，含按“期”聚类的 t）</h3>
+<table><thead><tr><th>状态类</th><th>次期出现率</th><th>命中/次数</th><th>结构均匀</th><th>超出</th><th>聚类 t</th></tr></thead><tbody>
+{rows_cls2_h}
 </tbody></table>
-<p class="muted">57.3% 的最高类一半来自“五码肖本身更容易出现”（均匀 55.4%）；五码肖缺席时 54.6%，与均匀基本一致——所谓五码肖优势是码数结构，不是信号。</p>
+<p class="muted">五码肖合计 {100*fivep['rate']:.2f}%（结构 55.39%，超出 {fivep['excess_pp']:+.2f}pp，t {fivep['clustered_t_vs_structural']:+.2f}）——优势来自 5 个码而不是信号；五码肖缺席后 {100*ct['five_absent']['rate']:.2f}%，与 55.39% 一致，“缺席回补”是错觉。</p>
 <h3>355 布局的均匀基线</h3>
 <table><thead><tr><th>布局</th><th>平均完整栏位</th><th>P(≥1 栏完整)</th><th>P(三栏全完整)</th></tr></thead><tbody>
 {rows_lay_h}
@@ -374,10 +426,10 @@ if '2026355条件候选' not in ix:
              '354及更早的候选、结算与SHA清单分别留存，未回写。</p>')
     ix = ix.replace(old_p, new_p)
     card = f"""<section class="card">
-<h2>2026355条件候选（探索性人工方案；非官方；规则已改）</h2>
-<p><strong>当前候选：</strong>六肖池馬、狗、牛、鷄、鼠、兔；Top馬；A狗、B牛、C鷄、D鼠；二肖狗＋牛；三肖狗＋鷄＋鼠；展示馬、狗、牛、鷄、鼠；兔替补。与354相比二肖、三肖与展示成员都变了；Top仍是馬，但理由改为状态类命中率最高（57.3%）。</p>
+<h2>2026355条件候选（探索性人工方案；非官方；修订2·策略已纠正）</h2>
+<p><strong>当前候选（修订2，策略已纠正）：</strong>六肖池馬、狗、牛、兔、鼠、猴；Top馬；A狗、B牛、C兔、D鼠；二肖狗＋牛；三肖狗＋兔＋鼠；展示馬、狗、牛、兔、鼠；猴替补。修订1（馬狗牛鷄鼠／替补兔／三肖狗鷄鼠）同日被本版取代：鷄出、兔进C位、猴进替补。</p>
 <p><strong>展示21码：</strong><code>{codes(sel['display_codes_sorted'])}</code><br><strong>六肖池25码：</strong><code>{codes(sel['universe_codes_sorted'])}</code></p>
-<p class="muted">新规则：按354之后各生肖的状态类在2405行历史（2398个同年相邻期对）里的次期出现率排序，取前5展示、第6替补，不再设3旧2新约定，不再单独给五码肖留位。期望命中身份数：展示约{exc['display_class_model']:.2f}（类模型，样本内）/ {exc['display_uniform_7_of_49_with_class_rates_prior_draw_K']:.2f}（均匀），差在噪声内。狗同时在二肖与三肖、馬是Top单点，是两份集中风险。</p>
+<p class="muted">纠正内容：①五码肖此前按公历年赋值，实际码表在春节换（2026码表从2026048起），2405行中{corr['bug']['rows_mislabeled']}行（{100*corr['bug']['share_mislabeled']:.1f}%）标签写错，本版改由数据识别7个码表纪元；②按期聚类后只有连≥2·单球（{100*ct['4present_streak2p_single']['rate']:.2f}%，t {ct['4present_streak2p_single']['clustered_t_vs_structural']:+.2f}）与缺席档（2–3期 {100*ct['4absent_gap2-3']['rate']:.2f}%、≥4期 {100*ct['4absent_gap4p']['rate']:.2f}%）站得住，“出现 vs 缺席1期”只差{100*(ct['4absent_gap1']['rate']-ct['4present_other']['rate']):+.2f}pp（t +0.32）属噪声，旧版却用近30期频率在噪声里挑人；③新规则为5档，T3并列档按自身长期基线取位（兔、鼠展示，猴替补）。走前向回放2398个期对：修订2 {wlk['rev2_corrected_mean']:.4f} vs 修订1 {wlk['rev1_published_mean']:.4f}（t {wlk['rev2_minus_rev1']['paired_t']:+.2f}）——纠正的是方法，不是宣称更准。期望命中身份数（精确）：展示{corr['expected_identity_hits_uniform']['display']:.2f}、池{corr['expected_identity_hits_uniform']['pool']:.2f}。狗同时在二肖与三肖、馬是Top单点，是集中风险。</p>
 <ul><li><a href="2026355-index.html">355说明页</a> · <a href="2026354-settlement.md">354复盘与355完整分析</a> · <a href="2026355-candidate.json">候选JSON</a> · <a href="2026355-analysis-audit.json">机器审计</a> · <a href="2026355-freeze-record.json">冻结记录（非预注册）</a> · <a href="2026355.sha256">SHA-256</a></li></ul>
 </section>
 <section class="card">
@@ -399,9 +451,10 @@ o = rd(p)
 if '2026355条件候选' not in o:
     block = f"""## 2026355条件候选（当前展示；探索性、非预注册；规则已改）
 
-- 六肖池馬、狗、牛、鷄、鼠、兔；Top馬；A=狗、B=牛、C=鷄、D=鼠；二肖狗＋牛；三肖狗＋鷄＋鼠；展示馬、狗、牛、鷄、鼠；兔替补。展示21码／池25码。
-- 规则改为**状态类命中率排序**（2405行历史、2398个同年相邻期对）：five_present 57.3% > old4_streak2p_single 49.4% > new4_gap1 47.0% > old4_streak1_single 46.8% > new4_gap2_3 45.2% > old4_streak1_multi 44.4% > new4_gap4p 42.3%，并列按近30期→近50期→页面顺序。不再设“3旧2新”约定，不再单独给五码肖留位。
-- 期望命中身份数：展示约{exc['display_class_model']:.2f}（类模型，样本内偏乐观）／{exc['display_uniform_7_of_49_with_class_rates_prior_draw_K']:.2f}（均匀K/12）；差约+0.08，不构成预测优势。
+- 六肖池馬、狗、牛、兔、鼠、猴；Top馬；A=狗、B=牛、C=兔、D=鼠；二肖狗＋牛；三肖狗＋兔＋鼠；展示馬、狗、牛、兔、鼠；猴替补。展示21码／池25码。
+- **修订2（策略已纠正）**：①五码肖旧版按公历年赋值，实际码表在春节换（2026码表自2026048起），2405行中{corr['bug']['rows_mislabeled']}行（{100*corr['bug']['share_mislabeled']:.1f}%）标签写错，改由数据识别7个码表纪元（鼠/牛/虎/兔/龍/蛇/馬）；②按期聚类后站得住的只有连≥2·单球（49.39%，t +3.21）、缺席2–3期（45.15%，t −3.13）、缺席≥4期（42.43%，t −4.84）；五码肖本身是码数结构（5/49=55.39%，观测合计56.92%，t +1.52）；“出现 vs 缺席1期”差0.60pp（t +0.32）属噪声；③规则简化为5档：T1 五码肖 → T2 连≥2·单球 → T3 并列档（不排序，按自身长期基线取位）→ T4 缺席2–3期 → T5 缺席≥4期，不再用近30/50期破并列。
+- 期望命中身份数（精确）：展示{corr['expected_identity_hits_uniform']['display']:.2f}、池{corr['expected_identity_hits_uniform']['pool']:.2f}；走前向回放修订2 {wlk['rev2_corrected_mean']:.4f} vs 修订1 {wlk['rev1_published_mean']:.4f}（t {wlk['rev2_minus_rev1']['paired_t']:+.2f}），**不构成预测优势**。
+- 修订1（馬狗牛鷄鼠／替补兔／三肖狗鷄鼠）为同日已发布版本，已被本版取代。
 - [说明页](2026355-index.html) · [354复盘与355完整分析](2026354-settlement.md) · [候选JSON](2026355-candidate.json) · [机器审计](2026355-analysis-audit.json) · [冻结记录（非预注册）](2026355-freeze-record.json) · [SHA](2026355.sha256)。
 
 ## 354结算与近40期失利审计
@@ -428,7 +481,7 @@ if '## 2026355条件候选' not in r:
                 '[2026355候选与354复盘](https://fffsw.github.io/zodiac-trend/observations/2026355-index.html)。'
                 '走势图已追加用户截图提供的354结果（06牛、41虎、02蛇、49馬、23猴、45狗 + 24羊；K=7；第三方年度历史'
                 '接口在期号、顺序、生肖与时间上一致，与2405期历史文件同源，非官方认证），日期标作手工未核验；353为文字消息转录；原始CSV不覆盖。'
-                '2026355为新一轮探索性人工候选（2026-12-20），改为按状态类命中率排序，不保证命中，也不是可信赛前时间戳。')
+                '2026355为新一轮探索性人工候选（2026-12-20，修订2纠正选肖策略），不保证命中，也不是可信赛前时间戳。')
     r = r[:i] + new_lead + r[j:]
     anchor = '## 历史数据'
     assert r.count(anchor) == 1
@@ -442,11 +495,11 @@ if '## 2026355条件候选' not in r:
     r = r.replace('## 历史数据说明（2403期基表）（2403期，2020130–2026352）', '## 历史数据说明（2403期基表）')
     block = f"""## 2026355条件候选（当前展示；规则已改）
 
-- 六肖池**馬、狗、牛、鷄、鼠、兔**；Top**馬**；A狗/B牛/C鷄/D鼠；二肖**狗＋牛**；三肖**狗＋鷄＋鼠**；展示五肖**馬、狗、牛、鷄、鼠**；**兔**替补。
+- 六肖池**馬、狗、牛、兔、鼠、猴**；Top**馬**；A狗/B牛/C兔/D鼠；二肖**狗＋牛**；三肖**狗＋兔＋鼠**；展示五肖**馬、狗、牛、兔、鼠**；**猴**替补。
 - 展示21码：`{codes(sel['display_codes_sorted'])}`；六肖池25码：`{codes(sel['universe_codes_sorted'])}`。
-- **规则改动**：不再用“上期3个身份 + 缺席五码肖 + 1个新肖”（3旧2新）约定，也不再按连开期数排序；改为把354之后的每个生肖归入一个状态类，按该类在2405行历史（2398个同年相邻期对）的次期出现率排序：five_present 57.3% > old4_streak2p_single 49.4% > new4_gap1 47.0% > old4_streak1_single 46.8% > new4_gap2_3 45.2% > old4_streak1_multi 44.4% > new4_gap4p 42.3%，并列按近30期 → 近50期 → 页面顺序，取前5展示、第6替补。Top 仍是 馬，但它现在是类命中率最高才排第一，五码肖身份不再单独给位。
-- 期望命中身份数：展示约{exc['display_class_model']:.2f}（类模型，样本内偏乐观）／{exc['display_uniform_7_of_49_with_class_rates_prior_draw_K']:.2f}（均匀K/12）；六肖池 {exc['pool_class_model']:.2f}／{exc['pool_uniform_K_over_12']:.2f}。差约+0.08，**不构成预测优势**；走前向回放显示新规则与旧约定无显著差别（2.454 vs 2.467，配对差-0.010）。
-- 集中风险：狗 同时是 A 位、二肖与三肖成员（狗不开则两栏同时不完整）；馬 是 Top 单点（五码肖每期约45%不开）。
+- **策略纠正（修订2）**：①五码肖旧版按公历年（期号//1000）赋值，实际号码→生肖码表在**春节**换；2026码表自2026048起，2405行里有{corr['bug']['rows_mislabeled']}行（{100*corr['bug']['share_mislabeled']:.1f}%）标签写错，本版改由数据识别7个码表纪元（五码肖依次 鼠/牛/虎/兔/龍/蛇/馬）。②状态类命中率按期聚类后（同一期12个生肖相关），站得住的只有：连≥2·单球 49.39%（t +3.21）、缺席2–3期 45.15%（t −3.13）、缺席≥4期 42.43%（t −4.84）；五码肖本身是码数结构（5/49=55.39% vs 4/49=47.17%，观测合计56.92%，t +1.52）；“四码出现 vs 缺席1期”只差0.60pp（t +0.32），属噪声。③规则简化为5档：T1 五码肖 → T2 连≥2·单球 → T3 并列档（不排序，按各生肖自身长期基线取位）→ T4 缺席2–3期 → T5 缺席≥4期；不再用近30/50期破并列，不再设3旧2新约定。
+- 期望命中身份数（均匀7/49，按各自身份码数精确）：展示五肖 {corr['expected_identity_hits_uniform']['display']:.4f}、六肖池 {corr['expected_identity_hits_uniform']['pool']:.4f}。走前向回放2398个期对：修订2 {wlk['rev2_corrected_mean']:.4f} / 修订1 {wlk['rev1_published_mean']:.4f} / 均匀基线 {wlk['uniform_null_mean']:.4f}，修订2−修订1 {wlk['rev2_minus_rev1']['mean_diff']:+.4f}（t {wlk['rev2_minus_rev1']['paired_t']:+.2f}）——**纠正的是方法与说法，不构成预测优势**。
+- 集中风险：狗 同时是 A 位、二肖与三肖成员（狗不开则两栏同时不完整）；兔、鼠 也同时在 C/D 位与三肖；馬 是 Top 单点（五码肖每期约44.6%不开）。
 - [355说明页](observations/2026355-index.html) · [354复盘与355完整分析](observations/2026354-settlement.md) · [候选JSON](observations/2026355-candidate.json) · [机器审计](observations/2026355-analysis-audit.json) · [冻结记录（非预注册）](observations/2026355-freeze-record.json) · [SHA清单](observations/2026355.sha256)。
 
 ## 2026354已发布候选结算与近40期失利审计
@@ -471,8 +524,8 @@ if '2026355条件候选登记' not in pr:
     assert pr.count(head) == 1
     blk = """## 2026355条件候选登记（非预注册）
 
-- 截点2026354，目标2026355；六肖馬、狗、牛、鷄、鼠、兔；Top馬；二狗＋牛；三狗＋鷄＋鼠；展示馬、狗、牛、鷄、鼠；兔替补；展示21码／池25码。
-- 未创建2026355方法预注册：本版改为按状态类命中率排序（规则在2026354结果公布后写下，无样本外地位），且走前向回放显示与旧约定无显著差别。[候选](../observations/2026355-candidate.json) · [机器审计](../observations/2026355-analysis-audit.json) · [354复盘与355分析](../observations/2026354-settlement.md) · [354结算](../observations/2026354-settlement.json)。
+- 截点2026354，目标2026355；六肖馬、狗、牛、兔、鼠、猴；Top馬；二狗＋牛；三狗＋兔＋鼠；展示馬、狗、牛、兔、鼠；猴替补；展示21码／池25码。修订1（馬狗牛鷄鼠／替补兔／三肖狗鷄鼠）同日被修订2取代。
+- 未创建2026355方法预注册：修订2在2026354结果公布后、且在同日修订1之后写下（2026355开奖前，第三方历史接口当时最新一期为2026354），无样本外地位；走前向回放显示修订2与修订1、与354旧约定三者无显著差别。[候选](../observations/2026355-candidate.json) · [机器审计](../observations/2026355-analysis-audit.json) · [354复盘与355分析](../observations/2026354-settlement.md) · [354结算](../observations/2026354-settlement.json)。
 - 354及更早的候选、结算、冻结记录与SHA清单均未覆盖。
 
 """

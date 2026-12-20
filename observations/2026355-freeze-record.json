@@ -6,7 +6,7 @@
   "status": "conditional_manual_candidate_nonofficial",
   "is_original_preregistration": false,
   "is_frozen_for_target_before_result": null,
-  "created_from_user_instruction": "User asked for a multi-period failure audit and the next candidate before publishing (2026354 result supplied by screenshot)",
+  "created_from_user_instruction": "User asked for a multi-period failure audit and the next candidate before publishing (2026354 result supplied by screenshot); then (2026-12-20) asked for the zodiac-selection strategy itself to be corrected and the next period zodiacs to be given.",
   "target_draw_status": "Assumed not yet drawn at publication time; not a trusted timestamp.",
   "candidate_path": "observations/2026355-candidate.json",
   "input_sha256": "ebf4185ab5723d7f012a57b516526633c054ad1019490053f0038465584ebf54",
@@ -15,14 +15,14 @@
       "馬",
       "狗",
       "牛",
-      "鷄",
+      "兔",
       "鼠",
-      "兔"
+      "猴"
     ],
     "top_zodiac": "馬",
     "A_zodiac": "狗",
     "B_zodiac": "牛",
-    "C_zodiac": "鷄",
+    "C_zodiac": "兔",
     "D_zodiac": "鼠",
     "pair_zodiacs": [
       "狗",
@@ -30,53 +30,53 @@
     ],
     "triple_zodiacs": [
       "狗",
-      "鷄",
+      "兔",
       "鼠"
     ],
     "display_zodiacs": [
       "馬",
       "狗",
       "牛",
-      "鷄",
+      "兔",
       "鼠"
     ],
     "reserve_zodiacs": [
-      "兔"
+      "猴"
     ],
     "display_previous_identity_overlap": [
       "牛",
-      "狗",
-      "馬"
+      "馬",
+      "狗"
     ],
     "display_previous_identity_count": 3,
     "display_new_identities": [
-      "鷄",
+      "兔",
       "鼠"
     ],
     "display_new_identity_count": 2,
-    "pool_previous_identity_count": 3,
-    "pool_new_identity_count": 3,
+    "pool_previous_identity_count": 4,
+    "pool_new_identity_count": 2,
     "display_codes_sorted": [
       1,
+      4,
       6,
       7,
       9,
-      10,
       13,
+      16,
       18,
       19,
       21,
-      22,
       25,
+      28,
       30,
       31,
       33,
-      34,
       37,
+      40,
       42,
       43,
       45,
-      46,
       49
     ],
     "display_code_count": 21,
@@ -86,48 +86,48 @@
       6,
       7,
       9,
-      10,
+      11,
       13,
       16,
       18,
       19,
       21,
-      22,
+      23,
       25,
       28,
       30,
       31,
       33,
-      34,
+      35,
       37,
       40,
       42,
       43,
       45,
-      46,
+      47,
       49
     ],
     "universe_code_count": 25,
     "top_overlap_mode": "coverage",
     "top_separate_from_A_to_D": true,
     "shared_A_risk": "狗 is A and sits in both pair and triple: if 狗 is absent, both combination columns stay incomplete. 馬 is Top only, so it can only complete the Top column.",
-    "selection_rule": "Class-rate ranking on the 2405-row history (2398 same-year transitions). Every identity is put in one state class at the 2026354 cutoff and the five highest class rates are displayed: five_present 57.3% > old4_streak2p_single 49.4% > old4_streak1_single / new4_gap1 46.8-47.0% > new4_gap2_3 45.2% > old4_streak1_multi 44.4% > new4_gap4p 42.3%; ties broken by 30-draw rate, then 50-draw rate, then page order. No fixed 3-old/2-new split, no separate \"new side\", no separate five-code rule. Exploratory, post hoc, not preregistered.",
-    "structure_note": "Display = 馬 (five-code, present in 354, streak 1), 狗 and 牛 (present, streak 2, single ball in 354), 鷄 and 鼠 (absent, gap 1); reserve 兔 (absent, gap 1). The list happens to contain 3 of the 7 previous-draw identities, but that split is now an outcome of the ranking, not a rule — 353->354 repeated only 2 identities.",
-    "slot_note": "Top 馬 is separate from A-D. A=狗, B=牛, C=鷄, D=鼠; pair = A+B = 狗＋牛; triple = A+C+D = 狗＋鷄＋鼠. 馬 stays Top because its class rate is highest (57.3%), not because it is the five-code sign.",
+    "selection_rule": "Era-accurate, draw-clustered tier ranking. The number->zodiac code map is rebuilt from the data per Chinese-New-Year era (a new era starts where >=4 of 7 balls contradict the running map); the five-code sign is the zodiac owning 5 of the 49 numbers in that era. Every identity is put in one class at the 2026354 cutoff, and classes are collapsed into five tiers by clustered-t evidence (2398 same-era transitions): T1 five-code sign (five_present 57.71%, five_absent 55.89%; the edge is the 5/49 vs 4/49 code count, not a signal); T2 streak>=2 with a single ball in 2026354 (49.39%, +2.22pp, clustered t +3.21); T3 tie tier = absent 1 draw (46.91%) or present but not T1/T2 (46.31%), difference 0.60pp t +0.32 so they are NOT ordered; T4 absent 2-3 draws (45.15%, -2.02pp, t -3.13); T5 absent >=4 draws (42.43%, -4.74pp, t -4.84). Ties inside a tier are ordered by the identity own four-code long-run base rate, which is a deterministic tie-break only (replay vs pure page order -0.004 identities, t -0.23). No 3-old/2-new convention, no separate old/new sides, no 30-draw or 50-draw rate. Exploratory, post hoc, not preregistered.",
+    "structure_note": "Display = 馬 (five-code, present in 354, streak 1), 狗 and 牛 (present, streak 2, one ball each in 354), 兔 and 鼠 (tie tier, both absent 1 draw). Reserve 猴 (tie tier, present in 354 as a non-T2 identity). 鷄 left the display and 兔 moved up from reserve purely because the tie tier is unordered: 兔 and 鼠 have the two highest own four-code base rates of the seven tie-tier members (48.66% and 47.99%).",
+    "slot_note": "Top 馬 is separate from A-D. A=狗, B=牛, C=兔, D=鼠; pair = A+B = 狗＋牛; triple = A+C+D = 狗＋兔＋鼠. 馬 is Top because it is the five-code sign in era 6 (2026 map from 2026048 on), i.e. a structural 5/49 chance, and its state class five_present has the highest observed next-draw rate (57.71%).",
     "changes_vs_2026354": {
-      "basis": "Class-rate ranking replaces the 3-old/2-new convention.",
+      "basis": "Era-accurate tier ranking replaces the 3-old/2-new convention; revision 2 of the same ranking replaces the calendar-year five-code label of revision 1.",
       "kept_in_display": [
         "馬",
-        "鷄",
+        "狗",
+        "牛",
         "鼠"
       ],
       "dropped_from_display": [
-        "兔",
-        "羊"
+        "羊",
+        "鷄"
       ],
       "added_to_display": [
-        "牛",
-        "狗"
+        "兔"
       ],
       "pair_changed_from": [
         "鷄",
@@ -144,9 +144,19 @@
       ],
       "triple_changed_to": [
         "狗",
-        "鷄",
+        "兔",
         "鼠"
       ]
+    },
+    "changes_vs_revision1": {
+      "display": "馬、狗、牛、鷄、鼠 → 馬、狗、牛、兔、鼠（鷄 出，兔 进）",
+      "reserve": "兔 → 猴",
+      "C_slot": "鷄 → 兔",
+      "triple": "狗＋鷄＋鼠 → 狗＋兔＋鼠",
+      "unchanged": "Top 馬、A 狗、B 牛、D 鼠、二肖 狗＋牛；布局与 21 码个数不变，但号码随成员变化。",
+      "codes": "展示 21 码与池 25 码都变了（鷄 的 10/22/34/46 退出，兔 的 4/16/28/40 进入展示，猴 的 11/23/35/47 进入池）。"
     }
-  }
+  },
+  "revision": 2,
+  "revision_note": "Revision 2 (2026-12-20): selection strategy corrected. The five-code signing zodiac in revision 1 was taken from the calendar year of the period number; the code map actually rotates at Chinese New Year, so era 5 (2025029-2026047) is 蛇 and era 6 (2026048-2026354) is 馬. State classes were collapsed into evidence tiers under draw-clustered t tests, and the 30/50-draw tie-break was replaced. Revision 1 remains readable in this file and in commit c1eea5f."
 }

@@ -5,21 +5,24 @@
 <p class="sub">2026354 结果由用户截图提供（<code>06牛 41虎 02蛇 49馬 23猴 45狗 + 24羊</code>，截图可见期号与 2026-12-20 21:32:32），第三方年度历史接口（与仓库历史文件同源）在期号、顺序、生肖与时间上一致，非官方认证。本页还包含近 40 期低命中的定量审计。</p>
 <a class="back" href="../zodiac_trend.html">← 返回走势图</a></header>
 
-<section class="card"><h2>2026355 候选（规则已改：按状态类命中率排序）</h2><div class="grid">
-<div class="item"><b>六肖池</b><strong>馬 · 狗 · 牛 · 鷄 · 鼠 · 兔</strong></div>
+<section class="card"><h2>2026355 候选（修订2：选肖策略已纠正）</h2><div class="grid">
+<div class="item"><b>六肖池</b><strong>馬 · 狗 · 牛 · 兔 · 鼠 · 猴</strong></div>
 <div class="item"><b>Top</b><strong>馬</strong></div>
 <div class="item"><b>A / B</b><strong>狗 / 牛</strong></div>
-<div class="item"><b>C / D</b><strong>鷄 / 鼠</strong></div>
+<div class="item"><b>C / D</b><strong>兔 / 鼠</strong></div>
 <div class="item"><b>二肖</b><strong>狗 ＋ 牛</strong></div>
-<div class="item"><b>三肖</b><strong>狗 ＋ 鷄 ＋ 鼠</strong></div>
-<div class="item"><b>展示五肖</b><strong>馬 · 狗 · 牛 · 鷄 · 鼠</strong></div>
-<div class="item"><b>未展示替补</b><strong>兔</strong></div></div>
-<h3>展示 21 码</h3><div class="codes">01 06 07 09 10 13 18 19 21 22 25 30 31 33 34 37 42 43 45 46 49</div>
-<h3>六肖池 25 码</h3><div class="codes">01 04 06 07 09 10 13 16 18 19 21 22 25 28 30 31 33 34 37 40 42 43 45 46 49</div>
-<p class="ok"><strong>与 354 相比改动明显：</strong>二肖 鷄＋鼠 → <strong>狗＋牛</strong>；三肖 鷄＋羊＋兔 → <strong>狗＋鷄＋鼠</strong>；展示五肖 羊、兔 退出，狗、牛 进入。Top 仍是 馬，但理由换了——不再因为“它是五码肖”，而是因为它当前状态类 five_present 的次期出现率最高（57.3%）。</p>
-<p><strong>新规则：</strong>把 354 之后的每个生肖归入一个状态类（五码/四码 × 出现/缺席 × 连开期数、单球/多球、缺席期数），按该类在 2405 行历史、2398 个同年相邻期对里的次期出现率排序，前 5 展示、第 6 替补；并列按近 30 期 → 近 50 期 → 页面顺序。<strong>不再设“3 旧 2 新”约定，不再单设新肖一侧，也不单独给五码肖留位。</strong></p>
-<p class="warn"><strong>结构风险：</strong>狗 是 A 位，同时在二肖与三肖里——狗 不开则两栏同时不完整；馬 是 Top 单点，五码肖每期约 45% 不开。均匀 7/49 下三栏平均完整 0.8395 栏，P(三栏全完整) 仅 0.94%。</p>
-<p class="muted">期望命中身份数：展示五肖 2.50（状态类模型，样本内偏乐观）/ 2.92（均匀 K/12）；六肖池 2.97 / 3.50。差约 +0.08 个身份，在噪声内。</p>
+<div class="item"><b>三肖</b><strong>狗 ＋ 兔 ＋ 鼠</strong></div>
+<div class="item"><b>展示五肖</b><strong>馬 · 狗 · 牛 · 兔 · 鼠</strong></div>
+<div class="item"><b>未展示替补</b><strong>猴</strong></div></div>
+<h3>展示 21 码</h3><div class="codes">01 04 06 07 09 13 16 18 19 21 25 28 30 31 33 37 40 42 43 45 49</div>
+<h3>六肖池 25 码</h3><div class="codes">01 04 06 07 09 11 13 16 18 19 21 23 25 28 30 31 33 35 37 40 42 43 45 47 49</div>
+<p class="ok"><strong>与修订1相比：</strong>鷄 退出展示、兔 从替补升入 C 位、猴 进替补；三肖 狗＋鷄＋鼠 → <strong>狗＋兔＋鼠</strong>。Top 仍为 馬、二肖仍为 狗＋牛。</p>
+<p><strong>纠正一：</strong>旧版把五码肖按<strong>公历年</strong>（期号//1000）赋值。号码→生肖的码表在<strong>春节</strong>换：2026 码表从 2026048 才开始，2026001–2026047 仍是蛇码表，2405 行里有 1971 行（82.0%）标签被写错。本版从数据本身识别码表纪元（一行 7 球中 ≥4 个与当前码表冲突即开新纪元），得到 7 个纪元：鼠（2020130–2021042）、牛（2021043–2022031）、虎（2022032–2023021）、兔（2023022–2024040）、龍（2024041–2025028）、蛇（2025029–2026047）、馬（2026048–2026354）。</p>
+<p><strong>纠正二：</strong>旧版把状态类命中率的高低都当排序依据。按期聚类（同一期 12 个生肖相关）后，只有三处站得住：五码肖的<strong>码数结构</strong>（5/49=55.39% vs 4/49=47.17%，观测五码肖合计 56.92%、超出 +1.53pp、t +1.52，本身不显著）、<strong>连≥2 且上期单球</strong> 49.39%（t +3.21）、<strong>缺席≥4 期</strong> 42.43%（t -4.84）与<strong>缺席 2–3 期</strong> 45.15%（t -3.13）。而“四码出现 vs 缺席1期”只差 +0.60pp（t +0.32），是噪声——旧版正是用“近30期高频”在噪声里挑人（挑走了鷄、留下了鼠），本版不用。</p>
+<p><strong>修订2 规则（5 档）：</strong>T1 五码肖（馬，码数结构）→ T2 连≥2·单球（狗、牛）→ T3 并列档（缺席1期 与 上期出现但非 T2 的 7 个肖，<strong>不排序</strong>，只用自身长期基线取位：兔、鼠 展示、猴 替补）→ T4 缺席 2–3 期（豬）→ T5 缺席 ≥4 期（龍）。不再有“3旧2新”约定，不再用近30/50期破并列。</p>
+<p class="warn"><strong>结构风险：</strong>狗 是 A 位，同时在二肖与三肖里——狗 不开则两栏同时不完整；兔、鼠 也同时在 C/D 位与三肖；馬 是 Top 单点，五码肖每期约 44.6% 不开。均匀 7/49 下三栏平均完整 0.8395 栏、P(至少一栏完整) 69.2%、P(三栏全完整) 仅 0.94%。</p>
+<p class="muted">期望命中身份数（按各自身份码数精确）：展示五肖 2.44、六肖池 2.91。走前向回放 2398 个期对：修订2 2.4837 / 修订1 2.4771 / 均匀基线 2.3638，修订2−修订1 +0.0067（t +0.42）——纠正的是说法与方法，<strong>不是</strong>“命中率更高”。</p>
+<p class="muted">修订1（已发布、同日被本版取代）为：馬狗牛鷄鼠、替补兔、三肖狗鷄鼠，仍可在该版历史提交中看到。</p>
 </section>
 
 <section class="card"><h2>2026354 结果与结算</h2>
@@ -61,24 +64,21 @@
 <li><strong>K 上升摊薄命中率：</strong>K=7 期均匀基线 2.92，K≤6 约 2.4–2.5；近期 K=7 占比升高（历史 13.6%，最近 60 期 16.7%）。</li>
 <li><strong>换规则换不来可验证增益：</strong>走前向回放 状态类 2.454 / 旧约定 2.467 / 均匀 2.363，最近 300 期配对差 -0.010（t=-0.2）。改规则的理由是去掉没有支撑的人为约定，不是被证明更准。</li>
 </ol>
-<h3>状态类命中率（2405 行，2398 个同年相邻期对）</h3>
-<table><thead><tr><th>状态类</th><th>次期出现率</th><th>命中/次数</th><th>最近 100 期</th></tr></thead><tbody>
-<tr><td>five_present</td><td>57.3%</td><td>769/1342</td><td>53.4%</td></tr>
-<tr><td>five_absent</td><td>54.6%</td><td>577/1056</td><td>66.7%</td></tr>
-<tr><td>old4_streak2p_single</td><td>49.4%</td><td>2238/4527</td><td>52.4%</td></tr>
-<tr><td>old4_streak2p_multi</td><td>47.2%</td><td>613/1298</td><td>48.8%</td></tr>
-<tr><td>new4_gap1</td><td>47.0%</td><td>3022/6435</td><td>52.0%</td></tr>
-<tr><td>old4_streak1_single</td><td>46.8%</td><td>2384/5096</td><td>48.7%</td></tr>
-<tr><td>new4_gap2_3</td><td>45.2%</td><td>2387/5283</td><td>45.8%</td></tr>
-<tr><td>old4_streak1_multi</td><td>44.4%</td><td>596/1342</td><td>43.5%</td></tr>
-<tr><td>new4_gap4p</td><td>42.3%</td><td>1015/2397</td><td>41.3%</td></tr>
+<h3>状态类命中率（已按码表纪元修正，含按“期”聚类的 t）</h3>
+<table><thead><tr><th>状态类</th><th>次期出现率</th><th>命中/次数</th><th>结构均匀</th><th>超出</th><th>聚类 t</th></tr></thead><tbody>
+<tr><td>five_present</td><td>57.71%</td><td>786/1362</td><td>55.39%</td><td>+2.32pp</td><td>+1.73</td></tr>
+<tr><td>five_absent</td><td>55.89%</td><td>579/1036</td><td>55.39%</td><td>+0.50pp</td><td>+0.32</td></tr>
+<tr><td>4present_streak2p_single</td><td>49.39%</td><td>2222/4499</td><td>47.17%</td><td>+2.22pp</td><td>+3.21</td></tr>
+<tr><td>4present_other</td><td>46.31%</td><td>3585/7741</td><td>47.17%</td><td>-0.86pp</td><td>-1.68</td></tr>
+<tr><td>4absent_gap1</td><td>46.91%</td><td>3026/6450</td><td>47.17%</td><td>-0.26pp</td><td>-0.44</td></tr>
+<tr><td>4absent_gap2-3</td><td>45.15%</td><td>2389/5291</td><td>47.17%</td><td>-2.02pp</td><td>-3.13</td></tr>
+<tr><td>4absent_gap4p</td><td>42.43%</td><td>1017/2397</td><td>47.17%</td><td>-4.74pp</td><td>-4.84</td></tr>
 </tbody></table>
-<p class="muted">57.3% 的最高类一半来自“五码肖本身更容易出现”（均匀 55.4%）；五码肖缺席时 54.6%，与均匀基本一致——所谓五码肖优势是码数结构，不是信号。</p>
+<p class="muted">五码肖合计 56.92%（结构 55.39%，超出 +1.53pp，t +1.52）——优势来自 5 个码而不是信号；五码肖缺席后 55.89%，与 55.39% 一致，“缺席回补”是错觉。</p>
 <h3>355 布局的均匀基线</h3>
 <table><thead><tr><th>布局</th><th>平均完整栏位</th><th>P(≥1 栏完整)</th><th>P(三栏全完整)</th></tr></thead><tbody>
-<tr><td>coverage: Top 馬 separate; pair 狗＋牛; triple 狗＋鷄＋鼠</td><td>0.8395</td><td>69.2%</td><td>0.94%</td></tr>
-<tr><td>concentrated: Top = A = 馬; pair 馬＋狗; triple 馬＋狗＋牛</td><td>0.8925</td><td>55.4%</td><td>9.59%</td></tr>
-<tr><td>concentrated: Top = A = 馬; pair 馬＋狗; triple 馬＋鷄＋鼠</td><td>0.8925</td><td>55.4%</td><td>3.31%</td></tr>
+<tr><td>coverage: Top 馬 separate; pair 狗＋牛; triple 狗＋兔＋鼠（修订2 实际布局）</td><td>0.8395</td><td>69.2%</td><td>0.94%</td></tr>
+<tr><td>coverage（修订1 布局，已取代）: Top 馬 separate; pair 狗＋牛; triple 狗＋鷄＋鼠</td><td>0.8395</td><td>69.2%</td><td>0.94%</td></tr>
 </tbody></table>
 <div class="links"><a href="2026354-settlement.md">354复盘与355完整分析</a><a href="2026354-settlement.json">354机器结算</a><a href="2026355-candidate.json">355候选JSON</a></div>
 </section>

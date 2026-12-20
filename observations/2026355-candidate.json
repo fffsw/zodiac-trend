@@ -1,5 +1,5 @@
 {
-  "schema_version": "2026355-candidate-exploratory-v1",
+  "schema_version": "2026355-candidate-exploratory-v2",
   "record_type": "conditional_manual_candidate_nonofficial",
   "target_period": 2026355,
   "analysis_cutoff_period": 2026354,
@@ -33,14 +33,14 @@
       "馬",
       "狗",
       "牛",
-      "鷄",
+      "兔",
       "鼠",
-      "兔"
+      "猴"
     ],
     "top_zodiac": "馬",
     "A_zodiac": "狗",
     "B_zodiac": "牛",
-    "C_zodiac": "鷄",
+    "C_zodiac": "兔",
     "D_zodiac": "鼠",
     "pair_zodiacs": [
       "狗",
@@ -48,53 +48,53 @@
     ],
     "triple_zodiacs": [
       "狗",
-      "鷄",
+      "兔",
       "鼠"
     ],
     "display_zodiacs": [
       "馬",
       "狗",
       "牛",
-      "鷄",
+      "兔",
       "鼠"
     ],
     "reserve_zodiacs": [
-      "兔"
+      "猴"
     ],
     "display_previous_identity_overlap": [
       "牛",
-      "狗",
-      "馬"
+      "馬",
+      "狗"
     ],
     "display_previous_identity_count": 3,
     "display_new_identities": [
-      "鷄",
+      "兔",
       "鼠"
     ],
     "display_new_identity_count": 2,
-    "pool_previous_identity_count": 3,
-    "pool_new_identity_count": 3,
+    "pool_previous_identity_count": 4,
+    "pool_new_identity_count": 2,
     "display_codes_sorted": [
       1,
+      4,
       6,
       7,
       9,
-      10,
       13,
+      16,
       18,
       19,
       21,
-      22,
       25,
+      28,
       30,
       31,
       33,
-      34,
       37,
+      40,
       42,
       43,
       45,
-      46,
       49
     ],
     "display_code_count": 21,
@@ -104,48 +104,48 @@
       6,
       7,
       9,
-      10,
+      11,
       13,
       16,
       18,
       19,
       21,
-      22,
+      23,
       25,
       28,
       30,
       31,
       33,
-      34,
+      35,
       37,
       40,
       42,
       43,
       45,
-      46,
+      47,
       49
     ],
     "universe_code_count": 25,
     "top_overlap_mode": "coverage",
     "top_separate_from_A_to_D": true,
     "shared_A_risk": "狗 is A and sits in both pair and triple: if 狗 is absent, both combination columns stay incomplete. 馬 is Top only, so it can only complete the Top column.",
-    "selection_rule": "Class-rate ranking on the 2405-row history (2398 same-year transitions). Every identity is put in one state class at the 2026354 cutoff and the five highest class rates are displayed: five_present 57.3% > old4_streak2p_single 49.4% > old4_streak1_single / new4_gap1 46.8-47.0% > new4_gap2_3 45.2% > old4_streak1_multi 44.4% > new4_gap4p 42.3%; ties broken by 30-draw rate, then 50-draw rate, then page order. No fixed 3-old/2-new split, no separate \"new side\", no separate five-code rule. Exploratory, post hoc, not preregistered.",
-    "structure_note": "Display = 馬 (five-code, present in 354, streak 1), 狗 and 牛 (present, streak 2, single ball in 354), 鷄 and 鼠 (absent, gap 1); reserve 兔 (absent, gap 1). The list happens to contain 3 of the 7 previous-draw identities, but that split is now an outcome of the ranking, not a rule — 353->354 repeated only 2 identities.",
-    "slot_note": "Top 馬 is separate from A-D. A=狗, B=牛, C=鷄, D=鼠; pair = A+B = 狗＋牛; triple = A+C+D = 狗＋鷄＋鼠. 馬 stays Top because its class rate is highest (57.3%), not because it is the five-code sign.",
+    "selection_rule": "Era-accurate, draw-clustered tier ranking. The number->zodiac code map is rebuilt from the data per Chinese-New-Year era (a new era starts where >=4 of 7 balls contradict the running map); the five-code sign is the zodiac owning 5 of the 49 numbers in that era. Every identity is put in one class at the 2026354 cutoff, and classes are collapsed into five tiers by clustered-t evidence (2398 same-era transitions): T1 five-code sign (five_present 57.71%, five_absent 55.89%; the edge is the 5/49 vs 4/49 code count, not a signal); T2 streak>=2 with a single ball in 2026354 (49.39%, +2.22pp, clustered t +3.21); T3 tie tier = absent 1 draw (46.91%) or present but not T1/T2 (46.31%), difference 0.60pp t +0.32 so they are NOT ordered; T4 absent 2-3 draws (45.15%, -2.02pp, t -3.13); T5 absent >=4 draws (42.43%, -4.74pp, t -4.84). Ties inside a tier are ordered by the identity own four-code long-run base rate, which is a deterministic tie-break only (replay vs pure page order -0.004 identities, t -0.23). No 3-old/2-new convention, no separate old/new sides, no 30-draw or 50-draw rate. Exploratory, post hoc, not preregistered.",
+    "structure_note": "Display = 馬 (five-code, present in 354, streak 1), 狗 and 牛 (present, streak 2, one ball each in 354), 兔 and 鼠 (tie tier, both absent 1 draw). Reserve 猴 (tie tier, present in 354 as a non-T2 identity). 鷄 left the display and 兔 moved up from reserve purely because the tie tier is unordered: 兔 and 鼠 have the two highest own four-code base rates of the seven tie-tier members (48.66% and 47.99%).",
+    "slot_note": "Top 馬 is separate from A-D. A=狗, B=牛, C=兔, D=鼠; pair = A+B = 狗＋牛; triple = A+C+D = 狗＋兔＋鼠. 馬 is Top because it is the five-code sign in era 6 (2026 map from 2026048 on), i.e. a structural 5/49 chance, and its state class five_present has the highest observed next-draw rate (57.71%).",
     "changes_vs_2026354": {
-      "basis": "Class-rate ranking replaces the 3-old/2-new convention.",
+      "basis": "Era-accurate tier ranking replaces the 3-old/2-new convention; revision 2 of the same ranking replaces the calendar-year five-code label of revision 1.",
       "kept_in_display": [
         "馬",
-        "鷄",
+        "狗",
+        "牛",
         "鼠"
       ],
       "dropped_from_display": [
-        "兔",
-        "羊"
+        "羊",
+        "鷄"
       ],
       "added_to_display": [
-        "牛",
-        "狗"
+        "兔"
       ],
       "pair_changed_from": [
         "鷄",
@@ -162,9 +162,167 @@
       ],
       "triple_changed_to": [
         "狗",
-        "鷄",
+        "兔",
         "鼠"
       ]
+    },
+    "revision1_published_before_correction": {
+      "display_zodiacs": [
+        "馬",
+        "狗",
+        "牛",
+        "鷄",
+        "鼠"
+      ],
+      "reserve_zodiacs": [
+        "兔"
+      ],
+      "top_zodiac": "馬",
+      "A_zodiac": "狗",
+      "B_zodiac": "牛",
+      "C_zodiac": "鷄",
+      "D_zodiac": "鼠",
+      "pair_zodiacs": [
+        "狗",
+        "牛"
+      ],
+      "triple_zodiacs": [
+        "狗",
+        "鷄",
+        "鼠"
+      ],
+      "display_codes_sorted": [
+        1,
+        6,
+        7,
+        9,
+        10,
+        13,
+        18,
+        19,
+        21,
+        22,
+        25,
+        30,
+        31,
+        33,
+        34,
+        37,
+        42,
+        43,
+        45,
+        46,
+        49
+      ],
+      "universe_codes_sorted": [
+        1,
+        4,
+        6,
+        7,
+        9,
+        10,
+        13,
+        16,
+        18,
+        19,
+        21,
+        22,
+        25,
+        28,
+        30,
+        31,
+        33,
+        34,
+        37,
+        40,
+        42,
+        43,
+        45,
+        46,
+        49
+      ]
+    },
+    "tier_table_at_2026354": {
+      "鼠": {
+        "class": "4absent_gap1",
+        "tier": 2,
+        "tier_name": "并列档（缺席1期 / 上期出现但不在前两档）",
+        "own_4code_base_rate": 0.47964436125409454
+      },
+      "牛": {
+        "class": "4present_streak2p_single",
+        "tier": 1,
+        "tier_name": "连≥2·单球档",
+        "own_4code_base_rate": 0.45490004875670403
+      },
+      "虎": {
+        "class": "4present_other",
+        "tier": 2,
+        "tier_name": "并列档（缺席1期 / 上期出现但不在前两档）",
+        "own_4code_base_rate": 0.4709897610921502
+      },
+      "兔": {
+        "class": "4absent_gap1",
+        "tier": 2,
+        "tier_name": "并列档（缺席1期 / 上期出现但不在前两档）",
+        "own_4code_base_rate": 0.4863928748144483
+      },
+      "龍": {
+        "class": "4absent_gap4p",
+        "tier": 4,
+        "tier_name": "缺席≥4期档",
+        "own_4code_base_rate": 0.42467089224768406
+      },
+      "蛇": {
+        "class": "4present_other",
+        "tier": 2,
+        "tier_name": "并列档（缺席1期 / 上期出现但不在前两档）",
+        "own_4code_base_rate": 0.45719940623453736
+      },
+      "馬": {
+        "class": "five_present",
+        "tier": 0,
+        "tier_name": "五码肖档",
+        "own_4code_base_rate": 0.4523355576739752
+      },
+      "羊": {
+        "class": "4present_other",
+        "tier": 2,
+        "tier_name": "并列档（缺席1期 / 上期出现但不在前两档）",
+        "own_4code_base_rate": 0.46611226611226614
+      },
+      "猴": {
+        "class": "4present_other",
+        "tier": 2,
+        "tier_name": "并列档（缺席1期 / 上期出现但不在前两档）",
+        "own_4code_base_rate": 0.47692307692307695
+      },
+      "鷄": {
+        "class": "4absent_gap1",
+        "tier": 2,
+        "tier_name": "并列档（缺席1期 / 上期出现但不在前两档）",
+        "own_4code_base_rate": 0.4553014553014553
+      },
+      "狗": {
+        "class": "4present_streak2p_single",
+        "tier": 1,
+        "tier_name": "连≥2·单球档",
+        "own_4code_base_rate": 0.46611226611226614
+      },
+      "豬": {
+        "class": "4absent_gap2-3",
+        "tier": 3,
+        "tier_name": "缺席2–3期档",
+        "own_4code_base_rate": 0.4756756756756757
+      }
+    },
+    "changes_vs_revision1": {
+      "display": "馬、狗、牛、鷄、鼠 → 馬、狗、牛、兔、鼠（鷄 出，兔 进）",
+      "reserve": "兔 → 猴",
+      "C_slot": "鷄 → 兔",
+      "triple": "狗＋鷄＋鼠 → 狗＋兔＋鼠",
+      "unchanged": "Top 馬、A 狗、B 牛、D 鼠、二肖 狗＋牛；布局与 21 码个数不变，但号码随成员变化。",
+      "codes": "展示 21 码与池 25 码都变了（鷄 的 10/22/34/46 退出，兔 的 4/16/28/40 进入展示，猴 的 11/23/35/47 进入池）。"
     }
   },
   "universe_number_map_2026": {
@@ -244,10 +402,609 @@
   },
   "limitations": [
     "Exploratory list, not a probability claim, not a guarantee, and not a preregistered model.",
-    "The class rates are estimated in-sample on the same history that produced the ranking; the walk-forward replay is the only partially honest check and it shows no edge over the previous convention.",
-    "State-class rate differences are small (42-57 points) and the five-code rate is largely a structural property of a 5-code zodiac, not a forecast.",
-    "The list no longer follows the 3-old/2-new convention; the 3-old/2-new split is now an outcome.",
+    "Class rates are estimated in-sample on the same 2405-row history that produces the ranking; they carry no out-of-sample status.",
+    "The tier ordering is statistically distinguishable only for T2 (streak>=2 single ball) and for the absent tiers T4/T5; the tie tier T3 is an unordered set of seven identities and the two slots taken from it (兔, 鼠) are a tie-break, not a forecast.",
+    "The five-code top slot is a structural 5/49 vs 4/49 code-count advantage; the observed 57.71% vs 55.89% present/absent gap is noise (clustered t about 0.6).",
+    "Walk-forward replay over 2398 transitions: corrected rule 2.4837, revision 1 rule 2.4771, uniform null 2.3638; paired difference +0.0067 (t +0.42). The correction removes unsupported claims, it does not add measurable accuracy.",
     "The 2026354 result comes from a user screenshot and one third-party endpoint of the same lineage as the repository history file; neither is official or regulatory certification.",
     "A single period result cannot validate or refute the selection rule."
+  ],
+  "revision": 2,
+  "revision_note": "Revision 2 (2026-12-20): selection strategy corrected. The five-code signing zodiac in revision 1 was taken from the calendar year of the period number; the code map actually rotates at Chinese New Year, so era 5 (2025029-2026047) is 蛇 and era 6 (2026048-2026354) is 馬. State classes were collapsed into evidence tiers under draw-clustered t tests, and the 30/50-draw tie-break was replaced. Revision 1 remains readable in this file and in commit c1eea5f.",
+  "strategy_correction_path": "observations/2026355-strategy-correction.json",
+  "strategy_correction_script": "observations/2026355-strategy-correction.py",
+  "layout_uniform": {
+    "P_top": 0.5538963041275715,
+    "P_pair": 0.20515907086266144,
+    "P_triple": 0.08046594886945127,
+    "expected_complete_columns": 0.8395213238596841,
+    "P_any_column": 0.6923723824741401,
+    "P_all_three": 0.009439749559793278
+  },
+  "expected_identity_hits_uniform": {
+    "display": 2.4407735342055417,
+    "pool": 2.912492841725034
+  },
+  "bug_fixed": {
+    "what": "The five-code signing zodiac was taken from the calendar year of the period number (period//1000).",
+    "why_wrong": "The number->zodiac code map rotates at Chinese New Year. The 2026 map only starts at 2026048 (2026-02-19); 2026001-2026047 still belonged to the 蛇 era.",
+    "rows_mislabeled": 1971,
+    "share_mislabeled": 0.8195426195426195
+  },
+  "era_map_from_data": [
+    {
+      "era": 0,
+      "first_period": 2020130,
+      "last_period": 2021042,
+      "rows": 268,
+      "five_code_zodiac": "鼠",
+      "code_map": {
+        "兔": [
+          10,
+          22,
+          34,
+          46
+        ],
+        "牛": [
+          12,
+          24,
+          36,
+          48
+        ],
+        "狗": [
+          3,
+          15,
+          27,
+          39
+        ],
+        "猴": [
+          5,
+          17,
+          29,
+          41
+        ],
+        "羊": [
+          6,
+          18,
+          30,
+          42
+        ],
+        "虎": [
+          11,
+          23,
+          35,
+          47
+        ],
+        "蛇": [
+          8,
+          20,
+          32,
+          44
+        ],
+        "豬": [
+          2,
+          14,
+          26,
+          38
+        ],
+        "馬": [
+          7,
+          19,
+          31,
+          43
+        ],
+        "鷄": [
+          4,
+          16,
+          28,
+          40
+        ],
+        "鼠": [
+          1,
+          13,
+          25,
+          37,
+          49
+        ],
+        "龍": [
+          9,
+          21,
+          33,
+          45
+        ]
+      }
+    },
+    {
+      "era": 1,
+      "first_period": 2021043,
+      "last_period": 2022031,
+      "rows": 354,
+      "five_code_zodiac": "牛",
+      "code_map": {
+        "兔": [
+          11,
+          23,
+          35,
+          47
+        ],
+        "牛": [
+          1,
+          13,
+          25,
+          37,
+          49
+        ],
+        "狗": [
+          4,
+          16,
+          28,
+          40
+        ],
+        "猴": [
+          6,
+          18,
+          30,
+          42
+        ],
+        "羊": [
+          7,
+          19,
+          31,
+          43
+        ],
+        "虎": [
+          12,
+          24,
+          36,
+          48
+        ],
+        "蛇": [
+          9,
+          21,
+          33,
+          45
+        ],
+        "豬": [
+          3,
+          15,
+          27,
+          39
+        ],
+        "馬": [
+          8,
+          20,
+          32,
+          44
+        ],
+        "鷄": [
+          5,
+          17,
+          29,
+          41
+        ],
+        "鼠": [
+          2,
+          14,
+          26,
+          38
+        ],
+        "龍": [
+          10,
+          22,
+          34,
+          46
+        ]
+      }
+    },
+    {
+      "era": 2,
+      "first_period": 2022032,
+      "last_period": 2023021,
+      "rows": 354,
+      "five_code_zodiac": "虎",
+      "code_map": {
+        "兔": [
+          12,
+          24,
+          36,
+          48
+        ],
+        "牛": [
+          2,
+          14,
+          26,
+          38
+        ],
+        "狗": [
+          5,
+          17,
+          29,
+          41
+        ],
+        "猴": [
+          7,
+          19,
+          31,
+          43
+        ],
+        "羊": [
+          8,
+          20,
+          32,
+          44
+        ],
+        "虎": [
+          1,
+          13,
+          25,
+          37,
+          49
+        ],
+        "蛇": [
+          10,
+          22,
+          34,
+          46
+        ],
+        "豬": [
+          4,
+          16,
+          28,
+          40
+        ],
+        "馬": [
+          9,
+          21,
+          33,
+          45
+        ],
+        "鷄": [
+          6,
+          18,
+          30,
+          42
+        ],
+        "鼠": [
+          3,
+          15,
+          27,
+          39
+        ],
+        "龍": [
+          11,
+          23,
+          35,
+          47
+        ]
+      }
+    },
+    {
+      "era": 3,
+      "first_period": 2023022,
+      "last_period": 2024040,
+      "rows": 384,
+      "five_code_zodiac": "兔",
+      "code_map": {
+        "兔": [
+          1,
+          13,
+          25,
+          37,
+          49
+        ],
+        "牛": [
+          3,
+          15,
+          27,
+          39
+        ],
+        "狗": [
+          6,
+          18,
+          30,
+          42
+        ],
+        "猴": [
+          8,
+          20,
+          32,
+          44
+        ],
+        "羊": [
+          9,
+          21,
+          33,
+          45
+        ],
+        "虎": [
+          2,
+          14,
+          26,
+          38
+        ],
+        "蛇": [
+          11,
+          23,
+          35,
+          47
+        ],
+        "豬": [
+          5,
+          17,
+          29,
+          41
+        ],
+        "馬": [
+          10,
+          22,
+          34,
+          46
+        ],
+        "鷄": [
+          7,
+          19,
+          31,
+          43
+        ],
+        "鼠": [
+          4,
+          16,
+          28,
+          40
+        ],
+        "龍": [
+          12,
+          24,
+          36,
+          48
+        ]
+      }
+    },
+    {
+      "era": 4,
+      "first_period": 2024041,
+      "last_period": 2025028,
+      "rows": 354,
+      "five_code_zodiac": "龍",
+      "code_map": {
+        "兔": [
+          2,
+          14,
+          26,
+          38
+        ],
+        "牛": [
+          4,
+          16,
+          28,
+          40
+        ],
+        "狗": [
+          7,
+          19,
+          31,
+          43
+        ],
+        "猴": [
+          9,
+          21,
+          33,
+          45
+        ],
+        "羊": [
+          10,
+          22,
+          34,
+          46
+        ],
+        "虎": [
+          3,
+          15,
+          27,
+          39
+        ],
+        "蛇": [
+          12,
+          24,
+          36,
+          48
+        ],
+        "豬": [
+          6,
+          18,
+          30,
+          42
+        ],
+        "馬": [
+          11,
+          23,
+          35,
+          47
+        ],
+        "鷄": [
+          8,
+          20,
+          32,
+          44
+        ],
+        "鼠": [
+          5,
+          17,
+          29,
+          41
+        ],
+        "龍": [
+          1,
+          13,
+          25,
+          37,
+          49
+        ]
+      }
+    },
+    {
+      "era": 5,
+      "first_period": 2025029,
+      "last_period": 2026047,
+      "rows": 384,
+      "five_code_zodiac": "蛇",
+      "code_map": {
+        "兔": [
+          3,
+          15,
+          27,
+          39
+        ],
+        "牛": [
+          5,
+          17,
+          29,
+          41
+        ],
+        "狗": [
+          8,
+          20,
+          32,
+          44
+        ],
+        "猴": [
+          10,
+          22,
+          34,
+          46
+        ],
+        "羊": [
+          11,
+          23,
+          35,
+          47
+        ],
+        "虎": [
+          4,
+          16,
+          28,
+          40
+        ],
+        "蛇": [
+          1,
+          13,
+          25,
+          37,
+          49
+        ],
+        "豬": [
+          7,
+          19,
+          31,
+          43
+        ],
+        "馬": [
+          12,
+          24,
+          36,
+          48
+        ],
+        "鷄": [
+          9,
+          21,
+          33,
+          45
+        ],
+        "鼠": [
+          6,
+          18,
+          30,
+          42
+        ],
+        "龍": [
+          2,
+          14,
+          26,
+          38
+        ]
+      }
+    },
+    {
+      "era": 6,
+      "first_period": 2026048,
+      "last_period": 2026354,
+      "rows": 307,
+      "five_code_zodiac": "馬",
+      "code_map": {
+        "兔": [
+          4,
+          16,
+          28,
+          40
+        ],
+        "牛": [
+          6,
+          18,
+          30,
+          42
+        ],
+        "狗": [
+          9,
+          21,
+          33,
+          45
+        ],
+        "猴": [
+          11,
+          23,
+          35,
+          47
+        ],
+        "羊": [
+          12,
+          24,
+          36,
+          48
+        ],
+        "虎": [
+          5,
+          17,
+          29,
+          41
+        ],
+        "蛇": [
+          2,
+          14,
+          26,
+          38
+        ],
+        "豬": [
+          8,
+          20,
+          32,
+          44
+        ],
+        "馬": [
+          1,
+          13,
+          25,
+          37,
+          49
+        ],
+        "鷄": [
+          10,
+          22,
+          34,
+          46
+        ],
+        "鼠": [
+          7,
+          19,
+          31,
+          43
+        ],
+        "龍": [
+          3,
+          15,
+          27,
+          39
+        ]
+      }
+    }
   ]
 }

@@ -778,91 +778,44 @@
   },
   "layout_baselines": [
     {
-      "label": "coverage: Top 馬 separate; pair 狗＋牛; triple 狗＋鷄＋鼠",
-      "top": "馬",
-      "pair": [
-        "狗",
-        "牛"
-      ],
-      "triple": [
-        "狗",
-        "鷄",
-        "鼠"
-      ],
-      "uniform_complete_columns_distribution": {
-        "0": 0.307628,
-        "1": 0.554663,
-        "2": 0.128269,
-        "3": 0.00944
-      },
+      "label": "coverage: Top 馬 separate; pair 狗＋牛; triple 狗＋兔＋鼠（修订2 实际布局）",
       "uniform_expected_columns": 0.8395,
       "uniform_P_any_column": 0.6924,
       "uniform_P_all_three": 0.0094,
-      "empirical_P_top": 0.4708,
-      "empirical_P_pair": 0.2006,
-      "empirical_P_triple": 0.0813,
       "empirical_expected_columns": 0.7527,
-      "uniform_P_top": 0.5539,
-      "uniform_P_pair": 0.2052,
-      "uniform_P_triple": 0.0805
+      "empirical_P_top": 0.471,
+      "empirical_P_pair": 0.201,
+      "empirical_P_triple": 0.081
+    },
+    {
+      "label": "coverage（修订1 布局，已取代）: Top 馬 separate; pair 狗＋牛; triple 狗＋鷄＋鼠",
+      "uniform_expected_columns": 0.8395,
+      "uniform_P_any_column": 0.6924,
+      "uniform_P_all_three": 0.0094,
+      "empirical_expected_columns": 0.7527,
+      "empirical_P_top": 0.471,
+      "empirical_P_pair": 0.201,
+      "empirical_P_triple": 0.081
     },
     {
       "label": "concentrated: Top = A = 馬; pair 馬＋狗; triple 馬＋狗＋牛",
-      "top": "馬",
-      "pair": [
-        "馬",
-        "狗"
-      ],
-      "triple": [
-        "馬",
-        "狗",
-        "牛"
-      ],
-      "uniform_complete_columns_distribution": {
-        "0": 0.446104,
-        "1": 0.311244,
-        "2": 0.146702,
-        "3": 0.09595
-      },
       "uniform_expected_columns": 0.8925,
       "uniform_P_any_column": 0.5539,
       "uniform_P_all_three": 0.0959,
-      "empirical_P_top": 0.4708,
-      "empirical_P_pair": 0.2081,
-      "empirical_P_triple": 0.0826,
-      "empirical_expected_columns": 0.7615,
-      "uniform_P_top": 0.5539,
-      "uniform_P_pair": 0.2427,
-      "uniform_P_triple": 0.0959
+      "empirical_expected_columns": 0.7619,
+      "empirical_P_top": 0.471,
+      "empirical_P_pair": 0.208,
+      "empirical_P_triple": 0.083
     },
     {
       "label": "concentrated: Top = A = 馬; pair 馬＋狗; triple 馬＋鷄＋鼠",
-      "top": "馬",
-      "pair": [
-        "馬",
-        "狗"
-      ],
-      "triple": [
-        "馬",
-        "鷄",
-        "鼠"
-      ],
-      "uniform_complete_columns_distribution": {
-        "0": 0.446104,
-        "1": 0.248414,
-        "2": 0.272363,
-        "3": 0.03312
-      },
       "uniform_expected_columns": 0.8925,
       "uniform_P_any_column": 0.5539,
       "uniform_P_all_three": 0.0331,
-      "empirical_P_top": 0.4708,
-      "empirical_P_pair": 0.2081,
-      "empirical_P_triple": 0.083,
       "empirical_expected_columns": 0.7619,
-      "uniform_P_top": 0.5539,
-      "uniform_P_pair": 0.2427,
-      "uniform_P_triple": 0.0959
+      "empirical_P_top": 0.471,
+      "empirical_P_pair": 0.208,
+      "empirical_P_triple": 0.083
     }
   ],
   "persistence_of_the_five_identities": {
@@ -889,5 +842,7 @@
     "The estimated edge of any ordering rule over uniform is about +0.1 identity of 5, far below the sampling noise of a few periods.",
     "P(display hits <= the observed last-8 total) under the class model is 0.37: the recent dip is compatible with ordinary variance.",
     "Class rate differences (42-57 points) are small and partly structural (five-code sign)."
-  ]
+  ],
+  "layout_baselines_note": "Row 1 is the revision 2 layout actually published for 2026355 (Top 馬, pair 狗＋牛, triple 狗＋兔＋鼠); row 2 is the revision 1 layout it replaces. Both are coverage type with identical uniform baselines, which depend only on the code counts. Rows 3-4 are concentrated alternatives.",
+  "policy_revision": "Superseded on 2026-12-20 by revision 2: the five-code signing zodiac in this audit was assigned by calendar year (period//1000). See 2026355-strategy-correction.json for the era-accurate rebuild; the class rates here are retained as the revision 1 record only."
 }
