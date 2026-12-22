@@ -1,0 +1,38 @@
+{
+  "schema_version": "2026356-source-crosscheck-v1",
+  "period": 2026355,
+  "checked_on_utc": "2026-12-22",
+  "screenshot_transcription": {
+    "numbers_ordered": [
+      5,
+      12,
+      21,
+      20,
+      42,
+      1,
+      6
+    ],
+    "zodiacs_ordered": [
+      "虎",
+      "羊",
+      "狗",
+      "豬",
+      "牛",
+      "馬",
+      "牛"
+    ]
+  },
+  "endpoints": [
+    {
+      "name": "history.macaumarksix.com macaujc2 yearly history (2026)",
+      "url": "https://history.macaumarksix.com/history/macaujc2/y/2026",
+      "observed_issue": 2026355,
+      "observed_datetime": "2026-12-21 21:32:32",
+      "observed_open_code": "05,12,21,20,42,01,06",
+      "observed_zodiacs": "虎,羊,狗,豬,牛,馬,牛",
+      "matches_screenshot": true
+    }
+  ],
+  "conclusion": "Screenshot and the third-party yearly endpoint agree on ordered numbers and zodiac labels; the endpoint also supplies the issue number and draw time, which the screenshot does not show. Same lineage as the repository history file; not official/regulatory certification.",
+  "not_used_for_selection": true
+}

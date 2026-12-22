@@ -1,0 +1,48 @@
+{
+  "schema_version": "2026356-user-source-record-v1",
+  "record_type": "user_provided_draw_screenshot_transcription",
+  "period": 2026355,
+  "date": "2026-12-21",
+  "draw_datetime_from_third_party_endpoint": "2026-12-21 21:32:32",
+  "numbers_ordered": [
+    5,
+    12,
+    21,
+    20,
+    42,
+    1,
+    6
+  ],
+  "zodiacs_ordered": [
+    "虎",
+    "羊",
+    "狗",
+    "豬",
+    "牛",
+    "馬",
+    "牛"
+  ],
+  "six_main_numbers": [
+    5,
+    12,
+    21,
+    20,
+    42,
+    1
+  ],
+  "special_number": 6,
+  "distinct_zodiacs": [
+    "牛",
+    "狗",
+    "羊",
+    "虎",
+    "豬",
+    "馬"
+  ],
+  "distinct_zodiac_count": 6,
+  "repeat_note": "牛 appears twice (42 in the six main numbers, 06 as the special number), so K=6.",
+  "screenshot_path": "observations/archive/2026356-sources/2026355-result-user-screenshot.png",
+  "screenshot_sha256": "64f37c414cd63d91a01d07b9d1459adb4b7ce785edd7c0431eeb7fd5b284b097",
+  "independent_verification": "not an official or regulatory certification. The third-party yearly history endpoint (history.macaumarksix.com/history/macaujc2/y/2026) lists issue 2026355 with openTime 2026-12-21 21:32:32 and openCode 05,12,21,20,42,01,06; see 2026356-source-crosscheck.json. Same third-party lineage as the repository history file, so this is agreement inside one lineage, not two independent confirmations.",
+  "notes": "User screenshot shows seven number/zodiac pairs 05虎 12羊 21狗 20豬 42牛 01馬 + 06牛. The image has no visible issue number or draw time; the issue is taken from the request context and the endpoint. All seven number-zodiac pairs match the project 2026 map."
+}

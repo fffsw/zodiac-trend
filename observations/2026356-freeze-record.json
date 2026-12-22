@@ -1,0 +1,160 @@
+{
+  "schema_version": "2026356-forecast-record-v1",
+  "target_period": 2026356,
+  "analysis_cutoff_period": 2026355,
+  "record_type": "pre-result candidate freeze; not a method preregistration",
+  "status": "conditional_manual_candidate_nonofficial",
+  "is_original_preregistration": false,
+  "is_frozen_for_target_before_result": null,
+  "created_from_user_instruction": "User asked, after the 2026355 result, to analyse why the 2026355 candidate failed and to publish the next candidate",
+  "target_draw_status": "Assumed not yet drawn at publication time; not a trusted timestamp.",
+  "candidate_path": "observations/2026356-candidate.json",
+  "input_sha256": "e5811641ab93e1061bbfd593d0465b8567c881cb02e9194ffee63398e6c2226f",
+  "selection": {
+    "universe_zodiacs": [
+      "馬",
+      "虎",
+      "羊",
+      "狗",
+      "猴",
+      "豬"
+    ],
+    "top_zodiac": "馬",
+    "A_zodiac": "虎",
+    "B_zodiac": "羊",
+    "C_zodiac": "狗",
+    "D_zodiac": "猴",
+    "pair_zodiacs": [
+      "虎",
+      "羊"
+    ],
+    "triple_zodiacs": [
+      "虎",
+      "狗",
+      "猴"
+    ],
+    "display_zodiacs": [
+      "馬",
+      "虎",
+      "羊",
+      "狗",
+      "猴"
+    ],
+    "reserve_zodiacs": [
+      "豬"
+    ],
+    "display_previous_identity_overlap": [
+      "馬",
+      "虎",
+      "羊",
+      "狗"
+    ],
+    "display_previous_identity_count": 4,
+    "display_new_identities": [
+      "猴"
+    ],
+    "display_new_identity_count": 1,
+    "pool_previous_identity_count": 5,
+    "pool_new_identity_count": 1,
+    "display_codes_sorted": [
+      1,
+      5,
+      9,
+      11,
+      12,
+      13,
+      17,
+      21,
+      23,
+      24,
+      25,
+      29,
+      33,
+      35,
+      36,
+      37,
+      41,
+      45,
+      47,
+      48,
+      49
+    ],
+    "display_code_count": 21,
+    "universe_codes_sorted": [
+      1,
+      5,
+      8,
+      9,
+      11,
+      12,
+      13,
+      17,
+      20,
+      21,
+      23,
+      24,
+      25,
+      29,
+      32,
+      33,
+      35,
+      36,
+      37,
+      41,
+      44,
+      45,
+      47,
+      48,
+      49
+    ],
+    "universe_code_count": 25,
+    "top_overlap_mode": "coverage",
+    "top_separate_from_A_to_D": true,
+    "shared_A_risk": "虎 is A and sits in both pair and triple: if 虎 is absent, both combination columns stay incomplete. 狗 和 猴 are triple-only, 羊 is pair-only, 馬 is Top only.",
+    "selection_rule": "Revision-2 rule, re-run on the 2406-row history (2399 same-era transitions): universe = 2406 rows; code map rebuilt per Chinese-New-Year era from the data; five-code sign 馬 in era 6 (2026048 onward). Tier by draw-clustered class evidence: T1 five-code sign (five_present 57.74%, five_absent 55.89%; the edge is the 5/49 vs 4/49 code count, clustered t +1.76); T2 streak>=2 with a single ball in the previous draw (49.41%, t +3.24); T3 tie tier = absent 1 draw (46.89%) or present but not T1/T2 (46.31%), difference 0.58pp so they are NOT ordered; T4 absent 2-3 draws (45.16%, t -3.11); T5 absent >=4 draws (42.41%, t -4.86). Ties inside a tier are ordered by each identity own four-code long-run base rate (deterministic tie-break, no measured edge), then page order. No 3-old/2-new convention, no 30/50-draw rate. Exploratory, post hoc, not preregistered.",
+    "structure_note": "Display = 馬 (five-code sign, present in 355, streak 2, one ball), 虎 and 羊 (present, streak 2, one ball each in 355), 狗 (present, streak 3, one ball) and 猴 (tie tier, absent 1 draw). Reserve 豬 (tie tier, present in 355). 虎 / 羊 / 狗 are the three T2 identities; all three were drawn in 355, and 狗 has now appeared three draws in a row.",
+    "slot_note": "Top 馬 is separate from A-D. A=虎, B=羊, C=狗, D=猴; pair = A+B = 虎＋羊; triple = A+C+D = 虎＋狗＋猴. 馬 is Top because it is the five-code sign in era 6 (5 codes: 01/13/25/37/49).",
+    "why_this_differs_from_355": "The 355 result put 虎, 羊, 狗 into T2 (streak>=2 with a single ball), pushed 兔, 鼠, 鷄 and 龍 down to gap 2 and gap 5 (T4/T5), and left 猴 as the best tie-tier identity. So 鷄, 兔, 鼠, 龍 all leave the display and 虎, 羊, 猴 enter; 牛 leaves the display because it drew two balls in 355 and is therefore 4present_other (tie tier) with a lower own base rate than 猴.",
+    "changes_vs_2026355": {
+      "basis": "Same revision-2 rule; only the state after the 2026355 draw changed.",
+      "kept_in_display": [
+        "馬",
+        "狗"
+      ],
+      "dropped_from_display": [
+        "牛",
+        "兔",
+        "鼠"
+      ],
+      "added_to_display": [
+        "虎",
+        "羊",
+        "猴"
+      ],
+      "pair_changed_from": [
+        "狗",
+        "牛"
+      ],
+      "pair_changed_to": [
+        "虎",
+        "羊"
+      ],
+      "triple_changed_from": [
+        "狗",
+        "兔",
+        "鼠"
+      ],
+      "triple_changed_to": [
+        "虎",
+        "狗",
+        "猴"
+      ],
+      "reserve_changed_from": [
+        "猴"
+      ],
+      "reserve_changed_to": [
+        "豬"
+      ]
+    }
+  }
+}

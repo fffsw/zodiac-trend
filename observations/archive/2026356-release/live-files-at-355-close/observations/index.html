@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>资料与复盘记录</title>
+<style>
+:root{font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;color:#202735;background:#f4f6f9}
+*{box-sizing:border-box}body{max-width:860px;margin:0 auto;padding:28px 18px 52px}header{border-bottom:1px solid #dce2eb;padding-bottom:18px;margin-bottom:22px}h1{font-size:24px;margin:0 0 8px}h2{font-size:18px;margin:0 0 12px}p{line-height:1.65;margin:8px 0;color:#4d596b}a{color:#1755a6;text-decoration:none}a:hover{text-decoration:underline}.back{display:inline-block;margin-top:7px;font-weight:600}.card{background:white;border:1px solid #e1e7ef;border-radius:10px;padding:18px 20px;margin:14px 0;box-shadow:0 2px 8px #273a5b0a}ul{margin:0;padding-left:22px}li{padding:5px 0;line-height:1.55}.muted{font-size:14px;color:#667386}.links{display:flex;flex-wrap:wrap;gap:8px 20px}.tag{font-size:12px;color:#42566f;letter-spacing:.04em}code{font-family:ui-monospace,monospace}
+</style>
+</head>
+<body>
+<header>
+<div class="tag">资料与复盘</div>
+<h1>逐期记录与核验</h1>
+<p>走势图已更新至2026354；该期号码与生肖转录自用户2026-12-20的截图（可见期号与开奖时间），第三方年度历史接口（与仓库历史文件同源）在期号、顺序、生肖与时间上一致，但这不是官方或监管认证。2026355现展示为2026-12-20的条件候选修订2（探索性、事后、非预注册）：选肖策略已纠正——五码肖改按码表纪元（春节换表）识别、状态类按期聚类后只保留站得住的档位，不再使用“3旧2新”约定与近30/50期破并列。354及更早的候选、结算与SHA清单分别留存，未回写。</p>
+<a class="back" href="../zodiac_trend.html">← 返回走势图</a>
+</header>
+<main>
+<section class="card">
+<h2>2026355条件候选（探索性人工方案；非官方；修订2·策略已纠正）</h2>
+<p><strong>当前候选（修订2，策略已纠正）：</strong>六肖池馬、狗、牛、兔、鼠、猴；Top馬；A狗、B牛、C兔、D鼠；二肖狗＋牛；三肖狗＋兔＋鼠；展示馬、狗、牛、兔、鼠；猴替补。修订1（馬狗牛鷄鼠／替补兔／三肖狗鷄鼠）同日被本版取代。</p>
+<p><strong>展示21码：</strong><code>01 04 06 07 09 13 16 18 19 21 25 28 30 31 33 37 40 42 43 45 49</code><br><strong>六肖池25码：</strong><code>01 04 06 07 09 11 13 16 18 19 21 23 25 28 30 31 33 35 37 40 42 43 45 47 49</code></p>
+<p class="muted">纠正内容：①五码肖旧版按公历年赋值，实际码表在春节换（2026码表从2026048起），2405行里1971行（82.0%）标签写错，本版改由数据识别7个码表纪元（鼠/牛/虎/兔/龍/蛇/馬）；②按期聚类后只有连≥2·单球（49.39%，t +3.21）、缺席2–3期（45.15%，t −3.13）、缺席≥4期（42.43%，t −4.84）站得住，“四码出现 vs 缺席1期”只差0.60pp（t +0.32）属噪声，旧版却用近30期频率在噪声里挑人；③规则简化为5档，T3并列档按自身长期基线取位（兔、鼠展示，猴替补）。走前向回放2398个期对：修订2 2.4837 vs 修订1 2.4771（t +0.42）——纠正的是方法，不是宣称更准。期望命中身份数（精确）：展示2.44、池2.91。狗同时在二肖与三肖、馬是Top单点，是集中风险。</p>
+<ul><li><a href="2026355-index.html">355说明页</a> · <a href="2026354-settlement.md">354复盘与355完整分析</a> · <a href="2026355-candidate.json">候选JSON</a> · <a href="2026355-analysis-audit.json">机器审计</a> · <a href="2026355-freeze-record.json">冻结记录（非预注册）</a> · <a href="2026355.sha256">SHA-256</a></li></ul>
+</section>
+<section class="card">
+<h2>2026354结果复盘与近40期失利审计</h2>
+<p>用户截图：06牛、41虎、02蛇、49馬、23猴、45狗 + 24羊（K=7，与353只重复牛、狗）。354候选：Top馬命中（49）；二肖鷄＋鼠0/2；三肖鷄＋羊＋兔1/3；展示2/5身份、21码命中2个（期望3.00）；六肖池3/6身份、25码命中3个（期望3.57）；替补蛇命中（02）。</p>
+<p class="muted">近40期已发布名单：展示五肖命中均值2.70（均匀基线2.46），Top命中60%，二肖完整25%、三肖完整5%。最近8期偏低在统计上是普通波动（配对差-0.30，t=-0.97）；根本原因是5个身份的格式上限与二肖/三肖布局概率，不是规则突然失效。详见说明页。</p>
+<ul><li><a href="2026354-settlement.md">354复盘与355分析</a> · <a href="2026354-settlement.json">机器结算</a> · <a href="2026355-source-354.json">354来源记录</a> · <a href="2026355-source-crosscheck.json">第三方核对</a> · <a href="2026354-candidate.json">354候选（保留）</a></li></ul>
+</section>
+<section class="card">
+<h2>2026354条件候选（探索性人工方案；非官方）</h2>
+<p><strong>当前候选：</strong>六肖池馬、鷄、鼠、羊、兔、蛇；Top馬（五码肖）；A鷄、B鼠、C羊、D兔；二肖鷄＋鼠；三肖鷄＋羊＋兔；展示馬、鷄、鼠、羊、兔；蛇替补。展示五肖中鷄、鼠、兔是353的3个身份；3旧2新是名单结构约定，不是对下一期实际重复数的保证。</p>
+<p><strong>展示21码：</strong><code>01 04 07 10 12 13 16 19 22 24 25 28 31 34 36 37 40 43 46 48 49</code><br><strong>六肖池25码：</strong><code>01 02 04 07 10 12 13 14 16 19 22 24 25 26 28 31 34 36 37 38 40 43 46 48 49</code></p>
+<p class="muted">规则与353 v2相同，只换数据。期望命中身份数展示约2.44、池约2.89，与均匀基线差约0.03–0.06，几乎全部来自“把五码肖放进名单”，不构成预测优势。Top仍是五码肖馬（与353相同），约45%概率不开、一旦不开该栏归零。规则在353结果后写下，无样本外地位。</p>
+<ul><li><a href="2026354-index.html">354说明页</a> · <a href="2026354-analysis.md">完整分析</a> · <a href="2026354-candidate.json">候选JSON</a> · <a href="2026354-analysis-audit.json">机器审计</a> · <a href="2026354-freeze-record.json">冻结记录（非预注册）</a> · <a href="2026354.sha256">SHA-256</a></li></ul>
+</section>
+<section class="card">
+<h2>2026353结果复盘（按已发布v2结算；v1另存留档）</h2>
+<p>用户文字消息：34鷄、46鷄、43鼠、16兔、42牛、31鼠 + 21狗。鷄、鼠各2球，去重5个身份（鷄、鼠、兔、牛、狗）；352→353只重复兔、鼠2个身份。已发布v2：Top馬0/1；二肖鼠＋虎1/2；三肖鼠＋蛇＋鷄2/3；展示五肖2/5身份、21码命中4个；六肖池3/6身份、25码命中5个；替补牛命中。v1若继续展示当期为Top狗1/1、二肖2/2完整、展示3/5、池4/6——本次修订在当期降低了命中，已如实记录。</p>
+<p class="muted">本卡只结算2026353；352/353未创建方法预注册，其候选、分析、审计、冻结记录与SHA均未被改写。单期结果不能证明规则有效或无效。</p>
+<ul><li><a href="2026353-settlement-v2.md">353完整复盘</a> · <a href="2026353-settlement-v2.json">机器结算</a> · <a href="2026353-candidate-v2.json">353 v2候选（保留）</a> · <a href="2026353-candidate.json">353 v1候选（保留）</a> · <a href="2026354-source-353.json">353来源记录</a></li></ul>
+</section>
+<section class="card">
+<h2>2026353候选修订 v2（探索性人工方案；非官方）</h2>
+<p><strong>当前候选（v2）：</strong>六肖池馬、鼠、虎、蛇、鷄、牛；Top馬（五码肖）；A鼠、B虎、C蛇、D鷄；二肖鼠＋虎；三肖鼠＋蛇＋鷄；展示馬、鼠、虎、蛇、鷄；牛替补。展示五肖中鼠、虎、蛇是352的3个身份；3旧2新是名单结构约定，不是对下一期实际重复数的保证。</p>
+<p><strong>展示21码：</strong><code>01 02 05 07 10 13 14 17 19 22 25 26 29 31 34 37 38 41 43 46 49</code><br><strong>六肖池25码：</strong><code>01 02 05 06 07 10 13 14 17 18 19 22 25 26 29 30 31 34 37 38 41 42 43 46 49</code></p>
+<p class="muted">v2 改版主因：v1 完全漏掉五码肖 馬（单肖出现概率 55.4% 对四码 44.8%），旧肖一侧改为按连续开出期数取鼠、虎、蛇。期望命中身份数展示约2.44、池约2.89，与均匀基线差约0.02，不构成预测优势；修订规则在352结果后确定，无样本外地位。</p>
+<ul><li><a href="2026353-reforecast-v2-index.html">v2说明页</a> · <a href="2026353-reforecast-v2.md">修订报告</a> · <a href="2026353-candidate-v2.json">v2候选JSON</a> · <a href="2026353-reforecast-v2.json">v2机器审计</a> · <a href="2026353-freeze-record-v2.json">v2冻结记录（非预注册）</a> · <a href="2026353-reforecast-v2.sha256">v2 SHA-256</a></li><li><strong>v1保留：</strong><a href="2026353-index.html">v1说明页</a> · <a href="2026353-candidate.json">v1候选JSON</a> · <a href="2026353-analysis.md">v1完整分析</a> · <a href="2026353-analysis-audit.json">v1审计</a> · <a href="2026353-freeze-record.json">v1冻结记录</a> · <a href="archive/2026353-reforecast-v2-release/README.md">v2发布档案</a></li><li><a href="2026353-source-352.json">352来源转录</a> · <a href="2026353-source-crosscheck.json">第三方页面核对</a> · <a href="2026353.sha256">v1 SHA清单</a></li></ul>
+</section>
+<section class="card">
+<h2>2026352结果复盘（按已发布352候选结算）</h2>
+<p>截图转录：31鼠、02蛇、23猴、12羊、44豬、17虎 + 16兔（2026-12-18 21:32:32）。七个身份互不相同（本期无重肖）；351→352只重复虎、鼠两个身份。已发布352候选：Top狗0/1；二牛＋鼠1/2（命中鼠31）；三牛＋龍＋馬0/3；展示五肖1/5身份、21码命中1；六肖池1/6身份、25码命中1；替补鷄0/1。关键结构问题：当期7个身份中5个不在六肖池；因实际只重2个身份，"展示含3个旧身份"的要求在当期不可能被满足。</p>
+<p class="muted">本卡只结算2026352发布的候选；352未创建方法预注册，其候选、分析、审计、冻结记录与SHA均未被改写。单期低于均匀基线（21码期望3.00、25码期望3.57）不能证明规则有效或无效。</p>
+<ul><li><a href="2026352-settlement.md">352完整复盘</a> · <a href="2026352-settlement.json">机器结算</a> · <a href="2026352-candidate.json">352原候选（保留）</a> · <a href="2026352-index.html">352说明页（保留）</a></li></ul>
+</section>
+<section class="card">
+<h2>2026352公开候选（历史方案；赛后结果见上，原文保留）</h2>
+<p><strong>352方案（留档）：</strong>六肖池狗、牛、鼠、鷄、龍、馬；Top狗；A牛、B鼠、C龍、D馬；二牛＋鼠；三牛＋龍＋馬；展示狗、牛、鼠、龍、馬；鷄替补。展示21码：<code>01 03 06 07 09 13 15 18 19 21 25 27 30 31 33 37 39 42 43 45 49</code>。</p>
+<section class="card">
+<h2>2026352公开候选（探索性人工方案；非官方）</h2>
+<p><strong>候选：</strong>六肖池狗、牛、鼠、鷄、龍、馬；Top狗；A牛、B鼠、C龍、D馬；二牛＋鼠；三牛＋龍＋馬；展示狗、牛、鼠、龍、馬；鷄替补。展示五肖中牛、鼠、馬正好是351的3个身份；这是名单约束，不是对下一期实际重复数的保证。</p>
+<p><strong>展示21码：</strong><code>01 03 06 07 09 13 15 18 19 21 25 27 30 31 33 37 39 42 43 45 49</code><br><strong>六肖池25码：</strong><code>01 03 06 07 09 10 13 15 18 19 21 22 25 27 30 31 33 34 37 39 42 43 45 46 49</code></p>
+<p class="muted">全12肖W35/W40/W45重新排序；前六码狗、牛、鼠、鷄、龍、羊中，因保留21码显示格式而以五码肖馬替换羊。最终六肖池与351 v2成员碰巧相同；不代表沿用旧选或新旧方案互相验证。来源截图日期不可见，排名方法未预注册，频率变化不等于预测优势。</p>
+<ul><li><a href="2026352-index.html">352候选说明页</a> · <a href="2026352-analysis.md">完整分析</a> · <a href="2026352-candidate.json">候选JSON</a> · <a href="2026352-analysis-audit.json">机器审计</a> · <a href="2026352-freeze-record.json">选前冻结记录（非方法预注册）</a></li><li><a href="2026352-source-351.json">351来源转录</a> · <a href="archive/2026352-sources/2026351-result-user-screenshot.png">用户截图归档</a> · <a href="2026352.sha256">SHA-256清单</a></li></ul>
+</section>
+<section class="card">
+<h2>2026351结果复盘（按v2结算；原v5保持独立）</h2>
+<p>截图转录：13馬、05虎、07鼠、22鷄、06牛、18牛 + 42牛。350→351实际重复馬、虎、鼠，正好3个身份。已发布v2：Top馬命中；二狗＋龍0/2；三狗＋鷄＋牛命中2/3身份、4球；展示五肖3/5身份、21码命中5；六肖池4/6身份、25码命中6；替补鼠命中07。关键漏项：v2展示名单只含实际重肖中的馬；虎未入池，鼠在替补。</p>
+<p class="muted">v2三肖为狗＋鷄＋牛；冻结原v5三肖为龍＋鷄＋牛。此处逐栏数字只属于v2，不能归到v5。单期命中不构成预测优势。</p>
+<ul><li><a href="2026351-settlement.md">351完整复盘</a> · <a href="2026351-settlement.json">机器结算</a> · <a href="2026351-candidate-v2.json">351 v2候选</a> · <a href="2026351-candidate.json">冻结351 v5候选</a> · <a href="../pre-registration/2026351.json">351原始预注册</a></li></ul>
+</section>
+<section class="card">
+<h2>351发布候选 v2（历史方案；赛后结果见上）</h2>
+<p><strong>v2方案（留档）：</strong>六肖馬、龍、狗、鷄、牛、鼠；Top馬；A=狗、B=龍；二狗＋龍；三狗＋鷄＋牛；展示五肖馬、狗、龍、鷄、牛；鼠替补。共享A=狗。</p>
+<p><strong>修订点：</strong>原A龍/B狗调整为A狗/B龍；二肖成员集合不变，三肖改为狗＋鷄＋牛；展示五肖成员不变、显示顺序随A/B更新。仅依据本地原始窗口数据重审主窗角色，保留短窗与W250对龍有利的反证。</p>
+<p><strong>号码集合：</strong><code>01 03 06 09 10 13 15 18 21 22 25 27 30 33 34 37 39 42 45 46 49</code></p>
+<ul><li><a href="2026351-index.html">当前351说明页</a> · <a href="2026351-reforecast-v2.md">修订与12肖复核</a> · <a href="2026351-candidate-v2.json">当前修订候选</a> · <a href="2026351-reforecast-v2.json">机器审计记录</a> · <a href="../pre-registration/2026351-reforecast-v2.json">修订登记</a></li><li><a href="2026351-candidate.json">初版v5候选</a> · <a href="../pre-registration/2026351.json">原始预注册（未覆盖）</a> · <a href="archive/2026351-initial-release/README.md">初次351快照</a> · <a href="archive/2026351-reforecast-v2-release/README.md">v2版本档案</a></li></ul>
+<p class="muted"><strong>来源限制：</strong>该v2的赛后结算来自用户提供的351截图，日期未显示且未独立认证。初始预注册、冻结v5、v2修订及赛后结算均按版本分别保留。</p>
+</section>
+<section class="card">
+<h2>350已发布候选结算与失败复盘（原候选不回写）</h2>
+<p>结果：15龍、39龍、37馬、07鼠、23猴、20豬 + 17虎。原Top馬1/1；二牛＋狗0/2；三牛＋龍＋鷄1/3；六肖3/6、展示2/5、替补鼠1/1；展示21码3/21、Universe25码4/25。共享A牛缺席导致两栏同时不完整；窗口权重与路线风险在复盘报告展开。</p>
+<ul><li><a href="2026350-settlement.md">350结算说明</a> · <a href="2026350-settlement.json">机器结算</a> · <a href="2026351-analysis.md">失败复盘</a> · <a href="archive/2026350-release-snapshot/README.md">350原发布冻结快照</a></li></ul>
+</section>
+<section class="card">
+<h2>349已发布候选结算（原候选不回写）</h2>
+<p>47猴、49馬、33狗、18牛、21狗、31鼠 + 48羊；原Top龍0/1、二牛＋狗2/2、三牛＋鷄＋馬2/3；六肖4/6、展示3/5、替补羊1/1，21码4/21、25码5/25。</p>
+<ul><li><a href="2026349-settlement.md">349结算说明</a> · <a href="2026349-settlement.json">机器结算</a> · <a href="archive/2026349-release-snapshot/README.md">349冻结快照</a></li><li><a href="2026349-index.html">349原候选说明</a></li></ul>
+</section>
+<section class="card">
+<h2>348已发布候选结算（原候选不回写）</h2>
+<p>43鼠、12羊、15龍、31鼠、17虎、26蛇 + 23猴；原Top龍1/1、二虎＋豬1/2、三虎＋馬＋牛1/3；六肖2/6、展示2/5、替补鷄0/1；21码2/21。</p>
+<ul><li><a href="2026348-settlement.md">348结算说明</a> · <a href="2026348-settlement.json">机器结算</a> · <a href="archive/2026348-release-snapshot/README.md">348冻结快照</a></li></ul>
+</section>
+<section class="card">
+<h2>347历史候选修订01与346复盘（保留；非官方、条件性）</h2>
+<p><strong>347历史修订01：</strong>六肖狗、牛、鷄、龍、馬、羊；top狗；二肖牛＋鷄；三肖牛＋龍＋馬；展示狗、牛、鷄、龍、馬，羊为替补。展示21码 <code>01 03 06 09 10 13 15 18 21 22 25 27 30 33 34 37 39 42 45 46 49</code>。</p>
+<p><strong>版本对照：</strong>原始候选保留于<a href="../pre-registration/2026347.json">v0预注册</a>；历史修订01另记于<a href="../pre-registration/2026347-amendment-01.json">amendment-01</a>。346原候选结算仍为top0/1、池2/6、展示2/5，不用修订方案倒改。</p>
+<p><strong>分析边界：</strong>评分权重/规则是在查看346截点数据后设定，属于探索性修订，不是查看数据前预注册或经样本外验证的模型。馬/羊显示位对窗口权重敏感，不能声称存在预测优势。</p>
+<ul><li><a href="2026347-amendment-01-index.html">347历史修订页面</a> · <a href="2026347-amendment-01-analysis.md">完整分析与逐肖取舍</a> · <a href="2026347-amendment-01-score.json">评分JSON</a> · <a href="2026347-amendment-01-forward-check.json">修订时新鲜度检查</a> · <a href="2026347-prepublish-status-check.json">发布前347状态核验</a></li><li><a href="2026347-index.html">原始347页面v0</a> · <a href="2026347-analysis.md">原始分析</a> · <a href="2026347-source-verification.json">双源记录</a> · <a href="2026347-zodiac-ledger.csv">窗口账本</a> · <a href="../zodiac_trend.html">当前走势图</a></li><li><a href="2026347-verify-report.json">独立验证报告</a> · <a href="2026347-frontend-qc.json">前端smoke</a> · <a href="2026347.sha256">SHA-256</a></li></ul>
+<p class="muted">历史346发布页、报告与原SHA仍保留。來源交叉一致不等于官方认证；较早记录的核验边界见修订报告。</p>
+</section>
+<section class="card">
+<h2>345候选与341–344复盘（历史版本；保留）</h2>
+<p>345版本已于后续复盘中按原候选结算；其赛前方案、分析与SHA仍保留为历史快照。</p>
+<ul><li><a href="2026345-index.html">345历史复盘首页</a> · <a href="2026345-analysis.md">345完整报告</a> · <a href="2026345.sha256">345 SHA清单</a></li></ul>
+</section>
+<section class="card">
+<h2>341期全七球复盘与短期波动重析（历史版本）</h2>
+<p>资料截止340，目标341。经短期波动重析，候选六肖鼠、牛、虎、兔、蛇、猴；top鼠；二牛虎；三牛猴兔；二、三肖共用牛；蛇为未展示替补。上一版展示生肖与340全重合，本版展示仅牛与340重合（1/5）。用户已明确授权复盘定稿后直接上线；统计不保证命中或收益。</p>
+<ul><li><a href="2026341-index.html">341资料首页</a> · <a href="2026341-analysis.md">完整七球复盘</a> · <a href="../zodiac_trend.html">七球走势图</a></li><li><a href="2026341-short-window-volatility.csv">5／10／20／45期波动对照</a> · <a href="2026341-short-window-5draw-blocks.csv">近45期5期分块</a> · <a href="2026341-all7-draws.csv">1071期输入</a> · <a href="2026341-all7-zodiac-profile.csv">十二生肖账本</a> · <a href="2026341-all7-intersections.csv">相邻期交集</a> · <a href="2026341-position-neighbor-audit.csv">环/位置审计</a> · <a href="2026341-repeat-identity-neighbor-audit.csv">重肖环邻审计</a></li><li><a href="2026341-saved-plan-review.csv">保存方案逐期复盘</a> · <a href="2026341-340-settlement.json">340结算JSON</a> · <a href="2026341-design.json">341方案JSON</a> · <a href="2026341.sha256">SHA-256清单</a></li></ul>
+<p class="muted">340结果由用户提供，来源、日期、号码—生肖映射未独立核验；它仅在340发布后用于341研究。340赛前原貌与100项原SHA保存在<a href="archive/2026340-v1-all7/README.md">340冻结档案</a>，不回写旧版。</p>
+</section>
+<section class="card">
+<h2>340期赛前版本（冻结历史）</h2>
+<p>340原方案：六肖蛇、馬、羊、猴、鷄、狗；top鷄；二馬蛇；三馬羊猴；狗为未展示替补。340页面当时未使用其结果；结果后来用于341复盘。</p>
+<ul><li><a href="archive/2026340-v1-all7/README.md">340冻结档案说明</a> · <a href="archive/2026340-v1-all7/snapshot/observations/2026340-index.html">340赛前首页快照</a> · <a href="archive/2026340-v1-all7/snapshot/observations/2026340-analysis.md">340赛前报告快照</a></li><li><a href="2026340.sha256">340原SHA清单</a> · <a href="archive/2026340-v1-all7/ORIGINAL-2026340.sha256">340原100项SHA副本</a></li></ul>
+</section>
+<section class="card">
+<h2>337期复盘与338期确认方案</h2>
+<p>337前六48羊、03龍、26蛇、33狗、25馬、11猴；第七02蛇单列。用户提供数据的官方来源、实际日期、生肖映射及337方案赛前状态未核验。按已发布337方案结算，共1个完整栏。</p>
+<p>338：单兔；二龍鼠；三龍蛇牛；无替补。龍为二、三肖共享位，6个栏位共5个不同生肖。此方案已获用户确认；不能保证命中。</p>
+<ul><li><a href="2026338-index.html">338资料首页</a> · <a href="2026338-analysis.md">337完整复盘与12生肖表</a></li><li><a href="2026338-display-review.csv">44期逐期记录</a> · <a href="2026338-zodiac-profile.csv">十二生肖CSV</a> · <a href="2026338-design.json">338结构JSON</a></li></ul>
+</section>
+<section class="card">
+<h2>336期复盘与337期人工展示</h2>
+<p>336前六33狗、25马、17虎、42牛、07鼠、46鸡；第七02蛇单列。该结果由用户提供，日期和官方来源未核验；按旧案结算1个完整栏。</p>
+<p>337单龙；二蛇鼠；三蛇兔猪；无替补。二、三肖共享蛇，六个栏位共5个不同生肖；共享位缺失时两栏同时不完整。</p>
+<ul><li><a href="2026337-index.html">337资料首页</a> · <a href="2026337-analysis.md">完整复盘与12生肖档案</a></li><li><a href="2026337-display-review.csv">43期逐期记录</a> · <a href="2026337-zodiac-profile.csv">十二生肖CSV</a> · <a href="2026336-page.html">336旧页面</a></li></ul>
+</section>
+<section class="card">
+<h2>320期复盘与321期资料</h2>
+<p>320：单羊完整；二兔馬、三兔狗蛇不完整。321：单狗、二蛇鷄、三蛇羊馬，豬仅替补。</p>
+<ul>
+<li><a href="2026320-retrospective-public.md">320逐步复盘</a> · <a href="2026320-wording-clarification.md">兔肖段措辞澄清</a></li>
+<li><a href="2026321-analysis.md">321逐肖逐码与38个对照</a> · <a href="2026321-production.md">展示规格</a></li>
+<li><a href="2026321-zodiac-ledger.csv">12肖账本</a> · <a href="2026321-number-ledger.csv">49码账本</a> · <a href="2026321-joint-absence-ledger.csv">联合缺失账本</a></li>
+<li><a href="2026321-candidates.csv">候选对照</a> · <a href="2026321-manual-decision.json">人工决定</a> · <a href="2026321-source-data.csv">历史数据快照</a></li>
+<li><a href="2026321-verify.py">离线核验脚本</a> · <a href="2026321.sha256">本次文件哈希</a> · <a href="2026321-index-repair.sha256">索引修复哈希</a></li>
+</ul>
+</section>
+<section class="card">
+<h2>较早记录</h2>
+<ul>
+<li><a href="2026319-reconstruction.md">319结果已知后的重建对照</a> · <a href="2026319-retrospective-public.md">319对照复盘</a></li>
+<li><a href="2026318-retrospective-public.md">318已上线盘复盘</a> · <a href="2026318-clock-correction.md">318时钟措辞更正</a></li>
+<li><a href="2026320-analysis.md">320当时的人工作法</a> · <a href="README.md">完整历史资料索引</a></li>
+</ul>
+<p class="muted">320资料冻结于收到结果之后；319为结果已知后的重建，不是曾上线原盘。</p>
+</section>
+</main>
+</body>
+</html>
