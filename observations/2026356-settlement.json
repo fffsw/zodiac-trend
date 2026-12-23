@@ -1,0 +1,149 @@
+{
+  "schema_version": "2026356-postdraw-settlement-v1",
+  "target_period": 2026356,
+  "record_type": "append-only settlement of the published 2026356 candidate",
+  "source_record_path": "observations/2026357-source-356.json",
+  "numbers_ordered": [
+    39,
+    24,
+    37,
+    26,
+    41,
+    33,
+    40
+  ],
+  "zodiacs_ordered": [
+    "龍",
+    "羊",
+    "馬",
+    "蛇",
+    "虎",
+    "狗",
+    "兔"
+  ],
+  "distinct_identities": [
+    "兔",
+    "狗",
+    "羊",
+    "虎",
+    "蛇",
+    "馬",
+    "龍"
+  ],
+  "distinct_identity_count": 7,
+  "K": 7,
+  "repeat_extra_balls": 0,
+  "previous_2026355_distinct_identities": [
+    "牛",
+    "狗",
+    "羊",
+    "虎",
+    "豬",
+    "馬"
+  ],
+  "actual_repeated_identities_from_355": [
+    "狗",
+    "羊",
+    "虎",
+    "馬"
+  ],
+  "actual_repeated_identity_count_from_355": 4,
+  "candidate_version_scored": "observations/2026356-candidate.json",
+  "settlement": {
+    "top_zodiac": "馬",
+    "top_hit": true,
+    "top_ball_hits": 1,
+    "top_number_hits": [
+      37
+    ],
+    "pair_zodiacs": [
+      "虎",
+      "羊"
+    ],
+    "pair_identity_hits": [
+      "虎",
+      "羊"
+    ],
+    "pair_identity_hit_count": 2,
+    "pair_ball_hits": 2,
+    "triple_zodiacs": [
+      "虎",
+      "狗",
+      "猴"
+    ],
+    "triple_identity_hits": [
+      "虎",
+      "狗"
+    ],
+    "triple_identity_hit_count": 2,
+    "triple_ball_hits": 2,
+    "display_zodiacs": [
+      "馬",
+      "虎",
+      "羊",
+      "狗",
+      "猴"
+    ],
+    "display_identity_hits": [
+      "馬",
+      "虎",
+      "羊",
+      "狗"
+    ],
+    "display_identity_hit_count": 4,
+    "display_number_hits": [
+      24,
+      33,
+      37,
+      41
+    ],
+    "display_number_hit_count": 4,
+    "display_code_count": 21,
+    "display_number_hit_expectation_uniform": 3.0,
+    "pool_zodiacs": [
+      "馬",
+      "虎",
+      "羊",
+      "狗",
+      "猴",
+      "豬"
+    ],
+    "pool_identity_hits": [
+      "馬",
+      "虎",
+      "羊",
+      "狗"
+    ],
+    "pool_identity_hit_count": 4,
+    "pool_number_hits": [
+      24,
+      33,
+      37,
+      41
+    ],
+    "pool_number_hit_count": 4,
+    "pool_code_count": 25,
+    "pool_number_hit_expectation_uniform": 3.5714,
+    "reserve_zodiacs": [
+      "豬"
+    ],
+    "reserve_identity_hits": [],
+    "reserve_number_hits": [],
+    "missed_identities": [
+      "兔",
+      "蛇",
+      "龍"
+    ],
+    "pool_absent_identities": [
+      "猴",
+      "豬"
+    ]
+  },
+  "version_boundary": {
+    "candidate_version_scored": "observations/2026356-candidate.json",
+    "original_preregistration_for_356": "none created; the list was exploratory and post hoc",
+    "note": "No 356 candidate, freeze record, audit, report or SHA list is rewritten here."
+  },
+  "interpretation": "Top 馬 hit again (1 ball, 37), pair 虎＋羊 was complete for the second draw in a row (2/2: 24 羊, 41 虎). Triple 虎＋狗＋猴 got 虎 and 狗 but missed 猴 (2/3). Display 4/5 identities (馬, 虎, 羊, 狗) and 4/21 codes (24, 37, 41, 33) against a uniform expectation of 3.00; pool 4/6 identities (猴 and the reserve 豬 absent) and 4/25 codes against 3.57. 356 was K=7 with all seven identities distinct (39龍 24羊 37馬 26蛇 41虎 33狗 + 40兔); from 355 it repeated 羊, 馬, 虎, 狗 = 4 identities. The only display miss was 猴, the identity taken from the unordered tie tier by a 0.12pp own-base edge over 豬; both tie-break picks 猴 and 豬 missed while the third tie-tier identity 蛇 hit, and the two lowest tiers also hit (兔 40 as special, 龍 39) - exactly what an unordered, noise-driven tier looks like. Identity and number counts both sat above the uniform baseline, so the miss is column completeness, not below-uniform performance.",
+  "source_caveat": "User screenshot (numbers and zodiac labels only; no issue number or time visible) plus one third-party yearly history endpoint of the same lineage as the repository history file; neither is official certification."
+}
