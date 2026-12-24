@@ -1,0 +1,149 @@
+{
+  "schema_version": "2026357-postdraw-settlement-v1",
+  "target_period": 2026357,
+  "record_type": "append-only settlement of the published 2026357 candidate",
+  "source_record_path": "observations/2026358-source-357.json",
+  "numbers_ordered": [
+    2,
+    24,
+    25,
+    27,
+    14,
+    44,
+    45
+  ],
+  "zodiacs_ordered": [
+    "蛇",
+    "羊",
+    "馬",
+    "龍",
+    "蛇",
+    "豬",
+    "狗"
+  ],
+  "distinct_identities": [
+    "狗",
+    "羊",
+    "蛇",
+    "豬",
+    "馬",
+    "龍"
+  ],
+  "distinct_identity_count": 6,
+  "K": 6,
+  "repeat_extra_balls": 1,
+  "previous_2026356_distinct_identities": [
+    "兔",
+    "狗",
+    "羊",
+    "虎",
+    "蛇",
+    "馬",
+    "龍"
+  ],
+  "actual_repeated_identities_from_356": [
+    "狗",
+    "羊",
+    "蛇",
+    "馬",
+    "龍"
+  ],
+  "actual_repeated_identity_count_from_356": 5,
+  "candidate_version_scored": "observations/2026357-candidate.json",
+  "settlement": {
+    "top_zodiac": "馬",
+    "top_hit": true,
+    "top_ball_hits": 1,
+    "top_number_hits": [
+      25
+    ],
+    "pair_zodiacs": [
+      "虎",
+      "羊"
+    ],
+    "pair_identity_hits": [
+      "羊"
+    ],
+    "pair_identity_hit_count": 1,
+    "pair_ball_hits": 1,
+    "triple_zodiacs": [
+      "虎",
+      "狗",
+      "兔"
+    ],
+    "triple_identity_hits": [
+      "狗"
+    ],
+    "triple_identity_hit_count": 1,
+    "triple_ball_hits": 1,
+    "display_zodiacs": [
+      "馬",
+      "虎",
+      "羊",
+      "狗",
+      "兔"
+    ],
+    "display_identity_hits": [
+      "馬",
+      "羊",
+      "狗"
+    ],
+    "display_identity_hit_count": 3,
+    "display_number_hits": [
+      24,
+      25,
+      45
+    ],
+    "display_number_hit_count": 3,
+    "display_code_count": 21,
+    "display_number_hit_expectation_uniform": 3.0,
+    "pool_zodiacs": [
+      "馬",
+      "虎",
+      "羊",
+      "狗",
+      "兔",
+      "豬"
+    ],
+    "pool_identity_hits": [
+      "馬",
+      "羊",
+      "狗",
+      "豬"
+    ],
+    "pool_identity_hit_count": 4,
+    "pool_number_hits": [
+      24,
+      25,
+      44,
+      45
+    ],
+    "pool_number_hit_count": 4,
+    "pool_code_count": 25,
+    "pool_number_hit_expectation_uniform": 3.5714,
+    "reserve_zodiacs": [
+      "豬"
+    ],
+    "reserve_identity_hits": [
+      "豬"
+    ],
+    "reserve_number_hits": [
+      44
+    ],
+    "missed_identities": [
+      "蛇",
+      "龍"
+    ],
+    "pool_absent_identities": [
+      "兔",
+      "虎"
+    ]
+  },
+  "version_boundary": {
+    "candidate_version_scored": "observations/2026357-candidate.json",
+    "original_preregistration_for_357": "none created; the list was exploratory and post hoc",
+    "note": "No 357 candidate, freeze record, audit, report or SHA list is rewritten here."
+  },
+  "interpretation": "Top 馬 hit for the third draw in a row (25). Pair 虎＋羊 got only 羊 (1/2); triple 虎＋狗＋兔 got only 狗 (1/3): A=虎 was absent, so the shared-A risk flagged in the 357 candidate killed BOTH combination columns at once. Display 3/5 identities (馬, 羊, 狗) and 3/21 codes (24, 25, 45) against a uniform expectation of 3.00; pool 4/6 identities (the reserve 豬 hit with 44) and 4/25 codes against 3.57. 357 was K=6 with 蛇 drawn twice (02 and 14); from 356 it repeated 羊, 馬, 龍, 蛇 = 4 identities; the two identities outside the pool (蛇, 龍) both hit. This miss triggers the multi-period audit and the revision-3 correction recorded in 2026357-strategy-correction.json.",
+  "source_caveat": "User screenshot (numbers and zodiac labels only; no issue number or time visible) plus one third-party yearly history endpoint of the same lineage as the repository history file; neither is official certification."
+}

@@ -1,0 +1,76 @@
+{
+  "schema_version": "2026357-strategy-correction-v1",
+  "supersedes": "revision 2 (observations/2026355-strategy-correction.json)",
+  "target_period": 2026358,
+  "analysis_cutoff_period": 2026357,
+  "recorded_on": "2026-12-23",
+  "trigger": "User instruction after the 2026357 result: summarise the multi-period losing causes and correct the zodiac-selection scheme.",
+  "changes": [
+    {
+      "change": "tie-break inside a tier",
+      "from": "own four-code long-run base rate, then page order",
+      "to": "page order (zodiac table order) only; the own-base rate is no longer used for ranking",
+      "evidence": {
+        "walk_forward_ownbase": 2.4848,
+        "walk_forward_page_order": 2.489,
+        "own_base_early_vs_late_persistence": "about 0.5",
+        "revision2_delivered_d_slot_picks": "355 鼠 miss, 356 猴 miss, 357 兔 miss (0/3)",
+        "note": "walk-forward difference is inside noise; the change removes a falsified pretence of ranking, it does not claim a hit-rate gain"
+      }
+    },
+    {
+      "change": "combination columns (pair/triple)",
+      "from": "pair = A+B, triple = A+C+D (shared four-code A; tie-tier D inside the triple)",
+      "to": "pair = Top+A, triple = Top+B+C (shared cause = the five-code Top; tie-tier D display-only)",
+      "evidence": {
+        "structural_uniform_7_of_49": {
+          "pair_full": {
+            "prior": 0.2052,
+            "revision3": 0.2427
+          },
+          "triple_full": {
+            "prior": 0.0805,
+            "revision3": 0.0959
+          },
+          "expected_complete_columns": {
+            "prior": 0.8395,
+            "revision3": 0.8925
+          },
+          "P_zero_columns": {
+            "prior": 0.3076,
+            "revision3": 0.4461
+          }
+        },
+        "counterfactual_43_published_lists_completed_columns": {
+          "single_top": {
+            "prior": 27,
+            "revision3": 27
+          },
+          "pair": {
+            "prior": 12,
+            "revision3": 16
+          },
+          "triple": {
+            "prior": 2,
+            "revision3": 8
+          },
+          "total": {
+            "prior": 41,
+            "revision3": 51
+          },
+          "zero_column_lists": {
+            "prior": 11,
+            "revision3": 16
+          }
+        },
+        "failure_trigger": "357: A=虎 absent killed pair and triple together (shared-A risk materialised); triple A+C+D completed only 2/43 lists vs a structural expectation of about 3.5"
+      }
+    }
+  ],
+  "unchanged": [
+    "five tiers and the draw-clustered class evidence (T2 single-ball condition re-validated: 49.46% t +3.31; multi-ball streak>=2 only 47.02% t -0.11, so no promotion)",
+    "Chinese-New-Year code-map eras rebuilt from data; five-code sign 馬 in era 6",
+    "display five + one reserve, Top separate from A-D, 3-prior-identity display convention",
+    "exploratory, post hoc, not preregistered; no claim of predictive edge (walk-forward page-order 2.4890 vs uniform 2.3641)"
+  ]
+}

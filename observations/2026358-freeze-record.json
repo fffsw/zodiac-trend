@@ -1,0 +1,160 @@
+{
+  "schema_version": "2026358-forecast-record-v1",
+  "target_period": 2026358,
+  "analysis_cutoff_period": 2026357,
+  "record_type": "pre-result candidate freeze; not a method preregistration",
+  "status": "conditional_manual_candidate_nonofficial",
+  "is_original_preregistration": false,
+  "is_frozen_for_target_before_result": null,
+  "created_from_user_instruction": "User asked, after the 2026357 result, to keep analysing the failures, summarise the multi-period losing causes, CORRECT the selection scheme (revision 3), and publish the next candidate",
+  "target_draw_status": "Assumed not yet drawn at publication time; not a trusted timestamp.",
+  "candidate_path": "observations/2026358-candidate.json",
+  "input_sha256": "73f4e1bfca7eeb45268665b889d5cde4732826387c4f7ceeaed5ceda621c6d63",
+  "selection": {
+    "universe_zodiacs": [
+      "馬",
+      "龍",
+      "羊",
+      "狗",
+      "虎",
+      "兔"
+    ],
+    "top_zodiac": "馬",
+    "A_zodiac": "龍",
+    "B_zodiac": "羊",
+    "C_zodiac": "狗",
+    "D_zodiac": "虎",
+    "pair_zodiacs": [
+      "馬",
+      "龍"
+    ],
+    "triple_zodiacs": [
+      "馬",
+      "羊",
+      "狗"
+    ],
+    "display_zodiacs": [
+      "馬",
+      "龍",
+      "羊",
+      "狗",
+      "虎"
+    ],
+    "reserve_zodiacs": [
+      "兔"
+    ],
+    "display_previous_identity_overlap": [
+      "馬",
+      "龍",
+      "羊",
+      "狗"
+    ],
+    "display_previous_identity_count": 4,
+    "display_new_identities": [
+      "虎"
+    ],
+    "display_new_identity_count": 1,
+    "pool_previous_identity_count": 4,
+    "pool_new_identity_count": 2,
+    "display_codes_sorted": [
+      1,
+      3,
+      5,
+      9,
+      12,
+      13,
+      15,
+      17,
+      21,
+      24,
+      25,
+      27,
+      29,
+      33,
+      36,
+      37,
+      39,
+      41,
+      45,
+      48,
+      49
+    ],
+    "display_code_count": 21,
+    "universe_codes_sorted": [
+      1,
+      3,
+      4,
+      5,
+      9,
+      12,
+      13,
+      15,
+      16,
+      17,
+      21,
+      24,
+      25,
+      27,
+      28,
+      29,
+      33,
+      36,
+      37,
+      39,
+      40,
+      41,
+      45,
+      48,
+      49
+    ],
+    "universe_code_count": 25,
+    "top_overlap_mode": "coverage",
+    "top_separate_from_A_to_D": true,
+    "shared_A_risk": "revision-3 layout: pair 馬＋龍 and triple 馬＋羊＋狗 both contain the Top 馬, so a 馬 miss empties all three columns (P(zero)=0.4461 vs 0.3076 under the prior layout) - stated as the explicit cost of the change. The tie-tier D slot (虎) now sits only in the five-zodiac display and no longer drags the combination columns; 龍 is pair-only, 羊/狗 are triple-only.",
+    "selection_rule": "Revision-3 rule (strategy correction recorded in 2026357-strategy-correction.json), run on the 2408-row history (2401 same-era transitions): code map rebuilt per Chinese-New-Year era from the data; five-code sign 馬 in era 6 (2026048 onward). Tiers unchanged from revision 2 and re-validated on the finer split: T1 five-code sign (five_present 57.80%, five_absent 55.89%; the edge is the 5/49 vs 4/49 code count); T2 streak>=2 with a single ball in the previous draw (49.46%, clustered t +3.31) - the multi-ball streak>=2 split is only 47.02% (t -0.11), so the single-ball condition stays; T3 tie tier = absent 1 draw (46.89%) or present but not T1/T2 (46.31%), NOT ordered; T4 absent 2-3 draws (45.13%, t -3.16); T5 absent >=4 draws (42.43%, t -4.84). CHANGED vs revision 2: (1) ties inside a tier are broken by page order (zodiac table order) only - the own-four-code base tie-break is removed because walk-forward shows no gain (own 2.4848 vs page 2.4890), early-vs-late persistence is about 0.5, and its three revision-2 display picks (355 鼠, 356 猴, 357 兔) all missed; (2) combination columns rebuilt: pair = Top+A, triple = Top+B+C, so columns use only the five-code Top and the streak tier, the tie-tier D slot leaves the columns, and the shared cause becomes the highest-probability member (Top) instead of a four-code member. No 3-old/2-new convention, no 30/50-draw rate. Exploratory, post hoc, not preregistered; walk-forward shows no predictive edge over uniform.",
+    "structure_note": "Display = 馬 (five-code sign, present in 357, streak 4, one ball) plus the three T2 identities 龍 (streak 2, one ball), 羊 (streak 4, one ball), 狗 (streak 5, one ball), plus 虎 from the tie tier (absent 1 draw, taken as D by page order). Reserve 兔 (tie tier, absent 1 draw, next in page order). 蛇 (present, streak 2 but two balls) and 豬 (returned after one absence) stay in the unordered tie tier; 牛, 猴 are T4 and 鼠, 鷄 are T5.",
+    "slot_note": "Top 馬 is separate from A-D. A=龍, B=羊, C=狗, D=虎; revision-3 columns: pair = Top+A = 馬＋龍; triple = Top+B+C = 馬＋羊＋狗. The D slot 虎 is display-only under revision 3.",
+    "why_this_differs_from_2026357": "The 357 result missed 虎 (a T2 slot) and 兔 (the tie-tier D slot) while the two pool-outsiders 蛇 and 龍 both hit, and it completed a three-period run of own-base D-slot misses (355 鼠, 356 猴, 357 兔 - 0/3). Revision 3 therefore drops the own-base tie-break and removes the tie tier from the combination columns. Under page-order ties the T2 slots sort 龍, 羊, 狗 and the tie tier sorts 虎, 兔, 蛇, 豬, so 虎 takes D and 兔 the reserve; own-base would have kept 兔 in display and 豬 as reserve and put 龍 last in T2.",
+    "changes_vs_2026357": {
+      "basis": "Revision-3 rule: page-order tie-break inside tiers, pair = Top+A, triple = Top+B+C.",
+      "kept_in_display": [
+        "馬",
+        "虎",
+        "羊",
+        "狗"
+      ],
+      "dropped_from_display": [
+        "兔"
+      ],
+      "added_to_display": [
+        "龍"
+      ],
+      "pair_changed_from": [
+        "虎",
+        "羊"
+      ],
+      "pair_changed_to": [
+        "馬",
+        "龍"
+      ],
+      "triple_changed_from": [
+        "虎",
+        "狗",
+        "兔"
+      ],
+      "triple_changed_to": [
+        "馬",
+        "羊",
+        "狗"
+      ],
+      "reserve_changed_from": [
+        "豬"
+      ],
+      "reserve_changed_to": [
+        "兔"
+      ],
+      "layout_changed_from": "pair=A+B, triple=A+C+D (revision-2 coverage)",
+      "layout_changed_to": "pair=Top+A, triple=Top+B+C (revision-3)"
+    }
+  }
+}
