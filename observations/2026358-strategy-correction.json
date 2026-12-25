@@ -1,0 +1,78 @@
+{
+  "schema_version": "2026358-strategy-correction-v1",
+  "supersedes": "revision 3 (observations/2026357-strategy-correction.json)",
+  "target_period": 2026359,
+  "analysis_cutoff_period": 2026358,
+  "recorded_on": "2026-12-24",
+  "trigger": "User instruction after the 2026358 result (K=4 wipeout: display 0/5, pool 0/6, all four drawn identities outside the pool): continue analysing the failure causes, analyse what historically follows 4-identity draws, and correct the zodiac-selection scheme.",
+  "changes": [
+    {
+      "change": "ranking on K=4 states (new conditional branch)",
+      "from": "revision-3 tier ordering (T1 five-code, T2 streak>=2 single, tie tier, T4 gap2-3, T5 gap>=4, page order inside tiers) on every period",
+      "to": "when the immediately previous draw has only K=4 distinct identities: NO tier ranking; fill by page order over the 11 non-Top identities, five-code Top kept for structure, >=4-absence tier still last; non-K4 periods continue with revision 3",
+      "evidence": {
+        "k4_events": 143,
+        "k4_share": 0.0594,
+        "rule_replay_after_k4_display_hits": 2.273,
+        "uniform_null_after_k4": 2.29,
+        "rule_replay_after_k4_early_half": [
+          2.183,
+          2.289
+        ],
+        "rule_replay_after_k4_late_half": [
+          2.361,
+          2.292
+        ],
+        "rule_replay_all_transitions": [
+          2.489,
+          2.364
+        ],
+        "note": "The revision-3 ordering has a measurable advantage only on non-K4 transitions; after K4 it measures none and the sign flips between halves. Removing a ranking that measures nothing on this state is the correction; it does not claim a hit-rate gain, and page order is explicitly a numbering convention."
+      }
+    },
+    {
+      "change": "combination columns (pair/triple)",
+      "from": "revision-3 layout pair = Top+A, triple = Top+B+C",
+      "to": "UNCHANGED (still pair = Top+A, triple = Top+B+C); only the member selection changes with the K4 branch",
+      "evidence": {
+        "structural_uniform_7_of_49": {
+          "pair_full": 0.2427,
+          "triple_full": 0.0959,
+          "expected_complete_columns": 0.8925,
+          "P_zero_columns": 0.4461
+        },
+        "counterfactual_44_published_lists_completed_columns": {
+          "single_top": {
+            "revision2": 27,
+            "revision3": 27
+          },
+          "pair": {
+            "revision2": 12,
+            "revision3": 16
+          },
+          "triple": {
+            "revision2": 2,
+            "revision3": 8
+          },
+          "total": {
+            "revision2": 41,
+            "revision3": 51
+          },
+          "zero_column_lists": {
+            "revision2": 12,
+            "revision3": 17
+          }
+        },
+        "failure_trigger": "358 was a Top miss (馬 absent): all three revision-3 columns share the Top, so they zeroed together (seventh total-zero list, 43 -> 44). The 357 trigger (shared four-code A) is unchanged as a structural fact; the tradeoff (more completions, more total zeros) did not move on one more list, so the layout is not flipped again - flip-flopping on noise would be a worse error."
+      }
+    }
+  ],
+  "unchanged": [
+    "five tiers and the draw-clustered class evidence; non-K4 periods keep the full revision-3 ordering",
+    "Chinese-New-Year code-map eras rebuilt from data; five-code sign 馬 in era 6",
+    "display five + one reserve, Top separate from A-D, >=4-absence tier last",
+    "page-order tie-break inside tiers (revision 3, kept on non-K4 periods)",
+    "exploratory, post hoc, not preregistered; no claim of predictive edge (walk-forward page-order 2.4890 vs uniform 2.3641)"
+  ],
+  "k4_aftermath_summary": "After a K=4 draw the next draw averages K 5.497 vs 5.674 overall, repeats the four drawn identities at 45.1% vs 48.5% baseline (n.s.), brings 3.69 new faces vs 2.92 (largely mechanical: 8 absent identities at the 46.2% appear-rate), and K=4 itself recurs at 10.5% vs 5.9%. Class shifts after K4 are directional but inside noise; the ranking edge is absent. Full tables in observations/2026359-analysis-audit.json (k4_aftermath_analysis)."
+}

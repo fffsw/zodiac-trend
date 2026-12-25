@@ -1,0 +1,160 @@
+{
+  "schema_version": "2026359-forecast-record-v1",
+  "target_period": 2026359,
+  "analysis_cutoff_period": 2026358,
+  "record_type": "pre-result candidate freeze; not a method preregistration",
+  "status": "conditional_manual_candidate_nonofficial",
+  "is_original_preregistration": false,
+  "is_frozen_for_target_before_result": null,
+  "created_from_user_instruction": "User asked, after the 2026358 K=4 wipeout, to keep analysing the failure causes, analyse the historical aftermath of 4-identity draws, CORRECT the selection scheme (revision 4, K4 contingency), and publish the next candidate",
+  "target_draw_status": "Assumed not yet drawn at publication time; not a trusted timestamp.",
+  "candidate_path": "observations/2026359-candidate.json",
+  "input_sha256": "27b1681d81e1e80a7873fb0ab443cd266bb9529e7b57b8f38b3a9837bf8226cb",
+  "selection": {
+    "universe_zodiacs": [
+      "馬",
+      "牛",
+      "虎",
+      "兔",
+      "龍",
+      "蛇"
+    ],
+    "top_zodiac": "馬",
+    "A_zodiac": "牛",
+    "B_zodiac": "虎",
+    "C_zodiac": "兔",
+    "D_zodiac": "龍",
+    "pair_zodiacs": [
+      "馬",
+      "牛"
+    ],
+    "triple_zodiacs": [
+      "馬",
+      "虎",
+      "兔"
+    ],
+    "display_zodiacs": [
+      "馬",
+      "牛",
+      "虎",
+      "兔",
+      "龍"
+    ],
+    "reserve_zodiacs": [
+      "蛇"
+    ],
+    "display_previous_identity_overlap": [],
+    "display_previous_identity_count": 0,
+    "display_new_identities": [
+      "馬",
+      "牛",
+      "虎",
+      "兔",
+      "龍"
+    ],
+    "display_new_identity_count": 5,
+    "pool_previous_identity_count": 1,
+    "pool_new_identity_count": 5,
+    "display_codes_sorted": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      13,
+      15,
+      16,
+      17,
+      18,
+      25,
+      27,
+      28,
+      29,
+      30,
+      37,
+      39,
+      40,
+      41,
+      42,
+      49
+    ],
+    "display_code_count": 21,
+    "universe_codes_sorted": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      49
+    ],
+    "universe_code_count": 25,
+    "top_overlap_mode": "coverage",
+    "top_separate_from_A_to_D": true,
+    "shared_A_risk": "revision-4 layout (unchanged from revision 3): pair 馬＋牛 and triple 馬＋虎＋兔 both contain the Top 馬, so a 馬 miss empties all three columns (P(zero)=0.4461 vs 0.3076 under the revision-2 coverage layout) - kept deliberately, because revision 3 removed the shared four-code A and the 358 wipeout came from a Top miss plus a pool miss, not from shared-A. Under revision 4 the three column members are Top + the first three page-order fill identities; D=龍 is display-only.",
+    "selection_rule": "Revision-4 K4 contingency (strategy correction recorded in 2026358-strategy-correction.json), run on the 2409-row history (2402 same-era transitions): code map rebuilt per Chinese-New-Year era from the data; five-code sign 馬 in era 6 (2026048 onward). Because the immediately previous draw (2026358) produced only K=4 distinct identities, the K4 branch applies: replay of the revision-3 tier ordering on the 143 historical K4 transitions measures 2.273 display hits vs uniform 2.290 (early half 2.183 vs 2.289, late half 2.361 vs 2.292 - the sign flips), i.e. no measurable ordering edge on this state; therefore this period does NOT rank by tier and takes page order (zodiac table order) over the 11 non-Top identities, with the >=4-absence tier still last (full-history t -4.84, and still the lowest point estimate after K4 at 42.0%). The five-code Top is kept for its unconditional structural edge (five-code 5/49 vs 4/49; after K4 the five-absent state reads 56.6% and the five-present state 49.3%, n small and unstable across halves, so no Top change is claimed). Layout stays revision 3 (pair = Top+A, triple = Top+B+C): across 44 lists the revision-3 layout completes 51 columns vs 41 for revision 2 while zeroing 17 vs 12 - the tradeoff did not move, so it is not flipped again. Non-K4 periods continue with the revision-3 tier ordering. No 3-old/2-new convention, no 30/50-draw rate. Exploratory, post hoc, not preregistered; walk-forward shows no predictive edge over uniform.",
+    "structure_note": "Display = 馬 (five-code Top, present in 355-357 then absent in 358, five_absent state) plus the first four page-order fill identities 牛, 虎, 兔, 龍. Reserve 蛇 is the fifth fill identity (it was the K4 draw's only T2-single member, but the K4 branch does not rank tiers). The other three K4-drawn identities 猴, 鷄, 豬 and the gap>=4 鼠 sit at the end of the page order. Because the K4 set is exactly the set of identities present in the previous draw, the K4 branch pushes every present identity behind every absent one - display overlap with the previous draw is 0, the pool keeps 蛇 only via the reserve, and this is stated explicitly rather than dressed up as a forecast feature.",
+    "slot_note": "Top 馬 is separate from A-D. A=牛, B=虎, C=兔, D=龍; revision-4 columns: pair = Top+A = 馬＋牛; triple = Top+B+C = 馬＋虎＋兔. The D slot 龍 is display-only.",
+    "why_this_differs_from_2026358": "The 358 result was a total wipeout: Top, pair, triple, display 0/5, pool 0/6, reserve - and all four drawn identities were outside the pool, two of them tie-tier members that the page-order cut excluded (D=虎, reserve 兔) while 猴 was T4 and 鷄 was T5. The K=4 state also coincides with the only state where the tier ordering measures no advantage at all (2.273 vs 2.290 uniform, halves flip). Revision 4 therefore drops tier ranking for this period and takes page order: 牛, 虎, 兔, 龍 enter the display and 蛇 takes the reserve, replacing 龍, 羊, 狗, 虎 from the 358 display while 虎 and 馬 stay.",
+    "changes_vs_2026358": {
+      "basis": "Revision-4 K4 branch: Top + page order over non-Top non->=4-absence identities, T5 last.",
+      "kept_in_display": [
+        "馬",
+        "虎"
+      ],
+      "dropped_from_display": [
+        "龍",
+        "羊",
+        "狗"
+      ],
+      "added_to_display": [
+        "牛",
+        "兔"
+      ],
+      "pair_changed_from": [
+        "馬",
+        "龍"
+      ],
+      "pair_changed_to": [
+        "馬",
+        "牛"
+      ],
+      "triple_changed_from": [
+        "馬",
+        "羊",
+        "狗"
+      ],
+      "triple_changed_to": [
+        "馬",
+        "虎",
+        "兔"
+      ],
+      "reserve_changed_from": [
+        "兔"
+      ],
+      "reserve_changed_to": [
+        "蛇"
+      ],
+      "layout_changed_from": "pair=Top+A, triple=Top+B+C (revision-3, kept)",
+      "layout_changed_to": "pair=Top+A, triple=Top+B+C (revision-4 K4 branch, unchanged)"
+    }
+  }
+}
