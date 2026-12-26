@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2026359复盘与 多维走势审计 · 2026360条件候选</title>
+<style>
+:root{--font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;color:#202735;background:#f4f6f9}
+*{box-sizing:border-box}body{max-width:900px;margin:0 auto;padding:28px 18px 56px}
+header{border-bottom:1px solid #dce2eb;padding-bottom:16px;margin-bottom:18px}
+h1{font-size:25px;margin:0 0 8px}h2{font-size:19px;margin:26px 0 10px}
+h3{font-size:16px;margin:18px 0 8px}
+p{line-height:1.7;margin:8px 0;color:#38424f}
+a{color:#1755a6;text-decoration:none}a:hover{text-decoration:underline}
+.back{display:inline-block;margin-top:6px;font-weight:600}
+.card{background:#fff;border:1px solid #e1e7ef;border-radius:10px;padding:16px 18px;margin:14px 0;box-shadow:0 2px 8px #273a5b0a}
+table{border-collapse:collapse;width:100%;margin:8px 0;font-size:14px}
+th,td{border:1px solid #dce2eb;padding:6px 8px;text-align:left}
+th{background:#eef2f7}
+code{font-family:ui-monospace,Menlo,Consolas,monospace;background:#eef2f7;padding:1px 5px;border-radius:4px;font-size:13px}
+ul{margin:6px 0;padding-left:22px}li{margin:4px 0;line-height:1.6}
+.note{color:#5b6779;font-size:13.5px}
+.hot{color:#c92a2a}.good{color:#2b8a3e}
+</style>
+</head>
+<body>
+<header>
+<h1>2026359复盘：Top+二肖命中、展示2/5 + 多维走势审计 + 修订5 → 2026360条件候选</h1>
+<p class="note">2026359 开奖（2026-12-25）：11猴 12羊 46鷄 19鼠 25馬 30牛 + 20豬，七个身份全不重复，<b>K=7</b>（上期 358 为 K=4）。359 候选（修订4 首期）：Top馬 中、二肖馬＋牛 完整、三肖 1/3、展示 <b>2/5</b>、六肖池 2/6、21 码中 2 个（期望 3.00）；虎、兔、龍、蛇落空，池外开出 猴、羊、豬、鷄、鼠。号码+生肖转录自用户 2026-12-26 截图、第三方年度接口同源相符，非官方认证。按你的要求，本轮给出：① 359 失败逐项归因（抓住"页面填充双灭"）；② <b>历史 K=7（七个生肖全不同）之后的走势分析</b>，与上期 K=4 分析同口径对照；③ <b>多维度市面方法审计</b>（冷热/遗漏/家禽野兽/五行/六冲/波色结构等逐项实测）；④ 策略纠正 <b>修订5</b>（统一细化排序、退役 K4 页面填充分支）；⑤ 2026360 候选（修订5 首期）。</p>
+<a class="back" href="../zodiac_trend.html">← 返回走势图</a>
+</header>
+
+<h2>① 2026359 逐项结算（展示2/5）</h2>
+<div class="card">
+<table>
+<tr><th>栏位</th><th>候选</th><th>身份命中</th><th>球命中</th></tr>
+<tr><td>Top 单肖</td><td>馬</td><td><b class='good'>1/1</b></td><td>[25]</td></tr>
+<tr><td>二肖（pair=Top+A）</td><td>馬＋牛</td><td><b class="good">2/2</b></td><td>2</td></tr>
+<tr><td>三肖（triple=Top+B+C）</td><td>馬＋虎＋兔</td><td><b class="hot">1/3</b></td><td>1</td></tr>
+<tr><td>展示五肖</td><td>馬、牛、虎、兔、龍</td><td><b class="hot">2/5</b></td><td>2/21（期望 3.00）</td></tr>
+<tr><td>六肖池</td><td>馬、牛、虎、兔、龍、蛇</td><td><b class="hot">2/6</b></td><td>2/25（期望 3.57）</td></tr>
+<tr><td>替补</td><td>蛇</td><td>未中</td><td>—</td></tr>
+</table>
+<p>开出身份：<b>猴、羊、豬、鷄、鼠</b> 五个落在池外、馬 与 牛 在池内。均匀基线（7/49 按码数精确）下展示命中身份数期望 2.4408、池 2.9125，实际均为 2——身份期望随本期 K=7 的实现值上升（2.9167 的 K/12 粗略口径亦低于实现值，因五码肖的码数权重），此差距是抽样口径项，不是规则优劣的证据。</p>
+<h3>槽位归因：页面填充 B/C 双灭 / 池外重复开出 3 个</h3>
+<table>
+<tr><th>身份</th><th>选时槽位</th><th>上期球</th><th>359</th></tr>
+<tr><td>馬</td><td>T1 五码肖</td><td>1</td><td>中</td></tr><tr><td>牛</td><td>T3 并列档</td><td>1</td><td>中</td></tr><tr><td>虎</td><td>T4 缺席3期</td><td>0</td><td>未中</td></tr><tr><td>兔</td><td>T4 缺席3期</td><td>0</td><td>未中</td></tr><tr><td>龍</td><td>T4 缺席2期</td><td>0</td><td>未中</td></tr><tr><td>蛇</td><td>T3 并列档</td><td>0</td><td>未中</td></tr>
+<tr><td colspan="4" style="background:#eef2f7"><b>池外（开了5个）</b></td></tr>
+<tr><td>鼠</td><td>T3 并列档</td><td>1</td><td>中</td></tr><tr><td>羊</td><td>T3 并列档</td><td>1</td><td>中</td></tr><tr><td>猴</td><td>T2 连≥2·单球（连2期）</td><td>1</td><td>中</td></tr><tr><td>鷄</td><td>T2 连≥2·单球（连2期）</td><td>1</td><td>中</td></tr><tr><td>狗</td><td>T4 缺席2期</td><td>0</td><td>未中</td></tr><tr><td>豬</td><td>T2 连≥2·单球（连3期）</td><td>1</td><td>中</td></tr>
+</table>
+<ul class="note">
+<li><b>页面填充双灭</b>：358 K=4 → 修订4 按页面顺序取 牛、虎、兔、龍；牛中了，虎、兔、龍 与替补蛇全灭。单期反事实：按修订3档位排序展示 馬、蛇、龍、羊、猴 会中 3 个——归因透明用，不作规则证据。</li>
+<li><b>池外重复 3 个</b>：猴、鷄、豬（358 已开）再开，豬连开 3 期（357–359）；K4 之后历史上已开身份并无冷却（§②），全排除只来自页面顺序的副产品。</li>
+<li><b>冷位反开</b>：鼠（T5、缺席≥4期）、羊（缺席1期）开出；§③ 的连续遗漏表显示这属波动——缺席越久次期率越低，追冷与历史相反。</li>
+</ul>
+</div>
+
+<h2>② 历史走势：七个生肖全不同（K=7）之后</h2>
+<div class="card">
+<p class="note">口径：2410 行（2020130–2026359）中 328 个可判定期对，K=上期不同身份数。K=7 事件 <b>329 次（13.65%）</b>。</p>
+<h3>下一期整体分布</h3>
+<table>
+<tr><th>指标</th><th>K=7 之后</th><th>全体基线</th></tr>
+<tr><td>下期 K 均值</td><td>5.7774</td><td>5.6741</td></tr>
+<tr><td>与上期已开集合重叠均值</td><td>3.4421</td><td>2.7534</td></tr>
+<tr><td>新面孔均值</td><td>2.3354</td><td>2.9207</td></tr>
+<tr><td><b>下期仍为 K=7</b></td><td><b class="hot">18.29%</b></td><td>13.62%</td></tr>
+<tr><td>上期已开身份·次期再现</td><td>49.17%</td><td>48.53%</td></tr>
+<tr><td>上期缺席身份·次期开出</td><td>46.71%</td><td>46.17%</td></tr>
+</table>
+<ul class="note">
+<li><b>机械项警告</b>：7 个身份可重叠 → 重叠均值与新面孔大多是算术必然；身份层再现率（49.17%）与缺席者进入率（46.71%）只差 2.5 个百分点。</li>
+<li>非机械观察：<b>K=7 略更易连发（18.29% vs 13.62%）</b>，下期 K 均值 5.7774 高于全体 5.6741；与 K=4 的"自身再现 10.42% vs 5.98%"同为弱持续性的样本内观察，未校正多重比较，不作预测承诺。359 自身就是 358（K4）后的 K=7（K4 后下期为 K7 的比例 10.42%）。</li>
+</ul>
+<h3>K7 之后的档位命中率</h3>
+<table>
+<tr><th>档位类</th><th>K7后全体</th><th>前半</th><th>后半</th></tr>
+<tr><td>4absent_gap1</td><td>346/724 (47.8%)</td><td>48.9%</td><td>46.7%</td></tr><tr><td>4absent_gap2-3</td><td>258/564 (45.7%)</td><td>45.7%</td><td>45.8%</td></tr><tr><td>4absent_gap4p</td><td>102/241 (42.3%)</td><td>41.9%</td><td>42.9%</td></tr><tr><td>4present_other</td><td>509/1093 (46.6%)</td><td>44.9%</td><td>48.1%</td></tr><tr><td>4present_streak2p_single</td><td>489/986 (49.6%)</td><td>50.1%</td><td>49.1%</td></tr><tr><td>five_absent</td><td>60/111 (54.0%)</td><td>52.9%</td><td>55.0%</td></tr><tr><td>five_present</td><td>131/217 (60.4%)</td><td>65.5%</td><td>54.8%</td></tr>
+</table>
+<p class="note">档位排序在 K7 之后<b>保持</b>：五码在场 60.4% 居首、连≥2·单球 49.6%、缺席≥4期 42.3% 垫底，前后半同向——与 K=4 之后前后半符号翻转的图景相反。</p>
+<h3>K7 之后跑档位规则（回放）</h3>
+<table>
+<tr><th>口径</th><th>规则</th><th>均匀基线</th><th>差</th></tr>
+<tr><td>K7后全体（修订5）</td><td>2.5640</td><td>2.4073</td><td><b>+0.1568</b></td></tr>
+<tr><td>K7后前半（修订5）</td><td>2.6159</td><td>2.4136</td><td>+0.2022</td></tr>
+<tr><td>K7后后半（修订5）</td><td>2.5122</td><td>2.4009</td><td>+0.1113</td></tr>
+<tr><td>K7后全体（修订3页面顺序）</td><td>2.5884</td><td>2.4073</td><td>+0.1811</td></tr>
+<tr><td>K7后全体（修订4页面填充）</td><td>2.4970</td><td>2.4073</td><td>+0.0897</td></tr>
+</table>
+<p><b>结论</b>：K=7 状态下档位排序的样本内增益完整保留（修订5 +0.1568，前后半同正）；这是同历史样本内回放，不是样本外证据，量级约 +0.16 身份/期，远低于逐期波动。→ 360 以 K7 状态用统一排序有据；K4 状态则无任何排序可用（见 §④）。</p>
+</div>
+
+<h2>③ 多维度市面方法审计（逐项实测，2403 个同纪元期对）</h2>
+<div class="card">
+<p class="note">市面常见维度：冷热频次（10/20/30/50期）、遗漏与饱和度、家禽野兽、天肖/地肖、阴阳/男女/季节组、六冲、波色轮动、五行、连开重号、奇偶大小和值跨度区间尾数连号。非五码肖、次期开出率口径；市面资料本身也多声明开奖独立、冷号不会到期必开。</p>
+<h3>有信号的细化状态（→ 修订5 排序键）</h3>
+<table>
+<tr><th>维度</th><th>命中/试验</th><th>次期率</th></tr>
+<tr><td>present</td><td>5823 / 12266</td><td>47.47%</td></tr><tr><td>1</td><td>3029 / 6462</td><td>46.87%</td></tr><tr><td>2</td><td>1541 / 3425</td><td>44.99%</td></tr><tr><td>3</td><td>852 / 1878</td><td>45.37%</td></tr><tr><td>4</td><td>450 / 1024</td><td>43.95%</td></tr><tr><td>5</td><td>253 / 572</td><td>44.23%</td></tr><tr><td>6</td><td>133 / 317</td><td>41.96%</td></tr><tr><td>7</td><td>72 / 184</td><td>39.13%</td></tr><tr><td>8</td><td>112 / 305</td><td>36.72%</td></tr>
+</table>
+<p class="note">连续遗漏：gap1 46.87% → gap≥8 36.72% <b>单调下降——"追冷/遗漏到期"与本历史直接相反</b>。</p>
+<table>
+<tr><th>上期球数（在场者）</th><th>命中/试验</th><th>次期率</th></tr>
+<tr><td>1球</td><td>4617 / 9626</td><td>47.96%</td></tr><tr><td>2球</td><td>1139 / 2485</td><td>45.84%</td></tr><tr><td>3球</td><td>65 / 153</td><td>42.48%</td></tr>
+<tr><th>连开长度</th><th>命中/试验</th><th>次期率</th></tr>
+<tr><td>streak1</td><td>2985 / 6462</td><td>46.19%</td></tr><tr><td>streak2</td><td>1448 / 2979</td><td>48.61%</td></tr><tr><td>streak3</td><td>727 / 1438</td><td>50.56%</td></tr><tr><td>streak4</td><td>354 / 725</td><td>48.83%</td></tr><tr><td>streak5</td><td>153 / 353</td><td>43.34%</td></tr><tr><td>streak6</td><td>156 / 309</td><td>50.49%</td></tr>
+<tr><th>刚回归间隔 retgap</th><th>命中/试验</th><th>次期率</th></tr>
+<tr><td>retgap1</td><td>1419 / 3020</td><td>46.99%</td></tr><tr><td>retgap2</td><td>711 / 1536</td><td>46.29%</td></tr><tr><td>retgap3</td><td>381 / 850</td><td>44.82%</td></tr><tr><td>retgap4</td><td>456 / 1016</td><td>44.88%</td></tr>
+<tr><th>连≥2·单球档内：连期</th><th>命中/试验</th><th>次期率</th></tr>
+<tr><td>streak2</td><td>1144 / 2352</td><td>48.64%</td></tr><tr><td>streak3</td><td>1085 / 2159</td><td>50.25%</td></tr><tr><td>freq10_2</td><td>22 / 45</td><td>48.89%</td></tr><tr><td>freq10_3</td><td>111 / 213</td><td>52.11%</td></tr><tr><td>freq10_4</td><td>314 / 643</td><td>48.83%</td></tr><tr><td>freq10_5</td><td>529 / 1084</td><td>48.80%</td></tr><tr><td>freq10_6</td><td>1253 / 2526</td><td>49.60%</td></tr>
+</table>
+<p class="note">上期球越少次期率越高；连开 2–3 期 > 刚回归；档内连3（50.25%）> 连2（48.64%）。均为样本内方向，未校正多重比较。</p>
+<h3>实测平坦或混杂（不进排序）</h3>
+<table>
+<tr><th>近10期频次 freq10</th><th>命中/试验</th><th>次期率</th></tr>
+<tr><td>0</td><td>52 / 139</td><td>37.41%</td></tr><tr><td>1</td><td>246 / 595</td><td>41.34%</td></tr><tr><td>2</td><td>835 / 1859</td><td>44.92%</td></tr><tr><td>3</td><td>1768 / 3828</td><td>46.19%</td></tr><tr><td>4</td><td>2800 / 5977</td><td>46.85%</td></tr><tr><td>5</td><td>2834 / 6154</td><td>46.05%</td></tr><tr><td>6</td><td>3730 / 7881</td><td>47.33%</td></tr>
+<tr><th>近30期频次 freq30</th><th>命中/试验</th><th>次期率</th></tr>
+<tr><td>0-4</td><td>59 / 129</td><td>45.74%</td></tr><tr><td>5-6</td><td>79 / 195</td><td>40.51%</td></tr><tr><td>7-8</td><td>294 / 619</td><td>47.50%</td></tr><tr><td>9-10</td><td>1065 / 2321</td><td>45.89%</td></tr><tr><td>11+</td><td>10768 / 23169</td><td>46.48%</td></tr>
+<tr><th>家禽/野兽</th><th>命中/试验</th><th>次期率</th></tr>
+<tr><td>家禽</td><td>6357 / 13754</td><td>46.22%</td></tr><tr><td>野兽</td><td>5908 / 12679</td><td>46.60%</td></tr>
+<tr><th>五行</th><th>命中/试验</th><th>次期率</th></tr>
+<tr><td>金</td><td>2240 / 4806</td><td>46.61%</td></tr><tr><td>木</td><td>1945 / 4070</td><td>47.79%</td></tr><tr><td>水</td><td>2165 / 4539</td><td>47.70%</td></tr><tr><td>火</td><td>1872 / 4112</td><td>45.53%</td></tr><tr><td>土</td><td>4043 / 8906</td><td>45.40%</td></tr>
+</table>
+<ul class="note">
+<li><b>频次窗口</b>：freq10 整体 0次 37.41% → 6+次 47.33% 是在场/连开的影子；档内切分后 freq10 各档 48.8%–52.1% 平坦，freq30 各档 45.7%–47.5% 平坦。不重复计票、不进排序。</li>
+<li><b>家禽/野兽</b>：家禽 46.22% vs 野兽 46.60%；家禽个数 persistence 相关 +0.0408（prev0→6 时下期均值 2.58→3.00），噪声内。</li>
+<li><b>五行</b>：金/木/水/火/土极差 2.4 个百分点，多重比较下属噪声。</li>
+<li><b>六冲</b>：同开率均值 20.52% vs 全部66对 20.57%；冲对另一半次期 47.66% vs 全体 47.28%——无回避无抱团。</li>
+<li><b>号码结构自相关</b>：奇偶 +0.0532、大小 +0.0258、红波 +0.0200、蓝波 +0.0306、K→K +0.0914，全部近零；和值/跨度/区间/尾数/连号同理无信号。</li>
+<li><b>天肖/地肖、阴阳肖、男女肖、季节组</b>：无公开可回放的统一定义与胜率主张，未经回放验证不采用；门槛是先在本仓库口径下胜过均匀基线，目前一条未过。</li>
+</ul>
+</div>
+
+<h2>④ 策略纠正：修订5（统一细化排序）</h2>
+<div class="card">
+<ul>
+<li><b>退役 K4 页面填充分支（修订4）</b>：K=4 后（n=144）四种排序全部压在均匀基线（修订5 2.2986 vs 2.2946，差 +0.0041；修订3 -0.0168、页面填充 +0.0179），前后半翻号——K4 后没有可辩护的排序，359 的虎兔双灭即其代价样本。</li>
+<li><b>统一排序（所有上期 K）</b>：档位 → 档内 细分状态率 → 连期（≤3）→ 上期球数（少先）→ 缺席长（短先）→ 页面顺序。依据 §③ 的细化状态单调方向。</li>
+<li><b>不动</b>：Top 取五码肖（在场 57.76% / 缺席 55.93% 仍最高）；布局 pair=Top+A、triple=Top+B+C（45 期反事实完整栏 53 vs 42、全空 17 vs 12）；市面维度只审计不进键。</li>
+<li><b>性质</b>：事后、探索性、无样本外地位，<b>不声称预测优势</b>（非K4 期样本内 +0.14 身份/期、K4 后为零）；机器档 <code>2026359-strategy-correction.json</code>。</li>
+</ul>
+</div>
+
+<h2>⑤ 45 期多期失利总结（2026309–2026359）</h2>
+<div class="card">
+<table>
+<tr><th>区间</th><th>期数</th><th>展示均值</th><th>均匀均值</th></tr>
+<tr><td>2026309–2026316</td><td>8</td><td>3.125</td><td>2.396</td></tr><tr><td>2026317–2026327</td><td>8</td><td>2.375</td><td>2.292</td></tr><tr><td>2026328–2026335</td><td>8</td><td>2.750</td><td>2.552</td></tr><tr><td>2026336–2026346</td><td>8</td><td>3.000</td><td>2.500</td></tr><tr><td>2026347–2026355</td><td>9</td><td>2.333</td><td>2.546</td></tr><tr><td>2026356–2026356</td><td>1</td><td>4.000</td><td>2.917</td></tr><tr><td>2026357–2026357</td><td>1</td><td>3.000</td><td>2.500</td></tr><tr><td>2026358–2026358</td><td>1</td><td>0.000</td><td>1.667</td></tr><tr><td>2026359–2026359</td><td>1</td><td>2.000</td><td>2.917</td></tr>
+</table>
+<p>分布：0命中:1期、1命中:2期、2命中:16期、3命中:18期、4命中:8期；均值 2.667 vs 2.463；Top 62.2%、二肖完整 28.9%、三肖完整 4.4%。配对差 45 期 +0.204（t=1.52）、近 8 期 -0.427（t=-1.11）。</p>
+<h3>槽位拆解</h3>
+<table>
+<tr><th>槽位类</th><th>命中/在位</th><th>命中率</th></tr>
+<tr><td>five_code</td><td>26 / 39</td><td>66.7%</td></tr><tr><td>gap1</td><td>29 / 50</td><td>58.0%</td></tr><tr><td>gap2_3</td><td>12 / 29</td><td>41.4%</td></tr><tr><td>gap4p</td><td>0 / 10</td><td>0.0%</td></tr><tr><td>streak2p_multi</td><td>6 / 9</td><td>66.7%</td></tr><tr><td>streak2p_single</td><td>33 / 55</td><td>60.0%</td></tr><tr><td>tie_present</td><td>16 / 39</td><td>41.0%</td></tr>
+</table>
+<h3>细化状态类（修订5 排序依据）</h3>
+<table>
+<tr><th>状态类</th><th>命中/试验</th><th>次期率</th></tr>
+<tr><td>five_absent</td><td>580 / 1037</td><td>55.93%</td></tr><tr><td>five_present</td><td>789 / 1366</td><td>57.76%</td></tr><tr><td>gap1</td><td>3029 / 6462</td><td>46.87%</td></tr><tr><td>gap2_3</td><td>2393 / 5303</td><td>45.13%</td></tr><tr><td>gap4p</td><td>1020 / 2402</td><td>42.46%</td></tr><tr><td>streak1_return</td><td>2985 / 6462</td><td>46.19%</td></tr><tr><td>streak2p_multi</td><td>609 / 1293</td><td>47.10%</td></tr><tr><td>streak2p_single</td><td>2229 / 4511</td><td>49.41%</td></tr>
+</table>
+<p class="note">D 位（修订2四码共因）39 期漏 22（354–359 连漏 6 期），展示位最弱。走前向 2403 期对：修订5 2.4960 vs 修订3 2.4881 vs 修订2 2.4844 vs 均匀 2.3641——<b>各排序口径差异在噪声内，不构成预测优势</b>。358 全灭、359 展示 2/5 均已如实入账，不回写。</p>
+</div>
+
+<h2>⑥ 2026360 条件候选（修订5 首期；探索性、事后、非预注册）</h2>
+<div class="card">
+<p><b>Top 馬</b>（五码肖）；A 豬、B 猴、C 鷄、D 蛇；替补 <b>羊</b>；二肖 <b>馬＋豬</b>；三肖 <b>馬＋猴＋鷄</b>；展示五肖 <b>馬、豬、猴、鷄、蛇</b>；六肖池 馬、豬、猴、鷄、蛇、羊。</p>
+<p><b>展示 21 码：</b><code>01 02 08 10 11 13 14 20 22 23 25 26 32 34 35 37 38 44 46 47 49</code></p>
+<p><b>六肖池 25 码：</b><code>01 02 08 10 11 12 13 14 20 22 23 24 25 26 32 34 35 36 37 38 44 46 47 48 49</code></p>
+<p class="note"><b>触发路径</b>：359 是 K=7 → 修订5 统一排序（无分支）：馬 T1 居首；豬（连3）A、猴·鷄（连2）B/C；蛇 D、羊（retgap1）替补；虎兔（gap3）殿后，本截点无缺席≥4期身份。<b>与359相比</b>：保留 馬、蛇；去掉 牛、虎、兔、龍；新增 豬、猴、鷄、羊；替补 蛇→羊；二肖 馬＋牛→馬＋豬；三肖 馬＋虎＋兔→馬＋猴＋鷄。与359开奖重合：展示 4 个、池 猴、羊、豬、馬、鷄。</p>
+<h3>状态表（截至 2026359）</h3>
+<table>
+<tr><th>生肖</th><th>档</th><th>类别</th><th>细分</th><th>类别率</th><th>年内码数</th><th>上期</th><th>距上期/连期</th><th>上期球数</th><th>近10频次</th></tr>
+<tr><td>馬</td><td>五码肖档</td><td>five_present</td><td>five_present</td><td>57.76%</td><td>5码</td><td>上期开出</td><td>连1期</td><td>1球</td><td>7</td></tr><tr><td>豬</td><td>连≥2·单球档</td><td>4present_streak2p_single</td><td>streak2p_single</td><td>49.41%</td><td>4码</td><td>上期开出</td><td>连3期</td><td>1球</td><td>6</td></tr><tr><td>猴</td><td>连≥2·单球档</td><td>4present_streak2p_single</td><td>streak2p_single</td><td>49.41%</td><td>4码</td><td>上期开出</td><td>连2期</td><td>1球</td><td>5</td></tr><tr><td>鷄</td><td>连≥2·单球档</td><td>4present_streak2p_single</td><td>streak2p_single</td><td>49.41%</td><td>4码</td><td>上期开出</td><td>连2期</td><td>1球</td><td>4</td></tr><tr><td>蛇</td><td>并列档（缺席1期 / 上期出现但不在前两档）</td><td>4absent_gap1</td><td>gap1</td><td>46.87%</td><td>4码</td><td>上期缺席</td><td>距上1期</td><td>0球</td><td>5</td></tr><tr><td>羊</td><td>并列档（缺席1期 / 上期出现但不在前两档）</td><td>4present_other</td><td>streak1_return</td><td>46.34%</td><td>4码</td><td>上期开出</td><td>连1期</td><td>1球</td><td>6</td></tr><tr><td>牛</td><td>并列档（缺席1期 / 上期出现但不在前两档）</td><td>4present_other</td><td>streak1_return</td><td>46.34%</td><td>4码</td><td>上期开出</td><td>连1期</td><td>1球</td><td>5</td></tr><tr><td>鼠</td><td>并列档（缺席1期 / 上期出现但不在前两档）</td><td>4present_other</td><td>streak1_return</td><td>46.34%</td><td>4码</td><td>上期开出</td><td>连1期</td><td>1球</td><td>5</td></tr><tr><td>龍</td><td>缺席2–3期档</td><td>4absent_gap2-3</td><td>gap2_3</td><td>45.13%</td><td>4码</td><td>上期缺席</td><td>距上2期</td><td>0球</td><td>3</td></tr><tr><td>狗</td><td>缺席2–3期档</td><td>4absent_gap2-3</td><td>gap2_3</td><td>45.13%</td><td>4码</td><td>上期缺席</td><td>距上2期</td><td>0球</td><td>5</td></tr><tr><td>虎</td><td>缺席2–3期档</td><td>4absent_gap2-3</td><td>gap2_3</td><td>45.13%</td><td>4码</td><td>上期缺席</td><td>距上3期</td><td>0球</td><td>6</td></tr><tr><td>兔</td><td>缺席2–3期档</td><td>4absent_gap2-3</td><td>gap2_3</td><td>45.13%</td><td>4码</td><td>上期缺席</td><td>距上3期</td><td>0球</td><td>3</td></tr>
+</table>
+<p class="note">期望（均匀 7/49 按码数精确，仅基线对照）：展示五肖命中身份数 2.4408/5、六肖池 2.9125/6；展示21码期望球数 3.0000、池25码 3.5714。</p>
+<p class="note"><b>结构风险</b>：二三肖共因全是 Top 馬，馬 不开则二三肖同空（统一布局下 P_top 55.39%、P_pair 24.27%、P_triple 9.59%、期望完整栏 0.8925）；展示与359重合 4 个身份（馬豬猴鷄）是连开状态占优的副产品、如实披露——轮换期将大面积落空，不包装成"重号优势"（在场再现 49.17% vs 缺席进入 46.71% 只差 2.5pp）；家禽3/野兽2 构成未按市面分类配额。</p>
+</div>
+
+<h2>⑦ 边界与不声称</h2>
+<div class="card">
+<ul class="note">
+<li>号码与生肖来自用户截图转录、第三方年度接口交叉核对，<b>非官方或监管认证</b>。</li>
+<li>360 候选与修订5 均为 359 公布后的事后探索，<b>非预注册</b>，无样本外地位。</li>
+<li>回放差值（全体 +0.1320、K7 后 +0.1567、K4 后 +0.0041）是样本内描述，不构成预测优势；市面维度结论只描述 2020–2026 这段历史；不复活已否决论证口径；不承诺命中。</li>
+<li>完整机器档：<a href="2026360-candidate.json">候选JSON</a> · <a href="2026360-analysis-audit.json">审计</a> · <a href="2026359-strategy-correction.json">修订5</a> · <a href="2026359-settlement.json">359结算</a> · <a href="2026359-settlement.md">完整分析(md)</a> · <a href="2026360-freeze-record.json">冻结记录</a></li>
+</ul>
+</div>
+</body>
+</html>
