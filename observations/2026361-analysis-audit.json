@@ -1,0 +1,3895 @@
+{
+  "schema_version": "2026361-analysis-audit-v1",
+  "target_period": 2026361,
+  "analysis_cutoff_period": 2026360,
+  "is_original_preregistration": false,
+  "conditioning_note": "All rates are conditional descriptions of the same history that produced the selection; they are not out-of-sample evidence.",
+  "datasets": {
+    "short_2026": {
+      "path": "observations/2026360-all7-draws.csv",
+      "rows": 1091,
+      "sha256": "b5d6b2b06d3db5d32ea4337d97ff1be0981ba896da60cb2a9d830ceb4733eda6"
+    },
+    "long_history": {
+      "path": "observations/macaujc2-history-2020130-2026360.csv",
+      "rows": 2411,
+      "sha256": "6e55ea094bc05ecce849c3615ce8f6b026bcbe71353bc465e0ad3d3b015bbda8",
+      "same_era_transitions": 2404
+    }
+  },
+  "era_map_from_data": [
+    {
+      "era": 0,
+      "first_period": 2020130,
+      "last_period": 2021042,
+      "rows": 268,
+      "five_code_zodiac": "鼠",
+      "code_map": {
+        "兔": [
+          10,
+          22,
+          34,
+          46
+        ],
+        "牛": [
+          12,
+          24,
+          36,
+          48
+        ],
+        "狗": [
+          3,
+          15,
+          27,
+          39
+        ],
+        "猴": [
+          5,
+          17,
+          29,
+          41
+        ],
+        "羊": [
+          6,
+          18,
+          30,
+          42
+        ],
+        "虎": [
+          11,
+          23,
+          35,
+          47
+        ],
+        "蛇": [
+          8,
+          20,
+          32,
+          44
+        ],
+        "豬": [
+          2,
+          14,
+          26,
+          38
+        ],
+        "馬": [
+          7,
+          19,
+          31,
+          43
+        ],
+        "鷄": [
+          4,
+          16,
+          28,
+          40
+        ],
+        "鼠": [
+          1,
+          13,
+          25,
+          37,
+          49
+        ],
+        "龍": [
+          9,
+          21,
+          33,
+          45
+        ]
+      }
+    },
+    {
+      "era": 1,
+      "first_period": 2021043,
+      "last_period": 2022031,
+      "rows": 354,
+      "five_code_zodiac": "牛",
+      "code_map": {
+        "兔": [
+          11,
+          23,
+          35,
+          47
+        ],
+        "牛": [
+          1,
+          13,
+          25,
+          37,
+          49
+        ],
+        "狗": [
+          4,
+          16,
+          28,
+          40
+        ],
+        "猴": [
+          6,
+          18,
+          30,
+          42
+        ],
+        "羊": [
+          7,
+          19,
+          31,
+          43
+        ],
+        "虎": [
+          12,
+          24,
+          36,
+          48
+        ],
+        "蛇": [
+          9,
+          21,
+          33,
+          45
+        ],
+        "豬": [
+          3,
+          15,
+          27,
+          39
+        ],
+        "馬": [
+          8,
+          20,
+          32,
+          44
+        ],
+        "鷄": [
+          5,
+          17,
+          29,
+          41
+        ],
+        "鼠": [
+          2,
+          14,
+          26,
+          38
+        ],
+        "龍": [
+          10,
+          22,
+          34,
+          46
+        ]
+      }
+    },
+    {
+      "era": 2,
+      "first_period": 2022032,
+      "last_period": 2023021,
+      "rows": 354,
+      "five_code_zodiac": "虎",
+      "code_map": {
+        "兔": [
+          12,
+          24,
+          36,
+          48
+        ],
+        "牛": [
+          2,
+          14,
+          26,
+          38
+        ],
+        "狗": [
+          5,
+          17,
+          29,
+          41
+        ],
+        "猴": [
+          7,
+          19,
+          31,
+          43
+        ],
+        "羊": [
+          8,
+          20,
+          32,
+          44
+        ],
+        "虎": [
+          1,
+          13,
+          25,
+          37,
+          49
+        ],
+        "蛇": [
+          10,
+          22,
+          34,
+          46
+        ],
+        "豬": [
+          4,
+          16,
+          28,
+          40
+        ],
+        "馬": [
+          9,
+          21,
+          33,
+          45
+        ],
+        "鷄": [
+          6,
+          18,
+          30,
+          42
+        ],
+        "鼠": [
+          3,
+          15,
+          27,
+          39
+        ],
+        "龍": [
+          11,
+          23,
+          35,
+          47
+        ]
+      }
+    },
+    {
+      "era": 3,
+      "first_period": 2023022,
+      "last_period": 2024040,
+      "rows": 384,
+      "five_code_zodiac": "兔",
+      "code_map": {
+        "兔": [
+          1,
+          13,
+          25,
+          37,
+          49
+        ],
+        "牛": [
+          3,
+          15,
+          27,
+          39
+        ],
+        "狗": [
+          6,
+          18,
+          30,
+          42
+        ],
+        "猴": [
+          8,
+          20,
+          32,
+          44
+        ],
+        "羊": [
+          9,
+          21,
+          33,
+          45
+        ],
+        "虎": [
+          2,
+          14,
+          26,
+          38
+        ],
+        "蛇": [
+          11,
+          23,
+          35,
+          47
+        ],
+        "豬": [
+          5,
+          17,
+          29,
+          41
+        ],
+        "馬": [
+          10,
+          22,
+          34,
+          46
+        ],
+        "鷄": [
+          7,
+          19,
+          31,
+          43
+        ],
+        "鼠": [
+          4,
+          16,
+          28,
+          40
+        ],
+        "龍": [
+          12,
+          24,
+          36,
+          48
+        ]
+      }
+    },
+    {
+      "era": 4,
+      "first_period": 2024041,
+      "last_period": 2025028,
+      "rows": 354,
+      "five_code_zodiac": "龍",
+      "code_map": {
+        "兔": [
+          2,
+          14,
+          26,
+          38
+        ],
+        "牛": [
+          4,
+          16,
+          28,
+          40
+        ],
+        "狗": [
+          7,
+          19,
+          31,
+          43
+        ],
+        "猴": [
+          9,
+          21,
+          33,
+          45
+        ],
+        "羊": [
+          10,
+          22,
+          34,
+          46
+        ],
+        "虎": [
+          3,
+          15,
+          27,
+          39
+        ],
+        "蛇": [
+          12,
+          24,
+          36,
+          48
+        ],
+        "豬": [
+          6,
+          18,
+          30,
+          42
+        ],
+        "馬": [
+          11,
+          23,
+          35,
+          47
+        ],
+        "鷄": [
+          8,
+          20,
+          32,
+          44
+        ],
+        "鼠": [
+          5,
+          17,
+          29,
+          41
+        ],
+        "龍": [
+          1,
+          13,
+          25,
+          37,
+          49
+        ]
+      }
+    },
+    {
+      "era": 5,
+      "first_period": 2025029,
+      "last_period": 2026047,
+      "rows": 384,
+      "five_code_zodiac": "蛇",
+      "code_map": {
+        "兔": [
+          3,
+          15,
+          27,
+          39
+        ],
+        "牛": [
+          5,
+          17,
+          29,
+          41
+        ],
+        "狗": [
+          8,
+          20,
+          32,
+          44
+        ],
+        "猴": [
+          10,
+          22,
+          34,
+          46
+        ],
+        "羊": [
+          11,
+          23,
+          35,
+          47
+        ],
+        "虎": [
+          4,
+          16,
+          28,
+          40
+        ],
+        "蛇": [
+          1,
+          13,
+          25,
+          37,
+          49
+        ],
+        "豬": [
+          7,
+          19,
+          31,
+          43
+        ],
+        "馬": [
+          12,
+          24,
+          36,
+          48
+        ],
+        "鷄": [
+          9,
+          21,
+          33,
+          45
+        ],
+        "鼠": [
+          6,
+          18,
+          30,
+          42
+        ],
+        "龍": [
+          2,
+          14,
+          26,
+          38
+        ]
+      }
+    },
+    {
+      "era": 6,
+      "first_period": 2026048,
+      "last_period": 2026360,
+      "rows": 313,
+      "five_code_zodiac": "馬",
+      "code_map": {
+        "兔": [
+          4,
+          16,
+          28,
+          40
+        ],
+        "牛": [
+          6,
+          18,
+          30,
+          42
+        ],
+        "狗": [
+          9,
+          21,
+          33,
+          45
+        ],
+        "猴": [
+          11,
+          23,
+          35,
+          47
+        ],
+        "羊": [
+          12,
+          24,
+          36,
+          48
+        ],
+        "虎": [
+          5,
+          17,
+          29,
+          41
+        ],
+        "蛇": [
+          2,
+          14,
+          26,
+          38
+        ],
+        "豬": [
+          8,
+          20,
+          32,
+          44
+        ],
+        "馬": [
+          1,
+          13,
+          25,
+          37,
+          49
+        ],
+        "鷄": [
+          10,
+          22,
+          34,
+          46
+        ],
+        "鼠": [
+          7,
+          19,
+          31,
+          43
+        ],
+        "龍": [
+          3,
+          15,
+          27,
+          39
+        ]
+      }
+    }
+  ],
+  "class_table_era_corrected": {
+    "five_present": {
+      "rate": 0.5779,
+      "hits": 790,
+      "trials": 1367,
+      "structural_uniform": 0.5539,
+      "excess_pp": 2.4012,
+      "clustered_t_vs_structural": 1.7971
+    },
+    "five_absent": {
+      "rate": 0.5593,
+      "hits": 580,
+      "trials": 1037,
+      "structural_uniform": 0.5539,
+      "excess_pp": 0.5409,
+      "clustered_t_vs_structural": 0.3508
+    },
+    "4present_streak2p_single": {
+      "rate": 0.494,
+      "hits": 2230,
+      "trials": 4514,
+      "structural_uniform": 0.4717,
+      "excess_pp": 2.2299,
+      "clustered_t_vs_structural": 3.2313
+    },
+    "4present_other": {
+      "rate": 0.4635,
+      "hits": 3596,
+      "trials": 7758,
+      "structural_uniform": 0.4717,
+      "excess_pp": -0.8198,
+      "clustered_t_vs_structural": -1.5987
+    },
+    "4absent_gap1": {
+      "rate": 0.4688,
+      "hits": 3030,
+      "trials": 6463,
+      "structural_uniform": 0.4717,
+      "excess_pp": -0.2897,
+      "clustered_t_vs_structural": -0.4993
+    },
+    "4absent_gap2-3": {
+      "rate": 0.4513,
+      "hits": 2395,
+      "trials": 5307,
+      "structural_uniform": 0.4717,
+      "excess_pp": -2.0429,
+      "clustered_t_vs_structural": -3.168
+    },
+    "4absent_gap4p": {
+      "rate": 0.4246,
+      "hits": 1020,
+      "trials": 2402,
+      "structural_uniform": 0.4717,
+      "excess_pp": -4.7073,
+      "clustered_t_vs_structural": -4.8095
+    }
+  },
+  "five_code_pooled": {
+    "rate": 0.5699,
+    "hits": 1370,
+    "trials": 2404,
+    "structural_uniform": 0.5539,
+    "excess_pp": 1.5987,
+    "clustered_t_vs_structural": 1.5829
+  },
+  "own_4code_base_rate": {
+    "鼠": {
+      "rate": 0.4792,
+      "rows": 2143
+    },
+    "牛": {
+      "rate": 0.455,
+      "rows": 2057
+    },
+    "虎": {
+      "rate": 0.4711,
+      "rows": 2057
+    },
+    "兔": {
+      "rate": 0.4854,
+      "rows": 2027
+    },
+    "龍": {
+      "rate": 0.4249,
+      "rows": 2057
+    },
+    "蛇": {
+      "rate": 0.4578,
+      "rows": 2027
+    },
+    "馬": {
+      "rate": 0.4523,
+      "rows": 2098
+    },
+    "羊": {
+      "rate": 0.4666,
+      "rows": 2411
+    },
+    "猴": {
+      "rate": 0.477,
+      "rows": 2411
+    },
+    "鷄": {
+      "rate": 0.455,
+      "rows": 2411
+    },
+    "狗": {
+      "rate": 0.4662,
+      "rows": 2411
+    },
+    "豬": {
+      "rate": 0.4762,
+      "rows": 2411
+    }
+  },
+  "state_after_2026360": {
+    "鼠": {
+      "class": "4present_streak2p_single",
+      "subklass": "streak2p_single",
+      "subklass2": "streak2p_single",
+      "class_rate": 0.494,
+      "tier": 1,
+      "tier_name": "连≥2·单球档",
+      "own_4code_base_rate": 0.479,
+      "streak": 2,
+      "gap": 0,
+      "absence_len": 0,
+      "retgap": null,
+      "freq10": 5,
+      "freq20": 10,
+      "freq30": 15,
+      "balls_in_2026360": 1,
+      "code_count_2026": 4,
+      "in_2026360": true
+    },
+    "牛": {
+      "class": "4present_streak2p_single",
+      "subklass": "streak2p_single",
+      "subklass2": "streak2p_single",
+      "class_rate": 0.494,
+      "tier": 1,
+      "tier_name": "连≥2·单球档",
+      "own_4code_base_rate": 0.4548,
+      "streak": 2,
+      "gap": 0,
+      "absence_len": 0,
+      "retgap": null,
+      "freq10": 6,
+      "freq20": 11,
+      "freq30": 18,
+      "balls_in_2026360": 1,
+      "code_count_2026": 4,
+      "in_2026360": true
+    },
+    "虎": {
+      "class": "4present_other",
+      "subklass": "streak1_return",
+      "subklass2": "s1ret2p",
+      "class_rate": 0.4635,
+      "tier": 2,
+      "tier_name": "并列档（缺席1期 / 上期出现但不在前两档）",
+      "own_4code_base_rate": 0.4708,
+      "streak": 1,
+      "gap": 0,
+      "absence_len": 3,
+      "retgap": 3,
+      "freq10": 6,
+      "freq20": 11,
+      "freq30": 14,
+      "balls_in_2026360": 1,
+      "code_count_2026": 4,
+      "in_2026360": true
+    },
+    "兔": {
+      "class": "4absent_gap4p",
+      "subklass": "gap4p",
+      "subklass2": "gap4p",
+      "class_rate": 0.4246,
+      "tier": 4,
+      "tier_name": "缺席≥4期档",
+      "own_4code_base_rate": 0.4857,
+      "streak": 0,
+      "gap": 4,
+      "absence_len": 4,
+      "retgap": null,
+      "freq10": 3,
+      "freq20": 7,
+      "freq30": 12,
+      "balls_in_2026360": 0,
+      "code_count_2026": 4,
+      "in_2026360": false
+    },
+    "龍": {
+      "class": "4present_other",
+      "subklass": "streak1_return",
+      "subklass2": "s1ret2p",
+      "class_rate": 0.4635,
+      "tier": 2,
+      "tier_name": "并列档（缺席1期 / 上期出现但不在前两档）",
+      "own_4code_base_rate": 0.4246,
+      "streak": 1,
+      "gap": 0,
+      "absence_len": 2,
+      "retgap": 2,
+      "freq10": 3,
+      "freq20": 9,
+      "freq30": 14,
+      "balls_in_2026360": 1,
+      "code_count_2026": 4,
+      "in_2026360": true
+    },
+    "蛇": {
+      "class": "4present_other",
+      "subklass": "streak1_return",
+      "subklass2": "s1ret1",
+      "class_rate": 0.4635,
+      "tier": 2,
+      "tier_name": "并列档（缺席1期 / 上期出现但不在前两档）",
+      "own_4code_base_rate": 0.4576,
+      "streak": 1,
+      "gap": 0,
+      "absence_len": 1,
+      "retgap": 1,
+      "freq10": 6,
+      "freq20": 10,
+      "freq30": 17,
+      "balls_in_2026360": 1,
+      "code_count_2026": 4,
+      "in_2026360": true
+    },
+    "馬": {
+      "class": "five_present",
+      "subklass": "five_present",
+      "subklass2": "five_present",
+      "class_rate": 0.5779,
+      "tier": 0,
+      "tier_name": "五码肖档",
+      "own_4code_base_rate": 0.4523,
+      "streak": 2,
+      "gap": 0,
+      "absence_len": 0,
+      "retgap": null,
+      "freq10": 7,
+      "freq20": 14,
+      "freq30": 21,
+      "balls_in_2026360": 1,
+      "code_count_2026": 5,
+      "in_2026360": true
+    },
+    "羊": {
+      "class": "4absent_gap1",
+      "subklass": "gap1",
+      "subklass2": "gap1",
+      "class_rate": 0.4688,
+      "tier": 2,
+      "tier_name": "并列档（缺席1期 / 上期出现但不在前两档）",
+      "own_4code_base_rate": 0.4668,
+      "streak": 0,
+      "gap": 1,
+      "absence_len": 1,
+      "retgap": null,
+      "freq10": 6,
+      "freq20": 11,
+      "freq30": 16,
+      "balls_in_2026360": 0,
+      "code_count_2026": 4,
+      "in_2026360": false
+    },
+    "猴": {
+      "class": "4present_streak2p_single",
+      "subklass": "streak2p_single",
+      "subklass2": "streak2p_single",
+      "class_rate": 0.494,
+      "tier": 1,
+      "tier_name": "连≥2·单球档",
+      "own_4code_base_rate": 0.4768,
+      "streak": 3,
+      "gap": 0,
+      "absence_len": 0,
+      "retgap": null,
+      "freq10": 5,
+      "freq20": 11,
+      "freq30": 14,
+      "balls_in_2026360": 1,
+      "code_count_2026": 4,
+      "in_2026360": true
+    },
+    "鷄": {
+      "class": "4absent_gap1",
+      "subklass": "gap1",
+      "subklass2": "gap1",
+      "class_rate": 0.4688,
+      "tier": 2,
+      "tier_name": "并列档（缺席1期 / 上期出现但不在前两档）",
+      "own_4code_base_rate": 0.4552,
+      "streak": 0,
+      "gap": 1,
+      "absence_len": 1,
+      "retgap": null,
+      "freq10": 4,
+      "freq20": 10,
+      "freq30": 14,
+      "balls_in_2026360": 0,
+      "code_count_2026": 4,
+      "in_2026360": false
+    },
+    "狗": {
+      "class": "4absent_gap2-3",
+      "subklass": "gap2_3",
+      "subklass2": "gap2_3",
+      "class_rate": 0.4513,
+      "tier": 3,
+      "tier_name": "缺席2–3期档",
+      "own_4code_base_rate": 0.4664,
+      "streak": 0,
+      "gap": 3,
+      "absence_len": 3,
+      "retgap": null,
+      "freq10": 5,
+      "freq20": 9,
+      "freq30": 17,
+      "balls_in_2026360": 0,
+      "code_count_2026": 4,
+      "in_2026360": false
+    },
+    "豬": {
+      "class": "4absent_gap1",
+      "subklass": "gap1",
+      "subklass2": "gap1",
+      "class_rate": 0.4688,
+      "tier": 2,
+      "tier_name": "并列档（缺席1期 / 上期出现但不在前两档）",
+      "own_4code_base_rate": 0.4763,
+      "streak": 0,
+      "gap": 1,
+      "absence_len": 1,
+      "retgap": null,
+      "freq10": 5,
+      "freq20": 9,
+      "freq30": 11,
+      "balls_in_2026360": 0,
+      "code_count_2026": 4,
+      "in_2026360": false
+    }
+  },
+  "ranking_at_2026361": [
+    {
+      "rank": 1,
+      "zodiac": "馬",
+      "tier": 0,
+      "tier_name": "五码肖档",
+      "class": "five_present",
+      "subklass": "five_present",
+      "subklass_rate": 0.5779,
+      "subklass2": "five_present",
+      "subklass2_rate": 0.5779,
+      "retgap": null,
+      "class_rate": 0.5779,
+      "streak": 2,
+      "absence_len": 0,
+      "balls_in_2026360": 1,
+      "freq10": 7,
+      "freq20": 14,
+      "freq30": 21,
+      "own_4code_base_rate": 0.4523,
+      "code_count_2026": 5
+    },
+    {
+      "rank": 2,
+      "zodiac": "猴",
+      "tier": 1,
+      "tier_name": "连≥2·单球档",
+      "class": "4present_streak2p_single",
+      "subklass": "streak2p_single",
+      "subklass_rate": 0.494,
+      "subklass2": "streak2p_single",
+      "subklass2_rate": 0.494,
+      "retgap": null,
+      "class_rate": 0.494,
+      "streak": 3,
+      "absence_len": 0,
+      "balls_in_2026360": 1,
+      "freq10": 5,
+      "freq20": 11,
+      "freq30": 14,
+      "own_4code_base_rate": 0.4768,
+      "code_count_2026": 4
+    },
+    {
+      "rank": 3,
+      "zodiac": "鼠",
+      "tier": 1,
+      "tier_name": "连≥2·单球档",
+      "class": "4present_streak2p_single",
+      "subklass": "streak2p_single",
+      "subklass_rate": 0.494,
+      "subklass2": "streak2p_single",
+      "subklass2_rate": 0.494,
+      "retgap": null,
+      "class_rate": 0.494,
+      "streak": 2,
+      "absence_len": 0,
+      "balls_in_2026360": 1,
+      "freq10": 5,
+      "freq20": 10,
+      "freq30": 15,
+      "own_4code_base_rate": 0.479,
+      "code_count_2026": 4
+    },
+    {
+      "rank": 4,
+      "zodiac": "牛",
+      "tier": 1,
+      "tier_name": "连≥2·单球档",
+      "class": "4present_streak2p_single",
+      "subklass": "streak2p_single",
+      "subklass_rate": 0.494,
+      "subklass2": "streak2p_single",
+      "subklass2_rate": 0.494,
+      "retgap": null,
+      "class_rate": 0.494,
+      "streak": 2,
+      "absence_len": 0,
+      "balls_in_2026360": 1,
+      "freq10": 6,
+      "freq20": 11,
+      "freq30": 18,
+      "own_4code_base_rate": 0.4548,
+      "code_count_2026": 4
+    },
+    {
+      "rank": 5,
+      "zodiac": "蛇",
+      "tier": 2,
+      "tier_name": "并列档（缺席1期 / 上期出现但不在前两档）",
+      "class": "4present_other",
+      "subklass": "streak1_return",
+      "subklass_rate": 0.462,
+      "subklass2": "s1ret1",
+      "subklass2_rate": 0.4697,
+      "retgap": 1,
+      "class_rate": 0.4635,
+      "streak": 1,
+      "absence_len": 1,
+      "balls_in_2026360": 1,
+      "freq10": 6,
+      "freq20": 10,
+      "freq30": 17,
+      "own_4code_base_rate": 0.4576,
+      "code_count_2026": 4
+    },
+    {
+      "rank": 6,
+      "zodiac": "羊",
+      "tier": 2,
+      "tier_name": "并列档（缺席1期 / 上期出现但不在前两档）",
+      "class": "4absent_gap1",
+      "subklass": "gap1",
+      "subklass_rate": 0.4688,
+      "subklass2": "gap1",
+      "subklass2_rate": 0.4688,
+      "retgap": null,
+      "class_rate": 0.4688,
+      "streak": 0,
+      "absence_len": 1,
+      "balls_in_2026360": 0,
+      "freq10": 6,
+      "freq20": 11,
+      "freq30": 16,
+      "own_4code_base_rate": 0.4668,
+      "code_count_2026": 4
+    },
+    {
+      "rank": 7,
+      "zodiac": "鷄",
+      "tier": 2,
+      "tier_name": "并列档（缺席1期 / 上期出现但不在前两档）",
+      "class": "4absent_gap1",
+      "subklass": "gap1",
+      "subklass_rate": 0.4688,
+      "subklass2": "gap1",
+      "subklass2_rate": 0.4688,
+      "retgap": null,
+      "class_rate": 0.4688,
+      "streak": 0,
+      "absence_len": 1,
+      "balls_in_2026360": 0,
+      "freq10": 4,
+      "freq20": 10,
+      "freq30": 14,
+      "own_4code_base_rate": 0.4552,
+      "code_count_2026": 4
+    },
+    {
+      "rank": 8,
+      "zodiac": "豬",
+      "tier": 2,
+      "tier_name": "并列档（缺席1期 / 上期出现但不在前两档）",
+      "class": "4absent_gap1",
+      "subklass": "gap1",
+      "subklass_rate": 0.4688,
+      "subklass2": "gap1",
+      "subklass2_rate": 0.4688,
+      "retgap": null,
+      "class_rate": 0.4688,
+      "streak": 0,
+      "absence_len": 1,
+      "balls_in_2026360": 0,
+      "freq10": 5,
+      "freq20": 9,
+      "freq30": 11,
+      "own_4code_base_rate": 0.4763,
+      "code_count_2026": 4
+    },
+    {
+      "rank": 9,
+      "zodiac": "龍",
+      "tier": 2,
+      "tier_name": "并列档（缺席1期 / 上期出现但不在前两档）",
+      "class": "4present_other",
+      "subklass": "streak1_return",
+      "subklass_rate": 0.462,
+      "subklass2": "s1ret2p",
+      "subklass2_rate": 0.4553,
+      "retgap": 2,
+      "class_rate": 0.4635,
+      "streak": 1,
+      "absence_len": 2,
+      "balls_in_2026360": 1,
+      "freq10": 3,
+      "freq20": 9,
+      "freq30": 14,
+      "own_4code_base_rate": 0.4246,
+      "code_count_2026": 4
+    },
+    {
+      "rank": 10,
+      "zodiac": "虎",
+      "tier": 2,
+      "tier_name": "并列档（缺席1期 / 上期出现但不在前两档）",
+      "class": "4present_other",
+      "subklass": "streak1_return",
+      "subklass_rate": 0.462,
+      "subklass2": "s1ret2p",
+      "subklass2_rate": 0.4553,
+      "retgap": 3,
+      "class_rate": 0.4635,
+      "streak": 1,
+      "absence_len": 3,
+      "balls_in_2026360": 1,
+      "freq10": 6,
+      "freq20": 11,
+      "freq30": 14,
+      "own_4code_base_rate": 0.4708,
+      "code_count_2026": 4
+    },
+    {
+      "rank": 11,
+      "zodiac": "狗",
+      "tier": 3,
+      "tier_name": "缺席2–3期档",
+      "class": "4absent_gap2-3",
+      "subklass": "gap2_3",
+      "subklass_rate": 0.4513,
+      "subklass2": "gap2_3",
+      "subklass2_rate": 0.4513,
+      "retgap": null,
+      "class_rate": 0.4513,
+      "streak": 0,
+      "absence_len": 3,
+      "balls_in_2026360": 0,
+      "freq10": 5,
+      "freq20": 9,
+      "freq30": 17,
+      "own_4code_base_rate": 0.4664,
+      "code_count_2026": 4
+    },
+    {
+      "rank": 12,
+      "zodiac": "兔",
+      "tier": 4,
+      "tier_name": "缺席≥4期档",
+      "class": "4absent_gap4p",
+      "subklass": "gap4p",
+      "subklass_rate": 0.4246,
+      "subklass2": "gap4p",
+      "subklass2_rate": 0.4246,
+      "retgap": null,
+      "class_rate": 0.4246,
+      "streak": 0,
+      "absence_len": 4,
+      "balls_in_2026360": 0,
+      "freq10": 3,
+      "freq20": 7,
+      "freq30": 12,
+      "own_4code_base_rate": 0.4857,
+      "code_count_2026": 4
+    }
+  ],
+  "walk_forward": {
+    "transitions": 2404,
+    "rule_mean_ownbase_tiebreak": 2.4846,
+    "rule_last300": 2.5433,
+    "rule_mean_page_tiebreak": 2.4884,
+    "uniform_null_mean": 2.3643,
+    "note": "Rebuilt forward from the 2411-row history (2404 same-era transitions). Revision-6 retgap-split rule 2.4929 vs revision-5 2.4963 vs revision-3 page tie-break 2.4884 vs own-base (revision 2, retired) 2.4846 vs uniform 2.3643; differences among orderings are inside noise and none is a measured predictive edge."
+  },
+  "K_and_repeat_history": {
+    "mean_distinct_identities_K_long": 5.675,
+    "share_K7_long": 0.1369,
+    "share_K7_last60_long": 0.2,
+    "last10_K_short": [
+      5,
+      7,
+      5,
+      7,
+      6,
+      7,
+      6,
+      4,
+      7,
+      7
+    ],
+    "repeat_count_mean_same_era": 2.752,
+    "repeat_count_distribution": {
+      "0": 24,
+      "1": 225,
+      "2": 708,
+      "3": 909,
+      "4": 447,
+      "5": 86,
+      "6": 5
+    },
+    "repeat_count_mean_when_K6": 2.909,
+    "K6_share_long": 0.4662
+  },
+  "track_record_published_lists": {
+    "periods": [
+      2026309,
+      2026360
+    ],
+    "n": 46,
+    "display_identity_hits_mean": 2.674,
+    "display_identity_hits_sd": 0.896,
+    "uniform_null_mean": 2.473,
+    "mean_K": 5.935,
+    "distribution_display_hits": {
+      "0": 1,
+      "1": 2,
+      "2": 16,
+      "3": 19,
+      "4": 8
+    },
+    "top_hit_rate": 0.63,
+    "top_hit_rate_last10": 0.7,
+    "pair_full_rate": 0.283,
+    "triple_full_rate": 0.043,
+    "triple_zero_rate": 0.043,
+    "pair_expected_full_uniform": 0.2052,
+    "triple_expected_full_uniform": 0.0805,
+    "pool_identity_hits_mean": 3.087,
+    "pool_uniform_mean": 2.967,
+    "display_number_hits_mean": 3.109,
+    "display_number_uniform_mean": 3.003,
+    "blocks": [
+      {
+        "from": 2026309,
+        "to": 2026316,
+        "n": 8,
+        "published_display_hits_mean": 3.125,
+        "uniform_null_mean": 2.396,
+        "published_minus_null": 0.729,
+        "top_hits": 6,
+        "pair_full": 3,
+        "triple_full": 0,
+        "triple_zero": 0
+      },
+      {
+        "from": 2026317,
+        "to": 2026327,
+        "n": 8,
+        "published_display_hits_mean": 2.375,
+        "uniform_null_mean": 2.292,
+        "published_minus_null": 0.083,
+        "top_hits": 5,
+        "pair_full": 2,
+        "triple_full": 1,
+        "triple_zero": 0
+      },
+      {
+        "from": 2026328,
+        "to": 2026335,
+        "n": 8,
+        "published_display_hits_mean": 2.75,
+        "uniform_null_mean": 2.552,
+        "published_minus_null": 0.198,
+        "top_hits": 4,
+        "pair_full": 2,
+        "triple_full": 0,
+        "triple_zero": 0
+      },
+      {
+        "from": 2026336,
+        "to": 2026346,
+        "n": 8,
+        "published_display_hits_mean": 3,
+        "uniform_null_mean": 2.5,
+        "published_minus_null": 0.5,
+        "top_hits": 5,
+        "pair_full": 2,
+        "triple_full": 1,
+        "triple_zero": 0
+      },
+      {
+        "from": 2026347,
+        "to": 2026355,
+        "n": 9,
+        "published_display_hits_mean": 2.333,
+        "uniform_null_mean": 2.546,
+        "published_minus_null": -0.213,
+        "top_hits": 5,
+        "pair_full": 2,
+        "triple_full": 0,
+        "triple_zero": 1
+      },
+      {
+        "from": 2026356,
+        "to": 2026356,
+        "n": 1,
+        "published_display_hits_mean": 4,
+        "uniform_null_mean": 2.917,
+        "published_minus_null": 1.083,
+        "top_hits": 1,
+        "pair_full": 1,
+        "triple_full": 0,
+        "triple_zero": 0
+      },
+      {
+        "from": 2026357,
+        "to": 2026357,
+        "n": 1,
+        "published_display_hits_mean": 3,
+        "uniform_null_mean": 2.5,
+        "published_minus_null": 0.5,
+        "top_hits": 1,
+        "pair_full": 0,
+        "triple_full": 0,
+        "triple_zero": 0
+      },
+      {
+        "from": 2026358,
+        "to": 2026358,
+        "n": 1,
+        "published_display_hits_mean": 0,
+        "uniform_null_mean": 1.667,
+        "published_minus_null": -1.667,
+        "top_hits": 0,
+        "pair_full": 0,
+        "triple_full": 0,
+        "triple_zero": 1
+      },
+      {
+        "from": 2026359,
+        "to": 2026359,
+        "n": 1,
+        "published_display_hits_mean": 2,
+        "uniform_null_mean": 2.917,
+        "published_minus_null": -0.917,
+        "top_hits": 1,
+        "pair_full": 1,
+        "triple_full": 0,
+        "triple_zero": 0
+      },
+      {
+        "from": 2026360,
+        "to": 2026360,
+        "n": 1,
+        "published_display_hits_mean": 3,
+        "uniform_null_mean": 2.917,
+        "published_minus_null": 0.083,
+        "top_hits": 1,
+        "pair_full": 0,
+        "triple_full": 0,
+        "triple_zero": 0
+      }
+    ],
+    "paired_diff_vs_null_all": {
+      "n": 46,
+      "obs_mean": 2.674,
+      "null_mean": 2.473,
+      "diff": 0.201,
+      "se": 0.131,
+      "t": 1.53
+    },
+    "paired_diff_vs_null_last10": {
+      "n": 10,
+      "obs_mean": 2.3,
+      "null_mean": 2.542,
+      "diff": -0.242,
+      "se": 0.335,
+      "t": -0.72
+    },
+    "paired_diff_vs_null_last8": {
+      "n": 8,
+      "obs_mean": 2.375,
+      "null_mean": 2.552,
+      "diff": -0.177,
+      "se": 0.324,
+      "t": -0.55
+    },
+    "paired_diff_vs_null_last6": {
+      "n": 6,
+      "obs_mean": 2.5,
+      "null_mean": 2.569,
+      "diff": -0.069,
+      "se": 0.419,
+      "t": -0.17
+    },
+    "per_period": [
+      {
+        "target": 2026351,
+        "display": [
+          "馬",
+          "狗",
+          "龍",
+          "鷄",
+          "牛"
+        ],
+        "hits": 3,
+        "K": 5,
+        "null": 2.08,
+        "top_hit": true,
+        "pair_hits": 0,
+        "triple_hits": 2
+      },
+      {
+        "target": 2026352,
+        "display": [
+          "狗",
+          "牛",
+          "鼠",
+          "龍",
+          "馬"
+        ],
+        "hits": 1,
+        "K": 7,
+        "null": 2.92,
+        "top_hit": false,
+        "pair_hits": 1,
+        "triple_hits": 0
+      },
+      {
+        "target": 2026353,
+        "display": [
+          "馬",
+          "鼠",
+          "虎",
+          "蛇",
+          "鷄"
+        ],
+        "hits": 2,
+        "K": 5,
+        "null": 2.08,
+        "top_hit": false,
+        "pair_hits": 1,
+        "triple_hits": 2
+      },
+      {
+        "target": 2026354,
+        "display": [
+          "馬",
+          "鷄",
+          "鼠",
+          "羊",
+          "兔"
+        ],
+        "hits": 2,
+        "K": 7,
+        "null": 2.92,
+        "top_hit": true,
+        "pair_hits": 0,
+        "triple_hits": 1
+      },
+      {
+        "target": 2026355,
+        "display": [
+          "馬",
+          "狗",
+          "牛",
+          "兔",
+          "鼠"
+        ],
+        "hits": 3,
+        "K": 6,
+        "null": 2.5,
+        "top_hit": true,
+        "pair_hits": 2,
+        "triple_hits": 1
+      },
+      {
+        "target": 2026356,
+        "display": [
+          "馬",
+          "虎",
+          "羊",
+          "狗",
+          "猴"
+        ],
+        "hits": 4,
+        "K": 7,
+        "null": 2.92,
+        "top_hit": true,
+        "pair_hits": 2,
+        "triple_hits": 2
+      },
+      {
+        "target": 2026357,
+        "display": [
+          "馬",
+          "虎",
+          "羊",
+          "狗",
+          "兔"
+        ],
+        "hits": 3,
+        "K": 6,
+        "null": 2.5,
+        "top_hit": true,
+        "pair_hits": 1,
+        "triple_hits": 1
+      },
+      {
+        "target": 2026358,
+        "display": [
+          "馬",
+          "龍",
+          "羊",
+          "狗",
+          "虎"
+        ],
+        "hits": 0,
+        "K": 4,
+        "null": 1.67,
+        "top_hit": false,
+        "pair_hits": 0,
+        "triple_hits": 0
+      },
+      {
+        "target": 2026359,
+        "display": [
+          "馬",
+          "牛",
+          "虎",
+          "兔",
+          "龍"
+        ],
+        "hits": 2,
+        "K": 7,
+        "null": 2.92,
+        "top_hit": true,
+        "pair_hits": 2,
+        "triple_hits": 1
+      },
+      {
+        "target": 2026360,
+        "display": [
+          "馬",
+          "豬",
+          "猴",
+          "鷄",
+          "蛇"
+        ],
+        "hits": 3,
+        "K": 7,
+        "null": 2.92,
+        "top_hit": true,
+        "pair_hits": 1,
+        "triple_hits": 2
+      }
+    ]
+  },
+  "layout_baselines": [
+    {
+      "label": "revision-6 retgap-split sub-order: Top 单肖; pair 馬＋猴; triple 馬＋鼠＋牛（2026361 实际布局）",
+      "P_top": 0.5539,
+      "P_pair": 0.2427,
+      "P_triple": 0.0959,
+      "expected_complete_columns": 0.8925,
+      "P_any_column": 0.5539,
+      "P_all_three": 0.0331
+    },
+    {
+      "label": "prior coverage (revision-2): Top 单肖; pair A＋B; triple A＋C＋D（357 及以前）",
+      "P_top": 0.5539,
+      "P_pair": 0.2052,
+      "P_triple": 0.0805,
+      "expected_complete_columns": 0.8395,
+      "P_any_column": 0.6924,
+      "P_all_three": 0.0094
+    }
+  ],
+  "expected_identities_hit_2026360": {
+    "display_uniform_7_of_49_by_code_count": 2.4408,
+    "pool_uniform_7_of_49_by_code_count": 2.9125,
+    "display_uniform_K_over_12_at_K7": 2.9167,
+    "pool_uniform_K_over_12_at_K7": 3.5,
+    "note": "Uniform expectation uses the exact code counts (5 for 馬, 4 for the rest) with 7 of 49 drawn; the K/12 rows are the coarse approximation for a K=7 draw."
+  },
+  "k4_aftermath_analysis": {
+    "events": 144,
+    "share_of_history": 0.0597,
+    "period_sample_first5": [
+      2020151,
+      2020161,
+      2020164,
+      2020171,
+      2020207
+    ],
+    "period_sample_last5": [
+      2026239,
+      2026291,
+      2026313,
+      2026325,
+      2026358
+    ],
+    "next_draw_h1": {
+      "n": 144,
+      "next_K_mean": 5.5069,
+      "overlap_with_prev_set_mean": 1.8125,
+      "new_faces_mean": 3.6944
+    },
+    "next_draw_h2": {
+      "n": 144,
+      "next_K_mean": 5.5278,
+      "overlap_with_prev_set_mean": 2.0208,
+      "new_faces_mean": 3.5069
+    },
+    "next_draw_h3": {
+      "n": 143,
+      "next_K_mean": 5.5035,
+      "overlap_with_prev_set_mean": 1.9161,
+      "new_faces_mean": 3.5874
+    },
+    "baseline_h1_all_draws": {
+      "n": 2410,
+      "next_K_mean": 5.6747,
+      "overlap_with_prev_set_mean": 2.7539,
+      "new_faces_mean": 2.9207
+    },
+    "next_K_distribution_after_K4": {
+      "3": 1,
+      "4": 15,
+      "5": 53,
+      "6": 60,
+      "7": 15
+    },
+    "next_K_distribution_overall": {
+      "3": 6,
+      "4": 144,
+      "5": 807,
+      "6": 1124,
+      "7": 329
+    },
+    "P_next_is_K4_after_K4": 0.1042,
+    "P_next_is_sameK_after": 0.1042,
+    "P_next_is_K4_after": 0.1042,
+    "P_next_is_K7_after": 0.1042,
+    "P_next_is_K4_overall": 0.0598,
+    "P_next_is_K7_overall": 0.1365,
+    "presence_after_K4": {
+      "drawn_identities_next": {
+        "hits": 261,
+        "trials": 576,
+        "rate": 0.4531
+      },
+      "absent_identities_next": {
+        "hits": 532,
+        "trials": 1152,
+        "rate": 0.4618
+      },
+      "baseline_drawn_next": {
+        "hits": 6637,
+        "trials": 13676,
+        "rate": 0.4853
+      },
+      "baseline_absent_next": {
+        "hits": 7039,
+        "trials": 15244,
+        "rate": 0.4618
+      }
+    },
+    "class_rates_after_K4": {
+      "4absent_gap1": {
+        "hits": 207,
+        "trials": 465,
+        "rate": 0.4452
+      },
+      "4absent_gap2-3": {
+        "hits": 186,
+        "trials": 385,
+        "rate": 0.4831
+      },
+      "4absent_gap4p": {
+        "hits": 95,
+        "trials": 225,
+        "rate": 0.4222
+      },
+      "4present_other": {
+        "hits": 184,
+        "trials": 413,
+        "rate": 0.4455
+      },
+      "4present_streak2p_single": {
+        "hits": 44,
+        "trials": 96,
+        "rate": 0.4583
+      },
+      "five_absent": {
+        "hits": 44,
+        "trials": 77,
+        "rate": 0.5714
+      },
+      "five_present": {
+        "hits": 33,
+        "trials": 67,
+        "rate": 0.4925
+      }
+    },
+    "class_rates_after_K4_early_half": {
+      "4absent_gap1": {
+        "hits": 109,
+        "trials": 240,
+        "rate": 0.4542
+      },
+      "4absent_gap2-3": {
+        "hits": 91,
+        "trials": 199,
+        "rate": 0.4573
+      },
+      "4absent_gap4p": {
+        "hits": 49,
+        "trials": 105,
+        "rate": 0.4667
+      },
+      "4present_other": {
+        "hits": 88,
+        "trials": 201,
+        "rate": 0.4378
+      },
+      "4present_streak2p_single": {
+        "hits": 22,
+        "trials": 47,
+        "rate": 0.4681
+      },
+      "five_absent": {
+        "hits": 19,
+        "trials": 32,
+        "rate": 0.5938
+      },
+      "five_present": {
+        "hits": 17,
+        "trials": 40,
+        "rate": 0.425
+      }
+    },
+    "class_rates_after_K4_late_half": {
+      "4absent_gap1": {
+        "hits": 98,
+        "trials": 225,
+        "rate": 0.4356
+      },
+      "4absent_gap2-3": {
+        "hits": 95,
+        "trials": 186,
+        "rate": 0.5108
+      },
+      "4absent_gap4p": {
+        "hits": 46,
+        "trials": 120,
+        "rate": 0.3833
+      },
+      "4present_other": {
+        "hits": 96,
+        "trials": 212,
+        "rate": 0.4528
+      },
+      "4present_streak2p_single": {
+        "hits": 22,
+        "trials": 49,
+        "rate": 0.449
+      },
+      "five_absent": {
+        "hits": 25,
+        "trials": 45,
+        "rate": 0.5556
+      },
+      "five_present": {
+        "hits": 16,
+        "trials": 27,
+        "rate": 0.5926
+      }
+    },
+    "rule_replays_after_K4": {
+      "rev3page": {
+        "all": {
+          "n": 144,
+          "mean": 2.2778,
+          "null": 2.2946,
+          "diff": -0.0168
+        },
+        "early": {
+          "n": 72,
+          "mean": 2.1806,
+          "null": 2.2859,
+          "diff": -0.1053
+        },
+        "late": {
+          "n": 72,
+          "mean": 2.375,
+          "null": 2.3032,
+          "diff": 0.0718
+        }
+      },
+      "pagefill": {
+        "all": {
+          "n": 144,
+          "mean": 2.3125,
+          "null": 2.2946,
+          "diff": 0.0179
+        },
+        "early": {
+          "n": 72,
+          "mean": 2.2083,
+          "null": 2.2859,
+          "diff": -0.0775
+        },
+        "late": {
+          "n": 72,
+          "mean": 2.4167,
+          "null": 2.3032,
+          "diff": 0.1134
+        }
+      },
+      "rev5": {
+        "all": {
+          "n": 144,
+          "mean": 2.2986,
+          "null": 2.2946,
+          "diff": 0.0041
+        },
+        "early": {
+          "n": 72,
+          "mean": 2.2361,
+          "null": 2.2859,
+          "diff": -0.0498
+        },
+        "late": {
+          "n": 72,
+          "mean": 2.3611,
+          "null": 2.3032,
+          "diff": 0.0579
+        }
+      },
+      "rev6": {
+        "all": {
+          "n": 144,
+          "mean": 2.2708,
+          "null": 2.2946,
+          "diff": -0.0237
+        },
+        "early": {
+          "n": 72,
+          "mean": 2.2361,
+          "null": 2.2859,
+          "diff": -0.0498
+        },
+        "late": {
+          "n": 72,
+          "mean": 2.3056,
+          "null": 2.3032,
+          "diff": 0.0023
+        }
+      },
+      "ownbase": {
+        "all": {
+          "n": 144,
+          "mean": 2.3056,
+          "null": 2.2946,
+          "diff": 0.011
+        }
+      }
+    },
+    "rule_replay_all_same_era": {
+      "n": 2404,
+      "mean": 2.4884,
+      "null": 2.3643,
+      "diff": 0.1241
+    },
+    "L2_completed_columns_after_K4": {
+      "0": 52,
+      "1": 73,
+      "2": 16,
+      "3": 3
+    },
+    "mechanical_notes": "Overlap and new-face counts after K4 are largely mechanical: a K4 draw offers only 4 identities to repeat (observed overlap 1.8125) and 8 absent identities to fill from. The identity-level rates are the honest test: drawn 0.4531 vs baseline 0.4853, absent 0.4618 vs 0.4618.",
+    "interpretation": "After a K=4 draw (now 144 transitions; the most recent K4->next transition is 358->359, which landed K=7): (1) concentration partly persists - next K averages 5.5069 vs 5.6747 overall and K=4 itself recurs at 0.1042 vs 0.0598; (2) the four drawn identities do not cool beyond noise (drawn 0.4531 vs baseline 0.4853); (3) decisively, NO ordering measures an edge on these transitions: rev3page 2.2778, pagefill 2.3125, rev5 2.2986, rev6 2.2708, own-base 2.3056 vs uniform 2.2946, halves flipping sign - revision 4 (pagefill on K4 states) is retired in revision 5 and stays retired in revision 6; the unified ordering claims no edge on K4 states."
+  },
+  "k7_aftermath_analysis": {
+    "events": 330,
+    "share_of_history": 0.1369,
+    "period_sample_first5": [
+      2020130,
+      2020131,
+      2020134,
+      2020135,
+      2020136
+    ],
+    "period_sample_last5": [
+      2026352,
+      2026354,
+      2026356,
+      2026359,
+      2026360
+    ],
+    "next_draw_h1": {
+      "n": 329,
+      "next_K_mean": 5.7812,
+      "overlap_with_prev_set_mean": 3.4438,
+      "new_faces_mean": 2.3374
+    },
+    "next_draw_h2": {
+      "n": 328,
+      "next_K_mean": 5.7744,
+      "overlap_with_prev_set_mean": 3.4024,
+      "new_faces_mean": 2.372
+    },
+    "next_draw_h3": {
+      "n": 328,
+      "next_K_mean": 5.7226,
+      "overlap_with_prev_set_mean": 3.4238,
+      "new_faces_mean": 2.2988
+    },
+    "baseline_h1_all_draws": {
+      "n": 2410,
+      "next_K_mean": 5.6747,
+      "overlap_with_prev_set_mean": 2.7539,
+      "new_faces_mean": 2.9207
+    },
+    "next_K_distribution_after_K7": {
+      "3": 1,
+      "4": 21,
+      "5": 88,
+      "6": 158,
+      "7": 61
+    },
+    "next_K_distribution_overall": {
+      "3": 6,
+      "4": 144,
+      "5": 807,
+      "6": 1124,
+      "7": 329
+    },
+    "P_next_is_K7_after_K7": 0.1854,
+    "P_next_is_sameK_after": 0.1854,
+    "P_next_is_K4_after": 0.0638,
+    "P_next_is_K7_after": 0.1854,
+    "P_next_is_K4_overall": 0.0598,
+    "P_next_is_K7_overall": 0.1365,
+    "presence_after_K7": {
+      "drawn_identities_next": {
+        "hits": 1133,
+        "trials": 2303,
+        "rate": 0.492
+      },
+      "absent_identities_next": {
+        "hits": 769,
+        "trials": 1645,
+        "rate": 0.4675
+      },
+      "baseline_drawn_next": {
+        "hits": 6637,
+        "trials": 13676,
+        "rate": 0.4853
+      },
+      "baseline_absent_next": {
+        "hits": 7039,
+        "trials": 15244,
+        "rate": 0.4618
+      }
+    },
+    "class_rates_after_K7": {
+      "4absent_gap1": {
+        "hits": 347,
+        "trials": 725,
+        "rate": 0.4786
+      },
+      "4absent_gap2-3": {
+        "hits": 260,
+        "trials": 568,
+        "rate": 0.4577
+      },
+      "4absent_gap4p": {
+        "hits": 102,
+        "trials": 241,
+        "rate": 0.4232
+      },
+      "4present_other": {
+        "hits": 511,
+        "trials": 1096,
+        "rate": 0.4662
+      },
+      "4present_streak2p_single": {
+        "hits": 490,
+        "trials": 989,
+        "rate": 0.4954
+      },
+      "five_absent": {
+        "hits": 60,
+        "trials": 111,
+        "rate": 0.5405
+      },
+      "five_present": {
+        "hits": 132,
+        "trials": 218,
+        "rate": 0.6055
+      }
+    },
+    "class_rates_after_K7_early_half": {
+      "4absent_gap1": {
+        "hits": 176,
+        "trials": 361,
+        "rate": 0.4875
+      },
+      "4absent_gap2-3": {
+        "hits": 129,
+        "trials": 283,
+        "rate": 0.4558
+      },
+      "4absent_gap4p": {
+        "hits": 54,
+        "trials": 130,
+        "rate": 0.4154
+      },
+      "4present_other": {
+        "hits": 240,
+        "trials": 533,
+        "rate": 0.4503
+      },
+      "4present_streak2p_single": {
+        "hits": 254,
+        "trials": 508,
+        "rate": 0.5
+      },
+      "five_absent": {
+        "hits": 27,
+        "trials": 51,
+        "rate": 0.5294
+      },
+      "five_present": {
+        "hits": 75,
+        "trials": 114,
+        "rate": 0.6579
+      }
+    },
+    "class_rates_after_K7_late_half": {
+      "4absent_gap1": {
+        "hits": 171,
+        "trials": 364,
+        "rate": 0.4698
+      },
+      "4absent_gap2-3": {
+        "hits": 131,
+        "trials": 285,
+        "rate": 0.4596
+      },
+      "4absent_gap4p": {
+        "hits": 48,
+        "trials": 111,
+        "rate": 0.4324
+      },
+      "4present_other": {
+        "hits": 271,
+        "trials": 563,
+        "rate": 0.4813
+      },
+      "4present_streak2p_single": {
+        "hits": 236,
+        "trials": 481,
+        "rate": 0.4906
+      },
+      "five_absent": {
+        "hits": 33,
+        "trials": 60,
+        "rate": 0.55
+      },
+      "five_present": {
+        "hits": 57,
+        "trials": 104,
+        "rate": 0.5481
+      }
+    },
+    "rule_replays_after_K7": {
+      "rev3page": {
+        "all": {
+          "n": 329,
+          "mean": 2.5897,
+          "null": 2.4088,
+          "diff": 0.1809
+        },
+        "early": {
+          "n": 165,
+          "mean": 2.6424,
+          "null": 2.4116,
+          "diff": 0.2308
+        },
+        "late": {
+          "n": 164,
+          "mean": 2.5366,
+          "null": 2.406,
+          "diff": 0.1306
+        }
+      },
+      "pagefill": {
+        "all": {
+          "n": 329,
+          "mean": 2.5015,
+          "null": 2.4088,
+          "diff": 0.0927
+        },
+        "early": {
+          "n": 165,
+          "mean": 2.4545,
+          "null": 2.4116,
+          "diff": 0.0429
+        },
+        "late": {
+          "n": 164,
+          "mean": 2.5488,
+          "null": 2.406,
+          "diff": 0.1428
+        }
+      },
+      "rev5": {
+        "all": {
+          "n": 329,
+          "mean": 2.5653,
+          "null": 2.4088,
+          "diff": 0.1565
+        },
+        "early": {
+          "n": 165,
+          "mean": 2.6182,
+          "null": 2.4116,
+          "diff": 0.2066
+        },
+        "late": {
+          "n": 164,
+          "mean": 2.5122,
+          "null": 2.406,
+          "diff": 0.1062
+        }
+      },
+      "rev6": {
+        "all": {
+          "n": 329,
+          "mean": 2.5714,
+          "null": 2.4088,
+          "diff": 0.1626
+        },
+        "early": {
+          "n": 165,
+          "mean": 2.6424,
+          "null": 2.4116,
+          "diff": 0.2308
+        },
+        "late": {
+          "n": 164,
+          "mean": 2.5,
+          "null": 2.406,
+          "diff": 0.094
+        }
+      },
+      "ownbase": {
+        "all": {
+          "n": 329,
+          "mean": 2.5623,
+          "null": 2.4088,
+          "diff": 0.1535
+        }
+      }
+    },
+    "rule_replay_all_same_era": {
+      "n": 2404,
+      "mean": 2.4884,
+      "null": 2.3643,
+      "diff": 0.1241
+    },
+    "L2_completed_columns_after_K7": {
+      "0": 96,
+      "1": 172,
+      "2": 45,
+      "3": 16
+    },
+    "mechanical_notes": "Overlap after K7 is largely mechanical: 7 drawn identities available to repeat at the 0.4920 drawn-next rate gives the observed overlap 3.4438; only 5 absent identities remain to enter as new faces (2.3374). Identity-level rates: drawn 0.4920 vs baseline 0.4853, absent 0.4675 vs 0.4618.",
+    "interpretation": "After a K=7 draw (329 transitions): (1) the extreme partly persists - next K averages 5.7812 vs 5.6747 overall and K=7 itself recurs at 0.1854 vs 0.1365 baseline share; (2) drawn identities repeat at 0.4920 vs absent 0.4675 - a small gap, both halves in the same direction; (3) the class ordering is preserved after K7 (five_present 0.6055, streak2p_single 0.4954, gap>=4 0.4232 at the bottom) and the revision-6 replay after K7 measures 2.5714 vs uniform 2.4088 with both halves positive - in-sample descriptive (classes estimated on the same history), not an out-of-sample edge claim. The most recent transition, 359->360, was itself a K=7 draw following a K=7 draw - the back-to-back case this distribution quantifies."
+  },
+  "multi_dim_market_audit": {
+    "transitions": 2404,
+    "structural_baselines": {
+      "P4_four_code_presence_uniform": 0.4717,
+      "P5_five_code_presence_uniform": 0.5539
+    },
+    "gap_continuous_nonfive": {
+      "1": {
+        "hits": 3030,
+        "trials": 6463,
+        "rate": 0.4688
+      },
+      "2": {
+        "hits": 1542,
+        "trials": 3427,
+        "rate": 0.45
+      },
+      "3": {
+        "hits": 853,
+        "trials": 1880,
+        "rate": 0.4537
+      },
+      "4": {
+        "hits": 450,
+        "trials": 1024,
+        "rate": 0.4395
+      },
+      "5": {
+        "hits": 253,
+        "trials": 572,
+        "rate": 0.4423
+      },
+      "6": {
+        "hits": 133,
+        "trials": 317,
+        "rate": 0.4196
+      },
+      "7": {
+        "hits": 72,
+        "trials": 184,
+        "rate": 0.3913
+      },
+      "8": {
+        "hits": 112,
+        "trials": 305,
+        "rate": 0.3672
+      },
+      "present": {
+        "hits": 5826,
+        "trials": 12272,
+        "rate": 0.4747
+      }
+    },
+    "balls_prev_nonfive_present": {
+      "balls1": {
+        "hits": 4620,
+        "trials": 9632,
+        "rate": 0.4797
+      },
+      "balls2": {
+        "hits": 1139,
+        "trials": 2485,
+        "rate": 0.4584
+      },
+      "balls3": {
+        "hits": 65,
+        "trials": 153,
+        "rate": 0.4248
+      },
+      "balls4": {
+        "hits": 2,
+        "trials": 2,
+        "rate": 1.0
+      }
+    },
+    "streak_continuous_nonfive": {
+      "streak1": {
+        "hits": 2987,
+        "trials": 6465,
+        "rate": 0.462
+      },
+      "streak2": {
+        "hits": 1449,
+        "trials": 2981,
+        "rate": 0.4861
+      },
+      "streak3": {
+        "hits": 727,
+        "trials": 1439,
+        "rate": 0.5052
+      },
+      "streak4": {
+        "hits": 354,
+        "trials": 725,
+        "rate": 0.4883
+      },
+      "streak5": {
+        "hits": 153,
+        "trials": 353,
+        "rate": 0.4334
+      },
+      "streak6": {
+        "hits": 156,
+        "trials": 309,
+        "rate": 0.5049
+      }
+    },
+    "retgap_streak1_nonfive": {
+      "retgap1": {
+        "hits": 1419,
+        "trials": 3021,
+        "rate": 0.4697
+      },
+      "retgap2": {
+        "hits": 711,
+        "trials": 1536,
+        "rate": 0.4629
+      },
+      "retgap3": {
+        "hits": 382,
+        "trials": 851,
+        "rate": 0.4489
+      },
+      "retgap4": {
+        "hits": 457,
+        "trials": 1017,
+        "rate": 0.4494
+      }
+    },
+    "freq10_nonfive": {
+      "0": {
+        "hits": 52,
+        "trials": 139,
+        "rate": 0.3741
+      },
+      "1": {
+        "hits": 246,
+        "trials": 595,
+        "rate": 0.4134
+      },
+      "2": {
+        "hits": 835,
+        "trials": 1859,
+        "rate": 0.4492
+      },
+      "3": {
+        "hits": 1769,
+        "trials": 3830,
+        "rate": 0.4619
+      },
+      "4": {
+        "hits": 2800,
+        "trials": 5978,
+        "rate": 0.4684
+      },
+      "5": {
+        "hits": 2838,
+        "trials": 6159,
+        "rate": 0.4608
+      },
+      "6": {
+        "hits": 3731,
+        "trials": 7884,
+        "rate": 0.4732
+      }
+    },
+    "freq20_nonfive": {
+      "0": {
+        "hits": 5,
+        "trials": 12,
+        "rate": 0.4167
+      },
+      "1": {
+        "hits": 14,
+        "trials": 35,
+        "rate": 0.4
+      },
+      "10": {
+        "hits": 5668,
+        "trials": 12074,
+        "rate": 0.4694
+      },
+      "2": {
+        "hits": 35,
+        "trials": 84,
+        "rate": 0.4167
+      },
+      "3": {
+        "hits": 70,
+        "trials": 181,
+        "rate": 0.3867
+      },
+      "4": {
+        "hits": 165,
+        "trials": 372,
+        "rate": 0.4435
+      },
+      "5": {
+        "hits": 405,
+        "trials": 879,
+        "rate": 0.4608
+      },
+      "6": {
+        "hits": 733,
+        "trials": 1598,
+        "rate": 0.4587
+      },
+      "7": {
+        "hits": 1244,
+        "trials": 2698,
+        "rate": 0.4611
+      },
+      "8": {
+        "hits": 1854,
+        "trials": 3959,
+        "rate": 0.4683
+      },
+      "9": {
+        "hits": 2078,
+        "trials": 4552,
+        "rate": 0.4565
+      }
+    },
+    "freq30_nonfive": {
+      "0-4": {
+        "hits": 59,
+        "trials": 129,
+        "rate": 0.4574
+      },
+      "11+": {
+        "hits": 10774,
+        "trials": 23180,
+        "rate": 0.4648
+      },
+      "5-6": {
+        "hits": 79,
+        "trials": 195,
+        "rate": 0.4051
+      },
+      "7-8": {
+        "hits": 294,
+        "trials": 619,
+        "rate": 0.475
+      },
+      "9-10": {
+        "hits": 1065,
+        "trials": 2321,
+        "rate": 0.4589
+      }
+    },
+    "folk_partitions": {
+      "天肖地肖": {
+        "groups": {
+          "天肖": {
+            "hits": 6023,
+            "trials": 13023,
+            "rate": 0.4625
+          },
+          "地肖": {
+            "hits": 6248,
+            "trials": 13421,
+            "rate": 0.4655
+          }
+        },
+        "rate_spread_pp": 0.003,
+        "first_group": "天肖",
+        "first_group_count_persistence": {
+          "n": 2404,
+          "prev_mean": 2.8365,
+          "next_mean": 2.839,
+          "corr": 0.0434,
+          "next_by_prev": {
+            "0": 2.7368,
+            "1": 2.7425,
+            "2": 2.7734,
+            "3": 2.8788,
+            "4": 2.8963,
+            "5": 2.7564,
+            "6": 3
+          }
+        }
+      },
+      "阴阳肖": {
+        "groups": {
+          "阴性": {
+            "hits": 6030,
+            "trials": 13109,
+            "rate": 0.46
+          },
+          "阳性": {
+            "hits": 6241,
+            "trials": 13335,
+            "rate": 0.468
+          }
+        },
+        "rate_spread_pp": 0.008,
+        "first_group": "阴性",
+        "first_group_count_persistence": {
+          "n": 2404,
+          "prev_mean": 2.8215,
+          "next_mean": 2.8207,
+          "corr": 0.0228,
+          "next_by_prev": {
+            "0": 2.8333,
+            "1": 2.7459,
+            "2": 2.7866,
+            "3": 2.8568,
+            "4": 2.8203,
+            "5": 2.8333,
+            "6": 3
+          }
+        }
+      },
+      "单笔双笔": {
+        "groups": {
+          "单笔": {
+            "hits": 6003,
+            "trials": 13109,
+            "rate": 0.4579
+          },
+          "双笔": {
+            "hits": 6268,
+            "trials": 13335,
+            "rate": 0.47
+          }
+        },
+        "rate_spread_pp": 0.0121,
+        "first_group": "单笔",
+        "first_group_count_persistence": {
+          "n": 2404,
+          "prev_mean": 2.8103,
+          "next_mean": 2.8095,
+          "corr": 0.0539,
+          "next_by_prev": {
+            "0": 3.0588,
+            "1": 2.7377,
+            "2": 2.7393,
+            "3": 2.801,
+            "4": 2.9515,
+            "5": 2.7692,
+            "6": 3
+          }
+        }
+      },
+      "红蓝绿肖": {
+        "groups": {
+          "红肖": {
+            "hits": 4044,
+            "trials": 8654,
+            "rate": 0.4673
+          },
+          "蓝肖": {
+            "hits": 4182,
+            "trials": 8880,
+            "rate": 0.4709
+          },
+          "绿肖": {
+            "hits": 4045,
+            "trials": 8910,
+            "rate": 0.454
+          }
+        },
+        "rate_spread_pp": 0.0169,
+        "first_group": "红肖",
+        "first_group_count_persistence": {
+          "n": 2404,
+          "prev_mean": 1.9093,
+          "next_mean": 1.911,
+          "corr": 0.0357,
+          "next_by_prev": {
+            "0": 1.9099,
+            "1": 1.8505,
+            "2": 1.9382,
+            "3": 1.9046,
+            "4": 2.1268
+          }
+        }
+      },
+      "吉美凶丑": {
+        "groups": {
+          "吉美": {
+            "hits": 5938,
+            "trials": 12993,
+            "rate": 0.457
+          },
+          "凶丑": {
+            "hits": 6333,
+            "trials": 13451,
+            "rate": 0.4708
+          }
+        },
+        "rate_spread_pp": 0.0138,
+        "first_group": "吉美",
+        "first_group_count_persistence": {
+          "n": 2404,
+          "prev_mean": 2.8028,
+          "next_mean": 2.8028,
+          "corr": 0.0495,
+          "next_by_prev": {
+            "0": 2.8182,
+            "1": 2.7561,
+            "2": 2.748,
+            "3": 2.8162,
+            "4": 2.8412,
+            "5": 3.0263,
+            "6": 3
+          }
+        }
+      },
+      "黑中白边": {
+        "groups": {
+          "黑中": {
+            "hits": 5993,
+            "trials": 12993,
+            "rate": 0.4612
+          },
+          "白边": {
+            "hits": 6278,
+            "trials": 13451,
+            "rate": 0.4667
+          }
+        },
+        "rate_spread_pp": 0.0055,
+        "first_group": "黑中",
+        "first_group_count_persistence": {
+          "n": 2404,
+          "prev_mean": 2.8232,
+          "next_mean": 2.8257,
+          "corr": 0.0405,
+          "next_by_prev": {
+            "0": 3.0667,
+            "1": 2.8693,
+            "2": 2.767,
+            "3": 2.8099,
+            "4": 2.8778,
+            "5": 3.0833,
+            "6": 3.25
+          }
+        }
+      },
+      "男女肖": {
+        "groups": {
+          "男肖": {
+            "hits": 7009,
+            "trials": 15190,
+            "rate": 0.4614
+          },
+          "女肖": {
+            "hits": 5262,
+            "trials": 11254,
+            "rate": 0.4676
+          }
+        },
+        "rate_spread_pp": 0.0062,
+        "first_group": "男肖",
+        "first_group_count_persistence": {
+          "n": 2404,
+          "prev_mean": 3.3074,
+          "next_mean": 3.3111,
+          "corr": 0.0464,
+          "next_by_prev": {
+            "0": 3.8,
+            "1": 3.2857,
+            "2": 3.2053,
+            "3": 3.3074,
+            "4": 3.3484,
+            "5": 3.368,
+            "6": 3.6154
+          }
+        }
+      },
+      "季节组": {
+        "groups": {
+          "春": {
+            "hits": 2817,
+            "trials": 6123,
+            "rate": 0.4601
+          },
+          "夏": {
+            "hits": 2994,
+            "trials": 6517,
+            "rate": 0.4594
+          },
+          "秋": {
+            "hits": 3361,
+            "trials": 7212,
+            "rate": 0.466
+          },
+          "冬": {
+            "hits": 3099,
+            "trials": 6592,
+            "rate": 0.4701
+          }
+        },
+        "rate_spread_pp": 0.0107,
+        "first_group": "春",
+        "first_group_count_persistence": {
+          "n": 2404,
+          "prev_mean": 1.4201,
+          "next_mean": 1.4205,
+          "corr": 0.005,
+          "next_by_prev": {
+            "0": 1.4141,
+            "1": 1.4087,
+            "2": 1.4459,
+            "3": 1.3722
+          }
+        }
+      },
+      "三合": {
+        "groups": {
+          "鼠龍猴": {
+            "hits": 3042,
+            "trials": 6592,
+            "rate": 0.4615
+          },
+          "牛蛇鷄": {
+            "hits": 2951,
+            "trials": 6476,
+            "rate": 0.4557
+          },
+          "虎馬狗": {
+            "hits": 3034,
+            "trials": 6547,
+            "rate": 0.4634
+          },
+          "兔羊豬": {
+            "hits": 3244,
+            "trials": 6829,
+            "rate": 0.475
+          }
+        },
+        "rate_spread_pp": 0.0193,
+        "first_group": "鼠龍猴",
+        "first_group_count_persistence": {
+          "n": 2404,
+          "prev_mean": 1.4089,
+          "next_mean": 1.4114,
+          "corr": 0.027,
+          "next_by_prev": {
+            "0": 1.3733,
+            "1": 1.4066,
+            "2": 1.4131,
+            "3": 1.4892
+          }
+        }
+      },
+      "六合": {
+        "groups": {
+          "鼠牛": {
+            "hits": 1956,
+            "trials": 4188,
+            "rate": 0.467
+          },
+          "龍鷄": {
+            "hits": 1964,
+            "trials": 4455,
+            "rate": 0.4409
+          },
+          "虎豬": {
+            "hits": 2109,
+            "trials": 4455,
+            "rate": 0.4734
+          },
+          "蛇猴": {
+            "hits": 2073,
+            "trials": 4425,
+            "rate": 0.4685
+          },
+          "兔狗": {
+            "hits": 2100,
+            "trials": 4425,
+            "rate": 0.4746
+          },
+          "馬羊": {
+            "hits": 2069,
+            "trials": 4496,
+            "rate": 0.4602
+          }
+        },
+        "rate_spread_pp": 0.0337,
+        "first_group": "鼠牛",
+        "first_group_count_persistence": {
+          "n": 2404,
+          "prev_mean": 0.9667,
+          "next_mean": 0.9684,
+          "corr": -0.0096,
+          "next_by_prev": {
+            "0": 0.9557,
+            "1": 0.9878,
+            "2": 0.9329
+          }
+        }
+      }
+    },
+    "within_streak2p_single": {
+      "freq10_2": {
+        "hits": 22,
+        "trials": 45,
+        "rate": 0.4889
+      },
+      "freq10_3": {
+        "hits": 111,
+        "trials": 213,
+        "rate": 0.5211
+      },
+      "freq10_4": {
+        "hits": 314,
+        "trials": 644,
+        "rate": 0.4876
+      },
+      "freq10_5": {
+        "hits": 530,
+        "trials": 1085,
+        "rate": 0.4885
+      },
+      "freq10_6": {
+        "hits": 1253,
+        "trials": 2527,
+        "rate": 0.4958
+      },
+      "freq20_2": {
+        "hits": 3,
+        "trials": 8,
+        "rate": 0.375
+      },
+      "freq20_3": {
+        "hits": 5,
+        "trials": 9,
+        "rate": 0.5556
+      },
+      "freq20_4": {
+        "hits": 11,
+        "trials": 17,
+        "rate": 0.6471
+      },
+      "freq20_5": {
+        "hits": 29,
+        "trials": 51,
+        "rate": 0.5686
+      },
+      "freq20_6": {
+        "hits": 60,
+        "trials": 113,
+        "rate": 0.531
+      },
+      "freq20_7": {
+        "hits": 120,
+        "trials": 244,
+        "rate": 0.4918
+      },
+      "freq20_8": {
+        "hits": 229,
+        "trials": 455,
+        "rate": 0.5033
+      },
+      "freq20_9": {
+        "hits": 1773,
+        "trials": 3617,
+        "rate": 0.4902
+      },
+      "streak2": {
+        "hits": 1145,
+        "trials": 2354,
+        "rate": 0.4864
+      },
+      "streak3": {
+        "hits": 1085,
+        "trials": 2160,
+        "rate": 0.5023
+      }
+    },
+    "pet_vs_wild_nonfive_next": {
+      "家禽": {
+        "hits": 6358,
+        "trials": 13759,
+        "rate": 0.4621
+      },
+      "野兽": {
+        "hits": 5913,
+        "trials": 12685,
+        "rate": 0.4661
+      }
+    },
+    "pet_count_persistence": {
+      "n": 2404,
+      "prev_mean": 2.8136,
+      "next_mean": 2.812,
+      "corr": 0.04,
+      "next_by_prev": {
+        "0": 2.5833,
+        "1": 2.7604,
+        "2": 2.8006,
+        "3": 2.7876,
+        "4": 2.8734,
+        "5": 2.9588,
+        "6": 3
+      }
+    },
+    "wuxing_nonfive_next": {
+      "土": {
+        "hits": 4045,
+        "trials": 8910,
+        "rate": 0.454
+      },
+      "木": {
+        "hits": 1946,
+        "trials": 4072,
+        "rate": 0.4779
+      },
+      "水": {
+        "hits": 2166,
+        "trials": 4541,
+        "rate": 0.477
+      },
+      "火": {
+        "hits": 1873,
+        "trials": 4113,
+        "rate": 0.4554
+      },
+      "金": {
+        "hits": 2241,
+        "trials": 4808,
+        "rate": 0.4661
+      }
+    },
+    "wuxing_count_persistence_corr": {
+      "金": 0.0122,
+      "木": 0.0542,
+      "水": 0.0003,
+      "火": 0.0305,
+      "土": 0.0212
+    },
+    "chong_clash_pairs": {
+      "pairs": [
+        "鼠馬",
+        "牛羊",
+        "虎猴",
+        "兔鷄",
+        "龍狗",
+        "蛇豬"
+      ],
+      "both_present_rate_by_pair": [
+        0.2082,
+        0.2053,
+        0.2148,
+        0.2078,
+        0.1829,
+        0.2124
+      ],
+      "both_present_rate_mean_chong": 0.2052,
+      "both_present_rate_mean_all66_pairs": 0.2058,
+      "opposite_next_given_partner_in_prev": 0.4767,
+      "opposite_next_overall": 0.4729
+    },
+    "previous_draw_number_structure": {
+      "odd_count": {
+        "corr": 0.0529,
+        "next_mean": 3.5869,
+        "by_prev": {
+          "0": {
+            "n": 6,
+            "next_mean": 3.8333
+          },
+          "1": {
+            "n": 103,
+            "next_mean": 3.5243
+          },
+          "2": {
+            "n": 333,
+            "next_mean": 3.5886
+          },
+          "3": {
+            "n": 697,
+            "next_mean": 3.505
+          },
+          "4": {
+            "n": 730,
+            "next_mean": 3.5411
+          },
+          "5": {
+            "n": 388,
+            "next_mean": 3.7603
+          },
+          "6": {
+            "n": 135,
+            "next_mean": 3.7778
+          },
+          "7": {
+            "n": 12,
+            "next_mean": 3.75
+          }
+        }
+      },
+      "big_count_ge25": {
+        "corr": 0.0262,
+        "next_mean": 3.5861,
+        "by_prev": {
+          "0": {
+            "n": 22,
+            "next_mean": 3.6364
+          },
+          "1": {
+            "n": 101,
+            "next_mean": 3.6436
+          },
+          "2": {
+            "n": 306,
+            "next_mean": 3.5
+          },
+          "3": {
+            "n": 713,
+            "next_mean": 3.5835
+          },
+          "4": {
+            "n": 686,
+            "next_mean": 3.5481
+          },
+          "5": {
+            "n": 453,
+            "next_mean": 3.649
+          },
+          "6": {
+            "n": 107,
+            "next_mean": 3.757
+          },
+          "7": {
+            "n": 16,
+            "next_mean": 3.625
+          }
+        }
+      },
+      "red_wave_count": {
+        "corr": 0.0202,
+        "next_mean": 2.4143,
+        "by_prev": {
+          "0": {
+            "n": 99,
+            "next_mean": 2.3838
+          },
+          "1": {
+            "n": 441,
+            "next_mean": 2.3537
+          },
+          "2": {
+            "n": 743,
+            "next_mean": 2.4226
+          },
+          "3": {
+            "n": 688,
+            "next_mean": 2.4288
+          },
+          "4": {
+            "n": 354,
+            "next_mean": 2.4576
+          },
+          "5": {
+            "n": 74,
+            "next_mean": 2.4189
+          },
+          "6": {
+            "n": 5,
+            "next_mean": 2
+          }
+        }
+      },
+      "blue_wave_count": {
+        "corr": 0.0307,
+        "next_mean": 2.2816,
+        "by_prev": {
+          "0": {
+            "n": 118,
+            "next_mean": 2.2797
+          },
+          "1": {
+            "n": 481,
+            "next_mean": 2.2183
+          },
+          "2": {
+            "n": 831,
+            "next_mean": 2.2936
+          },
+          "3": {
+            "n": 618,
+            "next_mean": 2.2557
+          },
+          "4": {
+            "n": 299,
+            "next_mean": 2.3813
+          },
+          "5": {
+            "n": 52,
+            "next_mean": 2.4038
+          },
+          "6": {
+            "n": 5,
+            "next_mean": 2.4
+          }
+        }
+      },
+      "prev_K_to_next_K": {
+        "corr": 0.0925,
+        "next_mean": 5.6743,
+        "by_prev": {
+          "3": {
+            "n": 6,
+            "next_mean": 5.6667
+          },
+          "4": {
+            "n": 144,
+            "next_mean": 5.5069
+          },
+          "5": {
+            "n": 805,
+            "next_mean": 5.6037
+          },
+          "6": {
+            "n": 1123,
+            "next_mean": 5.7159
+          },
+          "7": {
+            "n": 326,
+            "next_mean": 5.7791
+          }
+        }
+      },
+      "prev_K_to_overlap_corr": 0.4168
+    },
+    "market_method_sources_checked": [
+      "家禽/野兽 and 五行/六冲 category taxonomies and 冷热/遗漏/波色/奇偶/大小/区间/和值/连号 dimensions as commonly published for 六合彩 analysis (web search, 2026-12-25); several market sources themselves warn draws are independent and cold numbers are not due.",
+      "Folk zodiac partitions tested this cycle under the definitions published by market property tables (searched 2026-12-27): 天肖={牛兔龍馬猴豬}/地肖={鼠虎蛇羊鷄狗}, 阴性={鼠龍蛇馬狗豬}/阳性={牛虎兔羊猴鷄}, 单笔={鼠龍馬蛇鷄豬}/双笔={牛虎兔羊猴狗}, 红肖={馬兔鼠鷄}/蓝肖={蛇虎豬猴}/绿肖={羊龍牛狗}, 吉美={兔龍蛇馬羊鷄}/凶丑={鼠牛虎猴狗豬}, 黑中={兔龍蛇馬羊猴}/白边={鼠牛虎鷄狗豬}, 男肖={鼠牛虎龍馬猴狗}/女肖={兔蛇羊鷄豬}, 季节组 春{虎兔龍}/夏{蛇馬羊}/秋{猴鷄狗}/冬{鼠牛豬}, 三合 {鼠龍猴|牛蛇鷄|虎馬狗|兔羊豬}, 六合 {鼠牛|龍鷄|虎豬|蛇猴|兔狗|馬羊}."
+    ],
+    "interpretation": "Market dimensions measured on the same 2404 same-era transitions: (1) omission - presence rate FALLS as the gap lengthens (gap1 to gap>=8), so \"chase the coldest\" is unsupported and gap>=4 stays last; (2) frequency windows - raw freq10/freq20/freq30 rise with presence (confounded with streak) but are flat INSIDE streak2p_single; no window enters the ordering; (3) pet/wild presence is flat (46.2% vs 46.6% non-five) and the pet-count persistence slope is inside selection noise; (4) five-element rates span 45.4-47.8% - inside clustered noise under multiple comparisons, not used; (5) clash (六冲) pairs co-present at exactly the all-pairs rate and the opposite partner is not suppressed next draw; (6) previous-draw odd/big/wave counts correlate 0.02-0.05 with their next-draw values; (7) folk partitions tested this cycle with market-source definitions （天肖/地肖 spread 0.3pp, 阴阳 0.8pp, 单笔/双笔 1.2pp, 吉美/凶丑 1.4pp, 黑中/白边 0.6pp, 男女肖 0.6pp, 红蓝绿肖 1.7pp, 季节组 1.1pp, 三合 1.9pp, 六合 3.4pp max-min on ~4,800 trials per pair-group) - all inside clustered noise across the ten partitions examined, none adopted. The dimensions that DO carry descriptive signal are the finer state variables used by revision 6: streak length, balls in previous draw, absence/return-gap length (now split inside streak1_return), and the five-code structural count."
+  },
+  "rule_replays_by_prevK": {
+    "all": {
+      "rev6": {
+        "n": 2404,
+        "mean": 2.4929,
+        "null": 2.3643,
+        "diff": 0.1286
+      },
+      "rev5": {
+        "n": 2404,
+        "mean": 2.4963,
+        "null": 2.3643,
+        "diff": 0.132
+      },
+      "rev3page": {
+        "n": 2404,
+        "mean": 2.4884,
+        "null": 2.3643,
+        "diff": 0.1241
+      },
+      "pagefill": {
+        "n": 2404,
+        "mean": 2.4426,
+        "null": 2.3643,
+        "diff": 0.0783
+      },
+      "ownbase": {
+        "n": 2404,
+        "mean": 2.4846,
+        "null": 2.3643,
+        "diff": 0.1203
+      }
+    },
+    "after_K4": {
+      "rev6": {
+        "n": 144,
+        "mean": 2.2708,
+        "null": 2.2946,
+        "diff": -0.0237
+      },
+      "rev5": {
+        "n": 144,
+        "mean": 2.2986,
+        "null": 2.2946,
+        "diff": 0.0041
+      },
+      "rev3page": {
+        "n": 144,
+        "mean": 2.2778,
+        "null": 2.2946,
+        "diff": -0.0168
+      },
+      "pagefill": {
+        "n": 144,
+        "mean": 2.3125,
+        "null": 2.2946,
+        "diff": 0.0179
+      },
+      "ownbase": {
+        "n": 144,
+        "mean": 2.3056,
+        "null": 2.2946,
+        "diff": 0.011
+      }
+    },
+    "after_K7": {
+      "rev6": {
+        "n": 326,
+        "mean": 2.5675,
+        "null": 2.408,
+        "diff": 0.1595
+      },
+      "rev5": {
+        "n": 326,
+        "mean": 2.5644,
+        "null": 2.408,
+        "diff": 0.1564
+      },
+      "rev3page": {
+        "n": 326,
+        "mean": 2.5859,
+        "null": 2.408,
+        "diff": 0.1779
+      },
+      "pagefill": {
+        "n": 326,
+        "mean": 2.5,
+        "null": 2.408,
+        "diff": 0.092
+      },
+      "ownbase": {
+        "n": 326,
+        "mean": 2.5613,
+        "null": 2.408,
+        "diff": 0.1534
+      }
+    },
+    "after_K7_halves": {
+      "rev6_early": {
+        "n": 163,
+        "mean": 2.6442,
+        "null": 2.4131,
+        "diff": 0.2311
+      },
+      "rev6_late": {
+        "n": 163,
+        "mean": 2.4908,
+        "null": 2.4029,
+        "diff": 0.0879
+      },
+      "rev5_early": {
+        "n": 163,
+        "mean": 2.6196,
+        "null": 2.4131,
+        "diff": 0.2065
+      },
+      "rev5_late": {
+        "n": 163,
+        "mean": 2.5092,
+        "null": 2.4029,
+        "diff": 0.1063
+      },
+      "rev3page_early": {
+        "n": 163,
+        "mean": 2.6442,
+        "null": 2.4131,
+        "diff": 0.2311
+      },
+      "rev3page_late": {
+        "n": 163,
+        "mean": 2.5276,
+        "null": 2.4029,
+        "diff": 0.1247
+      }
+    },
+    "after_K4_halves": {
+      "rev6_early": {
+        "n": 72,
+        "mean": 2.2361,
+        "null": 2.2859,
+        "diff": -0.0498
+      },
+      "rev6_late": {
+        "n": 72,
+        "mean": 2.3056,
+        "null": 2.3032,
+        "diff": 0.0023
+      },
+      "rev5_early": {
+        "n": 72,
+        "mean": 2.2361,
+        "null": 2.2859,
+        "diff": -0.0498
+      },
+      "rev5_late": {
+        "n": 72,
+        "mean": 2.3611,
+        "null": 2.3032,
+        "diff": 0.0579
+      },
+      "rev3page_early": {
+        "n": 72,
+        "mean": 2.1806,
+        "null": 2.2859,
+        "diff": -0.1053
+      },
+      "rev3page_late": {
+        "n": 72,
+        "mean": 2.375,
+        "null": 2.3032,
+        "diff": 0.0718
+      },
+      "pagefill_early": {
+        "n": 72,
+        "mean": 2.2083,
+        "null": 2.2859,
+        "diff": -0.0775
+      },
+      "pagefill_late": {
+        "n": 72,
+        "mean": 2.4167,
+        "null": 2.3032,
+        "diff": 0.1134
+      }
+    }
+  },
+  "failure_audit_multi_period": {
+    "lists": 46,
+    "period_range": [
+      2026309,
+      2026360
+    ],
+    "slot_semantics": "every pool member except the reserve, classed at selection time; default decisions Top+A+B+C+D, disjoint6/overlap5 decisions Top + explicit pair/triple members",
+    "tier_slots_of_published_columns": {
+      "five_code": {
+        "hits": 27,
+        "present": 40,
+        "rate": 0.675
+      },
+      "gap1": {
+        "hits": 30,
+        "present": 51,
+        "rate": 0.5882
+      },
+      "gap2_3": {
+        "hits": 12,
+        "present": 29,
+        "rate": 0.4138
+      },
+      "gap4p": {
+        "hits": 0,
+        "present": 10,
+        "rate": 0.0
+      },
+      "streak2p_multi": {
+        "hits": 6,
+        "present": 9,
+        "rate": 0.6667
+      },
+      "streak2p_single": {
+        "hits": 34,
+        "present": 58,
+        "rate": 0.5862
+      },
+      "tie_present": {
+        "hits": 16,
+        "present": 39,
+        "rate": 0.4103
+      }
+    },
+    "display_slot_tiers": {
+      "five_code": {
+        "hits": 27,
+        "present": 40,
+        "rate": 0.675
+      },
+      "gap1": {
+        "hits": 30,
+        "present": 51,
+        "rate": 0.5882
+      },
+      "gap2_3": {
+        "hits": 11,
+        "present": 28,
+        "rate": 0.3929
+      },
+      "gap4p": {
+        "hits": 0,
+        "present": 10,
+        "rate": 0.0
+      },
+      "streak2p_multi": {
+        "hits": 6,
+        "present": 9,
+        "rate": 0.6667
+      },
+      "streak2p_single": {
+        "hits": 34,
+        "present": 56,
+        "rate": 0.6071
+      },
+      "tie_present": {
+        "hits": 14,
+        "present": 36,
+        "rate": 0.3889
+      }
+    },
+    "finer_class_splits": {
+      "five_absent": {
+        "present": 1037,
+        "hits": 580,
+        "rate": 0.5593
+      },
+      "five_present": {
+        "present": 1367,
+        "hits": 790,
+        "rate": 0.5779
+      },
+      "gap1": {
+        "present": 6463,
+        "hits": 3030,
+        "rate": 0.4688
+      },
+      "gap2_3": {
+        "present": 5307,
+        "hits": 2395,
+        "rate": 0.4513
+      },
+      "gap4p": {
+        "present": 2402,
+        "hits": 1020,
+        "rate": 0.4246
+      },
+      "streak1_return": {
+        "present": 6465,
+        "hits": 2987,
+        "rate": 0.462
+      },
+      "streak2p_multi": {
+        "present": 1293,
+        "hits": 609,
+        "rate": 0.471
+      },
+      "streak2p_single": {
+        "present": 4514,
+        "hits": 2230,
+        "rate": 0.494
+      }
+    },
+    "layout_counterfactual": {
+      "L0_prior_coverage": {
+        "lists": 46,
+        "completed_single_top": 29,
+        "completed_pair": 12,
+        "completed_triple": 2,
+        "completed_columns_total": 43,
+        "zero_column_lists": 12,
+        "zero_periods": [
+          2026314,
+          2026315,
+          2026317,
+          2026328,
+          2026329,
+          2026335,
+          2026339,
+          2026346,
+          2026347,
+          2026352,
+          2026353,
+          2026358
+        ]
+      },
+      "L2_revision3": {
+        "lists": 46,
+        "completed_single_top": 29,
+        "completed_pair": 17,
+        "completed_triple": 8,
+        "completed_columns_total": 54,
+        "zero_column_lists": 17,
+        "zero_periods": [
+          2026314,
+          2026315,
+          2026317,
+          2026318,
+          2026323,
+          2026328,
+          2026329,
+          2026334,
+          2026335,
+          2026339,
+          2026340,
+          2026346,
+          2026347,
+          2026349,
+          2026352,
+          2026353,
+          2026358
+        ]
+      }
+    },
+    "zero_pool_lists": [],
+    "d_slot_revision2": {
+      "record": [
+        {
+          "period": 2026309,
+          "top": "馬",
+          "A": "蛇",
+          "D": "羊",
+          "D_class": "gap1",
+          "D_in_next": false,
+          "zero": false
+        },
+        {
+          "period": 2026310,
+          "top": "馬",
+          "A": "蛇",
+          "D": "兔",
+          "D_class": "streak2p_single",
+          "D_in_next": true,
+          "zero": false
+        },
+        {
+          "period": 2026311,
+          "top": "馬",
+          "A": "兔",
+          "D": "龍",
+          "D_class": "gap1",
+          "D_in_next": false,
+          "zero": false
+        },
+        {
+          "period": 2026312,
+          "top": "蛇",
+          "A": "兔",
+          "D": "龍",
+          "D_class": "gap2_3",
+          "D_in_next": true,
+          "zero": false
+        },
+        {
+          "period": 2026313,
+          "top": "鼠",
+          "A": "兔",
+          "D": "豬",
+          "D_class": "streak2p_single",
+          "D_in_next": true,
+          "zero": false
+        },
+        {
+          "period": 2026314,
+          "top": "牛",
+          "A": "虎",
+          "D": "鷄",
+          "D_class": "gap1",
+          "D_in_next": true,
+          "zero": false
+        },
+        {
+          "period": 2026315,
+          "top": "虎",
+          "A": "蛇",
+          "D": "兔",
+          "D_class": "gap2_3",
+          "D_in_next": false,
+          "zero": false
+        },
+        {
+          "period": 2026316,
+          "top": "鷄",
+          "A": "狗",
+          "D": "虎",
+          "D_class": "gap4p",
+          "D_in_next": false,
+          "zero": false
+        },
+        {
+          "period": 2026317,
+          "top": "狗",
+          "A": "兔",
+          "D": "牛",
+          "D_class": "gap1",
+          "D_in_next": true,
+          "zero": false
+        },
+        {
+          "period": 2026318,
+          "top": "牛",
+          "A": "馬",
+          "D": "鷄",
+          "D_class": "streak2p_single",
+          "D_in_next": true,
+          "zero": false
+        },
+        {
+          "period": 2026320,
+          "top": "羊",
+          "A": "兔",
+          "D": "蛇",
+          "D_class": "gap1",
+          "D_in_next": true,
+          "zero": false
+        },
+        {
+          "period": 2026321,
+          "top": "狗",
+          "A": "蛇",
+          "D": "馬",
+          "D_class": "five_code",
+          "D_in_next": true,
+          "zero": false
+        },
+        {
+          "period": 2026323,
+          "top": "兔",
+          "A": "蛇",
+          "D": "馬",
+          "D_class": "five_code",
+          "D_in_next": false,
+          "zero": false
+        },
+        {
+          "period": 2026325,
+          "top": "虎",
+          "A": "狗",
+          "D": "蛇",
+          "D_class": "streak2p_single",
+          "D_in_next": false,
+          "zero": false
+        },
+        {
+          "period": 2026326,
+          "top": "羊",
+          "A": "虎",
+          "D": "鷄",
+          "D_class": "streak2p_single",
+          "D_in_next": true,
+          "zero": false
+        },
+        {
+          "period": 2026327,
+          "top": "馬",
+          "A": "鷄",
+          "D": "牛",
+          "D_class": "gap4p",
+          "D_in_next": false,
+          "zero": false
+        },
+        {
+          "period": 2026328,
+          "top": "馬",
+          "A": "狗",
+          "D": "蛇",
+          "D_class": "gap2_3",
+          "D_in_next": false,
+          "zero": false
+        },
+        {
+          "period": 2026329,
+          "top": "馬",
+          "A": "虎",
+          "D": "羊",
+          "D_class": "streak2p_single",
+          "D_in_next": false,
+          "zero": false
+        },
+        {
+          "period": 2026330,
+          "top": "馬",
+          "A": "鷄",
+          "D": "虎",
+          "D_class": "gap1",
+          "D_in_next": false,
+          "zero": false
+        },
+        {
+          "period": 2026331,
+          "top": "馬",
+          "A": "狗",
+          "D": "蛇",
+          "D_class": "tie_present",
+          "D_in_next": true,
+          "zero": false
+        },
+        {
+          "period": 2026332,
+          "top": "馬",
+          "A": "虎",
+          "D": "羊",
+          "D_class": "gap2_3",
+          "D_in_next": false,
+          "zero": false
+        },
+        {
+          "period": 2026339,
+          "top": "狗",
+          "A": "蛇",
+          "D": "馬",
+          "D_class": "five_code",
+          "D_in_next": true,
+          "zero": false
+        },
+        {
+          "period": 2026340,
+          "top": "鷄",
+          "A": "馬",
+          "D": "猴",
+          "D_class": "gap2_3",
+          "D_in_next": false,
+          "zero": false
+        },
+        {
+          "period": 2026341,
+          "top": "鼠",
+          "A": "牛",
+          "D": "兔",
+          "D_class": "gap1",
+          "D_in_next": true,
+          "zero": false
+        },
+        {
+          "period": 2026345,
+          "top": "狗",
+          "A": "牛",
+          "D": "龍",
+          "D_class": "gap1",
+          "D_in_next": true,
+          "zero": false
+        },
+        {
+          "period": 2026346,
+          "top": "狗",
+          "A": "鷄",
+          "D": "鼠",
+          "D_class": "gap2_3",
+          "D_in_next": false,
+          "zero": false
+        },
+        {
+          "period": 2026347,
+          "top": "狗",
+          "A": "牛",
+          "D": "馬",
+          "D_class": "five_code",
+          "D_in_next": true,
+          "zero": false
+        },
+        {
+          "period": 2026348,
+          "top": "龍",
+          "A": "虎",
+          "D": "牛",
+          "D_class": "gap1",
+          "D_in_next": false,
+          "zero": false
+        },
+        {
+          "period": 2026349,
+          "top": "龍",
+          "A": "牛",
+          "D": "馬",
+          "D_class": "five_code",
+          "D_in_next": true,
+          "zero": false
+        },
+        {
+          "period": 2026350,
+          "top": "馬",
+          "A": "牛",
+          "D": "鷄",
+          "D_class": "gap2_3",
+          "D_in_next": false,
+          "zero": false
+        },
+        {
+          "period": 2026351,
+          "top": "馬",
+          "A": "狗",
+          "D": "牛",
+          "D_class": "gap1",
+          "D_in_next": true,
+          "zero": false
+        },
+        {
+          "period": 2026352,
+          "top": "狗",
+          "A": "牛",
+          "D": "馬",
+          "D_class": "five_code",
+          "D_in_next": false,
+          "zero": false
+        },
+        {
+          "period": 2026353,
+          "top": "馬",
+          "A": "鼠",
+          "D": "鷄",
+          "D_class": "gap1",
+          "D_in_next": true,
+          "zero": false
+        },
+        {
+          "period": 2026354,
+          "top": "馬",
+          "A": "鷄",
+          "D": "兔",
+          "D_class": "streak2p_single",
+          "D_in_next": false,
+          "zero": false
+        },
+        {
+          "period": 2026355,
+          "top": "馬",
+          "A": "狗",
+          "D": "鼠",
+          "D_class": "gap1",
+          "D_in_next": false,
+          "zero": false
+        },
+        {
+          "period": 2026356,
+          "top": "馬",
+          "A": "虎",
+          "D": "猴",
+          "D_class": "gap1",
+          "D_in_next": false,
+          "zero": false
+        },
+        {
+          "period": 2026357,
+          "top": "馬",
+          "A": "虎",
+          "D": "兔",
+          "D_class": "tie_present",
+          "D_in_next": false,
+          "zero": false
+        },
+        {
+          "period": 2026358,
+          "top": "馬",
+          "A": "龍",
+          "D": "虎",
+          "D_class": "gap1",
+          "D_in_next": false,
+          "zero": false
+        },
+        {
+          "period": 2026359,
+          "top": "馬",
+          "A": "牛",
+          "D": "龍",
+          "D_class": "gap1",
+          "D_in_next": false,
+          "zero": false
+        },
+        {
+          "period": 2026360,
+          "top": "馬",
+          "A": "豬",
+          "D": "蛇",
+          "D_class": "gap1",
+          "D_in_next": true,
+          "zero": false
+        }
+      ],
+      "miss_periods": [
+        2026309,
+        2026311,
+        2026315,
+        2026316,
+        2026323,
+        2026325,
+        2026327,
+        2026328,
+        2026329,
+        2026330,
+        2026332,
+        2026340,
+        2026346,
+        2026348,
+        2026350,
+        2026352,
+        2026354,
+        2026355,
+        2026356,
+        2026357,
+        2026358,
+        2026359
+      ]
+    },
+    "conclusion": "Published lists lose where the structure says they should: the five-code sign slot hit 27/40 and streak>=2-single slots 34/58, but tie-present slots only 16/39, gap1 slots 30/51, absent>=4 slots 0/10, gap2-3 slots 12/29, and the revision-2 D-slot pick missed 22/40 (six straight misses 354/355/356/357/358/359, broken at 360 when D=蛇 hit). 360 (revision-5 first period) hit Top and displayed 3/5 (馬,猴,蛇): A=豬 (the streak-3 pick) and C=鷄 missed, reserve 羊 missed, while pool-outside 牛,鼠 repeated and 龍,虎 opened. The 46-list counterfactual shows the revision-3 layout completing 54 columns vs 43 for revision 2 while zeroing 17 vs 12: the tradeoff held, layout unchanged. Revision 6 keeps the unified ordering and splits streak1_return by return gap inside tiers (conditional-rate fidelity, replay-neutral within noise); folk zodiac partitions and the freq20 window were tested this cycle and measure flat, so they stay audit-only."
+  },
+  "limitations": [
+    "In-sample rates; the walk-forward replay is the only partially honest check and shows no edge over a random order.",
+    "Any ordering rule is worth about +0.1 identity of 5 over the uniform baseline, far below the sampling noise of a few periods; revision-6 retgap-split differences vs revision 5 are inside that noise (all-transition -0.0034).",
+    "After K=4 no ordering measures anything (rev6/rev5/rev3page/pagefill/own-base all on the uniform null, halves flip); revision 6 claims no edge on K4 states and the revision-4 pagefill branch stays retired.",
+    "Market dimensions (freq10/20/30 windows, pet/wild, five-element, clash pairs, previous-draw number structure, folk partitions 天肖/地肖/阴阳/单笔双笔/红蓝绿/吉美凶丑/黑中白边/男女/季节/三合/六合） measure flat on this history and are audit dimensions only, not ordering inputs (multi_dim_market_audit).",
+    "The revision-2 D-slot record missed 22/40 lists (six straight misses 354-359, broken at 360 when D=蛇 hit); slot-position audit: D remains the weakest displayed position."
+  ]
+}

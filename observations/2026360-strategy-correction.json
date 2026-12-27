@@ -1,0 +1,208 @@
+{
+  "schema_version": "2026360-strategy-correction-v1",
+  "supersedes": "revision 5 (observations/2026359-strategy-correction.json)",
+  "target_period": 2026361,
+  "analysis_cutoff_period": 2026360,
+  "recorded_on": "2026-12-26",
+  "trigger": "User supplied the 2026360 result (K=7 again, back-to-back after 359; revision-5 candidate Top hit, triple 2/3, display 3/5) and asked for a multi-dimensional, comprehensive correction of the zodiac-selection scheme: market analysis methods - including the folk zodiac partitions under their market-source definitions - cross-checked against our own multi-period evidence, then the next candidate.",
+  "changes": [
+    {
+      "change": "within-tier ordering (streak1_return split by return gap)",
+      "from": "revision-5: inside tiers order by pooled subklass rate; all streak-1 returns share the pooled streak1_return rate and sit below the gap1 group in tier 2",
+      "to": "revision 6: streak1_return split into s1ret1 (just-ended absence <= 1 draw) and s1ret2p (absence >= 2); the within-tier first key uses these conditional rates (s1ret1 above gap1, s1ret2p below it)",
+      "evidence": {
+        "subklass2_rates_full_history": {
+          "five_absent": 0.5593,
+          "five_present": 0.5779,
+          "gap1": 0.4688,
+          "gap2_3": 0.4513,
+          "gap4p": 0.4246,
+          "s1ret1": 0.4697,
+          "s1ret2p": 0.4553,
+          "streak2p_multi": 0.471,
+          "streak2p_single": 0.494
+        },
+        "retgap_streak1_nonfive": {
+          "retgap1": {
+            "hits": 1419,
+            "trials": 3021,
+            "rate": 0.4697
+          },
+          "retgap2": {
+            "hits": 711,
+            "trials": 1536,
+            "rate": 0.4629
+          },
+          "retgap3": {
+            "hits": 382,
+            "trials": 851,
+            "rate": 0.4489
+          },
+          "retgap4": {
+            "hits": 457,
+            "trials": 1017,
+            "rate": 0.4494
+          }
+        },
+        "rev6_replay_all": {
+          "n": 2404,
+          "mean": 2.4929,
+          "null": 2.3643,
+          "diff": 0.1286
+        },
+        "rev5_replay_all": {
+          "n": 2404,
+          "mean": 2.4963,
+          "null": 2.3643,
+          "diff": 0.132
+        },
+        "rev6_replay_after_K7": {
+          "n": 326,
+          "mean": 2.5675,
+          "null": 2.408,
+          "diff": 0.1595
+        },
+        "rev5_replay_after_K7": {
+          "n": 326,
+          "mean": 2.5644,
+          "null": 2.408,
+          "diff": 0.1564
+        },
+        "rev6_replay_after_K4": {
+          "n": 144,
+          "mean": 2.2708,
+          "null": 2.2946,
+          "diff": -0.0237
+        },
+        "revision5_first_period_2026360": {
+          "display_hits": 3,
+          "display": [
+            "馬",
+            "豬",
+            "猴",
+            "鷄",
+            "蛇"
+          ],
+          "note": "revision-5 order at the 359 cutoff reproduces the published 360 display exactly (asserted in the 2026361 reanalysis); at the 360 cutoff the split moves only the D/reserve boundary (蛇 retgap1 above the gap1 group)"
+        },
+        "note": "Conditional return-gap rates are monotone on the full history (retgap1 above retgap2 above retgap3+, non-five), so the pooled streak1_return rate hid a measured ordering inside tier 2. Full-history replay of the split is within noise of revision 5 (all-transition difference -0.0034; after-K7 mean +0.0031 above revision 5; after-K4 both on the null, the split nominally lower). Adopted as conditional-rate fidelity, NOT as a measured edge; the single-period 360 outcome (D-slot 蛇 hit) is not the justification."
+      }
+    },
+    {
+      "change": "market folk partitions and freq20 window (tested this cycle, rejected as ordering inputs)",
+      "from": "revision-5: folk partitions (天肖/地肖， 阴阳肖， 红蓝绿肖 etc.) were recorded as untested for lack of an agreed replayable definition; frequency windows tested were 10/30 only",
+      "to": "revision 6: every folk partition tested on the same 2404 same-era transitions using the definitions published by market sources （天肖={牛兔龍馬猴豬} vs 地肖={鼠虎蛇羊鷄狗}, 阴性/阳性， 单笔/双笔， 红蓝绿肖， 吉美/凶丑， 黑中白边， 男女肖， 季节组， 三合， 六合） plus a freq20 window; all measure flat and none enters the ordering",
+      "evidence": {
+        "folk_partition_nonfive_next_rates": {
+          "天肖地肖": {
+            "天肖": 0.4625,
+            "地肖": 0.4655
+          },
+          "阴阳肖": {
+            "阴性": 0.46,
+            "阳性": 0.468
+          },
+          "单笔双笔": {
+            "单笔": 0.4579,
+            "双笔": 0.47
+          },
+          "红蓝绿肖": {
+            "红肖": 0.4673,
+            "蓝肖": 0.4709,
+            "绿肖": 0.454
+          },
+          "吉美凶丑": {
+            "吉美": 0.457,
+            "凶丑": 0.4708
+          },
+          "黑中白边": {
+            "黑中": 0.4612,
+            "白边": 0.4667
+          },
+          "男女肖": {
+            "男肖": 0.4614,
+            "女肖": 0.4676
+          },
+          "季节组": {
+            "春": 0.4601,
+            "夏": 0.4594,
+            "秋": 0.466,
+            "冬": 0.4701
+          },
+          "三合": {
+            "鼠龍猴": 0.4615,
+            "牛蛇鷄": 0.4557,
+            "虎馬狗": 0.4634,
+            "兔羊豬": 0.475
+          },
+          "六合": {
+            "鼠牛": 0.467,
+            "龍鷄": 0.4409,
+            "虎豬": 0.4734,
+            "蛇猴": 0.4685,
+            "兔狗": 0.4746,
+            "馬羊": 0.4602
+          },
+          "家禽野兽": {
+            "家禽": 0.4621,
+            "野兽": 0.4661
+          },
+          "五行": {
+            "金": 0.4661,
+            "木": 0.4779,
+            "水": 0.477,
+            "火": 0.4554,
+            "土": 0.454
+          }
+        },
+        "freq20_nonfive": "populated buckets (5-10+) span 45.7-46.9% non-five next rate, confounded with presence/streak like freq10/freq30; within streak2p_single the freq20 buckets are small-n and non-monotone",
+        "note": "Two-group spreads: 天肖/地肖 0.3pp, 阴阳 0.8pp, 单笔/双笔 1.2pp, 吉美/凶丑 1.4pp, 黑中/白边 0.6pp, 男女肖 0.6pp, 家禽/野兽 0.4pp; multi-group max-min spreads: 红蓝绿肖 1.7pp, 季节组 1.1pp, 三合 1.9pp, 六合 3.4pp on roughly 4,800 trials per pair-group - all inside clustered noise given the number of partitions examined. Full tables in multi_dim_market_audit (folk_partitions)."
+      }
+    },
+    {
+      "change": "combination columns (pair/triple)",
+      "from": "revision-5 layout pair = Top+A, triple = Top+B+C",
+      "to": "UNCHANGED (still pair = Top+A, triple = Top+B+C); only member selection changes (馬＋猴 / 馬＋鼠＋牛 this period)",
+      "evidence": {
+        "structural_uniform_7_of_49": {
+          "pair_full": 0.2427,
+          "triple_full": 0.0959,
+          "expected_complete_columns": 0.8925,
+          "P_zero_columns": 0.4461
+        },
+        "counterfactual_46_published_lists_completed_columns": {
+          "single_top": {
+            "revision2": 29,
+            "revision3": 29
+          },
+          "pair": {
+            "revision2": 12,
+            "revision3": 17
+          },
+          "triple": {
+            "revision2": 2,
+            "revision3": 8
+          },
+          "total": {
+            "revision2": 43,
+            "revision3": 54
+          },
+          "zero_column_lists": {
+            "revision2": 12,
+            "revision3": 17
+          }
+        },
+        "failure_trigger": "360 (revision-5 first period) completed single only under both layouts (Top hit; pair 馬＋豬 1/2, triple 馬＋猴＋鷄 2/3); the 46-list tradeoff (more completions 54 vs 43, more total-zero lists 17 vs 12, both from the shared Top) is unchanged in kind, so the layout is not flipped."
+      }
+    }
+  ],
+  "unchanged": [
+    "five base tiers and the draw-clustered class evidence (tier order itself)",
+    "Chinese-New-Year code-map eras rebuilt from data; five-code sign 馬 in era 6",
+    "unified ordering on every previous-K state (revision-4 K4 pagefill branch retired in revision 5, stays retired)",
+    "display five + one reserve, Top separate from A-D, gap>=4 tier still last",
+    "exploratory, post hoc, not preregistered; no claim of predictive edge (revision-6 replay vs revision-5 within noise, evidence above)"
+  ],
+  "k4_aftermath_summary": "After a K=4 draw (144 transitions; the most recent K4->next transition is 358->359, which landed K=7): rev3-page 2.2778, pagefill 2.3125, rev6 2.2708 vs uniform 2.2946; all orderings are on the null with sign-flipping halves. Full tables in observations/2026361-analysis-audit.json (k4_aftermath_analysis).",
+  "k7_aftermath_summary": "After a K=7 draw (326 same-era transitions; the latest, 359->360, landed K=7 again): class ordering preserved (five_present and streak2p_single top, gap>=4 bottom); revision-6 replay 2.5675 vs uniform 2.4080 (halves +0.2311/+0.0879) - in-sample descriptive, no out-of-sample claim. Full tables in observations/2026361-analysis-audit.json (k7_aftermath_analysis)."
+}
