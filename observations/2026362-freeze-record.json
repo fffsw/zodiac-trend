@@ -1,0 +1,161 @@
+{
+  "schema_version": "2026362-forecast-record-v1",
+  "target_period": 2026362,
+  "analysis_cutoff_period": 2026361,
+  "record_type": "pre-result candidate freeze; not a method preregistration",
+  "status": "conditional_manual_candidate_nonofficial",
+  "is_original_preregistration": false,
+  "is_frozen_for_target_before_result": null,
+  "created_from_user_instruction": "User supplied the 2026361 result (K=4) and asked to correct the zodiac-selection scheme multi-dimensionally and comprehensively - market analysis methods cross-checked against our own multi-period analysis over the full history - and to publish the next candidate",
+  "target_draw_status": "Assumed not yet drawn at publication time; not a trusted timestamp.",
+  "candidate_path": "observations/2026362-candidate.json",
+  "input_sha256": "dce69cd0ad498d903be3f4b52cd1946be8395bc1a6f008f838485cc919cb5aeb",
+  "selection": {
+    "universe_zodiacs": [
+      "馬",
+      "鼠",
+      "牛",
+      "虎",
+      "羊",
+      "龍"
+    ],
+    "top_zodiac": "馬",
+    "A_zodiac": "鼠",
+    "B_zodiac": "牛",
+    "C_zodiac": "虎",
+    "D_zodiac": "羊",
+    "pair_zodiacs": [
+      "馬",
+      "鼠"
+    ],
+    "triple_zodiacs": [
+      "馬",
+      "牛",
+      "虎"
+    ],
+    "display_zodiacs": [
+      "馬",
+      "鼠",
+      "牛",
+      "虎",
+      "羊"
+    ],
+    "reserve_zodiacs": [
+      "龍"
+    ],
+    "display_previous_identity_overlap": [
+      "鼠",
+      "牛",
+      "虎",
+      "羊"
+    ],
+    "display_previous_identity_count": 4,
+    "display_new_identities": [
+      "馬"
+    ],
+    "display_new_identity_count": 1,
+    "pool_previous_identity_count": 4,
+    "pool_new_identity_count": 2,
+    "display_codes_sorted": [
+      1,
+      5,
+      6,
+      7,
+      12,
+      13,
+      17,
+      18,
+      19,
+      24,
+      25,
+      29,
+      30,
+      31,
+      36,
+      37,
+      41,
+      42,
+      43,
+      48,
+      49
+    ],
+    "display_code_count": 21,
+    "universe_codes_sorted": [
+      1,
+      3,
+      5,
+      6,
+      7,
+      12,
+      13,
+      15,
+      17,
+      18,
+      19,
+      24,
+      25,
+      27,
+      29,
+      30,
+      31,
+      36,
+      37,
+      39,
+      41,
+      42,
+      43,
+      48,
+      49
+    ],
+    "universe_code_count": 25,
+    "top_overlap_mode": "coverage",
+    "top_separate_from_A_to_D": true,
+    "shared_A_risk": "revision-7 layout (unchanged from revisions 3-6): pair 馬＋鼠 and triple 馬＋牛＋虎 both contain the Top 馬, so a 馬 miss empties all three columns (layout P(zero) in the layout baselines) - kept deliberately: across 47 published lists the revision-3 layout completes more columns than revision 2 while zeroing more lists, and that tradeoff did not change kind on the 361 list (which completed no column under either layout - Top missed). A=鼠 is the streak-3 single-ball identity (present 359-361, one ball in 361), first inside the streak>=2-single tier. D=羊 is the tier-2 s1ret1 return (absent 360 only, two balls in 361), ahead of the gap1 group under the revision-6 split.",
+    "selection_rule": "Revision 7 (multi-dimension checked; correction in 2026361-strategy-correction.json), run on the 2412-row history (2405 same-era transitions): code map rebuilt per Chinese-New-Year era from the data; five-code sign 馬 in era 6 (2026048 onward). UNIFIED tier ordering on every previous-K state - the revision-4 K=4 page-order branch stays RETIRED: on the 144 historical K4 transitions every ordering measures the uniform null within noise with sign-flipping halves (revision-7 after-K4 2.2569 vs uniform 2.2946), and this cutoff is itself a K=4 state (361 drew four identities), so NO edge is claimed for this list. Within tiers, order by (1) subklass3 rate desc - five_absent is now split by absence gap: fiveabs_gap1 0.6017 (gap=1) > fiveabs_gap2 0.5584 (gap=2) > fiveabs_gap3p 0.4513 (gap>=3, placed in tier 2 at that conditional rate), with five_present 0.5775, streak2p_single 0.4941 > streak2p_multi 0.4710 > s1ret1 0.4696 > gap1 0.4688 > s1ret2p 0.4553 > gap2_3 0.4512 > gap4p 0.4245 (full-history in-sample rates); (2) streak length desc capped at 3 (within streak2p_single streak3+ 0.5021 vs streak2 0.4868), (3) balls in previous draw asc (one-ball 0.4797 > two-ball 0.4584), (4) absence length asc (gap-continuous rate falls from 0.4688 at gap1 to 0.3672 at gap>=8), (5) page order. Top is the five-code 馬                                               (5/49 vs 4/49 code structure; at this cutoff 馬 is fiveabs_gap1, the highest conditional subrate). Replay honesty: revision-7 measures 2.5002 vs revision-6 2.4927 vs revision-5 2.4965 vs uniform 2.3640 over 2405 transitions - the five-gap split is a conditional-rate fidelity refinement, replay-neutral within noise (all-transition difference +0.0075; after K7 2.5627 vs revision-6 2.5657; after K4 both on the null), NOT a measured predictive edge. Market dimensions audited and NOT used for ordering (full tables in audit multi_dim_market_audit), all retested on the updated 2405 transitions this cycle: freq10/freq20/freq30 flat within class; pet-vs-wild flat; five-element inside noise; clash pairs at the all-pairs rate; previous-draw number structure near zero; folk partitions （天肖/地肖， 阴阳肖， 单笔/双笔， 红蓝绿肖， 吉美/凶丑， 黑中白边， 男女肖， 季节组， 三合， 六合） still inside multiple-comparison noise. Layout stays pair=Top+A, triple=Top+B+C (47-list counterfactual in the audit). Exploratory, post hoc, not preregistered; walk-forward shows no predictive edge over uniform.",
+    "structure_note": "Display = 馬 (five-code Top; five_absent gap1 at this cutoff - conditional fiveabs_gap1 rate tops the table, so Top placement is unchanged by revision 7) plus 鼠 (streak 3, one ball in 361 - first inside the streak>=2-single tier), 牛 and 虎 (streak>=2 multi-ball, tier-2 subrate .4710; 牛 streak3 ahead of 虎 streak2), and 羊 (streak-1 return after one absent draw, s1ret1 conditional rate above the gap1 group; 羊 opened twice in 361). Reserve 龍 (gap1: present 360, absent 361; first of the gap1 group by page order 龍<蛇<猴）. Note the display overlaps the previous draw (361) in FOUR identities (鼠，牛，虎，羊） - stated explicitly, not dressed up as a forecast feature: after-K4 presence rates are drawn 45.31% vs absent 46.18% (absent nominally higher; the drawn set at K=4 is mechanically only four identities), so this is at best a coin flip against rotation. Category mix of the display (disclosed not optimized): 家禽 馬/牛/羊， 野兽 鼠/虎； 天肖 牛/虎/馬， 地肖 鼠/羊； reserve 龍 is 天肖/野兽.",
+    "slot_note": "Top 馬 is separate from A-D. A=鼠, B=牛, C=虎, D=羊; revision-7 columns: pair = Top+A = 馬＋鼠; triple = Top+B+C = 馬＋牛＋虎. The D slot 羊 is display-only.",
+    "why_this_differs_from_2026361": "361 was revision 6 on its first period: Top 馬 missed (special 30牛）, pair 0/2, triple 2/3 （鼠，牛）, display 2/5, reserve 羊 hit - the only pool identity outside the display to open, and the only new face vs 360. Losses: Top 馬 (five_present streak2 at selection), A=猴 (streak3) and D=蛇 (s1ret1) missed; pool-outside 虎 opened twice. Revision 7 keeps the unified ordering and layout; the single key change splits five_absent by gap: at this cutoff 馬 is five_absent gap1 (conditional rate .6017, still Top), so the 362 list is identical to what revision 6 would produce - the refinement binds only in future states where the five-code sign has been absent >=3 draws. vs 361: display keeps 馬,鼠,牛; 猴，蛇 drop out; 虎，羊 enter; reserve 羊->龍; pair 馬＋猴 -> 馬＋鼠; triple 馬＋鼠＋牛 -> 馬＋牛＋虎.",
+    "changes_vs_2026361": {
+      "basis": "Revision-7 unified tier ordering; five_absent split by gap (fiveabs_gap1/gap2/gap3p, gap>=3 placed in tier 2); layout unchanged.",
+      "kept_in_display": [
+        "馬",
+        "鼠",
+        "牛"
+      ],
+      "dropped_from_display": [
+        "猴",
+        "蛇"
+      ],
+      "added_to_display": [
+        "虎",
+        "羊"
+      ],
+      "pair_changed_from": [
+        "馬",
+        "猴"
+      ],
+      "pair_changed_to": [
+        "馬",
+        "鼠"
+      ],
+      "triple_changed_from": [
+        "馬",
+        "鼠",
+        "牛"
+      ],
+      "triple_changed_to": [
+        "馬",
+        "牛",
+        "虎"
+      ],
+      "reserve_changed_from": [
+        "羊"
+      ],
+      "reserve_changed_to": [
+        "龍"
+      ],
+      "layout_changed_from": "pair=Top+A, triple=Top+B+C (revision-6, kept)",
+      "layout_changed_to": "pair=Top+A, triple=Top+B+C (revision-7, unchanged layout; five_absent gap split refined)"
+    }
+  }
+}
