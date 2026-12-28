@@ -175,7 +175,7 @@ const MANUAL_SITE_DECISIONS_V50={"2026308":{"U":[5,6,2,3,4,7],"top":6,"A":5,"B":
   "2026358":{"U":[6,1,2,3,4,5],"top":6,"A":1,"B":2,"C":3,"D":4,"pair":[6,1],"triple":[6,2,3],"top_overlap_mode":"coverage"},
   "2026359":{"U":[6,11,8,9,5,7],"top":6,"A":11,"B":8,"C":9,"D":5,"pair":[6,11],"triple":[6,8,9],"top_overlap_mode":"coverage"},
   "2026360":{"U":[6,8,0,1,5,7],"top":6,"A":8,"B":0,"C":1,"D":5,"pair":[6,8],"triple":[6,0,1],"top_overlap_mode":"coverage"},
-  "2026361":{"U":[6,0,1,2,7,4],"top":6,"A":0,"B":1,"C":2,"D":7,"pair":[6,0],"triple":[6,1,2],"top_overlap_mode":"coverage"}}; let COLS=100, SHOW_OM=true, VIEW='num';
+  "2026361":{"U":[6,9,11,0,1,2],"top":6,"A":9,"B":11,"C":0,"D":1,"pair":[6,9],"triple":[6,11,0],"top_overlap_mode":"coverage"}}; let COLS=100, SHOW_OM=true, VIEW='num';
 function commOne(r){const n=[...r[2],r[4]], zset=new Set([...r[3],r[5]]);
   const odd=n.filter(x=>x%2).length, c0=n.filter(x=>x%3===0).length, c1=n.filter(x=>x%3===1).length;
   return {sum:n.reduce((a,b)=>a+b,0), odd, even:7-odd, r0:c0, r1:c1, r2:7-c0-c1, sp:r[4], sz:r[5], zodCount:zset.size, repeatExtras:7-zset.size};}
@@ -701,6 +701,7 @@ function entPicks_v42(){
 // 2026359键：360条件候选（2026-12-26），修订5（统一档位排序：档内按细分状态率、连期、上期球数、缺席长、页面顺序细排；K4页面填充分支退役；pair=Top+A、triple=Top+B+C 布局不变）。Top馬，A豬，B猴，C鷄，D蛇，羊替补；二肖馬＋豬，三肖馬＋猴＋鷄；依据见observations/2026359-settlement.md（359复盘、多维市面审计、K=7走势、修订5与360分析同文）。359结果由用户截图转录、第三方年度接口相符，非官方认证。
 // 2026360键：361条件候选（2026-12-27），修订6（统一档位排序保留；档内首键把刚回归者按回归间隔拆为s1ret1/s1ret2p；K4页面填充分支维持退役；pair=Top+A、triple=Top+B+C 布局不变）。Top馬，A猴，B鼠，C牛，D蛇，羊替补；二肖馬＋猴，三肖馬＋鼠＋牛；依据见observations/2026360-settlement.md（360复盘、K=7走势、多维市面审计含folk分区实测、修订6与361分析同文）。360结果由用户截图转录、第三方年度接口相符，非官方认证。
 // 2026361键：362条件候选（2026-12-28），修订7（统一档位排序保留；档内首键对五码肖缺席者按缺席长拆分，gap≥3者降入并列档；K4页面填充分支维持退役；pair=Top+A、triple=Top+B+C 布局不变）。Top馬，A鼠，B牛，C虎，D羊，龍替补；二肖馬＋鼠，三肖馬＋牛＋虎；依据见observations/2026361-settlement.md（361复盘、K=7走势更新、多维市面审计复测含folk分区、修订7与362分析同文）。361结果由用户截图转录、第三方年度接口相符，非官方认证。
+// 2026361键修订8更正（2026-12-28，362开奖前更换预测）：原修订7展示含361开出的全部4个身份（鼠牛虎羊），在K=4截点上属机械重复上期、且K4后回放为负，故按用户要求更换为K=4状态条件排序（按K4后类别率：五码缺席>缺席2-3期>连≥2单球>在场其他≈缺席1期>缺席≥4期）。Top馬，A鷄，B豬，C鼠，D牛，虎替补；二肖馬＋鷄，三肖馬＋豬＋鼠；交叉半程回放≈均匀、不声称优势。修订7名单保留于observations/2026362-candidate.json备查，362结算以修订8为准（见observations/2026361-revision8-correction.json）。
 function _manualDecisionV50(){
   const tail=ALL[ALL.length-1][0];
   const target=tail+1;

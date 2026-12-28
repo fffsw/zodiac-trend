@@ -51,7 +51,7 @@ assert.deepEqual(decisions['2026357'],{U:[6,4,7,10,2,3],top:6,A:4,B:7,C:10,D:2,p
 assert.deepEqual(decisions['2026358'],{U:[6,1,2,3,4,5],top:6,A:1,B:2,C:3,D:4,pair:[6,1],triple:[6,2,3],top_overlap_mode:'coverage'});
 assert.deepEqual(decisions['2026359'],{U:[6,11,8,9,5,7],top:6,A:11,B:8,C:9,D:5,pair:[6,11],triple:[6,8,9],top_overlap_mode:'coverage'});
 assert.deepEqual(decisions['2026360'],{U:[6,8,0,1,5,7],top:6,A:8,B:0,C:1,D:5,pair:[6,8],triple:[6,0,1],top_overlap_mode:'coverage'});
-assert.deepEqual(decisions['2026361'],{U:[6,0,1,2,7,4],top:6,A:0,B:1,C:2,D:7,pair:[6,0],triple:[6,1,2],top_overlap_mode:'coverage'});
+assert.deepEqual(decisions['2026361'],{U:[6,9,11,0,1,2],top:6,A:9,B:11,C:0,D:1,pair:[6,9],triple:[6,11,0],top_overlap_mode:'coverage'});
 assert.equal(decisions['2026362'],undefined);
 
 // ---- 362 candidate records
@@ -84,6 +84,18 @@ assert.deepEqual(cand.selection.changes_vs_2026361.added_to_display,['虎','羊'
 assert.equal(cand.selection.changes_vs_2026361.layout_changed_to,'pair=Top+A, triple=Top+B+C (revision-7, unchanged layout; five_absent gap split refined)');
 assert.deepEqual(priorCand.selection.display_zodiacs,['馬','猴','鼠','牛','蛇']);
 assert.equal(priorCand.target_period,2026361);assert.equal(priorSettle.target_period,2026360);
+// ---- revision-8 replacement candidate (pre-draw correction, supersedes rev7 above)
+const cand8=json('observations/2026362-candidate-rev8.json'),corr8=json('observations/2026361-revision8-correction.json');
+assert.equal(cand8.revision,8);assert.equal(cand8.target_period,2026362);
+assert.deepEqual(cand8.selection.display_zodiacs,['馬','鷄','豬','鼠','牛']);
+assert.deepEqual(cand8.selection.reserve_zodiacs,['虎']);
+assert.deepEqual(cand8.selection.pair_zodiacs,['馬','鷄']);
+assert.deepEqual(cand8.selection.triple_zodiacs,['馬','豬','鼠']);
+assert.deepEqual(cand8.selection.display_codes_sorted,[1,6,7,8,10,13,18,19,20,22,25,30,31,32,34,37,42,43,44,46,49]);
+assert.deepEqual(cand8.selection.universe_codes_sorted,[1,5,6,7,8,10,13,17,18,19,20,22,25,29,30,31,32,34,37,41,42,43,44,46,49]);
+assert.deepEqual(cand8.selection.display_previous_identity_overlap,['鼠','牛']);
+assert.equal(corr8.schema_version,'2026361-revision8-correction-v1');
+assert.equal(corr8.changes.length,2);
 
 // ---- 361 source + cross-check
 assert.deepEqual(source.numbers_ordered,[5,31,24,6,17,12,30]);
@@ -227,11 +239,11 @@ assert.equal(corr.changes[2].evidence.counterfactual_47_published_lists_complete
 // ---- pages, indices, links
 const report=read('observations/2026362-index.html');
 for(const t of ['2026362条件候选','05虎 31鼠 24羊 06牛 17虎 12羊 + 30牛','非官方','不承诺命中',
-  '馬＋鼠','馬＋牛＋虎','27 / 41','36 / 61','16 / 40','0 / 10','361 再漏','43','54',
+  '馬＋鷄','馬＋豬＋鼠','修订8','27 / 41','36 / 61','16 / 40','0 / 10','361 再漏','43','54',
   '2.5667','2.4066','2.5002','2.3640','2.2569','2.2946','修订7','修订6','K=7','K=4','18.48%','13.68%','2/5','多维','六冲','家禽','天肖','2.4408','2.9125','fgap'])
   assert(report.includes(t),`362 index missing: ${t}`);
 assert.ok(!report.includes('**'),'362 index must not contain markdown **');
-for(const t of ['2026362条件候选（当前展示；修订7 首期；K4 截点）','2026361已按361结算','2.44','修订7','2412期'])
+for(const t of ['2026362条件候选（当前展示；修订8 首期','2026361已按361结算','2.44','修订8','2412期'])
   assert(read('README.md').includes(t),`README.md missing ${t}`);
 assert.ok(!read('README.md').includes('\\n'),'README must not contain literal backslash-n');
 for(const t of ['2026362条件候选（探索性人工方案','2026361结果与结算'])
@@ -258,8 +270,8 @@ vm.runInContext(scripts[0][1].slice(0,cut),ctx,{filename:'zodiac_trend.html:defi
 const runtime=JSON.parse(vm.runInContext(`JSON.stringify((()=>{const p=entPicks_v50(),d=_manualDecisionV50(),q=_manualPoolsV50(d);
   return {latest:ALL.at(-1)[0],count:ALL.length,target:ALL.at(-1)[0]+1,top:ZN[p.top],pair:p.t2.map(i=>ZN[i]),
     triple:p.t3.map(i=>ZN[i]),display:p.cands.map(i=>ZN[i]),reserve:q.reserves.map(i=>ZN[i]),pool:d.U.map(i=>ZN[i])};})())`,ctx));
-assert.deepEqual(runtime,{latest:2026361,count:266,target:2026362,top:'馬',pair:['馬','鼠'],triple:['馬','牛','虎'],
-  display:['馬','鼠','牛','虎','羊'],reserve:['龍'],pool:['馬','鼠','牛','虎','羊','龍']});
+assert.deepEqual(runtime,{latest:2026361,count:266,target:2026362,top:'馬',pair:['馬','鷄'],triple:['馬','豬','鼠'],
+  display:['馬','鷄','豬','鼠','牛'],reserve:['虎'],pool:['馬','鷄','豬','鼠','牛','虎']});
 console.log(JSON.stringify({status:'PASS_RELEASE_QA',draw_rows:runtime.count,latest:runtime.latest,target:runtime.target,
   candidate:runtime,s361_settlement:{display_identity_hit_count:s.display_identity_hit_count,
   display_number_hit_count:s.display_number_hit_count,top_hit:s.top_hit,pool_number_hit_count:s.pool_number_hit_count,

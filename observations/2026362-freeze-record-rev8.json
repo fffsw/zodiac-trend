@@ -1,0 +1,37 @@
+{
+  "schema_version": "2026362-freeze-record-rev8-v1",
+  "target_period": 2026362,
+  "analysis_cutoff_period": 2026361,
+  "is_original_preregistration": false,
+  "record_type": "freeze record for the revision-8 candidate (pre-draw, 2026-12-28)",
+  "input_sha256": "dce69cd0ad498d903be3f4b52cd1946be8395bc1a6f008f838485cc919cb5aeb",
+  "candidate_sha256": "428d1b8ebadd9dc96c4cbcd701236b924367d34442fd8677e1bf0701acd1c017",
+  "supersedes": {
+    "candidate": "observations/2026362-candidate.json",
+    "candidate_sha256": "b2855e082477b44c9e9dde4e3435e96db371e5c838fa8e6352255635e8a663ec",
+    "freeze": "observations/2026362-freeze-record.json",
+    "freeze_sha256": "88d96b215dc6be9fa22f7c0f9dcbe8d39524360d4991fb44df84d97c23441c7f"
+  },
+  "selection": {
+    "display_zodiacs": [
+      "馬",
+      "鷄",
+      "豬",
+      "鼠",
+      "牛"
+    ],
+    "reserve_zodiacs": [
+      "虎"
+    ],
+    "pair_zodiacs": [
+      "馬",
+      "鷄"
+    ],
+    "triple_zodiacs": [
+      "馬",
+      "豬",
+      "鼠"
+    ],
+    "top_zodiac": "馬"
+  }
+}
