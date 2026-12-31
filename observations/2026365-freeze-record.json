@@ -1,0 +1,160 @@
+{
+  "schema_version": "2026365-forecast-record-v1",
+  "target_period": 2026365,
+  "analysis_cutoff_period": 2026364,
+  "record_type": "pre-result candidate freeze; not a method preregistration",
+  "status": "conditional_manual_candidate_nonofficial",
+  "is_original_preregistration": false,
+  "is_frozen_for_target_before_result": null,
+  "created_from_user_instruction": "User supplied the 2026364 result (K=5) and asked to continue the analysis and update. Standing rule set applied (revision-7 unified ordering; revision-8 K4 branch dormant on this K5 cutoff); no new revision introduced.",
+  "target_draw_status": "Assumed not yet drawn at publication time; not a trusted timestamp.",
+  "candidate_path": "observations/2026365-candidate.json",
+  "input_sha256": "9cd3a91b62ab9f08455eada6953dae2c75510ca4cd969c0bbd3ce89cda3c1d67",
+  "selection": {
+    "universe_zodiacs": [
+      "馬",
+      "狗",
+      "牛",
+      "鼠",
+      "兔",
+      "鷄"
+    ],
+    "top_zodiac": "馬",
+    "A_zodiac": "狗",
+    "B_zodiac": "牛",
+    "C_zodiac": "鼠",
+    "D_zodiac": "兔",
+    "pair_zodiacs": [
+      "馬",
+      "狗"
+    ],
+    "triple_zodiacs": [
+      "馬",
+      "牛",
+      "鼠"
+    ],
+    "display_zodiacs": [
+      "馬",
+      "狗",
+      "牛",
+      "鼠",
+      "兔"
+    ],
+    "reserve_zodiacs": [
+      "鷄"
+    ],
+    "display_previous_identity_overlap": [
+      "馬",
+      "狗",
+      "牛"
+    ],
+    "display_previous_identity_count": 3,
+    "display_new_identities": [
+      "鼠",
+      "兔"
+    ],
+    "display_new_identity_count": 2,
+    "pool_previous_identity_count": 3,
+    "pool_new_identity_count": 3,
+    "display_codes_sorted": [
+      1,
+      4,
+      6,
+      7,
+      9,
+      13,
+      16,
+      18,
+      19,
+      21,
+      25,
+      28,
+      30,
+      31,
+      33,
+      37,
+      40,
+      42,
+      43,
+      45,
+      49
+    ],
+    "display_code_count": 21,
+    "universe_codes_sorted": [
+      1,
+      4,
+      6,
+      7,
+      9,
+      10,
+      13,
+      16,
+      18,
+      19,
+      21,
+      22,
+      25,
+      28,
+      30,
+      31,
+      33,
+      34,
+      37,
+      40,
+      42,
+      43,
+      45,
+      46,
+      49
+    ],
+    "universe_code_count": 25,
+    "top_overlap_mode": "coverage",
+    "top_separate_from_A_to_D": true,
+    "shared_A_risk": "Standing layout (revisions 3-8): pair 馬＋狗 and triple 馬＋牛＋鼠 both contain the Top 馬, so a 馬 miss empties all three columns (layout P(zero) in the layout baselines) - kept deliberately: across 50 published lists the revision-3 layout completes more columns than revision 2 while zeroing more lists, and that tradeoff did not change kind on the 364 list (Top hit, pair/triple incomplete). A=狗 is the lone tier-1 streak>=2-single identity (streak 2: drawn 363-364, one ball each). B=牛 is the tier-2 s1ret1 return (absent only in 363; drawn as the 364 special). C=鼠 and D=兔 are tier-2 gap1 (absent in 364; 兔 after a 2-draw single-ball streak).",
+    "selection_rule": "Standing rule set (revision 7 unified ordering; revision-8 K=4 branch dormant because the previous draw is K=5; records in 2026361-strategy-correction.json and 2026361-revision8-correction.json), run on the 2415-row history (2408 same-era transitions): code map rebuilt per Chinese-New-Year era from the data; five-code sign 馬 in era 6. UNIFIED tier ordering: (tier, subklass3 rate desc, streak>=3-capped desc, previous balls asc, absence length asc, page order), with five_absent gap>=3 placed in tier 2. Subklass3 rates now: five_present 0.5781, fiveabs_gap1 0.6024, streak2p_single 0.4937 > streak2p_multi 0.4710 > s1ret1 0.4689 > gap1 0.4687 > s1ret2p 0.4557 > gap2_3 0.4514 > gap4p 0.4248 (in-sample). At this cutoff 馬 is five_present (streak 3), 狗 is the only tier-1 identity, and tier 2 is headed by s1ret1 牛 then the gap1 group ordered by page order （鼠，兔，鷄）. Replay honesty: revision-7 measures 2.4996 vs revision-6 2.4921 vs uniform 2.3640 over 2408 transitions; after K7 2.5610 vs uniform 2.4047 (halves +0.2231/+0.0894, in-sample descriptive); after K4 the unified ordering remains below the null (2.2552 vs 2.2989) which is why the revision-8 K4 branch exists - dormant here. Market dimensions audited and NOT used (freq windows, pet/wild, five-element, clash pairs, number structure, folk partitions), retested on 2408 transitions this cycle; see the audit. Layout pair=Top+A, triple=Top+B+C (50-list counterfactual in the audit). Exploratory, post hoc, not preregistered; no predictive edge claimed.",
+    "structure_note": "Display = 馬 (five-code Top, five_present, streak 3) plus 狗 (tier-1 streak-2 single: drawn in 363 and 364), 牛 (tier-2 s1ret1: absent only in 363, drawn as the 364 special), 鼠 and 兔 (tier-2 gap1: absent in 364). Reserve 鷄 (gap1). Note the display overlaps the previous draw (364) in THREE identities （馬，狗，牛） - stated explicitly; 364 was a K=5 draw and its other two identities （虎，蛇） sit in tier 2 below the gap1 group by the s1ret2p rate and ball-count key. This is the unified rule operating as designed, not a claim about 364 specifically. Category mix (disclosed, not optimized): display 家禽 馬/牛/狗， 野兽 鼠/兔； reserve 鷄 is 家禽.",
+    "slot_note": "Top 馬 is separate from A-D. A=狗, B=牛, C=鼠, D=兔; columns: pair = Top+A = 馬＋狗; triple = Top+B+C = 馬＋牛＋鼠. The D slot 兔 is display-only.",
+    "why_this_differs_from_2026364": "364 was the revision-7 unified list at a K=5 cutoff: Top 馬 HIT (third straight period), pair 馬＋兔 1/2, triple 馬＋鷄＋鼠 1/3, display 2/5 （馬，牛； 2/21 codes), reserve 龍 missed; 虎，蛇，狗 opened outside the pool. Three consecutive Top hits with displays of 4/5, 2/5, 2/5 neither validate nor refute the ordering, and no rule change follows. With the previous draw again K=5, the standing set uses the revision-7 unified ordering (revision-8 K4 branch dormant). vs 364: display keeps 馬，兔，鼠，牛； 鷄 drops to reserve; 狗 enters; reserve 龍 -> 鷄； pair 馬＋兔 -> 馬＋狗; triple 馬＋鷄＋鼠 -> 馬＋牛＋鼠.",
+    "changes_vs_2026364": {
+      "basis": "Standing rule set: revision-7 unified ordering (previous draw K=5; revision-8 K4 branch dormant); layout unchanged. Compared with the 2026364 list scored above.",
+      "kept_in_display": [
+        "馬",
+        "兔",
+        "鼠",
+        "牛"
+      ],
+      "dropped_from_display": [
+        "鷄"
+      ],
+      "added_to_display": [
+        "狗"
+      ],
+      "pair_changed_from": [
+        "馬",
+        "兔"
+      ],
+      "pair_changed_to": [
+        "馬",
+        "狗"
+      ],
+      "triple_changed_from": [
+        "馬",
+        "鷄",
+        "鼠"
+      ],
+      "triple_changed_to": [
+        "馬",
+        "牛",
+        "鼠"
+      ],
+      "reserve_changed_from": [
+        "龍"
+      ],
+      "reserve_changed_to": [
+        "鷄"
+      ],
+      "layout_changed_from": "pair=Top+A, triple=Top+B+C (2026364 list, kept)",
+      "layout_changed_to": "pair=Top+A, triple=Top+B+C (unchanged layout; revision-7 unified on this K5 cutoff)"
+    }
+  }
+}
