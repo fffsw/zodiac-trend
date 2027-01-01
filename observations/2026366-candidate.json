@@ -1,0 +1,445 @@
+{
+  "schema_version": "2026366-candidate-exploratory-v1",
+  "record_type": "conditional_manual_candidate_nonofficial",
+  "target_period": 2026366,
+  "analysis_cutoff_period": 2026365,
+  "status": "conditional_manual_candidate_nonofficial",
+  "is_original_preregistration": false,
+  "input_commitment": {
+    "base_path": "observations/2026365-all7-draws.csv",
+    "base_sha256": "9cd3a91b62ab9f08455eada6953dae2c75510ca4cd969c0bbd3ce89cda3c1d67",
+    "base_rows": 1095,
+    "derived_path": "observations/2026366-all7-draws.csv",
+    "derived_sha256": "65bdbedcf013d84a24a73f88fda37c8dbfb3dd8de7247d74e25a8ffc74b97ab5",
+    "derived_rows": 1096,
+    "long_history_base_path": "observations/macaujc2-history-2020130-2026364.csv",
+    "long_history_base_sha256": "b4fd56eccda6a97754be1d3e5151a3b2186e51b689e9313e09acfea7148e1c25",
+    "long_history_base_rows": 2415,
+    "long_history_path": "observations/macaujc2-history-2020130-2026365.csv",
+    "long_history_sha256": "323c31299b15c58f027347fc20e2b90ed9de3eca444296e20976fbcc485ee963",
+    "long_history_rows": 2416,
+    "latest_period": 2026365,
+    "source_record_path": "observations/2026366-source-365.json",
+    "prior_candidate_path": "observations/2026365-candidate.json",
+    "prior_candidate_sha256": "4dbe537b8f86f2ef9afd12c3875e9ff5e3c7d5f0226f0dcb05e8bd8b0d230f75"
+  },
+  "source_status": {
+    "latest_draw": "user screenshot (38蛇 07鼠 35猴 19鼠 42牛 36羊 + 41虎; issue 2026365 printed, no draw time) cross-checked against one third-party yearly history endpoint of the same lineage as the repository history file, which gives 2026-12-31 21:32:32",
+    "forecast_scope": "Conditional next-issue proposal; no official/regulatory certification of any draw result",
+    "target_draw_status_at_publication": "assumed not yet drawn at publication time"
+  },
+  "selection": {
+    "universe_zodiacs": [
+      "馬",
+      "牛",
+      "虎",
+      "蛇",
+      "鼠",
+      "狗"
+    ],
+    "top_zodiac": "馬",
+    "A_zodiac": "牛",
+    "B_zodiac": "虎",
+    "C_zodiac": "蛇",
+    "D_zodiac": "鼠",
+    "pair_zodiacs": [
+      "馬",
+      "牛"
+    ],
+    "triple_zodiacs": [
+      "馬",
+      "虎",
+      "蛇"
+    ],
+    "display_zodiacs": [
+      "馬",
+      "牛",
+      "虎",
+      "蛇",
+      "鼠"
+    ],
+    "reserve_zodiacs": [
+      "狗"
+    ],
+    "display_previous_identity_overlap": [
+      "牛",
+      "虎",
+      "蛇",
+      "鼠"
+    ],
+    "display_previous_identity_count": 4,
+    "display_new_identities": [
+      "馬"
+    ],
+    "display_new_identity_count": 1,
+    "pool_previous_identity_count": 4,
+    "pool_new_identity_count": 2,
+    "display_codes_sorted": [
+      1,
+      2,
+      5,
+      6,
+      7,
+      13,
+      14,
+      17,
+      18,
+      19,
+      25,
+      26,
+      29,
+      30,
+      31,
+      37,
+      38,
+      41,
+      42,
+      43,
+      49
+    ],
+    "display_code_count": 21,
+    "universe_codes_sorted": [
+      1,
+      2,
+      5,
+      6,
+      7,
+      9,
+      13,
+      14,
+      17,
+      18,
+      19,
+      21,
+      25,
+      26,
+      29,
+      30,
+      31,
+      33,
+      37,
+      38,
+      41,
+      42,
+      43,
+      45,
+      49
+    ],
+    "universe_code_count": 25,
+    "top_overlap_mode": "coverage",
+    "top_separate_from_A_to_D": true,
+    "shared_A_risk": "Standing layout (revisions 3-8): pair 馬＋牛 and triple 馬＋虎＋蛇 both contain the Top 馬, so a 馬 miss empties all three columns (layout P(zero) in the layout baselines) - kept deliberately: across 51 published lists the revision-3 layout completes more columns than revision 2 while zeroing more lists, and that tradeoff did not change kind on the 365 list (Top missed, triple 2/3, no column completed). A=牛 is one of three tier-1 streak>=2-single identities (streak 2: drawn 364-365, one ball each, both as the special). B=虎 and C=蛇 are the other tier-1 streak-2 singles （虎： 364 three balls then the 365 special; 蛇： 364-365 one ball each). D=鼠 is the tier-2 s1ret1 return (absent only in 364; drawn 363 as the special and 365 on two main balls).",
+    "selection_rule": "Standing rule set (revision 7 unified ordering; revision-8 K=4 branch dormant because the previous draw is K=6; records in 2026361-strategy-correction.json and 2026361-revision8-correction.json), run on the 2416-row history (2409 same-era transitions): code map rebuilt per Chinese-New-Year era from the data; five-code sign 馬 in era 6. UNIFIED tier ordering: (tier, subklass3 rate desc, streak>=3-capped desc, previous balls asc, absence length asc, page order), with five_absent gap>=3 placed in tier 2. Subklass3 rates now: five_present 0.5777, fiveabs_gap1 0.6024, streak2p_single 0.4936 > streak2p_multi 0.4710 > s1ret1 0.4691 > gap1 0.4686 > s1ret2p 0.4560 > gap2_3 0.4515 > gap4p 0.4248 (in-sample). At this cutoff 馬 is five_absent with gap 1, so it holds tier 0 via fiveabs_gap1; tier 1 holds the three streak-2 singles 牛/虎/蛇 in page order; tier 2 is headed by s1ret1 鼠， then gap1 狗， then s1ret2p 猴/羊 by absence length. Replay honesty: revision-7 measures 2.4994 vs revision-6 2.4919 vs uniform 2.3641 over 2409 transitions; after K7 2.5610 vs uniform 2.4047 (halves +0.2231/+0.0894, in-sample descriptive); after K4 the unified ordering remains below the null (2.2552 vs 2.2989) which is why the revision-8 K4 branch exists - dormant here. After K6 the unified ordering measures 2.5254 vs uniform 2.3816 on 1123 transitions, and identity persistence after K6 is not below the absent rate, so no K4-style artifact branch applies at this K=6 cutoff (the post-hoc cross-half demotion measures negative after K6 and was rejected in the probe). Market dimensions audited and NOT used (freq windows, pet/wild, five-element, clash pairs, number structure, folk partitions), retested on 2409 transitions this cycle; see the audit. Layout pair=Top+A, triple=Top+B+C (51-list counterfactual in the audit). Exploratory, post hoc, not preregistered; no predictive edge claimed.",
+    "structure_note": "Display = 馬 (five_absent gap1: holds tier 0 via the fiveabs_gap1 subklass) plus 牛，虎，蛇 (tier-1 streak-2 singles: 牛 drawn as the special in both 364 and 365; 虎 on three balls in 364 then the 365 special; 蛇 one ball in each), 鼠 (tier-2 s1ret1: absent only in 364, drawn on two main balls in 365). Reserve 狗 (tier-2 gap1). Note the display overlaps the previous draw (365) in FOUR identities （牛，虎，蛇，鼠） - stated explicitly. This cycle probed the after-K6 state before publishing: the unified ordering replay after K=6 draws measures above the uniform null in both halves (after_K6 in the audit) and identity persistence after K6 is not below the absent rate, so unlike the K=4 cutoff there is no mechanical artifact here and no branch is substituted; the post-hoc cross-half demotion measures negative after K6 and was rejected. This is the unified rule operating as designed. Category mix (disclosed, not optimized): display 家禽 馬/牛， 野兽 虎/蛇/鼠； reserve 狗 is 家禽.",
+    "slot_note": "Top 馬 is separate from A-D. A=牛, B=虎, C=蛇, D=鼠; columns: pair = Top+A = 馬＋牛; triple = Top+B+C = 馬＋虎＋蛇. The D slot 鼠 is display-only.",
+    "why_this_differs_from_2026365": "365 was the revision-7 unified list at a K=5 cutoff: Top 馬 MISSED (the three-period Top streak ends), pair 馬＋狗 0/2, triple 馬＋牛＋鼠 2/3 （牛，鼠）, display 2/5 （牛，鼠； 3/21 codes), reserve 鷄 missed; 猴，羊，虎，蛇 opened outside the pool. No single period validates or refutes the ordering, and no rule change follows. With the previous draw now K=6, the standing set uses the revision-7 unified ordering (revision-8 K4 branch dormant; the after-K6 probe this cycle shows no artifact and no branch is warranted). vs 365: display keeps 馬，牛，鼠； 狗 drops to reserve and 兔 drops out; 虎，蛇 enter; reserve 鷄 -> 狗； pair 馬＋狗 -> 馬＋牛； triple 馬＋牛＋鼠 -> 馬＋虎＋蛇.",
+    "changes_vs_2026365": {
+      "basis": "Standing rule set: revision-7 unified ordering (previous draw K=6; revision-8 K4 branch dormant); layout unchanged. Compared with the 2026365 list scored above.",
+      "kept_in_display": [
+        "馬",
+        "牛",
+        "鼠"
+      ],
+      "dropped_from_display": [
+        "狗",
+        "兔"
+      ],
+      "added_to_display": [
+        "虎",
+        "蛇"
+      ],
+      "pair_changed_from": [
+        "馬",
+        "狗"
+      ],
+      "pair_changed_to": [
+        "馬",
+        "牛"
+      ],
+      "triple_changed_from": [
+        "馬",
+        "牛",
+        "鼠"
+      ],
+      "triple_changed_to": [
+        "馬",
+        "虎",
+        "蛇"
+      ],
+      "reserve_changed_from": [
+        "鷄"
+      ],
+      "reserve_changed_to": [
+        "狗"
+      ],
+      "layout_changed_from": "pair=Top+A, triple=Top+B+C (2026365 list, kept)",
+      "layout_changed_to": "pair=Top+A, triple=Top+B+C (unchanged layout; revision-7 unified on this K6 cutoff)"
+    }
+  },
+  "universe_number_map_2026": {
+    "鼠": [
+      7,
+      19,
+      31,
+      43
+    ],
+    "牛": [
+      6,
+      18,
+      30,
+      42
+    ],
+    "虎": [
+      5,
+      17,
+      29,
+      41
+    ],
+    "兔": [
+      4,
+      16,
+      28,
+      40
+    ],
+    "龍": [
+      3,
+      15,
+      27,
+      39
+    ],
+    "蛇": [
+      2,
+      14,
+      26,
+      38
+    ],
+    "馬": [
+      1,
+      13,
+      25,
+      37,
+      49
+    ],
+    "羊": [
+      12,
+      24,
+      36,
+      48
+    ],
+    "猴": [
+      11,
+      23,
+      35,
+      47
+    ],
+    "鷄": [
+      10,
+      22,
+      34,
+      46
+    ],
+    "狗": [
+      9,
+      21,
+      33,
+      45
+    ],
+    "豬": [
+      8,
+      20,
+      32,
+      44
+    ]
+  },
+  "layout_uniform": {
+    "current": {
+      "label": "revision-7 unified sub-order: Top 单肖; pair 馬＋牛; triple 馬＋虎＋蛇（2026366 实际布局）",
+      "P_top": 0.5539,
+      "P_pair": 0.2427,
+      "P_triple": 0.0959,
+      "expected_complete_columns": 0.8925,
+      "P_any_column": 0.5539,
+      "P_all_three": 0.0331
+    },
+    "prior_coverage_layout": {
+      "label": "prior coverage (revision-2): Top 单肖; pair A＋B; triple A＋C＋D（357 及以前）",
+      "P_top": 0.5539,
+      "P_pair": 0.2052,
+      "P_triple": 0.0805,
+      "expected_complete_columns": 0.8395,
+      "P_any_column": 0.6924,
+      "P_all_three": 0.0094
+    }
+  },
+  "expected_identity_hits_uniform": {
+    "display": 2.4407735342055417,
+    "pool": 2.912492841725034
+  },
+  "limitations": [
+    "Exploratory list, not a probability claim, not a guarantee, and not a preregistered model.",
+    "Class and subklass3 rates are estimated in-sample on the same 2416-row history that produces the ranking; they carry no out-of-sample status. Revision-7 replay over 2409 transitions measures 2.4994 vs revision-6 2.4919 vs rev3-page 2.4890 vs own-base 2.4836 vs uniform 2.3641; all ordering differences are inside noise and no predictive edge is claimed.",
+    "This cutoff is a K=6 state (365 drew six identities), so the revision-7 unified ordering applies and the revision-8 K4 branch is dormant. The after-K6 state was probed before publishing: the unified ordering replay after K=6 draws measures 2.5254 vs uniform 2.3816 on 1123 transitions (both halves above the null in the probe), and identity persistence after K6 is not below the absent rate, so no K4-style artifact branch applies. For reference, after K4 the unified ordering still measures below the null (2.2552 vs uniform 2.2989 on 145 transitions) - that is precisely why the revision-8 branch exists for K4 states.",
+    "After K7 the revision-7 replay measures 2.5610 vs uniform 2.4047 (halves +0.2231/+0.0894) - in-sample descriptive only (class rates estimated on the replayed history), not an out-of-sample edge. The five-code top slot is a structural 5/49 vs 4/49 code-count advantage (pooled five-code presence 0.5699 vs structural 0.5539).",
+    "Market dimensions (frequency windows 10/20/30, omission chasing, pet/wild, five-element, clash pairs, previous-draw odd/big/wave structure, and the folk partitions 天肖/地肖， 阴阳肖， 单笔/双笔， 红蓝绿肖， 吉美/凶丑， 黑中白边， 男女肖， 季节组， 三合/六合 with market-source definitions) were audited on the same history (retested on 2409 transitions this cycle) and measure flat (see multi_dim_market_audit in the audit file); they are disclosed, not used for ordering. Category mix is stated, not optimized.",
+    "The 2026365 result comes from a user screenshot (issue printed, no draw time visible) and one third-party endpoint of the same lineage as the repository history file; neither is official or regulatory certification.",
+    "A single period result cannot validate or refute the selection rule: the Top hit three periods running (362-364) then missed at 365, with displays of 4/5, 2/5, 2/5, 2/5, and no rule change follows from any one period."
+  ],
+  "tier_table_after_2026365": {
+    "馬": {
+      "class": "five_absent",
+      "subklass": "five_absent",
+      "subklass2": "five_absent",
+      "subklass3": "fiveabs_gap1",
+      "retgap": null,
+      "tier": 0,
+      "tier_name": "五码肖档",
+      "streak": 0,
+      "absence_len": 1,
+      "balls_in_2026365": 0,
+      "own_4code_base_rate": 0.4523355576739752
+    },
+    "牛": {
+      "class": "4present_streak2p_single",
+      "subklass": "streak2p_single",
+      "subklass2": "streak2p_single",
+      "subklass3": "streak2p_single",
+      "retgap": null,
+      "tier": 1,
+      "tier_name": "连≥2·单球档",
+      "streak": 2,
+      "absence_len": 0,
+      "balls_in_2026365": 1,
+      "own_4code_base_rate": 0.4556040756914119
+    },
+    "虎": {
+      "class": "4present_streak2p_single",
+      "subklass": "streak2p_single",
+      "subklass2": "streak2p_single",
+      "subklass3": "streak2p_single",
+      "retgap": null,
+      "tier": 1,
+      "tier_name": "连≥2·单球档",
+      "streak": 2,
+      "absence_len": 0,
+      "balls_in_2026365": 1,
+      "own_4code_base_rate": 0.4711305191654537
+    },
+    "蛇": {
+      "class": "4present_streak2p_single",
+      "subklass": "streak2p_single",
+      "subklass2": "streak2p_single",
+      "subklass3": "streak2p_single",
+      "retgap": null,
+      "tier": 1,
+      "tier_name": "连≥2·单球档",
+      "streak": 2,
+      "absence_len": 0,
+      "balls_in_2026365": 1,
+      "own_4code_base_rate": 0.45741014278680453
+    },
+    "鼠": {
+      "class": "4present_other",
+      "subklass": "streak1_return",
+      "subklass2": "s1ret1",
+      "subklass3": "s1ret1",
+      "retgap": 1,
+      "tier": 2,
+      "tier_name": "并列档（缺席1期 / 上期出现但不在前两档）",
+      "streak": 1,
+      "absence_len": 1,
+      "balls_in_2026365": 2,
+      "own_4code_base_rate": 0.4792734047508151
+    },
+    "狗": {
+      "class": "4absent_gap1",
+      "subklass": "gap1",
+      "subklass2": "gap1",
+      "subklass3": "gap1",
+      "retgap": null,
+      "tier": 2,
+      "tier_name": "并列档（缺席1期 / 上期出现但不在前两档）",
+      "streak": 0,
+      "absence_len": 1,
+      "balls_in_2026365": 0,
+      "own_4code_base_rate": 0.4662525879917184
+    },
+    "猴": {
+      "class": "4present_other",
+      "subklass": "streak1_return",
+      "subklass2": "s1ret2p",
+      "subklass3": "s1ret2p",
+      "retgap": 2,
+      "tier": 2,
+      "tier_name": "并列档（缺席1期 / 上期出现但不在前两档）",
+      "streak": 1,
+      "absence_len": 2,
+      "balls_in_2026365": 1,
+      "own_4code_base_rate": 0.4766045548654244
+    },
+    "羊": {
+      "class": "4present_other",
+      "subklass": "streak1_return",
+      "subklass2": "s1ret2p",
+      "subklass3": "s1ret2p",
+      "retgap": 3,
+      "tier": 2,
+      "tier_name": "并列档（缺席1期 / 上期出现但不在前两档）",
+      "streak": 1,
+      "absence_len": 3,
+      "balls_in_2026365": 1,
+      "own_4code_base_rate": 0.4662525879917184
+    },
+    "兔": {
+      "class": "4absent_gap2-3",
+      "subklass": "gap2_3",
+      "subklass2": "gap2_3",
+      "subklass3": "gap2_3",
+      "retgap": null,
+      "tier": 3,
+      "tier_name": "缺席2–3期档",
+      "streak": 0,
+      "absence_len": 2,
+      "balls_in_2026365": 0,
+      "own_4code_base_rate": 0.4854751354012802
+    },
+    "鷄": {
+      "class": "4absent_gap2-3",
+      "subklass": "gap2_3",
+      "subklass2": "gap2_3",
+      "subklass3": "gap2_3",
+      "retgap": null,
+      "tier": 3,
+      "tier_name": "缺席2–3期档",
+      "streak": 0,
+      "absence_len": 2,
+      "balls_in_2026365": 0,
+      "own_4code_base_rate": 0.45507246376811594
+    },
+    "龍": {
+      "class": "4absent_gap2-3",
+      "subklass": "gap2_3",
+      "subklass2": "gap2_3",
+      "subklass3": "gap2_3",
+      "retgap": null,
+      "tier": 3,
+      "tier_name": "缺席2–3期档",
+      "streak": 0,
+      "absence_len": 3,
+      "balls_in_2026365": 0,
+      "own_4code_base_rate": 0.4245511887433285
+    },
+    "豬": {
+      "class": "4absent_gap2-3",
+      "subklass": "gap2_3",
+      "subklass2": "gap2_3",
+      "subklass3": "gap2_3",
+      "retgap": null,
+      "tier": 3,
+      "tier_name": "缺席2–3期档",
+      "streak": 0,
+      "absence_len": 3,
+      "balls_in_2026365": 0,
+      "own_4code_base_rate": 0.47577639751552797
+    }
+  }
+}

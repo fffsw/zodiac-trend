@@ -1,0 +1,138 @@
+{
+  "schema_version": "2026365-postdraw-settlement-v1",
+  "target_period": 2026365,
+  "record_type": "append-only settlement of the published 2026365 candidate",
+  "source_record_path": "observations/2026366-source-365.json",
+  "numbers_ordered": [
+    38,
+    7,
+    35,
+    19,
+    42,
+    36,
+    41
+  ],
+  "zodiacs_ordered": [
+    "蛇",
+    "鼠",
+    "猴",
+    "鼠",
+    "牛",
+    "羊",
+    "虎"
+  ],
+  "distinct_identities": [
+    "牛",
+    "猴",
+    "羊",
+    "虎",
+    "蛇",
+    "鼠"
+  ],
+  "distinct_identity_count": 6,
+  "K": 6,
+  "repeat_extra_balls": 1,
+  "previous_2026364_distinct_identities": [
+    "牛",
+    "狗",
+    "虎",
+    "蛇",
+    "馬"
+  ],
+  "actual_repeated_identities_from_364": [
+    "牛",
+    "虎",
+    "蛇"
+  ],
+  "actual_repeated_identity_count_from_364": 3,
+  "candidate_version_scored": "observations/2026365-candidate.json",
+  "settlement": {
+    "top_zodiac": "馬",
+    "top_hit": false,
+    "top_ball_hits": 0,
+    "top_number_hits": [],
+    "pair_zodiacs": [
+      "馬",
+      "狗"
+    ],
+    "pair_identity_hits": [],
+    "pair_identity_hit_count": 0,
+    "pair_ball_hits": 0,
+    "triple_zodiacs": [
+      "馬",
+      "牛",
+      "鼠"
+    ],
+    "triple_identity_hits": [
+      "牛",
+      "鼠"
+    ],
+    "triple_identity_hit_count": 2,
+    "triple_ball_hits": 3,
+    "display_zodiacs": [
+      "馬",
+      "狗",
+      "牛",
+      "鼠",
+      "兔"
+    ],
+    "display_identity_hits": [
+      "牛",
+      "鼠"
+    ],
+    "display_identity_hit_count": 2,
+    "display_number_hits": [
+      7,
+      19,
+      42
+    ],
+    "display_number_hit_count": 3,
+    "display_code_count": 21,
+    "display_number_hit_expectation_uniform": 3.0,
+    "pool_zodiacs": [
+      "馬",
+      "狗",
+      "牛",
+      "鼠",
+      "兔",
+      "鷄"
+    ],
+    "pool_identity_hits": [
+      "牛",
+      "鼠"
+    ],
+    "pool_identity_hit_count": 2,
+    "pool_number_hits": [
+      7,
+      19,
+      42
+    ],
+    "pool_number_hit_count": 3,
+    "pool_code_count": 25,
+    "pool_number_hit_expectation_uniform": 3.5714,
+    "reserve_zodiacs": [
+      "鷄"
+    ],
+    "reserve_identity_hits": [],
+    "reserve_number_hits": [],
+    "missed_identities": [
+      "猴",
+      "羊",
+      "虎",
+      "蛇"
+    ],
+    "pool_absent_identities": [
+      "兔",
+      "狗",
+      "馬",
+      "鷄"
+    ]
+  },
+  "version_boundary": {
+    "candidate_version_scored": "observations/2026365-candidate.json (revision-7 unified ordering at a K=5 cutoff)",
+    "original_preregistration_for_365": "none created; the list was exploratory and post hoc",
+    "note": "No 365 candidate, freeze record, audit, report or SHA list is rewritten here. Earlier settlements stand as published."
+  },
+  "interpretation": "Top 馬 MISSED at 365 (the three-period Top streak 362-364 ends), pair 馬＋狗 0/2, triple 馬＋牛＋鼠 2/3 （牛，鼠）. Display 2/5 identities （牛，鼠） and 3/21 codes [7, 19, 42] against uniform expectations of 3.00 codes and 2.4408 identities; pool 2/6 identities and 3/25 codes against 3.57; reserve 鷄 missed. D=兔 missed, so the D slot stands at 21 hits in 45 lists. The four identities drawn entirely outside the pool were 猴，羊，虎，蛇 — 虎 completing a streak-2 (364-365) and drawing as the 365 special, 蛇 completing a streak-2 single (364-365), both from the tier-2 s1ret2p group; 猴 and 羊 returning after absences of 2 and 3 periods. A single period cannot validate or refute the ordering: Top hits at 362-364 then a miss, displays 4/5, 2/5, 2/5, 2/5. The result is K=6 after the K=5 draw at 364.",
+  "source_caveat": "User screenshot (issue printed; numbers and zodiac labels; no draw time visible) plus one third-party yearly history endpoint of the same lineage as the repository history file; neither is official certification."
+}
