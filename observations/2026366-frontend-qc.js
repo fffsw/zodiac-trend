@@ -55,7 +55,7 @@ assert.deepEqual(decisions['2026361'],{U:[6,9,11,0,1,2],top:6,A:9,B:11,C:0,D:1,p
 assert.deepEqual(decisions['2026362'],{U:[6,1,4,8,0,2],top:6,A:1,B:4,C:8,D:0,pair:[6,1],triple:[6,4,8],top_overlap_mode:'coverage'});
 assert.deepEqual(decisions['2026363'],{U:[6,3,9,0,1,4],top:6,A:3,B:9,C:0,D:1,pair:[6,3],triple:[6,9,0],top_overlap_mode:'coverage'});
 assert.deepEqual(decisions['2026364'],{U:[6,10,1,0,3,9],top:6,A:10,B:1,C:0,D:3,pair:[6,10],triple:[6,1,0],top_overlap_mode:'coverage'});
-assert.deepEqual(decisions['2026365'],{U:[6,1,2,5,0,10],top:6,A:1,B:2,C:5,D:0,pair:[6,1],triple:[6,2,5],top_overlap_mode:'coverage'});
+assert.deepEqual(decisions['2026365'],{U:[9,10,6,4,2,3],top:9,A:10,B:6,C:4,D:2,pair:[9,10],triple:[9,6,4],top_overlap_mode:'coverage'}); // manual picks (machine candidate superseded pre-draw)
 assert.equal(decisions['2026366'],undefined);
 
 // ---- 366 candidate records
@@ -237,16 +237,16 @@ assert.equal(corr.changes[2].evidence.counterfactual_47_published_lists_complete
 
 // ---- pages, indices, links
 const report=read('observations/2026366-index.html');
-for(const t of ['2026366条件候选','38蛇 07鼠 35猴 19鼠 42牛 36羊 + 41虎','非官方',
-  '馬＋牛','馬＋虎＋蛇','上期K=6','修订8的K4分支','K4分支休眠','2/5','多维','六冲','家禽','2409','修订8','修订7'])
+for(const t of ['人工挑选','38蛇 07鼠 35猴 19鼠 42牛 36羊 + 41虎','非官方',
+  '鷄＋狗','鷄＋馬＋龍','K=6','2409','修订7','被废止的机器候选'])
   assert(report.includes(t),`366 index missing: ${t}`);
 assert.ok(!report.includes('**'),'366 index must not contain markdown **');
-for(const t of ['2026366条件候选（当前展示','2416期','修订8','2.44'])
+for(const t of ['2026366条件候选（当前展示','2416期','人工挑选','2.44'])
   assert(read('README.md').includes(t),`README.md missing ${t}`);
 assert.ok(!read('README.md').includes('\\n'),'README must not contain literal backslash-n');
-for(const t of ['2026366条件候选（探索性人工方案','2026365结果与结算'])
+for(const t of ['2026366条件候选（人工挑选','2026365结果与结算'])
   assert(read('observations/index.html').includes(t),`observations/index.html missing ${t}`);
-for(const t of ['2026366条件候选（当前展示','2409','0/10'])
+for(const t of ['2026366条件候选（当前展示','人工挑选','0/10'])
   assert(read('observations/README.md').includes(t),`observations/README.md missing ${t}`);
 for(const t of ['2026366条件候选登记','修订7','非预注册'])
   assert(read('pre-registration/README.md').includes(t),`pre-registration/README.md missing ${t}`);
@@ -268,8 +268,8 @@ vm.runInContext(scripts[0][1].slice(0,cut),ctx,{filename:'zodiac_trend.html:defi
 const runtime=JSON.parse(vm.runInContext(`JSON.stringify((()=>{const p=entPicks_v50(),d=_manualDecisionV50(),q=_manualPoolsV50(d);
   return {latest:ALL.at(-1)[0],count:ALL.length,target:ALL.at(-1)[0]+1,top:ZN[p.top],pair:p.t2.map(i=>ZN[i]),
     triple:p.t3.map(i=>ZN[i]),display:p.cands.map(i=>ZN[i]),reserve:q.reserves.map(i=>ZN[i]),pool:d.U.map(i=>ZN[i])};})())`,ctx));
-assert.deepEqual(runtime,{latest:2026365,count:270,target:2026366,top:'馬',pair:['馬','牛'],triple:['馬','虎','蛇'],
-  display:['馬','牛','虎','蛇','鼠'],reserve:['狗'],pool:['馬','牛','虎','蛇','鼠','狗']});
+assert.deepEqual(runtime,{latest:2026365,count:270,target:2026366,top:'鷄',pair:['鷄','狗'],triple:['鷄','馬','龍'],
+  display:['鷄','狗','馬','龍','虎'],reserve:['兔'],pool:['鷄','狗','馬','龍','虎','兔']});
 console.log(JSON.stringify({status:'PASS_RELEASE_QA',draw_rows:runtime.count,latest:runtime.latest,target:runtime.target,
   candidate:runtime,s365_settlement:{display_identity_hit_count:s.display_identity_hit_count,
   display_number_hit_count:s.display_number_hit_count,top_hit:s.top_hit,pool_number_hit_count:s.pool_number_hit_count,
