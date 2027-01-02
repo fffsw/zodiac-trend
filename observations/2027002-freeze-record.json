@@ -1,0 +1,162 @@
+{
+  "schema_version": "2027002-forecast-record-v1",
+  "target_period": 2027002,
+  "analysis_cutoff_period": 2027001,
+  "record_type": "pre-result candidate freeze; not a method preregistration",
+  "status": "conditional_manual_candidate_nonofficial",
+  "is_original_preregistration": false,
+  "is_frozen_for_target_before_result": null,
+  "created_from_user_instruction": "User supplied the 2027001 result (K=5) and asked for miss analysis, strategy update and the next prediction. Machine reference built under the standing rule set (revision-7 unified ordering; revision-8 K4 branch dormant on this K5 cutoff); the published list is the manual selection in 2027002-manual-revision.json (method v2), which supersedes this machine candidate pre-draw.",
+  "target_draw_status": "Assumed not yet drawn at publication time; not a trusted timestamp.",
+  "candidate_path": "observations/2027002-candidate.json",
+  "input_sha256": "16bb2c79a22ab9404f6b2b8138e55b51d648e1b00080d2d3223303e72bbd172d",
+  "selection": {
+    "universe_zodiacs": [
+      "馬",
+      "鼠",
+      "牛",
+      "虎",
+      "蛇",
+      "羊"
+    ],
+    "top_zodiac": "馬",
+    "A_zodiac": "鼠",
+    "B_zodiac": "牛",
+    "C_zodiac": "虎",
+    "D_zodiac": "蛇",
+    "pair_zodiacs": [
+      "馬",
+      "鼠"
+    ],
+    "triple_zodiacs": [
+      "馬",
+      "牛",
+      "虎"
+    ],
+    "display_zodiacs": [
+      "馬",
+      "鼠",
+      "牛",
+      "虎",
+      "蛇"
+    ],
+    "reserve_zodiacs": [
+      "羊"
+    ],
+    "display_previous_identity_overlap": [
+      "馬",
+      "鼠"
+    ],
+    "display_previous_identity_count": 2,
+    "display_new_identities": [
+      "牛",
+      "虎",
+      "蛇"
+    ],
+    "display_new_identity_count": 3,
+    "pool_previous_identity_count": 2,
+    "pool_new_identity_count": 4,
+    "display_codes_sorted": [
+      1,
+      2,
+      5,
+      6,
+      7,
+      13,
+      14,
+      17,
+      18,
+      19,
+      25,
+      26,
+      29,
+      30,
+      31,
+      37,
+      38,
+      41,
+      42,
+      43,
+      49
+    ],
+    "display_code_count": 21,
+    "universe_codes_sorted": [
+      1,
+      2,
+      5,
+      6,
+      7,
+      12,
+      13,
+      14,
+      17,
+      18,
+      19,
+      24,
+      25,
+      26,
+      29,
+      30,
+      31,
+      36,
+      37,
+      38,
+      41,
+      42,
+      43,
+      48,
+      49
+    ],
+    "universe_code_count": 25,
+    "top_overlap_mode": "coverage",
+    "top_separate_from_A_to_D": true,
+    "shared_A_risk": "Standing layout (revisions 3-8): pair 馬＋鼠 and triple 馬＋牛＋虎 both contain the Top 馬, so a 馬 miss empties all three columns (layout P(zero) in the layout baselines) - kept deliberately in the machine reference: across 52 published lists the revision-3 layout completes more columns than revision 2 while zeroing more lists. A=鼠 is the tier-2 streak2p_multi head (streak 2, two balls at 2027001). B=牛 and C=虎 are tier-2 gap1 (absent at 2027001 after streaks). D=蛇 is tier-2 gap1. NOTE: per standing user instruction the published 2027002 list is manual; this machine candidate is superseded pre-draw (see 2027002-manual-revision.json).",
+    "selection_rule": "Standing rule set (revision 7 unified ordering; revision-8 K=4 branch dormant because the previous draw is K=5; records in 2026361-strategy-correction.json and 2026361-revision8-correction.json), run on the 2417-row history (2410 same-era transitions): code map rebuilt per Chinese-New-Year era from the data; five-code sign 馬 in era 6. UNIFIED tier ordering: (tier, subklass3 rate desc, streak>=3-capped desc, previous balls asc, absence length asc, page order), with five_absent gap>=3 placed in tier 2. Subklass3 rates now: five_present 0.5777, fiveabs_gap1 0.6031, streak2p_single 0.4933 > streak2p_multi 0.4710 > s1ret1 0.4693 > gap1 0.4685 > s1ret2p 0.4557 > gap2_3 0.4517 > gap4p 0.4248 (in-sample). At this cutoff 馬 is five_present ( tier 0, streak 1), tier 2 is headed by streak2p_multi 鼠， then the gap1 group in page order （牛，虎，蛇，羊，猴）, then s1ret2p 兔/鷄/龍； tier 3 holds 狗 (gap2) and tier 4 豬 (gap4). Replay honesty: revision-7 measures 2.4992 vs revision-6 2.4917 vs uniform 2.3639 over 2410 transitions; after K7 2.5610 vs uniform 2.4047 (halves +0.2231/+0.0894, in-sample descriptive); after K4 the unified ordering remains below the null (2.2552 vs 2.2989) which is why the revision-8 K4 branch exists - dormant here. After K6 the unified ordering measures 2.5249 vs uniform 2.3814 on 1124 transitions, and identity persistence after K6 is not below the absent rate, so no K4-style artifact branch applies at this K=6 cutoff (the post-hoc cross-half demotion measures negative after K6 and was rejected in the probe). Market dimensions audited and NOT used (freq windows, pet/wild, five-element, clash pairs, number structure, folk partitions), retested on 2410 transitions this cycle; see the audit. Layout pair=Top+A, triple=Top+B+C (52-list counterfactual in the audit). Exploratory, post hoc, not preregistered; no predictive edge claimed.",
+    "structure_note": "Machine reference display = 馬 (five_present, tier 0) plus 鼠 (tier-2 streak2p_multi head: two balls in both 365 and 2027001), 牛/虎/蛇 (tier-2 gap1). Reserve 羊 (gap1). Overlap with the previous draw (2027001) is two identities （馬，鼠）. This machine candidate is retained for audit only; the published 2027002 list is the manual selection (2027002-manual-revision.json) per the standing user instruction. Category mix (disclosed, machine reference): display 家禽 馬/牛， 野兽 鼠/虎/蛇； reserve 羊 is 家禽.",
+    "slot_note": "Top 馬 is separate from A-D. A=鼠, B=牛, C=虎, D=蛇; columns: pair = Top+A = 馬＋鼠; triple = Top+B+C = 馬＋牛＋虎. The D slot 蛇 is display-only. (Machine reference; the published list is manual.)",
+    "why_this_differs_from_manual366": "The manual 366 list (drawn as 2027001) completed Top + triple: Top 鷄 hit, display 3/5, reserve 兔 hit. This machine reference for 2027002 differs by construction (revision-7 unified ordering at a K=5 cutoff): vs the manual 366 display it keeps 馬，虎； drops 鷄，狗，龍； adds 鼠，牛，蛇； reserve 羊 vs 兔. The published 2027002 list is manual (see 2027002-manual-revision.json); this candidate is the reference.",
+    "changes_vs_manual366": {
+      "basis": "Machine reference: revision-7 unified ordering (previous draw K=5; revision-8 K4 branch dormant). Compared with the manual 366 list scored above; the published 2027002 list is manual.",
+      "kept_in_display": [
+        "馬",
+        "虎"
+      ],
+      "dropped_from_display": [
+        "鷄",
+        "狗",
+        "龍"
+      ],
+      "added_to_display": [
+        "鼠",
+        "牛",
+        "蛇"
+      ],
+      "pair_changed_from": [
+        "鷄",
+        "狗"
+      ],
+      "pair_changed_to": [
+        "馬",
+        "鼠"
+      ],
+      "triple_changed_from": [
+        "鷄",
+        "馬",
+        "龍"
+      ],
+      "triple_changed_to": [
+        "馬",
+        "牛",
+        "虎"
+      ],
+      "reserve_changed_from": [
+        "兔"
+      ],
+      "reserve_changed_to": [
+        "羊"
+      ],
+      "layout_changed_from": "pair=Top+A, triple=Top+B+C (manual 366 list, kept as slot semantics)",
+      "layout_changed_to": "pair=Top+A, triple=Top+B+C (unchanged layout; machine reference on this K5 cutoff)"
+    }
+  }
+}

@@ -1,0 +1,230 @@
+{
+  "schema_version": "2027001-manual-settlement-v1",
+  "target_period": 2027001,
+  "record_type": "append-only settlement of the manual 366 list (drawn as issue 2027001)",
+  "source_record_path": "observations/2027002-source-001.json",
+  "numbers_ordered": [
+    19,
+    34,
+    39,
+    27,
+    13,
+    28,
+    43
+  ],
+  "zodiacs_ordered": [
+    "鼠",
+    "鷄",
+    "龍",
+    "龍",
+    "馬",
+    "兔",
+    "鼠"
+  ],
+  "distinct_identities": [
+    "兔",
+    "馬",
+    "鷄",
+    "鼠",
+    "龍"
+  ],
+  "distinct_identity_count": 5,
+  "K": 5,
+  "repeat_extra_balls": 2,
+  "previous_2026365_distinct_identities": [
+    "牛",
+    "猴",
+    "羊",
+    "虎",
+    "蛇",
+    "鼠"
+  ],
+  "actual_repeated_identities_from_365": [
+    "鼠"
+  ],
+  "actual_repeated_identity_count_from_365": 1,
+  "candidate_version_scored": "observations/2026366-manual-revision.json (manual selection)",
+  "settlement": {
+    "top_zodiac": "鷄",
+    "top_hit": true,
+    "top_ball_hits": 1,
+    "top_number_hits": [
+      34
+    ],
+    "pair_zodiacs": [
+      "鷄",
+      "狗"
+    ],
+    "pair_identity_hits": [
+      "鷄"
+    ],
+    "pair_identity_hit_count": 1,
+    "pair_ball_hits": 1,
+    "triple_zodiacs": [
+      "鷄",
+      "馬",
+      "龍"
+    ],
+    "triple_identity_hits": [
+      "鷄",
+      "馬",
+      "龍"
+    ],
+    "triple_identity_hit_count": 3,
+    "triple_ball_hits": 4,
+    "display_zodiacs": [
+      "鷄",
+      "狗",
+      "馬",
+      "龍",
+      "虎"
+    ],
+    "display_identity_hits": [
+      "鷄",
+      "馬",
+      "龍"
+    ],
+    "display_identity_hit_count": 3,
+    "display_number_hits": [
+      13,
+      27,
+      34,
+      39
+    ],
+    "display_number_hit_count": 4,
+    "display_code_count": 21,
+    "display_number_hit_expectation_uniform": 3.0,
+    "pool_zodiacs": [
+      "鷄",
+      "狗",
+      "馬",
+      "龍",
+      "虎",
+      "兔"
+    ],
+    "pool_identity_hits": [
+      "鷄",
+      "馬",
+      "龍",
+      "兔"
+    ],
+    "pool_identity_hit_count": 4,
+    "pool_number_hits": [
+      13,
+      27,
+      28,
+      34,
+      39
+    ],
+    "pool_number_hit_count": 5,
+    "pool_code_count": 25,
+    "pool_number_hit_expectation_uniform": 3.5714,
+    "reserve_zodiacs": [
+      "兔"
+    ],
+    "reserve_identity_hits": [
+      "兔"
+    ],
+    "reserve_number_hits": [
+      28
+    ],
+    "missed_identities": [
+      "鼠"
+    ],
+    "pool_absent_identities": [
+      "狗",
+      "虎"
+    ]
+  },
+  "machine_counterfactual_superseded_list": {
+    "top_zodiac": "馬",
+    "top_hit": true,
+    "top_ball_hits": 1,
+    "top_number_hits": [
+      13
+    ],
+    "pair_zodiacs": [
+      "馬",
+      "牛"
+    ],
+    "pair_identity_hits": [
+      "馬"
+    ],
+    "pair_identity_hit_count": 1,
+    "pair_ball_hits": 1,
+    "triple_zodiacs": [
+      "馬",
+      "虎",
+      "蛇"
+    ],
+    "triple_identity_hits": [
+      "馬"
+    ],
+    "triple_identity_hit_count": 1,
+    "triple_ball_hits": 1,
+    "display_zodiacs": [
+      "馬",
+      "牛",
+      "虎",
+      "蛇",
+      "鼠"
+    ],
+    "display_identity_hits": [
+      "馬",
+      "鼠"
+    ],
+    "display_identity_hit_count": 2,
+    "display_number_hits": [
+      13,
+      19,
+      43
+    ],
+    "display_number_hit_count": 3,
+    "display_code_count": 21,
+    "display_number_hit_expectation_uniform": 3.0,
+    "pool_zodiacs": [
+      "馬",
+      "牛",
+      "虎",
+      "蛇",
+      "鼠",
+      "狗"
+    ],
+    "pool_identity_hits": [
+      "馬",
+      "鼠"
+    ],
+    "pool_identity_hit_count": 2,
+    "pool_number_hits": [
+      13,
+      19,
+      43
+    ],
+    "pool_number_hit_count": 3,
+    "pool_code_count": 25,
+    "pool_number_hit_expectation_uniform": 3.5714,
+    "reserve_zodiacs": [
+      "狗"
+    ],
+    "reserve_identity_hits": [],
+    "reserve_number_hits": [],
+    "missed_identities": [
+      "兔",
+      "鷄",
+      "龍"
+    ],
+    "pool_absent_identities": [
+      "牛",
+      "狗",
+      "虎",
+      "蛇"
+    ]
+  },
+  "version_boundary": {
+    "candidate_version_scored": "observations/2026366-manual-revision.json (manual selection; the revision-7 machine candidate in 2026366-candidate.json was superseded before the draw and retained for audit)",
+    "original_preregistration_for_2027001": "none created; the manual list was exploratory, post hoc and pre-draw by instruction of 2027-01-01",
+    "note": "No 366 manual revision record, machine candidate, freeze record, audit, report or SHA list is rewritten here. Earlier settlements stand as published."
+  },
+  "interpretation": "Manual Top 鷄 HIT (34鷄 main), pair 鷄＋狗 1/2, triple 鷄＋馬＋龍 COMPLETE 3/3. Display 3/5 identities （鷄，馬，龍） and 4/21 codes [13, 27, 34, 39] against uniform expectations of 3.00 codes and 2.4408 identities; pool 4/6 identities and 5/25 codes against 3.57; reserve 兔 HIT (28兔）. D=虎 missed, so the D slot stands at 21 hits in 46 lists. The only identity drawn entirely outside the pool was 鼠 (19 main + 43 special). Miss analysis: the three rebound picks worked （鷄 gap-2 Top hit; 龍 after three absences drew two balls as the triple member; 兔 gap-2 reserve hit; plus five-code 馬 returning after one absence at B); the two continuity bets failed (A=狗， already missed at 365 as the machine A, missed again and is now gap-2; D=虎， the momentum pick after three balls plus the 365 special, was absent). 鼠， the sole pool-outside identity, was excluded by a blanket just-drawn exclusion even though its profile (just-returned double-ball at 365) argued for repetition more than the other just-drawn identities. Machine counterfactual (the superseded revision-7 list 馬牛虎蛇鼠＋狗 scored on the same draw, diagnostic only): Top馬 hit, pair 1/2, triple 1/3, display 2/5, pool 2/6 - one column against the manual list's two (Top + triple). Strategy update (manual method v2, recorded in 2027002-manual-revision.json): keep the rebound weighting; cap momentum bets at one identity in the D slot; distinguish just-drawn identities by type instead of blanket exclusion; do not chase back-to-back special-ball heat. The result is K=5 after the K=6 draw at 365.",
+  "source_caveat": "User screenshot (issue printed; numbers and zodiac labels; no draw time visible) plus one third-party yearly history endpoint of the same lineage as the repository history file; neither is official certification."
+}
